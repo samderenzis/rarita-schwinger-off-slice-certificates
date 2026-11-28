@@ -3,6 +3,7 @@
 ## Unreleased (2026-11-27): documentation only
 No code, certificate, test or reference output changed. The B6.6.1 package files listed in `SHA256SUMS` are unchanged.
 - New: `GEN43_STAGE_B_ERRATUM_WITNESS_COVECTOR_2026-11-27_2130.md`. Two documents wrote the paper's witness covector as (99/20, 0, 1, 0) at τ = 9/11; the correct value is (20/99, 0, 1, 0) at τ = 1/10. The code and certificates always used the correct value. The two documents are kept unedited.
+- CITATION.cff: the reference to rarita-schwinger-well-posedness gave version 1.0.11 with 10.5281/zenodo.24413648, which is the DOI of release v1.0.0; it now gives 10.5281/zenodo.24446736, the DOI of v1.0.11.
 - README: new section "How this connects to the other repositories" (common conventions; what is re-derived from the paper and the off-slice repository, and what is new); the History bullet and the Layout table mention the erratum.
 
 ## B6.6.1 (package 0.7.8-stageB-B6.6.1), 2026-11-27: first public release
