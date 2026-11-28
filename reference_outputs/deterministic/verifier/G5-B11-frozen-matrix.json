@@ -1,0 +1,10 @@
+{
+ "batch_index": 12,
+ "certificate_sha256": "c48f9b20ca491e03328e839429278ecc90becb4f7386c41d91f4756962d892c8",
+ "claim_id": "G5-B11-frozen-matrix",
+ "details": {},
+ "input_hashes_status": "VERIFIED against M0 record",
+ "reason": "M-V's own (P(xi') - |xi'|) Ktil at the witness equals the frozen recorded M(tau, eta) entry by entry (all 192 entries), with the claimed constant",
+ "verdict": "CERTIFIED",
+ "verifier_version": "gen43-mv/0.7.2-B6.2"
+}

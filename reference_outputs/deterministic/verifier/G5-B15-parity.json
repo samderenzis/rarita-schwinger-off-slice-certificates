@@ -1,0 +1,21 @@
+{
+ "batch_index": 16,
+ "certificate_sha256": "0fb9667dfb4ac06ca82dcb45146a59988a1c035ca97f1ee979da67a824ad1fb0",
+ "claim_id": "G5-B15-parity",
+ "details": {
+  "witness_values": [
+   [
+    "-3099387200245676660433146816996519/791902140961285862061342649894688256",
+    "0"
+   ],
+   [
+    "-3074511218469743481589148554156043/791902140961285862061342649894688256",
+    "0"
+   ]
+  ]
+ },
+ "input_hashes_status": "VERIFIED against M0 record",
+ "reason": "d0 even in mu and in eps separately; d0 P and d0 A invariant under (mu, eps) -> (-mu, -eps) (intertwiner = identity); d0 A changes under mu -> -mu alone at the witness entry/point, so A (and hence P) is not even in lam at fixed eps",
+ "verdict": "CERTIFIED",
+ "verifier_version": "gen43-mv/0.7.2-B6.2"
+}

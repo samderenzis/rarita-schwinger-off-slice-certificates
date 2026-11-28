@@ -1,0 +1,19 @@
+{
+ "batch_index": 10,
+ "certificate_sha256": "2aef1318a7492903d0ffa88f25665e7e5f1cb55a2b03d4ac8cd032a03ea33bc0",
+ "claim_id": "G5-B09-dispersion",
+ "details": {
+  "computed_dependence": {
+   "Qhat": [
+    "eps",
+    "mu",
+    "tau",
+    "x"
+   ]
+  }
+ },
+ "input_hashes_status": "VERIFIED against M0 record",
+ "reason": "block-triangular A gives det(x - A) = det(x - A00) det(x - A11) det(x - A22), and exactly d0 det(x - A) = (x^2 - r^2)^4 Qhat(x) wherever d0 != 0, with Qhat even in x and lc_x Qhat = d0",
+ "verdict": "CERTIFIED",
+ "verifier_version": "gen43-mv/0.7.2-B6.2"
+}

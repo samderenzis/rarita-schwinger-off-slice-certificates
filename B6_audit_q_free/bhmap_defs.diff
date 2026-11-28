@@ -1,0 +1,26 @@
+--- rarita-schwinger-well-posedness/scripts/bhmap_defs.py	2026-11-25 22:56:54.000000000 -0600
++++ bhmap_defs.py (GEN43 B6 audit copy)	2026-11-27 03:04:22.283455426 -0600
+@@ -28,9 +28,9 @@
+ class Model:
+     """All objects for given parameters (symbols or exact numbers). kappa = 1."""
+ 
+-    def __init__(self, m, lam, b1, b2, pip):
++    def __init__(self, m, lam, b1, b2, pip, q=None):
+         self.m, self.lam, self.b1, self.b2, self.pip = m, lam, b1, b2, pip
+-        self.c1 = I * sqrt(Q(3, 128)); self.q = lam * sqrt(Q(2, 3)) * m           # Pauli slice
++        self.c1 = I * sqrt(Q(3, 128)); self.q = lam * sqrt(Q(2, 3)) * m if q is None else q   # GEN43 B6 audit: q free
+         F = zeros(5, 5); F[1, 2], F[2, 1], F[3, 4], F[4, 3] = b1, -b1, b2, -b2      # F_AB (frame), lower indices
+         self.F = F
+         Fs = sum((F[a, b] * G[a] * G[b] for a in R5 for b in R5), Z)                 # F-slash
+@@ -162,8 +162,9 @@
+ 
+ def symbolic_model():
+     m, lam, b1, b2, pip = sp.symbols('m lam b1 b2 pip', positive=True)
+-    return Model(m, lam, b1, b2, pip)
++    q = sp.Symbol('q', real=True)
++    return Model(m, lam, b1, b2, pip, q=q)   # GEN43 B6 audit: q independent
+ 
+ 
+ def witness_model():
+-    return Model(sqrt(Q(823, 142944)), sqrt(Q(1, 2)), 1, Q(1, 3), Q(1, 2))
++    return Model(sqrt(Q(823, 142944)), sqrt(Q(1, 2)), 1, Q(1, 3), Q(1, 2), q=sp.Symbol('q', real=True))   # GEN43 B6 audit

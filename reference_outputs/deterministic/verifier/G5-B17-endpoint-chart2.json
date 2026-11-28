@@ -1,0 +1,10 @@
+{
+ "batch_index": 18,
+ "certificate_sha256": "abeed959d90a7ef413460b447281c7578c71cbfacc1761cfd7c8c81afaa22457",
+ "claim_id": "G5-B17-endpoint-chart2",
+ "details": {},
+ "input_hashes_status": "VERIFIED against M0 record",
+ "reason": "at tau = 1 (xi' = (2,0,0,0), r = 2), in chart 2: rank(A2 - r) <= 8 and d0 det(x - A2) = (x^2 - 4)^4 Qhat(x, 1) with the chart-1 Qhat (cross-chart agreement)",
+ "verdict": "CERTIFIED",
+ "verifier_version": "gen43-mv/0.7.2-B6.2"
+}

@@ -1,0 +1,27 @@
+{
+ "batch_index": 5,
+ "certificate_sha256": "d1ae838de0411bdc26f15f4f884c298db0e1de8edc2e640fe51b36fadf8480ac",
+ "claim_id": "G5-B05-detS0-nonzero-example-box",
+ "details": {
+  "computed_dependence": {
+   "S0": [
+    "eps",
+    "mu"
+   ],
+   "detS0": [
+    "eps",
+    "mu"
+   ]
+  },
+  "factor_status": [
+   "PROVEN",
+   "PROVEN",
+   "PROVEN",
+   "PROVEN"
+  ]
+ },
+ "input_hashes_status": "VERIFIED against M0 record",
+ "reason": "every factor of det S0 has its strict sign on the whole box, so det S0 != 0 there",
+ "verdict": "CERTIFIED",
+ "verifier_version": "gen43-mv/0.7.2-B6.2"
+}

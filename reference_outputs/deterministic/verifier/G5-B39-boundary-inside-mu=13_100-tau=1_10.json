@@ -1,0 +1,15 @@
+{
+ "batch_index": 138,
+ "certificate_sha256": "a4eafde904563fe1ea4374b7e19e9dee9ee4c11c352fa79585d635ef4865cfc5",
+ "claim_id": "G5-B39-boundary-inside-mu=13/100-tau=1/10",
+ "details": {
+  "Qhat_at_r_sign": -1,
+  "class": "real; y<0: 0; y=0: 0; 0<y<r^2: 1; y=r^2: 0; y>r^2: 1",
+  "d0_sign": 1,
+  "disc_sign": 1
+ },
+ "input_hashes_status": "VERIFIED against M0 record",
+ "reason": "exact root location of Qhat in y = x^2 at the point: real; y<0: 0; y=0: 0; 0<y<r^2: 1; y=r^2: 0; y>r^2: 1",
+ "verdict": "CERTIFIED",
+ "verifier_version": "gen43-mv/0.7.2-B6.2"
+}

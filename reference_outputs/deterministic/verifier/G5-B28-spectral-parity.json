@@ -1,0 +1,13 @@
+{
+ "batch_index": 56,
+ "certificate_sha256": "72ae05b39ccca7084765cfb944413c86141c1a2a50d52a123740542e44e2f30d",
+ "claim_id": "G5-B28-spectral-parity",
+ "details": {
+  "even_eps": true,
+  "even_mu": true
+ },
+ "input_hashes_status": "VERIFIED against M0 record",
+ "reason": "Qhat even in mu: True, even in eps: True; d0 even in both; so the characteristic polynomial of A depends only on mu^2 and eps^2",
+ "verdict": "CERTIFIED",
+ "verifier_version": "gen43-mv/0.7.2-B6.2"
+}

@@ -1,0 +1,30 @@
+=== check_3_divergence_identity.py
+no Float atoms: True
+DI on Model E (arbitrary psi, symbolic parameters): True
+zero-test statistics: {'entries': 4, 'zero_after_expand': 0, 'zero_after_cot_rewrite': 4, 'zero_after_reduction': 0, 'nonzero': 0}
+trig atoms in raw residuals: ['cos(th1)', 'cos(th2)', 'cot(th1)', 'cot(th2)', 'sin(th1)', 'sin(th2)']
+denominators cleared in step 2: none (step 2 not needed)
+=== check_4_constraint_intertwining.py
+Ktilde free of d/dt: True
+CI (arbitrary psi_0, Phi; symbolic parameters): True
+zero-test statistics: {'entries': 4, 'zero_after_expand': 0, 'zero_after_cot_rewrite': 4, 'zero_after_reduction': 0, 'nonzero': 0}
+trig atoms in raw residuals: ['cos(th1)', 'cos(th2)', 'cot(th1)', 'cot(th2)', 'sin(th1)', 'sin(th2)']
+denominators cleared in step 2: none (step 2 not needed)
+=== check_5q.py
+no Float atoms: True
+degree in Lam <= 1: True
+expand-only zero test: False
+cancel zero test (GEN43 B6 audit, q free): True
+  substituted q = -9/7 : True
+  substituted q = -3 : True
+  substituted q = 9/7 : True
+  substituted q = sqrt(2450894)/35736 : True
+=== check_5q_b36.py
+no Float atoms: True
+degree in Lam <= 1: True
+expand-only zero test: False
+cancel zero test (GEN43 B6 audit, q free): True
+  substituted q = -9/7 : True
+  substituted q = -3 : True
+  substituted q = 9/7 : True
+  substituted q = sqrt(2450894)/35736 : True

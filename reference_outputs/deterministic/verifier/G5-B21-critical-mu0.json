@@ -1,0 +1,12 @@
+{
+ "batch_index": 22,
+ "certificate_sha256": "726875cf4cd6a51244d52b5892dde13d12b732d2fb57239cdcabfad069d14847",
+ "claim_id": "G5-B21-critical-mu0",
+ "details": {
+  "a1_at_critical": "-16100220720289581482803/2348476668562170839040000"
+ },
+ "input_hashes_status": "VERIFIED against M0 record",
+ "reason": "at mu = 0, d0 is the claimed product of linear factors in nu = 3q; at nu_c and tau0, d0 = 0 while a1 != 0",
+ "verdict": "CERTIFIED",
+ "verifier_version": "gen43-mv/0.7.2-B6.2"
+}

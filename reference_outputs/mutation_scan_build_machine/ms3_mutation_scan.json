@@ -1,0 +1,308 @@
+{
+ "title": "GEN43 mutation scan",
+ "version": "1.0.0",
+ "baseline_pass": true,
+ "modules": [
+  "interval",
+  "boxcheck",
+  "poly",
+  "aeval",
+  "mpoly",
+  "linalg",
+  "qsqrt",
+  "numth"
+ ],
+ "detector_tests": [
+  "gen43_trackb.tests.test_stage_a",
+  "gen43_trackb.tests.test_stage_b1",
+  "gen43_trackb.tests.test_stage_b62_properties",
+  "gen43_trackb.tests.test_stage_b63_core"
+ ],
+ "killed": 14,
+ "total": 28,
+ "score": 0.5,
+ "wall_time_s": 854.5,
+ "note": "SURVIVED mutants are blind spots OR equivalent mutants; each must be inspected.",
+ "results": [
+  {
+   "id": "interval-023",
+   "module": "interval",
+   "index": 23,
+   "mutation": "L62: GtE -> Gt",
+   "status": "SURVIVED",
+   "detector": null,
+   "detail": "",
+   "runtime_s": 57.6
+  },
+  {
+   "id": "interval-037",
+   "module": "interval",
+   "index": 37,
+   "mutation": "L78: Lt -> LtE",
+   "status": "KILLED",
+   "detector": "unit tests",
+   "detail": "FAIL: test_interior_subset_is_strict_on_both_sides (gen43_trackb.tests.test_stage_b63_core.MutationScanSurvivors.test_interior_subset_is_strict_on_both_sides)",
+   "runtime_s": 57.6
+  },
+  {
+   "id": "interval-058",
+   "module": "interval",
+   "index": 58,
+   "mutation": "L115: Add -> Sub",
+   "status": "KILLED",
+   "detector": "unit tests",
+   "detail": "FAIL: test_interval_matrix_products_enclose (gen43_trackb.tests.test_stage_b63_core.MutationScanSurvivors.test_interval_matrix_products_enclose)",
+   "runtime_s": 58.1
+  },
+  {
+   "id": "interval-059",
+   "module": "interval",
+   "index": 59,
+   "mutation": "L115: Mult -> Add",
+   "status": "KILLED",
+   "detector": "unit tests",
+   "detail": "FAIL: test_interval_matrix_products_enclose (gen43_trackb.tests.test_stage_b63_core.MutationScanSurvivors.test_interval_matrix_products_enclose)",
+   "runtime_s": 57.6
+  },
+  {
+   "id": "boxcheck-006",
+   "module": "boxcheck",
+   "index": 6,
+   "mutation": "L37: 0 -> 1",
+   "status": "KILLED",
+   "detector": "unit tests",
+   "detail": "FAIL: test_prove_nonneg_default_does_not_subdivide (gen43_trackb.tests.test_stage_b63_core.MutationScanSurvivors.test_prove_nonneg_default_does_not_subdivide)",
+   "runtime_s": 57.8
+  },
+  {
+   "id": "boxcheck-083",
+   "module": "boxcheck",
+   "index": 83,
+   "mutation": "L135: 1 -> 0",
+   "status": "SURVIVED",
+   "detector": null,
+   "detail": "",
+   "runtime_s": 57.9
+  },
+  {
+   "id": "poly-007",
+   "module": "poly",
+   "index": 7,
+   "mutation": "L28: 1 -> 0",
+   "status": "SURVIVED",
+   "detector": null,
+   "detail": "",
+   "runtime_s": 57.2
+  },
+  {
+   "id": "poly-016",
+   "module": "poly",
+   "index": 16,
+   "mutation": "L50: Or -> And",
+   "status": "SURVIVED",
+   "detector": null,
+   "detail": "",
+   "runtime_s": 60.3
+  },
+  {
+   "id": "poly-059",
+   "module": "poly",
+   "index": 59,
+   "mutation": "L138: 0 -> 1",
+   "status": "SURVIVED",
+   "detector": null,
+   "detail": "",
+   "runtime_s": 61.0
+  },
+  {
+   "id": "poly-061",
+   "module": "poly",
+   "index": 61,
+   "mutation": "L145: LtE -> Lt",
+   "status": "SURVIVED",
+   "detector": null,
+   "detail": "",
+   "runtime_s": 60.1
+  },
+  {
+   "id": "aeval-013",
+   "module": "aeval",
+   "index": 13,
+   "mutation": "L52: False -> True",
+   "status": "SURVIVED",
+   "detector": null,
+   "detail": "",
+   "runtime_s": 55.8
+  },
+  {
+   "id": "aeval-038",
+   "module": "aeval",
+   "index": 38,
+   "mutation": "L110: Gt -> GtE",
+   "status": "SURVIVED",
+   "detector": null,
+   "detail": "",
+   "runtime_s": 55.6
+  },
+  {
+   "id": "aeval-049",
+   "module": "aeval",
+   "index": 49,
+   "mutation": "L137: Gt -> GtE",
+   "status": "SURVIVED",
+   "detector": null,
+   "detail": "",
+   "runtime_s": 54.7
+  },
+  {
+   "id": "aeval-054",
+   "module": "aeval",
+   "index": 54,
+   "mutation": "L156: 0 -> 1",
+   "status": "KILLED",
+   "detector": "unit tests",
+   "detail": "ERROR: test_generator_check_rejections (gen43_trackb.tests.test_stage_b63_core.MutationScanSurvivors.test_generator_check_rejections)",
+   "runtime_s": 55.6
+  },
+  {
+   "id": "aeval-057",
+   "module": "aeval",
+   "index": 57,
+   "mutation": "L157: False -> True",
+   "status": "KILLED",
+   "detector": "unit tests",
+   "detail": "FAIL: test_generator_check_rejections (gen43_trackb.tests.test_stage_b63_core.MutationScanSurvivors.test_generator_check_rejections)",
+   "runtime_s": 55.1
+  },
+  {
+   "id": "aeval-066",
+   "module": "aeval",
+   "index": 66,
+   "mutation": "L162: LtE -> Lt",
+   "status": "SURVIVED",
+   "detector": null,
+   "detail": "",
+   "runtime_s": 56.3
+  },
+  {
+   "id": "mpoly-002",
+   "module": "mpoly",
+   "index": 2,
+   "mutation": "L23: Or -> And",
+   "status": "KILLED",
+   "detector": "unit tests",
+   "detail": "FAIL: test_misc_exact_helpers (gen43_trackb.tests.test_stage_b63_core.MutationScanSurvivors.test_misc_exact_helpers)",
+   "runtime_s": 54.3
+  },
+  {
+   "id": "mpoly-016",
+   "module": "mpoly",
+   "index": 16,
+   "mutation": "L43: And -> Or",
+   "status": "KILLED",
+   "detector": "unit tests",
+   "detail": "FAIL: test_misc_exact_helpers (gen43_trackb.tests.test_stage_b63_core.MutationScanSurvivors.test_misc_exact_helpers)",
+   "runtime_s": 53.6
+  },
+  {
+   "id": "mpoly-032",
+   "module": "mpoly",
+   "index": 32,
+   "mutation": "L84: 0 -> 1",
+   "status": "KILLED",
+   "detector": "unit tests",
+   "detail": "FAIL: test_misc_exact_helpers (gen43_trackb.tests.test_stage_b63_core.MutationScanSurvivors.test_misc_exact_helpers)",
+   "runtime_s": 55.0
+  },
+  {
+   "id": "mpoly-056",
+   "module": "mpoly",
+   "index": 56,
+   "mutation": "L170: Lt -> LtE",
+   "status": "KILLED",
+   "detector": "unit tests",
+   "detail": "ERROR: test_misc_exact_helpers (gen43_trackb.tests.test_stage_b63_core.MutationScanSurvivors.test_misc_exact_helpers)",
+   "runtime_s": 55.0
+  },
+  {
+   "id": "linalg-021",
+   "module": "linalg",
+   "index": 21,
+   "mutation": "L49: 0 -> 1",
+   "status": "KILLED",
+   "detector": "unit tests",
+   "detail": "ERROR: test_misc_exact_helpers (gen43_trackb.tests.test_stage_b63_core.MutationScanSurvivors.test_misc_exact_helpers)",
+   "runtime_s": 54.9
+  },
+  {
+   "id": "qsqrt-012",
+   "module": "qsqrt",
+   "index": 12,
+   "mutation": "L44: 0 -> 1",
+   "status": "SURVIVED",
+   "detector": null,
+   "detail": "",
+   "runtime_s": 56.4
+  },
+  {
+   "id": "qsqrt-018",
+   "module": "qsqrt",
+   "index": 18,
+   "mutation": "L46: 0 -> 1",
+   "status": "KILLED",
+   "detector": "unit tests",
+   "detail": "FAIL: test_qsqrt_sign_zero_parts (gen43_trackb.tests.test_stage_b63_core.MutationScanSurvivors.test_qsqrt_sign_zero_parts)",
+   "runtime_s": 56.2
+  },
+  {
+   "id": "qsqrt-019",
+   "module": "qsqrt",
+   "index": 19,
+   "mutation": "L46: Lt -> LtE",
+   "status": "SURVIVED",
+   "detector": null,
+   "detail": "",
+   "runtime_s": 58.3
+  },
+  {
+   "id": "qsqrt-022",
+   "module": "qsqrt",
+   "index": 22,
+   "mutation": "L46: Gt -> GtE",
+   "status": "SURVIVED",
+   "detector": null,
+   "detail": "",
+   "runtime_s": 57.5
+  },
+  {
+   "id": "qsqrt-024",
+   "module": "qsqrt",
+   "index": 24,
+   "mutation": "L46: Lt -> LtE",
+   "status": "SURVIVED",
+   "detector": null,
+   "detail": "",
+   "runtime_s": 56.3
+  },
+  {
+   "id": "numth-062",
+   "module": "numth",
+   "index": 62,
+   "mutation": "L94: Mult -> Add",
+   "status": "KILLED",
+   "detector": "unit tests",
+   "detail": "FAIL: test_misc_exact_helpers (gen43_trackb.tests.test_stage_b63_core.MutationScanSurvivors.test_misc_exact_helpers)",
+   "runtime_s": 57.4
+  },
+  {
+   "id": "numth-063",
+   "module": "numth",
+   "index": 63,
+   "mutation": "L94: Mult -> Add",
+   "status": "KILLED",
+   "detector": "unit tests",
+   "detail": "FAIL: test_misc_exact_helpers (gen43_trackb.tests.test_stage_b63_core.MutationScanSurvivors.test_misc_exact_helpers)",
+   "runtime_s": 56.3
+  }
+ ]
+}

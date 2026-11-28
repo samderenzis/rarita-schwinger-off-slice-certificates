@@ -1,0 +1,69 @@
+Microsoft Windows [Version 10.0.26300.10075]
+(c) Microsoft Corporation. All rights reserved.
+
+C:\Users\<owner>>cd /d %USERPROFILE%\Downloads\GEN43_TRACKB_STAGE_B_B6_6_1_2026-11-27_1825
+
+C:\Users\<owner>\Downloads\GEN43_TRACKB_STAGE_B_B6_6_1_2026-11-27_1825>if exist GEN43_TRACKB_STAGE_B_B6_6_1_2026-11-27_1825\gen43_trackb cd GEN43_TRACKB_STAGE_B_B6_6_1_2026-11-27_1825
+
+C:\Users\<owner>\Downloads\GEN43_TRACKB_STAGE_B_B6_6_1_2026-11-27_1825>python -m unittest discover -s gen43_trackb/tests -t .
+...................s.......s....................................................................................................s.................................................................................................
+----------------------------------------------------------------------
+Ran 226 tests in 114.057s
+
+OK (skipped=3)
+
+C:\Users\<owner>\Downloads\GEN43_TRACKB_STAGE_B_B6_6_1_2026-11-27_1825>python tools\g5_svscaling.py --json sv_out.json
+G5-B36-offslice-crossing-tau=11/100-eps-approx-0.3447      slopes [2.0, 1.0, 1.0, 1.0] expected [2, 1, 1, 1] AGREE
+G5-B36-offslice-crossing-tau=1/10-eps-approx-9.9579        slopes [2.0, 1.0, 1.0, 1.0] expected [2, 1, 1, 1] AGREE
+G5-B36-offslice-crossing-tau=1/20-eps-approx-1.7454        slopes [2.0, 1.0, 1.0, 1.0] expected [2, 1, 1, 1] AGREE
+G5-B36-offslice-crossing-tau=9/100-eps-approx-0.3533       slopes [2.0, 1.0, 1.0, 1.0] expected [2, 1, 1, 1] AGREE
+G5-B37-tau0-double-root-mu=137/1000                        slopes [1.0, 1.0] expected [1, 1] AGREE
+G5-B37-tau0-double-root-mu=13/100                          slopes [1.0, 1.0] expected [1, 1] AGREE
+G5-B37-tau0-double-root-mu=1/10                            slopes [1.0, 1.0] expected [1, 1] AGREE
+G5-B41-zero-speed-mu=1/10-tau=1/2                          slopes [1.0, 1.0] expected [1, 1] AGREE
+G5-B41-zero-speed-mu=1/10-tau=9/10                         slopes [1.0, 1.0] expected [1, 1] AGREE
+G5-B41-zero-speed-mu=3/25-tau=1/10                         slopes [1.0, 1.0] expected [1, 1] AGREE
+10/10 AGREE  (NUM diagnostic, not proof)
+
+C:\Users\<owner>\Downloads\GEN43_TRACKB_STAGE_B_B6_6_1_2026-11-27_1825>python tools\g5_crossing_curve.py --json cc_out.json
+tau= 1/50  eps=  -8.8421980862102628006  slopes [2.0, 1.0, 1.0, 1.0]  pattern [2, 1, 1, 1]
+tau= 1/50  eps=  -2.4988718172146187376  slopes [2.0, 1.0, 1.0, 1.0]  pattern [2, 1, 1, 1]
+tau= 1/50  eps=   2.4988718172146187376  slopes [2.0, 1.0, 1.0, 1.0]  pattern [2, 1, 1, 1]
+tau= 1/50  eps=   8.8421980862102628006  slopes [2.0, 1.0, 1.0, 1.0]  pattern [2, 1, 1, 1]
+tau= 1/20  eps=  -9.2391765503394541271  slopes [2.0, 1.0, 1.0, 1.0]  pattern [2, 1, 1, 1]
+tau= 1/20  eps=   -1.745365123293046142  slopes [2.0, 1.0, 1.0, 1.0]  pattern [2, 1, 1, 1]
+tau= 1/20  eps=    1.745365123293046142  slopes [2.0, 1.0, 1.0, 1.0]  pattern [2, 1, 1, 1]
+tau= 1/20  eps=   9.2391765503394541271  slopes [2.0, 1.0, 1.0, 1.0]  pattern [2, 1, 1, 1]
+tau= 1/10  eps=  -9.9578699406327104633  slopes [2.0, 1.0, 1.0, 1.0]  pattern [2, 1, 1, 1]
+tau= 1/10  eps=                     0.0  slopes [2.0, 2.0, 1.0, 1.0]  pattern [2, 2, 1, 1]
+tau= 1/10  eps=                     0.0  slopes [2.0, 2.0, 1.0, 1.0]  pattern [2, 2, 1, 1]
+tau= 1/10  eps=   9.9578699406327104633  slopes [2.0, 1.0, 1.0, 1.0]  pattern [2, 1, 1, 1]
+tau= 3/20  eps=  -10.374715276666693345  slopes [2.0, 1.0, 1.0, 1.0]  pattern [2, 1, 1, 1]
+tau= 3/20  eps=  -1.5917257171487166484  slopes [2.0, 1.0, 1.0, 1.0]  pattern [2, 1, 1, 1]
+tau= 3/20  eps=   1.5917257171487166484  slopes [2.0, 1.0, 1.0, 1.0]  pattern [2, 1, 1, 1]
+tau= 3/20  eps=   10.374715276666693345  slopes [2.0, 1.0, 1.0, 1.0]  pattern [2, 1, 1, 1]
+tau=  1/5  eps=  -10.535774249702076085  slopes [2.0, 1.0, 1.0, 1.0]  pattern [2, 1, 1, 1]
+tau=  1/5  eps=  -2.8117460849613819973  slopes [2.0, 1.0, 1.0, 1.0]  pattern [2, 1, 1, 1]
+tau=  1/5  eps=   2.8117460849613819973  slopes [2.0, 1.0, 1.0, 1.0]  pattern [2, 1, 1, 1]
+tau=  1/5  eps=   10.535774249702076085  slopes [2.0, 1.0, 1.0, 1.0]  pattern [2, 1, 1, 1]
+tau= 3/10  eps=  -10.523574474325344845  slopes [2.0, 1.0, 1.0, 1.0]  pattern [2, 1, 1, 1]
+tau= 3/10  eps=     -4.3555744404178881  slopes [2.0, 1.0, 1.0, 1.0]  pattern [2, 1, 1, 1]
+tau= 3/10  eps=      4.3555744404178881  slopes [2.0, 1.0, 1.0, 1.0]  pattern [2, 1, 1, 1]
+tau= 3/10  eps=   10.523574474325344845  slopes [2.0, 1.0, 1.0, 1.0]  pattern [2, 1, 1, 1]
+tau=  2/5  eps=  -10.401725716154400343  slopes [2.0, 1.0, 1.0, 1.0]  pattern [2, 1, 1, 1]
+tau=  2/5  eps=  -5.1949694044149993485  slopes [2.0, 1.0, 1.0, 1.0]  pattern [2, 1, 1, 1]
+tau=  2/5  eps=   5.1949694044149993485  slopes [2.0, 1.0, 1.0, 1.0]  pattern [2, 1, 1, 1]
+tau=  2/5  eps=   10.401725716154400343  slopes [2.0, 1.0, 1.0, 1.0]  pattern [2, 1, 1, 1]
+tau=  1/2  eps=   -10.28969780245210989  slopes [2.0, 1.0, 1.0, 1.0]  pattern [2, 1, 1, 1]
+tau=  1/2  eps=  -5.6761187300157484185  slopes [2.0, 1.0, 1.0, 1.0]  pattern [2, 1, 1, 1]
+tau=  1/2  eps=   5.6761187300157484185  slopes [2.0, 1.0, 1.0, 1.0]  pattern [2, 1, 1, 1]
+tau=  1/2  eps=    10.28969780245210989  slopes [2.0, 1.0, 1.0, 1.0]  pattern [2, 1, 1, 1]
+tau=  3/5  eps=  -10.207050482804573089  slopes [2.0, 1.0, 1.0, 1.0]  pattern [2, 1, 1, 1]
+tau=  3/5  eps=  -5.9618971547696815991  slopes [2.0, 1.0, 1.0, 1.0]  pattern [2, 1, 1, 1]
+tau=  3/5  eps=   5.9618971547696815991  slopes [2.0, 1.0, 1.0, 1.0]  pattern [2, 1, 1, 1]
+tau=  3/5  eps=   10.207050482804573089  slopes [2.0, 1.0, 1.0, 1.0]  pattern [2, 1, 1, 1]
+tau= 7/10  eps=  -10.151690634703513887  slopes [2.0, 1.0, 1.0, 1.0]  pattern [2, 1, 1, 1]
+tau= 7/10  eps=  -6.1321889104528229143  slopes [2.0, 1.0, 1.0, 1.0]  pattern [2, 1, 1, 1]
+tau= 7/10  eps=   6.1321889104528229143  slopes [2.0, 1.0, 1.0, 1.0]  pattern [2, 1, 1, 1]
+tau= 7/10  eps=   10.151690634703513887  slopes [2.0, 1.0, 1.0, 1.0]  pattern [2, 1, 1, 1]
+38/40 crossings show J2 + 3J1  (NUM diagnostic, not proof)

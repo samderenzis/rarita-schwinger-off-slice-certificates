@@ -1,0 +1,17 @@
+{
+ "batch_index": 28,
+ "certificate_sha256": "5330c3acceb58d0f8c36575086ae12d472fe0a41723ecf93d4dab02d9a86a9a5",
+ "claim_id": "G5-B24-free-limit-dispersion",
+ "details": {
+  "computed_dependence": {
+   "Qhat": [
+    "tau",
+    "x"
+   ]
+  }
+ },
+ "input_hashes_status": "VERIFIED against M0 record",
+ "reason": "block-triangular A gives det(x - A) = det(x - A00) det(x - A11) det(x - A22), and exactly d0 det(x - A) = (x^2 - r^2)^4 Qhat(x) wherever d0 != 0, with Qhat even in x and lc_x Qhat = d0",
+ "verdict": "CERTIFIED",
+ "verifier_version": "gen43-mv/0.7.2-B6.2"
+}

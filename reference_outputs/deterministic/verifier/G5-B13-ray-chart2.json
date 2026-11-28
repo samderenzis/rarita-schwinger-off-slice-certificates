@@ -1,0 +1,16 @@
+{
+ "batch_index": 14,
+ "certificate_sha256": "d10a49ef5795464b9a2f51d61ed92ac570217bbee745c3518ab5ded103adc9b7",
+ "claim_id": "G5-B13-ray-chart2",
+ "details": {
+  "computed_dependence": {
+   "K_2": [
+    "tau"
+   ]
+  }
+ },
+ "input_hashes_status": "VERIFIED against M0 record",
+ "reason": "chart 2 on the ray: delta_2 = (1 + tau^2)^2 > 0 for all real tau, L K_2 = 0, rank K_2 = 12, and P K_2 = K_2 A_2 with A_2 = Ahat_2/(delta_2 d0); valid on the closed ray, tau = +-1 included",
+ "verdict": "CERTIFIED",
+ "verifier_version": "gen43-mv/0.7.2-B6.2"
+}

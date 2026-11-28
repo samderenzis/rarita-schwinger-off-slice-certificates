@@ -1,0 +1,15 @@
+{
+ "batch_index": 11,
+ "certificate_sha256": "21675fc4a5c0aca8317d32f63c311e5bb0cba1e5967340e244886d7d83c897bd",
+ "claim_id": "G5-B10-frozen-consistency",
+ "details": {
+  "Qhat(r)": "0",
+  "d2Qhat/dx2(r)": "50004760259053404025/264203625213244219392",
+  "dQhat/dx(r)": "0",
+  "lc_matches_frozen": true
+ },
+ "input_hashes_status": "VERIFIED against M0 record",
+ "reason": "matches frozen records: d0 at the witness = constant * frozen lc_x(Q); Qhat has an exact double root at x = |xi'| at the slice crossing (tau = 1/10, eps = 0), i.e. alg = 4 + 2 = 6",
+ "verdict": "CERTIFIED",
+ "verifier_version": "gen43-mv/0.7.2-B6.2"
+}

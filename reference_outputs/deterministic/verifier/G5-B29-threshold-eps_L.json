@@ -1,0 +1,12 @@
+{
+ "batch_index": 57,
+ "certificate_sha256": "3127dc833f8e32c480fc4289e6516a9043f4ff89661e2a515af084a80f82a097",
+ "claim_id": "G5-B29-threshold-eps_L",
+ "details": {
+  "degree_G": 2
+ },
+ "input_hashes_status": "VERIFIED against M0 record",
+ "reason": "g(mu_w, eps, tau0) is divisible by the frozen threshold quadratic in v = eps^2, and the claimed interval isolates its threshold root",
+ "verdict": "CERTIFIED",
+ "verifier_version": "gen43-mv/0.7.2-B6.2"
+}

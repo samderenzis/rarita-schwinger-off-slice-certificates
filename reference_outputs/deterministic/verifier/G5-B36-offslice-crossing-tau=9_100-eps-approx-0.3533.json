@@ -1,0 +1,30 @@
+{
+ "batch_index": 88,
+ "certificate_sha256": "5250a526336105368a3bb1e21ff2ba0f30369eb1633f0196bbb3ab1b8e61f4d3",
+ "claim_id": "G5-B36-offslice-crossing-tau=9/100-eps-approx-0.3533",
+ "details": {
+  "aeval_log": [
+   {
+    "event": "init",
+    "interval": [
+     "46438236367/1000000000000",
+     "2902389773/62500000000"
+    ],
+    "squarefree_degree": 4,
+    "sturm_count": 1
+   }
+  ],
+  "crossing": true,
+  "ranks": [
+   12,
+   8,
+   7,
+   7
+  ],
+  "simple_root_of_Qhat": true
+ },
+ "input_hashes_status": "VERIFIED against M0 record",
+ "reason": "exact rank sequence at the algebraic point: [12, 8, 7, 7]",
+ "verdict": "CERTIFIED",
+ "verifier_version": "gen43-mv/0.7.2-B6.2"
+}

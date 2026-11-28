@@ -1,0 +1,5 @@
+Owner's original files (not shipped verbatim if they contained personal paths):
+  planted_bug_results.json sha256 68dff5bc5e2d240ec526dbe0a03484db9f07084dee860b16378e251a44b20db7
+  planted_bug_results.json: shipped unchanged (sha256 68dff5bc5e2d240ec526dbe0a03484db9f07084dee860b16378e251a44b20db7)
+  planted_bug_results.csv: shipped unchanged (sha256 61e22574fa3bb6f9f92e8596ca18378c5df68b7f7c3b11ac25cc71201903ccc1)
+  console_log.txt: personal paths replaced by <USER_PATH>; original sha256 d03dcbf395b93f8c2631fd42b6bb6b4ba419a251ca26a1bdb45ec245d1acdb2d, shipped sha256 1ecde7f8a919f9248b9d1cec9dcfef2eb335589924d91aaada3ec6c6650d29b1

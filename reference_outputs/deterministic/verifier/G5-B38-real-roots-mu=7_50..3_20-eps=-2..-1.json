@@ -1,0 +1,17 @@
+{
+ "batch_index": 126,
+ "certificate_sha256": "97c63c751a695b563c2da0f9b03fc640f68b9d0d6fba178d6cb42250f43fc993",
+ "claim_id": "G5-B38-real-roots-mu=7/50..3/20-eps=-2..-1",
+ "details": {
+  "status": {
+   "-s a1 > 0": "PROVEN",
+   "R > 0": "PROVEN",
+   "s a0 > 0": "PROVEN",
+   "s d0 > 0": "PROVEN"
+  }
+ },
+ "input_hashes_status": "VERIFIED against M0 record",
+ "reason": "on the whole box D = c S^2 + tau^2 R >= 0 and d0, a0, a1 have fixed signs: both extra roots are real and positive, so all 12 eigenvalues of A are real",
+ "verdict": "CERTIFIED",
+ "verifier_version": "gen43-mv/0.7.2-B6.2"
+}

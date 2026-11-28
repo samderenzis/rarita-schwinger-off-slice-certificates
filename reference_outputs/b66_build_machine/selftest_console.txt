@@ -1,0 +1,19 @@
+Stage A selftest (R3): 168 certificate fixtures, 19 batch cases, 32 M0 cases; main batch structure PASS
+  criterion (1) PASS  [8 fixtures]  irreducibility certificates accepted when valid, rejected when invalid
+  criterion (2) PASS  [11 fixtures]  exact ZERO vs nonzero decisions on algebraic fixtures
+  criterion (3) PASS  [4 fixtures]  correct primitive-element checks
+  criterion (4) PASS  [8 fixtures]  correct splitting on reducible submitted polynomials
+  criterion (5) PASS  [8 fixtures]  INCONCLUSIVE whenever irreducibility or field construction cannot be certified
+  criterion (6) PASS  [11 fixtures]  CONTAINMENT FAILED for S1/S2
+  criterion (7) PASS  [10 fixtures]  K-Y/K-EX/K-UN/K-RG accept or INCONCLUSIVE correctly on known toy systems
+  criterion (8) PASS  [9 fixtures]  M0 fails closed on missing/mismatched anchor and on consistently replaced file+entry
+  criterion (9) PASS  [8 fixtures]  QSQRT rejects or normalizes d = 1 and square radicands
+  criterion (R-F1) PASS  [13 fixtures]  R1 Finding 1: Krawczyk claims contract (empty/unknown/mixed/duplicate never CERTIFIED)
+  criterion (R-F2) PASS  [19 fixtures]  R1 Finding 2 + dependency rule: duplicate/invalid ids, hash binding, transitive deps, cycles
+  criterion (R-H) PASS  [53 fixtures]  R1 hardening: boxes, Krawczyk edges, matrices, AEVAL, irreducibility, QSQRT input contracts
+  criterion (R-M0) PASS  [11 fixtures]  R1 M0 security: traversal, absolute/drive paths, duplicates, ambiguous anchor, malformed/empty manifest
+  criterion (R2-F3) PASS  [21 fixtures]  R2 Finding 3: empty/incomplete evidence collections never CERTIFIED (generators, intervals, subdivisions, ...)
+  criterion (R2-F4) PASS  [5 fixtures]  R2 Finding 4: M0 hashes and parses the same authenticated bytes (manifest/input replacement races)
+  criterion (R3-M0) PASS  [7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+ALL PASS
+deterministic SHA256SUMS sha256: 66a0c50fc52bf935dd139fa1dad436d37b7f7709c09aa7281428a5d1a44c2dc1

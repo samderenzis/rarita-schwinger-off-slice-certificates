@@ -1,0 +1,13 @@
+{
+ "batch_index": 21,
+ "certificate_sha256": "0e825f45656fae7d3e9398f9014fc53079db0df5df803c4a3b97040400b8204e",
+ "claim_id": "G5-B20-crossing-poly-and-disc",
+ "details": {
+  "disc_terms": 78,
+  "g_terms": 45
+ },
+ "input_hashes_status": "VERIFIED against M0 record",
+ "reason": "Qhat(r) equals the claimed crossing polynomial g(mu, eps, tau); disc_y = a1^2 - 4 d0 a0 equals the claimed product",
+ "verdict": "CERTIFIED",
+ "verifier_version": "gen43-mv/0.7.2-B6.2"
+}

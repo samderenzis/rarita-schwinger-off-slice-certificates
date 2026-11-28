@@ -1,0 +1,23 @@
+{
+ "batch_index": 23,
+ "certificate_sha256": "534fea383b4e4ffe74ce574d83e18451d5a9f162ada08d9d64e51038323057ab",
+ "claim_id": "G5-B22-jordan-slice-crossing",
+ "details": {
+  "chain": "verified",
+  "geometric_multiplicity": 4,
+  "ranks": [
+   12,
+   8,
+   6,
+   6
+  ],
+  "weyr": [
+   4,
+   2
+  ]
+ },
+ "input_hashes_status": "VERIFIED against M0 record",
+ "reason": "exact rank sequence of (A - r)^k at the point and Jordan chain",
+ "verdict": "CERTIFIED",
+ "verifier_version": "gen43-mv/0.7.2-B6.2"
+}

@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+# outputs of running the checks in this folder (top level only;
+# the shipped reference outputs under reference_outputs/ are kept)
+/outA/
+/outB/
+/planted_bug_out/
+/mutation_scan_out/
+/sv_out.json
+/cc_out.json
+/b64mut_out.json
+# OS files
+.DS_Store
+Thumbs.db

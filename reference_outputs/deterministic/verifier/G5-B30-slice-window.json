@@ -1,0 +1,25 @@
+{
+ "batch_index": 59,
+ "certificate_sha256": "93b54c0d128eeb110431c4a3bbde792ec117cc09d40cf02f44114dbbd26a286b",
+ "claim_id": "G5-B30-slice-window",
+ "details": {
+  "lam2_enclosures": {
+   "tau0": [
+    [
+     "24196874535737/51437500000000",
+     "12098437268613/25718750000000"
+    ]
+   ],
+   "tau1": [
+    [
+     "39743386241003/51437500000000",
+     "9935846560623/12859375000000"
+    ]
+   ]
+  }
+ },
+ "input_hashes_status": "VERIFIED against M0 record",
+ "reason": "slice window: the positive roots of g(mu, 0, 0) and g(mu, 0, 1) in v = mu^2 are exactly the claimed isolated ones",
+ "verdict": "CERTIFIED",
+ "verifier_version": "gen43-mv/0.7.2-B6.2"
+}

@@ -1,0 +1,16 @@
+{
+ "batch_index": 71,
+ "certificate_sha256": "eb4c5584f68bece6c5d92be5a93dddb6ccf9c7d96afddc6dc7861adc9c6130db",
+ "claim_id": "G5-B33-full-P-pip=1-tau=1/5",
+ "details": {
+  "ranks": [
+   16,
+   10,
+   10
+  ]
+ },
+ "input_hashes_status": "VERIFIED against M0 record",
+ "reason": "full symbol: rank sequence of (P - r)^k = [16, 10, 10] (geometric multiplicity 6)",
+ "verdict": "CERTIFIED",
+ "verifier_version": "gen43-mv/0.7.2-B6.2"
+}

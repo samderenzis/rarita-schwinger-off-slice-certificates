@@ -1,0 +1,16 @@
+{
+ "batch_index": 214,
+ "certificate_sha256": "808a01b27720ae44c9ddd28d4aa3473fbc5f0b6229f412b8f8c9a8401cc490e7",
+ "claim_id": "G5-B40-real-roots-a0sq-mu=3/20..19/125-eps=-114/25..0",
+ "details": {
+  "status": {
+   "-a1 > 0": "PROVEN",
+   "R > 0": "PROVEN",
+   "d0 > 0": "PROVEN"
+  }
+ },
+ "input_hashes_status": "VERIFIED against M0 record",
+ "reason": "on the whole box a0 = c0 q^2 >= 0, D >= 0, d0 > 0 and a1 < 0: both extra roots y are real and >= 0, so all 12 eigenvalues of A are real (x = 0 where q = 0)",
+ "verdict": "CERTIFIED",
+ "verifier_version": "gen43-mv/0.7.2-B6.2"
+}

@@ -1,0 +1,10 @@
+{
+ "batch_index": 8,
+ "certificate_sha256": "66102168675d0aa7c76bf68567851ab6e3b65635e76a98661b12f5ba7839555b",
+ "claim_id": "G5-B07z-zero-blocks",
+ "details": {},
+ "input_hashes_status": "VERIFIED against M0 record",
+ "reason": "rows 0..3 of d0A are supported in columns 0..3 and rows 8..11 in columns 8..11",
+ "verdict": "CERTIFIED",
+ "verifier_version": "gen43-mv/0.7.2-B6.2"
+}

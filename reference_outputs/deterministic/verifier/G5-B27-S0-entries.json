@@ -1,0 +1,10 @@
+{
+ "batch_index": 55,
+ "certificate_sha256": "20a76870e0ff39654f6d09f4ed734406a143961da2be0bcb03d4d6998e155cf2",
+ "claim_id": "G5-B27-S0-entries",
+ "details": {},
+ "input_hashes_status": "VERIFIED against M0 record",
+ "reason": "S0 = i * diag(c_k f_k): each diagonal entry is a constant times one factor of det S0",
+ "verdict": "CERTIFIED",
+ "verifier_version": "gen43-mv/0.7.2-B6.2"
+}

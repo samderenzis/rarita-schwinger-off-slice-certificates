@@ -1,0 +1,16 @@
+{
+ "batch_index": 77,
+ "certificate_sha256": "82bc87bc1300963c4bceeea63686a51a740e464e5ee9fcb069fb3249c5cfc7f7",
+ "claim_id": "G5-B34-slice-double-root-tau=1/2",
+ "details": {
+  "ranks": [
+   12,
+   8,
+   8
+  ]
+ },
+ "input_hashes_status": "VERIFIED against M0 record",
+ "reason": "Qhat = d0 (y - y0)^2 at the point and rank sequence of (A^2 - y0)^k = [12, 8, 8]",
+ "verdict": "CERTIFIED",
+ "verifier_version": "gen43-mv/0.7.2-B6.2"
+}

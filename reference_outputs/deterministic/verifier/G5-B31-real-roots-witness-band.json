@@ -1,0 +1,17 @@
+{
+ "batch_index": 67,
+ "certificate_sha256": "6d94a66bcd1609a28f50cd7af9e0edadcaa4b7cf129715109943b161f81bb7a9",
+ "claim_id": "G5-B31-real-roots-witness-band",
+ "details": {
+  "status": {
+   "-s a1 > 0": "PROVEN",
+   "D > 0": "PROVEN",
+   "s a0 > 0": "PROVEN",
+   "s d0 > 0": "PROVEN"
+  }
+ },
+ "input_hashes_status": "VERIFIED against M0 record",
+ "reason": "on the whole box both extra roots y = x^2 are real and positive (D > 0, signs of d0, a0, a1 fixed): all 12 eigenvalues of A are real",
+ "verdict": "CERTIFIED",
+ "verifier_version": "gen43-mv/0.7.2-B6.2"
+}

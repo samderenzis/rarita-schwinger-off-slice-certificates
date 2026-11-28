@@ -1,0 +1,10 @@
+{
+ "batch_index": 318,
+ "certificate_sha256": "1f1b3d3d2db0668577f4768e3ba022182c9598dea0e527931ef0ad6bfc41ac6f",
+ "claim_id": "G5-B40-tiling-mu=71/500..18/125",
+ "details": {},
+ "input_hashes_status": "VERIFIED against M0 record",
+ "reason": "ok",
+ "verdict": "CERTIFIED",
+ "verifier_version": "gen43-mv/0.7.2-B6.2"
+}

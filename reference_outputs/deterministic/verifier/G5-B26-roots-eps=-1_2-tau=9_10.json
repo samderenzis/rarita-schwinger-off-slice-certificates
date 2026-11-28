@@ -1,0 +1,15 @@
+{
+ "batch_index": 39,
+ "certificate_sha256": "4a6833d3918cccbe908bf9f1efff1f2405a8fba93171376b4366c3ed0bd24fd0",
+ "claim_id": "G5-B26-roots-eps=-1/2-tau=9/10",
+ "details": {
+  "Qhat_at_r_sign": 1,
+  "class": "real; y<0: 0; y=0: 0; 0<y<r^2: 2; y=r^2: 0; y>r^2: 0",
+  "d0_sign": 1,
+  "disc_sign": 1
+ },
+ "input_hashes_status": "VERIFIED against M0 record",
+ "reason": "exact root location of Qhat in y = x^2 at the point: real; y<0: 0; y=0: 0; 0<y<r^2: 2; y=r^2: 0; y>r^2: 0",
+ "verdict": "CERTIFIED",
+ "verifier_version": "gen43-mv/0.7.2-B6.2"
+}

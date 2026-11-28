@@ -1,0 +1,1474 @@
+id,module,status,mutation,detector,runtime_s,detail
+interval-000,interval,KILLED,L15: Gt -> GtE,selftest,2.4,"-closed-inclusion', 'R1-K-bad-inverse-approximation', 'R1-B-degenerate-box-zero-value', 'R1-A-adversarial-factor-cofactor-kept', 'R1-A-adversarial-factor-wrong-zero-claim', 'R2-F3-one-valid-generator']
+deterministic SHA256SUMS sha256: cdd8b70278701aed3dd1b57fe84dae696dc773153181579e3b8eb27f26a11973
+"
+interval-001,interval,KILLED,L23: And -> Or,unit tests,59.8,FAIL: test_equality_is_exact (gen43_trackb.tests.test_stage_b63_core.IntervalCorners.test_equality_is_exact)
+interval-002,interval,KILLED,L23: Eq -> NotEq,unit tests,58.9,FAIL: test_detects_rational_theta (gen43_trackb.tests.test_stage_b63_core.AEvalRationalTheta.test_detects_rational_theta) | FAIL: test_equality_is_exact (gen43_trackb.tests.test_stage_b63_core.IntervalCorners.test_equality_is_exact)
+interval-003,interval,KILLED,L23: Eq -> NotEq,unit tests,59.8,FAIL: test_detects_rational_theta (gen43_trackb.tests.test_stage_b63_core.AEvalRationalTheta.test_detects_rational_theta) | FAIL: test_equality_is_exact (gen43_trackb.tests.test_stage_b63_core.IntervalCorners.test_equality_is_exact)
+interval-004,interval,KILLED,L34: Add -> Sub,selftest,40.8,"1-K-zero-width-at-root', 'R1-K-zero-width-not-root', 'R1-K-root-on-boundary-closed-inclusion', 'R1-K-bad-inverse-approximation', 'R1-A-adversarial-factor-wrong-zero-claim', 'R2-F3-one-valid-generator']
+deterministic SHA256SUMS sha256: c0c43c0782d0f362b79abc8b354bab833bf9640272ae550ab289e1cebe6dbcd1
+"
+interval-005,interval,KILLED,L34: Add -> Sub,selftest,2.4,"-not-root', 'R1-K-root-on-boundary-closed-inclusion', 'R1-K-bad-inverse-approximation', 'R1-A-adversarial-factor-cofactor-kept', 'R1-A-adversarial-factor-wrong-zero-claim', 'R2-F3-one-valid-generator']
+deterministic SHA256SUMS sha256: 511c6f42d35094fdaff3b2f95d99a23b7472f8d21ea2703fdfb11a67f24ec2e9
+"
+interval-006,interval,KILLED,L42: Add -> Sub,selftest,2.4,"nly-KEX-sqrt2', 'R1-F1-only-KEX-singular-Y', 'R1-F1-default-all-four', 'R1-K-zero-width-at-root', 'R1-K-zero-width-not-root', 'R1-K-root-on-boundary-closed-inclusion', 'R1-K-bad-inverse-approximation']
+deterministic SHA256SUMS sha256: 71a1c656e55aa76528b61952fd0f5415885c85d53b09efb64e1df0e7964db89c
+"
+interval-007,interval,KILLED,L45: Sub -> Add,unit tests,59.7,FAIL: test_rsub (gen43_trackb.tests.test_stage_b65_mutation_gaps.TestInterval.test_rsub)
+interval-008,interval,KILLED,L49: Mult -> Add,timeout,301.0,detector exceeded 300 s
+interval-009,interval,KILLED,L49: Mult -> Add,timeout,301.0,detector exceeded 300 s
+interval-010,interval,KILLED,L49: Mult -> Add,timeout,301.0,detector exceeded 300 s
+interval-011,interval,KILLED,L49: Mult -> Add,timeout,301.0,detector exceeded 300 s
+interval-012,interval,KILLED,L50: min -> max,selftest,2.4,"ame inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['C2-sqrt2-near-decimal-neg', 'C3-primitive-wrong-root', 'C6-S1-algebraic-point', 'R1-K-bad-inverse-approximation']
+deterministic SHA256SUMS sha256: 8300cc6dd04a5921858ebfa927b54d4161587ce2b1264e2607de47dc133a1ca4
+"
+interval-013,interval,KILLED,L50: max -> min,selftest,2.4,"or subdirectory names)
+FAILURES: ['C2-sqrt2-near-decimal-pos', 'C2-cbrt2-theta2m3/2-pos', 'C2-aeval-3m2theta-pos', 'C3-primitive-sqrt2-sqrt3', 'C6-algebraic-point-correct', 'R2-F3-one-valid-generator']
+deterministic SHA256SUMS sha256: d8558ea021606c42504174702fa203cc3efb70dd1130a8974b01c36d0bdac883
+"
+interval-014,interval,KILLED,L55: Or -> And,unit tests,58.4,FAIL: test_pow_rejects_negative_and_non_integer (gen43_trackb.tests.test_stage_b65_mutation_gaps.TestInterval.test_pow_rejects_negative_and_non_integer)
+interval-015,interval,KILLED,L55: `not` removed,selftest,1.5,"'R1-F1-default-all-four', 'R1-K-zero-width-not-root', 'R1-K-bad-inverse-approximation', 'R1-A-adversarial-factor-cofactor-kept', 'R1-A-adversarial-factor-wrong-zero-claim', 'R2-F3-one-valid-generator']
+deterministic SHA256SUMS sha256: 7898067beb3aa104f35c0c3177f2bb31ea64e57b64184490e4b2328f7f490520
+"
+interval-016,interval,KILLED,L55: Lt -> LtE,selftest,1.5,"'C4-reducible-quartic-x2m2-pos', 'C6-S1-algebraic-point', 'C6-algebraic-point-correct', 'R1-A-adversarial-factor-cofactor-kept', 'R1-A-adversarial-factor-wrong-zero-claim', 'R2-F3-one-valid-generator']
+deterministic SHA256SUMS sha256: 7d51082fd483e3f1241d09f2e8ec8120626d47d56375d0e5f495da596d5d3d10
+"
+interval-017,interval,KILLED,L55: 0 -> 1,selftest,1.5,"'C4-reducible-quartic-x2m2-pos', 'C6-S1-algebraic-point', 'C6-algebraic-point-correct', 'R1-A-adversarial-factor-cofactor-kept', 'R1-A-adversarial-factor-wrong-zero-claim', 'R2-F3-one-valid-generator']
+deterministic SHA256SUMS sha256: 7d51082fd483e3f1241d09f2e8ec8120626d47d56375d0e5f495da596d5d3d10
+"
+interval-018,interval,KILLED,L57: Eq -> NotEq,selftest,77.2,"os', 'C2-cbrt2-theta2m3/2-pos', 'C3-primitive-sqrt2-sqrt3', 'C6-algebraic-point-correct', 'C7-sqrt2-all-certified', 'C7-wide-box-contraction-fails', 'R1-F1-only-KEX-sqrt2', 'R2-F3-one-valid-generator']
+deterministic SHA256SUMS sha256: 30d01093270f535a458fb2a8abefcb6908349bd17697d3c0e2b265c456078173
+"
+interval-019,interval,KILLED,L57: 0 -> 1,selftest,75.4,"', 'C2-sqrt2-near-decimal-pos', 'C3-primitive-sqrt2-sqrt3', 'C6-algebraic-point-correct', 'C7-sqrt2-all-certified', 'C7-wide-box-contraction-fails', 'R1-F1-only-KEX-sqrt2', 'R2-F3-one-valid-generator']
+deterministic SHA256SUMS sha256: 183a6fb9c5044632b7410268224c4368ca583b4eda34616069324fdbe0214f7c
+"
+interval-020,interval,KILLED,L58: 1 -> 0,selftest,37.6,"directory names)
+FAILURES: ['C2-sqrt2-near-decimal-neg', 'C2-aeval-3m2theta-pos', 'C3-primitive-sqrt2-sqrt3', 'C4-reducible-quartic-x2m2-pos', 'C6-algebraic-point-correct', 'R2-F3-one-valid-generator']
+deterministic SHA256SUMS sha256: 42cc2cfcfad50935ec9be0e27eda84ea2a9c4573be4cf60f2211d510c401bf26
+"
+interval-021,interval,KILLED,L60: Eq -> NotEq,unit tests,58.3,ERROR: test_ops_contain_point_results (gen43_trackb.tests.test_stage_a.TestInterval.test_ops_contain_point_results) | ERROR: test_operations_enclose_pointwise_results (gen43_trackb.tests.test_stage_b62_properties.IntervalSoundness.test_operations_enclose_pointwise_results)
+interval-022,interval,KILLED,L60: 1 -> 0,unit tests,61.2,ERROR: test_ops_contain_point_results (gen43_trackb.tests.test_stage_a.TestInterval.test_ops_contain_point_results) | ERROR: test_operations_enclose_pointwise_results (gen43_trackb.tests.test_stage_b62_properties.IntervalSoundness.test_operations_enclose_pointwise_results)
+interval-023,interval,SURVIVED,L62: GtE -> Gt,,59.1,
+interval-024,interval,KILLED,L62: 0 -> 1,unit tests,60.8,FAIL: test_even_power_of_positive_interval_is_tight (gen43_trackb.tests.test_stage_b65_mutation_gaps.TestInterval.test_even_power_of_positive_interval_is_tight)
+interval-025,interval,SURVIVED,L64: LtE -> Lt,,58.1,
+interval-026,interval,KILLED,L64: 0 -> 1,unit tests,58.7,ERROR: test_interval_extension_encloses_values (gen43_trackb.tests.test_stage_b62_properties.MultivariatePolyProperties.test_interval_extension_encloses_values) | FAIL: test_ops_contain_point_results (gen43_trackb.tests.test_stage_a.TestInterval.test_ops_contain_point_results)
+interval-027,interval,KILLED,L66: 0 -> 1,unit tests,62.2,ERROR: test_interval_extension_encloses_values (gen43_trackb.tests.test_stage_b62_properties.MultivariatePolyProperties.test_interval_extension_encloses_values) | ERROR: test_upoly_eval_encloses (gen43_trackb.tests.test_stage_b63_core.IntervalCorners.test_upoly_eval_encloses)
+interval-028,interval,KILLED,L66: max -> min,unit tests,60.3,FAIL: test_ops_contain_point_results (gen43_trackb.tests.test_stage_a.TestInterval.test_ops_contain_point_results) | FAIL: test_operations_enclose_pointwise_results (gen43_trackb.tests.test_stage_b62_properties.IntervalSoundness.test_operations_enclose_pointwise_results)
+interval-029,interval,KILLED,L69: max -> min,unit tests,61.2,FAIL: test_predicates (gen43_trackb.tests.test_stage_b63_core.IntervalCorners.test_predicates)
+interval-030,interval,KILLED,L72: LtE -> Lt,selftest,1.1,"-M0) PASS  [7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['R1-K-zero-width-at-root', 'R1-K-zero-width-not-root']
+deterministic SHA256SUMS sha256: 769f5e2e6a9456e36714b37fcf8677c523a57aed890ee64aaf6aecbe0027d8e2
+"
+interval-031,interval,KILLED,L72: LtE -> Lt,selftest,1.2,"-M0) PASS  [7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['R1-K-zero-width-at-root', 'R1-K-zero-width-not-root']
+deterministic SHA256SUMS sha256: 769f5e2e6a9456e36714b37fcf8677c523a57aed890ee64aaf6aecbe0027d8e2
+"
+interval-032,interval,KILLED,L75: And -> Or,selftest,1.3,"7-no-root-box', 'X-dep-domain-not-contained', 'R1-F1-only-KEX-no-root-box', 'R1-F1-default-all-four', 'R1-K-zero-width-not-root', 'R1-K-bad-inverse-approximation', 'B-N-domain-broader-than-dependency']
+deterministic SHA256SUMS sha256: b9f410af8a30ffb063ced9a719034b14b28e33dcb79f53f4a8a41a5fd05beb25
+"
+interval-033,interval,KILLED,L75: LtE -> Lt,selftest,1.3,"ry names)
+FAILURES: ['X-tiling-ok', 'X-tiling-overlap-and-gap-equal-volume', 'R1-K-zero-width-at-root', 'R1-K-root-on-boundary-closed-inclusion', 'R1-B-tiling-duplicate-boxes', 'B-N2-domain-contained']
+deterministic SHA256SUMS sha256: 2e3ea90e60faeb25970ec1c48819a00733b0885ed01c884350782de2e50cfd45
+"
+interval-034,interval,KILLED,L75: LtE -> Lt,selftest,1.2,"name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['X-tiling-ok', 'X-tiling-overlap-and-gap-equal-volume', 'R1-K-zero-width-at-root', 'R1-B-tiling-duplicate-boxes']
+deterministic SHA256SUMS sha256: aa76d0b780259bec17ea42128d0119f382eff6cd1ca86ad30390761ec6db3a81
+"
+interval-035,interval,KILLED,L78: And -> Or,unit tests,62.3,FAIL: test_predicates (gen43_trackb.tests.test_stage_b63_core.IntervalCorners.test_predicates) | FAIL: test_interior_subset_is_strict_on_both_sides (gen43_trackb.tests.test_stage_b63_core.MutationScanSurvivors.test_interior_subset_is_strict_on_both_sides)
+interval-036,interval,KILLED,L78: Lt -> LtE,unit tests,58.6,FAIL: test_predicates (gen43_trackb.tests.test_stage_b63_core.IntervalCorners.test_predicates) | FAIL: test_interior_subset_is_strict_on_both_sides (gen43_trackb.tests.test_stage_b63_core.MutationScanSurvivors.test_interior_subset_is_strict_on_both_sides)
+interval-037,interval,KILLED,L78: Lt -> LtE,unit tests,59.1,FAIL: test_interior_subset_is_strict_on_both_sides (gen43_trackb.tests.test_stage_b63_core.MutationScanSurvivors.test_interior_subset_is_strict_on_both_sides)
+interval-038,interval,KILLED,L81: Gt -> GtE,selftest,1.1,"on (R3-M0) PASS  [7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['C2-sqrt2-thetam1-pos', 'C2-aeval-3m2theta-pos']
+deterministic SHA256SUMS sha256: 92b4a2c010a6493ecc101bb9e574df956da95a830192c7ba38aa26be47de61d0
+"
+interval-039,interval,KILLED,L81: Or -> And,timeout,300.2,detector exceeded 300 s
+interval-040,interval,KILLED,L81: 0 -> 1,timeout,300.3,detector exceeded 300 s
+interval-041,interval,KILLED,L81: Lt -> LtE,unit tests,59.9,FAIL: test_aeval_sign_matches_qsqrt_sign (gen43_trackb.tests.test_stage_a.TestAlgebraic.test_aeval_sign_matches_qsqrt_sign)
+interval-042,interval,KILLED,L81: 0 -> 1,selftest,1.2,"es)
+FAILURES: ['C2-sqrt2-thetam1-pos', 'C2-sqrt2-near-decimal-neg', 'C2-sqrt2-near-decimal-pos', 'C2-cbrt2-theta2m3/2-pos', 'C2-aeval-3m2theta-pos', 'C3-primitive-sqrt2-sqrt3', 'C6-S1-algebraic-point']
+deterministic SHA256SUMS sha256: 9a8ed199f1fc0a4d4445537fb7e94aa988690f445ff5b0fb4d3983cc1d526f3b
+"
+interval-043,interval,KILLED,L85: 1 -> 0,selftest,1.3,"C3-primitive-sqrt2-sqrt3', 'C4-reducible-theta-1-pos', 'C4-reducible-quartic-x2m2-pos', 'R1-A-adversarial-factor-cofactor-kept', 'R1-A-adversarial-factor-wrong-zero-claim', 'R2-F3-one-valid-generator']
+deterministic SHA256SUMS sha256: 59890cb86718aa935def8bce0c2e032b1fe9610d51cc9ed490b83bcad0745cf4
+"
+interval-044,interval,KILLED,L85: Gt -> GtE,unit tests,59.3,FAIL: test_sign_is_zero_when_touching_zero (gen43_trackb.tests.test_stage_b65_mutation_gaps.TestInterval.test_sign_is_zero_when_touching_zero)
+interval-045,interval,KILLED,L85: 0 -> 1,selftest,1.3,"eta2m3/2-pos', 'C2-aeval-3m2theta-pos', 'C3-primitive-sqrt2-sqrt3', 'C4-reducible-theta-1-pos', 'C4-reducible-quartic-x2m2-pos', 'R1-A-adversarial-factor-wrong-zero-claim', 'R2-F3-one-valid-generator']
+deterministic SHA256SUMS sha256: d46e779d9cfba55fee42b6b11859ab5dfb3875b5c42fce09b70f81bb416d9b28
+"
+interval-046,interval,KILLED,L85: 1 -> 0,selftest,1.3,"3-M0) PASS  [7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['C2-sqrt2-near-decimal-neg', 'C6-S1-algebraic-point']
+deterministic SHA256SUMS sha256: cc79bdfab3933f51ff82c06649c2acfbc7b0eb16ef5206f71b68918d18bbd98e
+"
+interval-047,interval,KILLED,L85: Lt -> LtE,unit tests,60.5,FAIL: test_sign_is_zero_when_touching_zero (gen43_trackb.tests.test_stage_b65_mutation_gaps.TestInterval.test_sign_is_zero_when_touching_zero)
+interval-048,interval,KILLED,L85: 0 -> 1,unit tests,61.6,FAIL: test_sign_is_zero_when_touching_zero (gen43_trackb.tests.test_stage_b65_mutation_gaps.TestInterval.test_sign_is_zero_when_touching_zero) | FAIL: test_sign_of_small_one_signed_intervals (gen43_trackb.tests.test_stage_b65_mutation_gaps.TestInterval.test_sign_of_small_one_signed_intervals)
+interval-049,interval,KILLED,L85: 0 -> 1,unit tests,57.6,FAIL: test_sign_is_zero_when_touching_zero (gen43_trackb.tests.test_stage_b65_mutation_gaps.TestInterval.test_sign_is_zero_when_touching_zero) | FAIL: test_sign_of_small_one_signed_intervals (gen43_trackb.tests.test_stage_b65_mutation_gaps.TestInterval.test_sign_of_small_one_signed_intervals)
+interval-050,interval,KILLED,L88: Add -> Sub,selftest,1.3,"-correct-subdivided', 'C6-rational-positive-den', 'C6-rational-negative-den-normalized', 'C7-crossing1d-unique', 'C7-crossing1d-algebraic-constant', 'X-sign-on-box', 'R1-B-boundary-equality-nonstrict']
+deterministic SHA256SUMS sha256: f9faa260a0966906db004a66eaa258c1633c36c9da30dcaeb1e5f2c8102d985b
+"
+interval-051,interval,KILLED,L91: Sub -> Add,selftest,1.2," races)
+  criterion (R3-M0) PASS  [7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['X-tiling-ok', 'X-sign-on-box']
+deterministic SHA256SUMS sha256: b0914ce0bda7b66a7a4ebf5552bf099109501049eb5f977108b2ba47497a4208
+"
+interval-052,interval,KILLED,L95: min -> max,unit tests,60.8,FAIL: test_predicates (gen43_trackb.tests.test_stage_b63_core.IntervalCorners.test_predicates)
+interval-053,interval,KILLED,L95: max -> min,unit tests,61.3,FAIL: test_predicates (gen43_trackb.tests.test_stage_b63_core.IntervalCorners.test_predicates)
+interval-054,interval,KILLED,L102: 0 -> 1,selftest,1.2,"3-M0) PASS  [7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['C2-sqrt2-near-decimal-neg', 'C6-S1-algebraic-point']
+deterministic SHA256SUMS sha256: ea7eae59d8ca751451c8d5285142656ba7da7c7eeeb813547f4444721c29c6ee
+"
+interval-055,interval,KILLED,L105: Add -> Sub,selftest,1.2,"2theta-pos', 'C3-primitive-sqrt2-sqrt3', 'C4-reducible-theta-1-pos', 'C4-reducible-quartic-x2m2-pos', 'C6-algebraic-point-correct', 'R1-A-adversarial-factor-cofactor-kept', 'R2-F3-one-valid-generator']
+deterministic SHA256SUMS sha256: 3562c10edfc84c105db37c709da2740ed5dc199e21fbff690e2491858de03d2c
+"
+interval-056,interval,KILLED,L105: Mult -> Add,selftest,1.1,"3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['C2-sqrt2-near-decimal-neg', 'C3-primitive-wrong-root', 'C6-S1-algebraic-point']
+deterministic SHA256SUMS sha256: fd02d11037576cc0e001f0382141d27964d53a10d1f74340844901c61de471f4
+"
+interval-057,interval,KILLED,L113: 0 -> 1,unit tests,59.5,FAIL: test_interval_matrix_products_enclose (gen43_trackb.tests.test_stage_b63_core.MutationScanSurvivors.test_interval_matrix_products_enclose)
+interval-058,interval,KILLED,L115: Add -> Sub,unit tests,60.1,FAIL: test_interval_matrix_products_enclose (gen43_trackb.tests.test_stage_b63_core.MutationScanSurvivors.test_interval_matrix_products_enclose)
+interval-059,interval,KILLED,L115: Mult -> Add,unit tests,58.6,FAIL: test_interval_matrix_products_enclose (gen43_trackb.tests.test_stage_b63_core.MutationScanSurvivors.test_interval_matrix_products_enclose)
+interval-060,interval,KILLED,L121: 0 -> 1,unit tests,60.0,ERROR: test_interval_matrix_products_enclose (gen43_trackb.tests.test_stage_b63_core.MutationScanSurvivors.test_interval_matrix_products_enclose)
+interval-061,interval,KILLED,L122: Mult -> Add,unit tests,59.4,FAIL: test_interval_matrix_products_enclose (gen43_trackb.tests.test_stage_b63_core.MutationScanSurvivors.test_interval_matrix_products_enclose)
+interval-062,interval,KILLED,L122: 0 -> 1,unit tests,60.4,FAIL: test_interval_matrix_products_enclose (gen43_trackb.tests.test_stage_b63_core.MutationScanSurvivors.test_interval_matrix_products_enclose)
+boxcheck-000,boxcheck,KILLED,L25: LtE -> Lt,selftest,1.2,"7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['R1-B-degenerate-box-zero-value', 'R1-B-boundary-equality-strict']
+deterministic SHA256SUMS sha256: 4837e9e51ff380eb5d545fc268c88361a3526ff3d6643fdfc27a7ad8c6afe0c6
+"
+boxcheck-001,boxcheck,KILLED,L25: 0 -> 1,selftest,1.2,"ebraic-constant', 'X-minor-positive-on-box', 'X-sign-on-box', 'X-dep-base-small-domain', 'X-dep-domain-not-contained', 'X-dep-on-refuted', 'B-N-domain-broader-than-dependency', 'B-N2-domain-contained']
+deterministic SHA256SUMS sha256: fe3d140fde00bdec49dcc21dd2afde7027e58c6ac6715d1f6b0dde7de6af3648
+"
+boxcheck-002,boxcheck,KILLED,L25: Lt -> LtE,selftest,1.3,"
+FAILURES: ['C6-correct-enclosure', 'C6-rational-positive-den', 'C6-rational-negative-den-normalized', 'R1-B-boundary-equality-nonstrict', 'R1-B-inequality-unknown-bound', 'R1-B-inequality-unknown-op']
+deterministic SHA256SUMS sha256: 30c6bdaf87394bce5a9649fdc1fad56a6c81e8938b6eaa2d78fa5033f6c98129
+"
+boxcheck-003,boxcheck,KILLED,L25: 0 -> 1,selftest,1.2,"re', 'C6-cubic-correct-subdivided', 'C6-rational-positive-den', 'C6-rational-negative-den-normalized', 'R1-B-boundary-equality-nonstrict', 'R1-B-inequality-unknown-bound', 'R1-B-inequality-unknown-op']
+deterministic SHA256SUMS sha256: 73111cc57e9da563f2798d36b5aeaac550abb9bd9d8e81bedfd3cabe43170bbf
+"
+boxcheck-004,boxcheck,KILLED,L30: max -> min,selftest,1.3,"put replacement races)
+  criterion (R3-M0) PASS  [7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['X-sign-on-box']
+deterministic SHA256SUMS sha256: 7d05fa72bd140dbc3e1697ea1e456ef0908f13bdbcb289dabd4600174757f377
+"
+boxcheck-005,boxcheck,KILLED,L37: False -> True,selftest,1.3,"solute, drive or subdirectory names)
+FAILURES: ['C6-correct-enclosure', 'C6-rational-positive-den', 'C6-rational-negative-den-normalized', 'R1-B-inequality-unknown-bound', 'R1-B-inequality-unknown-op']
+deterministic SHA256SUMS sha256: c3996fb0dd7e8086b379395f05cdebd7d6ead90fccdc64a22c8a68890b7b1ac9
+"
+boxcheck-006,boxcheck,KILLED,L37: 0 -> 1,unit tests,60.1,FAIL: test_prove_nonneg_default_does_not_subdivide (gen43_trackb.tests.test_stage_b63_core.MutationScanSurvivors.test_prove_nonneg_default_does_not_subdivide)
+boxcheck-007,boxcheck,KILLED,L41: NotEq -> Eq,selftest,1.4,"-declared-subdivision-duplicate-leaf', 'R1-B-rational-den-vanishes-in-box', 'R1-B-inequality-unknown-bound', 'R1-B-inequality-unknown-op', 'B-N-domain-broader-than-dependency', 'B-N2-domain-contained']
+deterministic SHA256SUMS sha256: 7ee485c90c98d38f7fd3e870b7dbe5963c18a5df94241efd370c13a671c939e5
+"
+boxcheck-008,boxcheck,KILLED,L45: `not` removed,selftest,1.3,"]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['R1-B-declared-subdivision-gap', 'R1-B-declared-subdivision-duplicate-leaf']
+deterministic SHA256SUMS sha256: b5657dd95eadaae025d3b2217dd7daf1784a3f135c4e1a9d53c4f43a37e25cf5
+"
+boxcheck-009,boxcheck,KILLED,L47: 0 -> 1,unit tests,59.4,FAIL: test_declared_leaves_start_at_depth_zero (gen43_trackb.tests.test_stage_b65_mutation_gaps.TestBoxcheck.test_declared_leaves_start_at_depth_zero)
+boxcheck-010,boxcheck,KILLED,L49: 0 -> 1,unit tests,60.5,OR: test_leaf_count_reported (gen43_trackb.tests.test_stage_b65_mutation_gaps.TestBoxcheck.test_leaf_count_reported) | FAIL: test_strict_requires_positive_minimum_coefficient (gen43_trackb.tests.test_stage_b64_literature.TestL5BernsteinCertification.test_strict_requires_positive_minimum_coefficient)
+boxcheck-011,boxcheck,KILLED,L50: 0 -> 1,unit tests,60.6,FAIL: test_leaf_count_reported (gen43_trackb.tests.test_stage_b65_mutation_gaps.TestBoxcheck.test_leaf_count_reported)
+boxcheck-012,boxcheck,KILLED,L54: Add -> Sub,selftest,1.2,"ict', 'R1-B-boundary-equality-strict', 'R1-B-rational-den-vanishes-in-box', 'R1-B-inequality-unknown-bound', 'R1-B-inequality-unknown-op', 'B-N-domain-broader-than-dependency', 'B-N2-domain-contained']
+deterministic SHA256SUMS sha256: b371462c221d2169622a6568b8dc2295c798c2232823442f7edc35775b376bb9
+"
+boxcheck-013,boxcheck,KILLED,L58: min -> max,selftest,1.1,"races)
+  criterion (R3-M0) PASS  [7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['C6-S2-cubic-interior-extremum']
+deterministic SHA256SUMS sha256: cb69265093f750dc5bf6faa396b08609e52cc849f6fb9037bdbd874093c223ff
+"
+boxcheck-014,boxcheck,KILLED,L59: Gt -> GtE,unit tests,61.0,test_strict_requires_positive_minimum_coefficient (gen43_trackb.tests.test_stage_b64_literature.TestL5BernsteinCertification.test_strict_requires_positive_minimum_coefficient) | FAIL: test_depth_budget_is_exact (gen43_trackb.tests.test_stage_b65_mutation_gaps.TestBoxcheck.test_depth_budget_is_exact)
+boxcheck-015,boxcheck,KILLED,L59: 0 -> 1,selftest,1.3,"ebraic-constant', 'X-minor-positive-on-box', 'X-sign-on-box', 'X-dep-base-small-domain', 'X-dep-domain-not-contained', 'X-dep-on-refuted', 'B-N-domain-broader-than-dependency', 'B-N2-domain-contained']
+deterministic SHA256SUMS sha256: f704de3880c2965b7996e260b2668f5eea95df6bac3220223d7634060967631f
+"
+boxcheck-016,boxcheck,KILLED,L59: GtE -> Gt,selftest,1.1,"
+FAILURES: ['C6-correct-enclosure', 'C6-rational-positive-den', 'C6-rational-negative-den-normalized', 'R1-B-boundary-equality-nonstrict', 'R1-B-inequality-unknown-bound', 'R1-B-inequality-unknown-op']
+deterministic SHA256SUMS sha256: 4dd9a757ad4dad456039353cc7c66a22ccac5fb4b0fbf11db93f0e3116f1a663
+"
+boxcheck-017,boxcheck,KILLED,L59: 0 -> 1,selftest,1.9,"re', 'C6-cubic-correct-subdivided', 'C6-rational-positive-den', 'C6-rational-negative-den-normalized', 'R1-B-boundary-equality-nonstrict', 'R1-B-inequality-unknown-bound', 'R1-B-inequality-unknown-op']
+deterministic SHA256SUMS sha256: a261f0a0c4a6df969dd391189059ef86bb9cdc3bae966422235dd54d7a760bbb
+"
+boxcheck-018,boxcheck,KILLED,L60: 1 -> 0,unit tests,59.8,FAIL: test_leaf_count_reported (gen43_trackb.tests.test_stage_b65_mutation_gaps.TestBoxcheck.test_leaf_count_reported)
+boxcheck-019,boxcheck,KILLED,L62: Lt -> LtE,unit tests,60.3,ubdivide (gen43_trackb.tests.test_stage_b63_core.MutationScanSurvivors.test_prove_nonneg_default_does_not_subdivide) | FAIL: test_strict_requires_positive_minimum_coefficient (gen43_trackb.tests.test_stage_b64_literature.TestL5BernsteinCertification.test_strict_requires_positive_minimum_coefficient)
+boxcheck-020,boxcheck,KILLED,L64: Add -> Sub,timeout,301.2,detector exceeded 300 s
+boxcheck-021,boxcheck,KILLED,L64: 1 -> 0,unit tests,62.2,FAIL: test_unprovable_true_claim_terminates (gen43_trackb.tests.test_stage_b65_mutation_gaps.TestBoxcheck.test_unprovable_true_claim_terminates)
+boxcheck-022,boxcheck,KILLED,L64: Add -> Sub,timeout,301.2,detector exceeded 300 s
+boxcheck-023,boxcheck,KILLED,L64: 1 -> 0,unit tests,63.3,FAIL: test_unprovable_true_claim_terminates (gen43_trackb.tests.test_stage_b65_mutation_gaps.TestBoxcheck.test_unprovable_true_claim_terminates)
+boxcheck-024,boxcheck,KILLED,L79: 1 -> 0,selftest,1.1,"on (R3-M0) PASS  [7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['X-tiling-gap', 'R1-B-declared-subdivision-gap']
+deterministic SHA256SUMS sha256: 5fd1ba2dd336a98fbc0e5b5e5b8b60c4a3c1cf0cf27798021eff44d893cc49cd
+"
+boxcheck-025,boxcheck,KILLED,L83: Eq -> NotEq,selftest,1.1,"ifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['X-tiling-ok', 'X-tiling-overlap-and-gap-equal-volume', 'R1-B-tiling-duplicate-boxes']
+deterministic SHA256SUMS sha256: 8b42f07c3b257613960fbfea12058b641a5d0815cac981a7914d6689d2671cdb
+"
+boxcheck-026,boxcheck,KILLED,L83: 0 -> 1,selftest,1.3,"ifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['X-tiling-ok', 'X-tiling-overlap-and-gap-equal-volume', 'R1-B-tiling-duplicate-boxes']
+deterministic SHA256SUMS sha256: 8b42f07c3b257613960fbfea12058b641a5d0815cac981a7914d6689d2671cdb
+"
+boxcheck-027,boxcheck,KILLED,L84: False -> True,unit tests,61.1,FAIL: test_tiling_rejections (gen43_trackb.tests.test_stage_b63_core.ContainmentBranches.test_tiling_rejections)
+boxcheck-028,boxcheck,KILLED,L86: NotEq -> Eq,selftest,1.2,"ifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['X-tiling-ok', 'X-tiling-overlap-and-gap-equal-volume', 'R1-B-tiling-duplicate-boxes']
+deterministic SHA256SUMS sha256: 50e0b92130344d13f70b82fc0499cfd600b7ecf64811a7b2fb371edda70610c9
+"
+boxcheck-029,boxcheck,KILLED,L87: False -> True,unit tests,63.7,FAIL: test_tiling_rejections (gen43_trackb.tests.test_stage_b63_core.ContainmentBranches.test_tiling_rejections)
+boxcheck-030,boxcheck,KILLED,L88: Eq -> NotEq,selftest,1.2,"ifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['X-tiling-ok', 'X-tiling-overlap-and-gap-equal-volume', 'R1-B-tiling-duplicate-boxes']
+deterministic SHA256SUMS sha256: 063b16a51f6b0181a7f35c7c0289a70934efb6500b49acc64199cdd175a3d058
+"
+boxcheck-031,boxcheck,KILLED,L88: 0 -> 1,selftest,1.1,"ifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['X-tiling-ok', 'X-tiling-overlap-and-gap-equal-volume', 'R1-B-tiling-duplicate-boxes']
+deterministic SHA256SUMS sha256: 9a8a8db34884a6e0b39ca880840c86129210679bf637e75c2dbbaa5ddbefdeb0
+"
+boxcheck-032,boxcheck,KILLED,L89: False -> True,unit tests,63.0,FAIL: test_tiling_rejections (gen43_trackb.tests.test_stage_b63_core.ContainmentBranches.test_tiling_rejections)
+boxcheck-033,boxcheck,KILLED,L90: `not` removed,selftest,1.1,"ifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['X-tiling-ok', 'X-tiling-overlap-and-gap-equal-volume', 'R1-B-tiling-duplicate-boxes']
+deterministic SHA256SUMS sha256: 4b9a4f1d062d4cbdbedbac5ede3af0ee292e924a3efbfb0e33fed22ce1076a48
+"
+boxcheck-034,boxcheck,KILLED,L91: False -> True,unit tests,59.2,FAIL: test_tiling_accepts_partitions_and_rejects_defects (gen43_trackb.tests.test_stage_b62_properties.BoxProofSoundness.test_tiling_accepts_partitions_and_rejects_defects)
+boxcheck-035,boxcheck,KILLED,L93: Add -> Sub,selftest,1.2,"input replacement races)
+  criterion (R3-M0) PASS  [7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['X-tiling-ok']
+deterministic SHA256SUMS sha256: 3705866351bfe995c42bf9b31de5e5cd32ce8996d013851e9ee01e6cba1cc3c1
+"
+boxcheck-036,boxcheck,KILLED,L93: 1 -> 0,selftest,1.2,"input replacement races)
+  criterion (R3-M0) PASS  [7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['X-tiling-ok']
+deterministic SHA256SUMS sha256: 379ffc68f5a10364ca43178a1fc8fc07c6e3a7dbee9cd3fa6e33a12b9dad38da
+"
+boxcheck-037,boxcheck,KILLED,L94: Lt -> LtE,selftest,1.3,"input replacement races)
+  criterion (R3-M0) PASS  [7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['X-tiling-ok']
+deterministic SHA256SUMS sha256: f1e2c0b9b12e97097bad23532a40a0d47a9d12d7ae90614b084b0c59ed66b6f6
+"
+boxcheck-038,boxcheck,KILLED,L94: max -> min,selftest,1.4,"input replacement races)
+  criterion (R3-M0) PASS  [7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['X-tiling-ok']
+deterministic SHA256SUMS sha256: f1e2c0b9b12e97097bad23532a40a0d47a9d12d7ae90614b084b0c59ed66b6f6
+"
+boxcheck-039,boxcheck,KILLED,L94: min -> max,selftest,1.4,"input replacement races)
+  criterion (R3-M0) PASS  [7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['X-tiling-ok']
+deterministic SHA256SUMS sha256: f1e2c0b9b12e97097bad23532a40a0d47a9d12d7ae90614b084b0c59ed66b6f6
+"
+boxcheck-040,boxcheck,KILLED,L95: False -> True,selftest,1.4," (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['X-tiling-overlap', 'X-tiling-overlap-and-gap-equal-volume', 'R1-B-declared-subdivision-duplicate-leaf', 'R1-B-tiling-duplicate-boxes']
+deterministic SHA256SUMS sha256: 7e389763efa2460b2a685567d59e1393761631749f48dc8ae2571e0105639cd6
+"
+boxcheck-041,boxcheck,KILLED,L96: NotEq -> Eq,selftest,1.4,"  [7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['X-tiling-ok', 'X-tiling-gap', 'R1-B-declared-subdivision-gap']
+deterministic SHA256SUMS sha256: a57fbb1abade60278fa38a421678c0288b4633cc831fb783f0cfb2ab0f0f983f
+"
+boxcheck-042,boxcheck,KILLED,L97: False -> True,selftest,1.5,"on (R3-M0) PASS  [7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['X-tiling-gap', 'R1-B-declared-subdivision-gap']
+deterministic SHA256SUMS sha256: e3b5bce0599f4093ce8b2a43f15b6aee3cdea0dff1a7603dd7429f9dbe6c0a34
+"
+boxcheck-043,boxcheck,KILLED,L98: True -> False,selftest,1.6,"input replacement races)
+  criterion (R3-M0) PASS  [7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['X-tiling-ok']
+deterministic SHA256SUMS sha256: 193a9a321d0344ad18a697c59ade8a814c52b72d10dbbe1fb7aad96d4e630fd4
+"
+boxcheck-044,boxcheck,KILLED,L105: 0 -> 1,unit tests,61.4,FAIL: test_contain_poly_default_depth_zero (gen43_trackb.tests.test_stage_b65_mutation_gaps.TestBoxcheck.test_contain_poly_default_depth_zero) | FAIL: test_contain_poly_details_are_dicts (gen43_trackb.tests.test_stage_b65_mutation_gaps.TestBoxcheck.test_contain_poly_details_are_dicts)
+boxcheck-045,boxcheck,KILLED,L107: Sub -> Add,selftest,1.6,"M0) PASS  [7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['C6-S2-inward-rounding', 'C6-cubic-correct-subdivided']
+deterministic SHA256SUMS sha256: 5afa476889b1e2b2101d8cddd21bba23ba0c6e54c1b8371e834bc3a4bcecea7c
+"
+boxcheck-046,boxcheck,KILLED,L108: Eq -> NotEq,selftest,1.6,"aversal, absolute, drive or subdirectory names)
+FAILURES: ['C6-correct-enclosure', 'C6-S2-inward-rounding', 'C6-cubic-correct-subdivided', 'R1-B-inequality-unknown-bound', 'R1-B-inequality-unknown-op']
+deterministic SHA256SUMS sha256: f5245dbb4adf7cecfdfd3d782668ed1f169e27dcd5376e420b43801fe55b985d
+"
+boxcheck-047,boxcheck,KILLED,L108: 0 -> 1,selftest,1.4,"acement races)
+  criterion (R3-M0) PASS  [7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['C6-S2-inward-rounding']
+deterministic SHA256SUMS sha256: 85c564bfeec0160c63a24ae11e01d357c1df3f333e614709bff5f70215cf7e32
+"
+boxcheck-048,boxcheck,KILLED,L109: 1 -> 0,selftest,1.4,") PASS  [7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['C6-S2-inward-rounding', 'C6-S2-cubic-interior-extremum']
+deterministic SHA256SUMS sha256: fe560a9f70eac5f281c6978cc3636b8c58f35bb23bf2cc1cbde490c77d3c6a22
+"
+boxcheck-049,boxcheck,KILLED,L110: Sub -> Add,selftest,1.5,"ment races)
+  criterion (R3-M0) PASS  [7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['C6-S1-radius-understated']
+deterministic SHA256SUMS sha256: a0471ab520943330a07c43b8d4109c35260859c79247c49f05a499ba0dd2a18d
+"
+boxcheck-050,boxcheck,KILLED,L111: Eq -> NotEq,selftest,1.5,"rsal, absolute, drive or subdirectory names)
+FAILURES: ['C6-S1-radius-understated', 'C6-correct-enclosure', 'C6-cubic-correct-subdivided', 'R1-B-inequality-unknown-bound', 'R1-B-inequality-unknown-op']
+deterministic SHA256SUMS sha256: 152d4d29ca3dce5fa1c22b8e67721476abcd7a0afdeadff7fda592cb72e7b84d
+"
+boxcheck-051,boxcheck,KILLED,L111: 0 -> 1,selftest,1.5,"ment races)
+  criterion (R3-M0) PASS  [7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['C6-S1-radius-understated']
+deterministic SHA256SUMS sha256: 6a655337986d7de229068d6cb9e08f84fbc8ac4297209b870edfff755cdc8db7
+"
+boxcheck-052,boxcheck,KILLED,L112: 1 -> 0,selftest,1.4,"ment races)
+  criterion (R3-M0) PASS  [7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['C6-S1-radius-understated']
+deterministic SHA256SUMS sha256: 007db9b110c1d18d43d20ef402a727bcc8bccf69b0a152254821c4f9333be111
+"
+boxcheck-053,boxcheck,KILLED,L113: Eq -> NotEq,selftest,1.5," inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['C6-correct-enclosure', 'C6-cubic-correct-subdivided', 'R1-B-inequality-unknown-bound', 'R1-B-inequality-unknown-op']
+deterministic SHA256SUMS sha256: be6fb462e70230fa75defb596559fec2fb8af80212dd99fb6403e636e082d293
+"
+boxcheck-054,boxcheck,KILLED,L113: Eq -> NotEq,selftest,1.5," inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['C6-correct-enclosure', 'C6-cubic-correct-subdivided', 'R1-B-inequality-unknown-bound', 'R1-B-inequality-unknown-op']
+deterministic SHA256SUMS sha256: be6fb462e70230fa75defb596559fec2fb8af80212dd99fb6403e636e082d293
+"
+boxcheck-055,boxcheck,KILLED,L113: 0 -> 1,selftest,1.5," inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['C6-correct-enclosure', 'C6-cubic-correct-subdivided', 'R1-B-inequality-unknown-bound', 'R1-B-inequality-unknown-op']
+deterministic SHA256SUMS sha256: be6fb462e70230fa75defb596559fec2fb8af80212dd99fb6403e636e082d293
+"
+boxcheck-056,boxcheck,KILLED,L113: 0 -> 1,selftest,1.5," inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['C6-correct-enclosure', 'C6-cubic-correct-subdivided', 'R1-B-inequality-unknown-bound', 'R1-B-inequality-unknown-op']
+deterministic SHA256SUMS sha256: be6fb462e70230fa75defb596559fec2fb8af80212dd99fb6403e636e082d293
+"
+boxcheck-057,boxcheck,KILLED,L115: 1 -> 0,unit tests,61.3,FAIL: test_contain_poly_details_are_dicts (gen43_trackb.tests.test_stage_b65_mutation_gaps.TestBoxcheck.test_contain_poly_details_are_dicts)
+boxcheck-058,boxcheck,KILLED,L115: 1 -> 0,unit tests,61.9,FAIL: test_contain_poly_details_are_dicts (gen43_trackb.tests.test_stage_b65_mutation_gaps.TestBoxcheck.test_contain_poly_details_are_dicts)
+boxcheck-059,boxcheck,KILLED,L118: 0 -> 1,unit tests,61.0,FAIL: test_contain_rational_default_depth_zero (gen43_trackb.tests.test_stage_b65_mutation_gaps.TestBoxcheck.test_contain_rational_default_depth_zero)
+boxcheck-060,boxcheck,KILLED,L122: LtE -> Lt,selftest,1.4,"ment races)
+  criterion (R3-M0) PASS  [7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['R1-B-rational-delta-zero']
+deterministic SHA256SUMS sha256: fea815c71dbf6299c5b9fe16f35bfd7e2a9d7f8d54081e405420f812b0fbbd78
+"
+boxcheck-061,boxcheck,KILLED,L122: 0 -> 1,selftest,1.4," traversal, absolute, drive or subdirectory names)
+FAILURES: ['C6-rational-positive-den', 'C6-rational-negative-den-normalized', 'C6-rational-den-sign-misdeclared', 'R1-B-rational-den-vanishes-in-box']
+deterministic SHA256SUMS sha256: 87c2ce69925e67fe01a2b8eb700811207da01c1feb62bcea17731f17ed80d732
+"
+boxcheck-062,boxcheck,KILLED,L124: 1 -> 0,selftest,1.3,"a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['C6-rational-positive-den', 'C6-rational-den-sign-misdeclared', 'R1-B-rational-den-vanishes-in-box']
+deterministic SHA256SUMS sha256: 1484a0e068370db894193efa83ad7f0ef5f455c04cf6c73a3ebd923724e9348e
+"
+boxcheck-063,boxcheck,KILLED,L124: 1 -> 0,selftest,1.3,"
+  criterion (R3-M0) PASS  [7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['C6-rational-negative-den-normalized']
+deterministic SHA256SUMS sha256: 2e34fa553a54d15789b7ae73faf715f7535c56bc87e8603cffc963d14d8838af
+"
+boxcheck-064,boxcheck,KILLED,L126: Eq -> NotEq,selftest,1.2,"plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['C6-rational-positive-den', 'C6-rational-negative-den-normalized', 'C6-rational-den-sign-misdeclared']
+deterministic SHA256SUMS sha256: e940afaf6557fdd5810254286ef7e08d990396725212f56316b35c5046491dbf
+"
+boxcheck-065,boxcheck,KILLED,L126: 1 -> 0,selftest,1.2,"
+  criterion (R3-M0) PASS  [7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['C6-rational-negative-den-normalized']
+deterministic SHA256SUMS sha256: 185d2793d0e6e1e349f8906a27c04d1e9c2036516cb98806eccde518f9cc91f1
+"
+boxcheck-066,boxcheck,KILLED,L128: Sub -> Add,unit tests,61.0,FAIL: test_denominator_margin_is_enforced (gen43_trackb.tests.test_stage_b65_mutation_gaps.TestBoxcheck.test_denominator_margin_is_enforced)
+boxcheck-067,boxcheck,KILLED,L129: NotEq -> Eq,selftest,1.3,"7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['C6-rational-positive-den', 'C6-rational-negative-den-normalized']
+deterministic SHA256SUMS sha256: 3d063ea13705caac3b13edfc25c407c9030fada53a05ed59d7119a02e8951ac1
+"
+boxcheck-068,boxcheck,KILLED,L129: 0 -> 1,selftest,1.3,"7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['C6-rational-positive-den', 'C6-rational-negative-den-normalized']
+deterministic SHA256SUMS sha256: f7b3d33bb58fc832b6eda313eab8ee8e61fdd64e7315fde47d0cc4ada82ecba8
+"
+boxcheck-069,boxcheck,KILLED,L130: Eq -> NotEq,selftest,1.3,"ures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['C6-rational-den-sign-misdeclared', 'R1-B-rational-den-vanishes-in-box']
+deterministic SHA256SUMS sha256: 590b48e4a95482996f166b71f64e583521757c9038daa669967378a75251db9d
+"
+boxcheck-070,boxcheck,KILLED,L130: 0 -> 1,selftest,1.4,"ures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['C6-rational-den-sign-misdeclared', 'R1-B-rational-den-vanishes-in-box']
+deterministic SHA256SUMS sha256: 590b48e4a95482996f166b71f64e583521757c9038daa669967378a75251db9d
+"
+boxcheck-071,boxcheck,KILLED,L130: 1 -> 0,unit tests,61.5,FAIL: test_denominator_margin_is_enforced (gen43_trackb.tests.test_stage_b65_mutation_gaps.TestBoxcheck.test_denominator_margin_is_enforced)
+boxcheck-072,boxcheck,KILLED,L131: Sub -> Add,selftest,1.3,"
+  criterion (R3-M0) PASS  [7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['C6-rational-negative-den-normalized']
+deterministic SHA256SUMS sha256: 9bcb92e8e181980a32ca11e85579da4b13ec709be00da89496b12ae6b472f043
+"
+boxcheck-073,boxcheck,KILLED,L131: Mult -> Add,selftest,1.2,"7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['C6-rational-positive-den', 'C6-rational-negative-den-normalized']
+deterministic SHA256SUMS sha256: c31af45d0aa7389861a3c8fa8a29f2fd6f6cd638e1362b1d52927d7c73049b21
+"
+boxcheck-074,boxcheck,KILLED,L132: Mult -> Add,unit tests,61.9,FAIL: test_upper_bound_uses_hi_times_D (gen43_trackb.tests.test_stage_b65_mutation_gaps.TestBoxcheck.test_upper_bound_uses_hi_times_D)
+boxcheck-075,boxcheck,KILLED,L132: Sub -> Add,selftest,1.2,"
+  criterion (R3-M0) PASS  [7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['C6-rational-negative-den-normalized']
+deterministic SHA256SUMS sha256: de2cae03c0977ed3eee7b8a3ad69aa43a977efc3051fe0209dbcbdfbc5e4acb1
+"
+boxcheck-076,boxcheck,KILLED,L133: 0 -> 1,unit tests,63.0,FAIL: test_refuted_side_gives_failed_with_details (gen43_trackb.tests.test_stage_b65_mutation_gaps.TestBoxcheck.test_refuted_side_gives_failed_with_details)
+boxcheck-077,boxcheck,KILLED,L133: 0 -> 1,unit tests,60.8,FAIL: test_upper_bound_uses_hi_times_D (gen43_trackb.tests.test_stage_b65_mutation_gaps.TestBoxcheck.test_upper_bound_uses_hi_times_D)
+boxcheck-078,boxcheck,KILLED,L134: 1 -> 0,unit tests,61.9,FAIL: test_refuted_side_gives_failed_with_details (gen43_trackb.tests.test_stage_b65_mutation_gaps.TestBoxcheck.test_refuted_side_gives_failed_with_details)
+boxcheck-079,boxcheck,KILLED,L134: 1 -> 0,unit tests,61.7,FAIL: test_refuted_side_gives_failed_with_details (gen43_trackb.tests.test_stage_b65_mutation_gaps.TestBoxcheck.test_refuted_side_gives_failed_with_details)
+boxcheck-080,boxcheck,KILLED,L135: Eq -> NotEq,selftest,1.2,"7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['C6-rational-positive-den', 'C6-rational-negative-den-normalized']
+deterministic SHA256SUMS sha256: fbd9bcbef914648c61e8bde6115feb7abc246589a695eea0df671112290193b2
+"
+boxcheck-081,boxcheck,KILLED,L135: Eq -> NotEq,selftest,1.1,"7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['C6-rational-positive-den', 'C6-rational-negative-den-normalized']
+deterministic SHA256SUMS sha256: fbd9bcbef914648c61e8bde6115feb7abc246589a695eea0df671112290193b2
+"
+boxcheck-082,boxcheck,KILLED,L135: 0 -> 1,selftest,1.2,"7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['C6-rational-positive-den', 'C6-rational-negative-den-normalized']
+deterministic SHA256SUMS sha256: fbd9bcbef914648c61e8bde6115feb7abc246589a695eea0df671112290193b2
+"
+boxcheck-083,boxcheck,KILLED,L135: 0 -> 1,selftest,1.3,"7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['C6-rational-positive-den', 'C6-rational-negative-den-normalized']
+deterministic SHA256SUMS sha256: fbd9bcbef914648c61e8bde6115feb7abc246589a695eea0df671112290193b2
+"
+boxcheck-084,boxcheck,KILLED,L137: 1 -> 0,unit tests,60.6,FAIL: test_not_proven_details (gen43_trackb.tests.test_stage_b65_mutation_gaps.TestBoxcheck.test_not_proven_details)
+boxcheck-085,boxcheck,KILLED,L137: 1 -> 0,unit tests,61.3,FAIL: test_not_proven_details (gen43_trackb.tests.test_stage_b65_mutation_gaps.TestBoxcheck.test_not_proven_details)
+poly-000,poly,KILLED,L13: 1 -> 0,selftest,1.3,"plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['C4-reducible-rank2', 'C4-reducible-rank1', 'C4-reducible-rank-wrongclaim', 'C4-reducible-sqrt3-rank']
+deterministic SHA256SUMS sha256: 757f075901e2658bd8c39ec520df1f7562a3699867f38cd672ce52f31e530ae6
+"
+poly-001,poly,KILLED,L18: And -> Or,selftest,1.4,"t-list', 'R2-F3-generator-missing-p', 'R2-F3-generator-not-dict', 'R2-F3-generator-interval-3-entries', 'R2-F3-generator-interval-1-entry', 'R2-F3-one-valid-generator', 'R2-F3-cfield-interval-1-entry']
+deterministic SHA256SUMS sha256: 9b336e6fa124e90c0c6bd8416c35eee1189748372d28f5dfc125d5836423275f
+"
+poly-002,poly,KILLED,L18: Eq -> NotEq,selftest,1.4,"t-list', 'R2-F3-generator-missing-p', 'R2-F3-generator-not-dict', 'R2-F3-generator-interval-3-entries', 'R2-F3-generator-interval-1-entry', 'R2-F3-one-valid-generator', 'R2-F3-cfield-interval-1-entry']
+deterministic SHA256SUMS sha256: 71d901b0c054c50a43bba105dbcffae61bce2216f33f05ace4996171e09f3241
+"
+poly-003,poly,KILLED,L18: 1 -> 0,timeout,300.3,detector exceeded 300 s
+poly-004,poly,KILLED,L18: 0 -> 1,timeout,300.3,detector exceeded 300 s
+poly-005,poly,KILLED,L24: Sub -> Add,timeout,300.2,detector exceeded 300 s
+poly-006,poly,KILLED,L24: 1 -> 0,timeout,300.2,detector exceeded 300 s
+poly-007,poly,KILLED,L28: 1 -> 0,unit tests,62.3,FAIL: test_misc_exact_helpers (gen43_trackb.tests.test_stage_b63_core.MutationScanSurvivors.test_misc_exact_helpers)
+poly-008,poly,KILLED,L28: 0 -> 1,unit tests,60.2,FAIL: test_misc_exact_helpers (gen43_trackb.tests.test_stage_b63_core.MutationScanSurvivors.test_misc_exact_helpers)
+poly-009,poly,KILLED,L32: max -> min,selftest,1.2,"ifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['C3-primitive-sqrt2-sqrt3', 'C6-algebraic-point-correct', 'R2-F3-one-valid-generator']
+deterministic SHA256SUMS sha256: 6dd8292905afe596ced6ae0c97368b2999a0700110a43ff34165eaeb88f2e4b8
+"
+poly-010,poly,KILLED,L33: Add -> Sub,selftest,1.2,"acement races)
+  criterion (R3-M0) PASS  [7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['C6-S1-algebraic-point']
+deterministic SHA256SUMS sha256: 3e2b3af786ed6421cfa4fa7a654031f745aa01e99733b2653ae6a90d26edb5cd
+"
+poly-011,poly,KILLED,L33: Lt -> LtE,selftest,1.3,"g-expression', 'C4-reducible-rank2', 'C4-reducible-rank1', 'C4-reducible-rank-wrongclaim', 'C4-reducible-sqrt3-rank', 'C6-S1-algebraic-point', 'C6-algebraic-point-correct', 'R2-F3-one-valid-generator']
+deterministic SHA256SUMS sha256: 826331026a319c2fa5fb0b39fd7121360c19ad4d76e90cdaa226d998385ad450
+"
+poly-012,poly,KILLED,L33: 0 -> 1,selftest,1.1,": manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['C3-primitive-sqrt2-sqrt3', 'C6-S1-algebraic-point', 'R2-F3-one-valid-generator']
+deterministic SHA256SUMS sha256: a6e4a197cd4d9c65065173a87fbd63afadb4f19e3784183fa1e2fa9d16645413
+"
+poly-013,poly,KILLED,L33: Lt -> LtE,selftest,1.2,"g-expression', 'C4-reducible-rank2', 'C4-reducible-rank1', 'C4-reducible-rank-wrongclaim', 'C4-reducible-sqrt3-rank', 'C6-S1-algebraic-point', 'C6-algebraic-point-correct', 'R2-F3-one-valid-generator']
+deterministic SHA256SUMS sha256: 826331026a319c2fa5fb0b39fd7121360c19ad4d76e90cdaa226d998385ad450
+"
+poly-014,poly,KILLED,L33: 0 -> 1,selftest,1.1,"0) PASS  [7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['C3-primitive-sqrt2-sqrt3', 'R2-F3-one-valid-generator']
+deterministic SHA256SUMS sha256: a4c174814e96c4363354001826dc1c75434792efab0752f705b5f1d60d98a9c4
+"
+poly-015,poly,KILLED,L46: Mult -> Add,selftest,1.3,"ators-null', 'R2-F3-generators-not-list', 'R2-F3-generator-missing-p', 'R2-F3-generator-not-dict', 'R2-F3-generator-interval-3-entries', 'R2-F3-generator-interval-1-entry', 'R2-F3-one-valid-generator']
+deterministic SHA256SUMS sha256: f9e55b6dd4ec4d5c252a96d3d2793d704ae6f8d5c8f6386cc4652732213020db
+"
+poly-016,poly,SURVIVED,L50: Or -> And,,59.9,
+poly-017,poly,KILLED,L50: `not` removed,selftest,1.1,"0) PASS  [7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['C3-primitive-sqrt2-sqrt3', 'R2-F3-one-valid-generator']
+deterministic SHA256SUMS sha256: a4c174814e96c4363354001826dc1c75434792efab0752f705b5f1d60d98a9c4
+"
+poly-018,poly,KILLED,L50: `not` removed,selftest,1.2,"0) PASS  [7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['C3-primitive-sqrt2-sqrt3', 'R2-F3-one-valid-generator']
+deterministic SHA256SUMS sha256: a4c174814e96c4363354001826dc1c75434792efab0752f705b5f1d60d98a9c4
+"
+poly-019,poly,KILLED,L52: Mult -> Add,selftest,1.2,"2-sqrt3', 'C3-primitive-wrong-root', 'C3-primitive-wrong-expression', 'C4-reducible-rank2', 'C4-reducible-rank1', 'C4-reducible-rank-wrongclaim', 'C4-reducible-sqrt3-rank', 'R2-F3-one-valid-generator']
+deterministic SHA256SUMS sha256: 7fab8eb03c89daa128ccd195e9fa45ed328c70cd7baf1e2a1cae852110639f28
+"
+poly-020,poly,KILLED,L52: 0 -> 1,selftest,1.2,"0) PASS  [7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['C3-primitive-sqrt2-sqrt3', 'R2-F3-one-valid-generator']
+deterministic SHA256SUMS sha256: a4c174814e96c4363354001826dc1c75434792efab0752f705b5f1d60d98a9c4
+"
+poly-021,poly,KILLED,L52: Add -> Sub,selftest,1.3,"2-sqrt3', 'C3-primitive-wrong-root', 'C3-primitive-wrong-expression', 'C4-reducible-rank2', 'C4-reducible-rank1', 'C4-reducible-rank-wrongclaim', 'C4-reducible-sqrt3-rank', 'R2-F3-one-valid-generator']
+deterministic SHA256SUMS sha256: 151e207194984630c2f4a5a4d30cf98c8c1f3db473bf9c1a281cd249ee41bca9
+"
+poly-022,poly,SURVIVED,L52: Sub -> Add,,58.7,
+poly-023,poly,SURVIVED,L52: 1 -> 0,,60.6,
+poly-024,poly,KILLED,L56: Add -> Sub,selftest,1.1,"0) PASS  [7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['C3-primitive-sqrt2-sqrt3', 'R2-F3-one-valid-generator']
+deterministic SHA256SUMS sha256: a4c174814e96c4363354001826dc1c75434792efab0752f705b5f1d60d98a9c4
+"
+poly-025,poly,KILLED,L56: Mult -> Add,selftest,1.1,"0) PASS  [7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['C3-primitive-sqrt2-sqrt3', 'R2-F3-one-valid-generator']
+deterministic SHA256SUMS sha256: a4c174814e96c4363354001826dc1c75434792efab0752f705b5f1d60d98a9c4
+"
+poly-026,poly,KILLED,L61: `not` removed,selftest,1.2,"ators-null', 'R2-F3-generators-not-list', 'R2-F3-generator-missing-p', 'R2-F3-generator-not-dict', 'R2-F3-generator-interval-3-entries', 'R2-F3-generator-interval-1-entry', 'R2-F3-one-valid-generator']
+deterministic SHA256SUMS sha256: 700fa84862fcfbd2ec6c039ee474e52a62f529081dcb152923596d48fc17b5e3
+"
+poly-027,poly,KILLED,L64: 1 -> 0,timeout,300.3,detector exceeded 300 s
+poly-028,poly,KILLED,L65: Mult -> Add,selftest,1.2,"ators-null', 'R2-F3-generators-not-list', 'R2-F3-generator-missing-p', 'R2-F3-generator-not-dict', 'R2-F3-generator-interval-3-entries', 'R2-F3-generator-interval-1-entry', 'R2-F3-one-valid-generator']
+deterministic SHA256SUMS sha256: 679525522ff0a10e5a3482195ea6189eff281886cdb679790d9a8300468ea6a3
+"
+poly-029,poly,KILLED,L65: 0 -> 1,selftest,1.2,"ators-null', 'R2-F3-generators-not-list', 'R2-F3-generator-missing-p', 'R2-F3-generator-not-dict', 'R2-F3-generator-interval-3-entries', 'R2-F3-generator-interval-1-entry', 'R2-F3-one-valid-generator']
+deterministic SHA256SUMS sha256: 59b5d545f2b7df07f576cf03792712bb5bcfdcbca2984447539c5b82d6aa91b1
+"
+poly-030,poly,KILLED,L65: max -> min,selftest,1.2,"ators-null', 'R2-F3-generators-not-list', 'R2-F3-generator-missing-p', 'R2-F3-generator-not-dict', 'R2-F3-generator-interval-3-entries', 'R2-F3-generator-interval-1-entry', 'R2-F3-one-valid-generator']
+deterministic SHA256SUMS sha256: ba09c65dc039a8f5daea89ad535282fb828c8f3c6e67e3808d6fb92a2b3f1a1a
+"
+poly-031,poly,KILLED,L65: Add -> Sub,selftest,1.1,"ators-null', 'R2-F3-generators-not-list', 'R2-F3-generator-missing-p', 'R2-F3-generator-not-dict', 'R2-F3-generator-interval-3-entries', 'R2-F3-generator-interval-1-entry', 'R2-F3-one-valid-generator']
+deterministic SHA256SUMS sha256: ba09c65dc039a8f5daea89ad535282fb828c8f3c6e67e3808d6fb92a2b3f1a1a
+"
+poly-032,poly,SURVIVED,L65: Sub -> Add,,61.7,
+poly-033,poly,KILLED,L65: 1 -> 0,selftest,1.1,"ators-null', 'R2-F3-generators-not-list', 'R2-F3-generator-missing-p', 'R2-F3-generator-not-dict', 'R2-F3-generator-interval-3-entries', 'R2-F3-generator-interval-1-entry', 'R2-F3-one-valid-generator']
+deterministic SHA256SUMS sha256: ba09c65dc039a8f5daea89ad535282fb828c8f3c6e67e3808d6fb92a2b3f1a1a
+"
+poly-034,poly,SURVIVED,L65: 0 -> 1,,62.7,
+poly-035,poly,KILLED,L66: And -> Or,timeout,300.3,detector exceeded 300 s
+poly-036,poly,KILLED,L66: GtE -> Gt,timeout,300.3,detector exceeded 300 s
+poly-037,poly,KILLED,L66: Sub -> Add,timeout,300.3,detector exceeded 300 s
+poly-038,poly,KILLED,L66: 1 -> 0,timeout,300.3,detector exceeded 300 s
+poly-039,poly,KILLED,L67: 1 -> 0,timeout,300.3,detector exceeded 300 s
+poly-040,poly,KILLED,L68: Sub -> Add,selftest,1.1,"ators-null', 'R2-F3-generators-not-list', 'R2-F3-generator-missing-p', 'R2-F3-generator-not-dict', 'R2-F3-generator-interval-3-entries', 'R2-F3-generator-interval-1-entry', 'R2-F3-one-valid-generator']
+deterministic SHA256SUMS sha256: ba09c65dc039a8f5daea89ad535282fb828c8f3c6e67e3808d6fb92a2b3f1a1a
+"
+poly-041,poly,KILLED,L68: Sub -> Add,selftest,1.1,"ators-null', 'R2-F3-generators-not-list', 'R2-F3-generator-missing-p', 'R2-F3-generator-not-dict', 'R2-F3-generator-interval-3-entries', 'R2-F3-generator-interval-1-entry', 'R2-F3-one-valid-generator']
+deterministic SHA256SUMS sha256: ba09c65dc039a8f5daea89ad535282fb828c8f3c6e67e3808d6fb92a2b3f1a1a
+"
+poly-042,poly,KILLED,L68: 1 -> 0,selftest,1.1,"ators-null', 'R2-F3-generators-not-list', 'R2-F3-generator-missing-p', 'R2-F3-generator-not-dict', 'R2-F3-generator-interval-3-entries', 'R2-F3-generator-interval-1-entry', 'R2-F3-one-valid-generator']
+deterministic SHA256SUMS sha256: ba09c65dc039a8f5daea89ad535282fb828c8f3c6e67e3808d6fb92a2b3f1a1a
+"
+poly-043,poly,KILLED,L71: Add -> Sub,timeout,300.2,detector exceeded 300 s
+poly-044,poly,KILLED,L71: Mult -> Add,timeout,300.2,detector exceeded 300 s
+poly-045,poly,KILLED,L77: 1 -> 0,selftest,1.2,"ators-null', 'R2-F3-generators-not-list', 'R2-F3-generator-missing-p', 'R2-F3-generator-not-dict', 'R2-F3-generator-interval-3-entries', 'R2-F3-generator-interval-1-entry', 'R2-F3-one-valid-generator']
+deterministic SHA256SUMS sha256: bce95b93ab401dec6fa7fac9a6cd54f830cf250cec825d31065ed2981df6d4d4
+"
+poly-046,poly,KILLED,L81: 1 -> 0,selftest,1.1,"ators-null', 'R2-F3-generators-not-list', 'R2-F3-generator-missing-p', 'R2-F3-generator-not-dict', 'R2-F3-generator-interval-3-entries', 'R2-F3-generator-interval-1-entry', 'R2-F3-one-valid-generator']
+deterministic SHA256SUMS sha256: 9f6f78272a988bc7438ae3301172cfeb80c11e2aab2f63c2ca27c1927d036fb8
+"
+poly-047,poly,KILLED,L81: 1 -> 0,selftest,1.2,"t races)
+  criterion (R3-M0) PASS  [7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['R1-I-biquadratic-a-equals-b']
+deterministic SHA256SUMS sha256: 952b62bd8685bb3a252fc0f08a6e3e55135e63d6ee3f27bcd2da3950d1e23540
+"
+poly-048,poly,KILLED,L100: `not` removed,selftest,1.1,"plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['C4-reducible-rank2', 'C4-reducible-rank1', 'C4-reducible-rank-wrongclaim', 'C4-reducible-sqrt3-rank']
+deterministic SHA256SUMS sha256: 757f075901e2658bd8c39ec520df1f7562a3699867f38cd672ce52f31e530ae6
+"
+poly-049,poly,KILLED,L102: 1 -> 0,selftest,1.1,"plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['C4-reducible-rank2', 'C4-reducible-rank1', 'C4-reducible-rank-wrongclaim', 'C4-reducible-sqrt3-rank']
+deterministic SHA256SUMS sha256: 757f075901e2658bd8c39ec520df1f7562a3699867f38cd672ce52f31e530ae6
+"
+poly-050,poly,KILLED,L102: 1 -> 0,unit tests,59.1,FAIL: test_gcd_and_xgcd (gen43_trackb.tests.test_stage_b62_properties.UnivariatePolyProperties.test_gcd_and_xgcd)
+poly-051,poly,KILLED,L107: Mult -> Add,selftest,1.2,")
+  criterion (R3-M0) PASS  [7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['R1-A-repeated-root-squarefree-part']
+deterministic SHA256SUMS sha256: 4bf1e21370367e501d52bebd5b40de868a7f8844e1564af62ffd25f383bd7e55
+"
+poly-052,poly,KILLED,L107: 1 -> 0,unit tests,58.7,FAIL: test_sturm_vs_known_roots (gen43_trackb.tests.test_stage_a.TestPoly.test_sturm_vs_known_roots) | FAIL: test_real_root_count_matches_sympy (gen43_trackb.tests.test_stage_b62_properties.UnivariatePolyProperties.test_real_root_count_matches_sympy)
+poly-053,poly,KILLED,L113: 0 -> 1,selftest,1.2,"t-list', 'R2-F3-generator-missing-p', 'R2-F3-generator-not-dict', 'R2-F3-generator-interval-3-entries', 'R2-F3-generator-interval-1-entry', 'R2-F3-one-valid-generator', 'R2-F3-cfield-interval-1-entry']
+deterministic SHA256SUMS sha256: df092497ca85bdfceabc96e706fdfa0b142fc5bbc30e2fd71af217855b5fe381
+"
+poly-054,poly,KILLED,L115: Add -> Sub,unit tests,60.5,eval_is_ring_homomorphism_and_compose (gen43_trackb.tests.test_stage_b62_properties.UnivariatePolyProperties.test_eval_is_ring_homomorphism_and_compose) | FAIL: test_exact_operations_at_rational_theta (gen43_trackb.tests.test_stage_b63_core.AEvalRationalTheta.test_exact_operations_at_rational_theta)
+poly-055,poly,KILLED,L115: Mult -> Add,selftest,1.1,"ators-null', 'R2-F3-generators-not-list', 'R2-F3-generator-missing-p', 'R2-F3-generator-not-dict', 'R2-F3-generator-interval-3-entries', 'R2-F3-generator-interval-1-entry', 'R2-F3-one-valid-generator']
+deterministic SHA256SUMS sha256: ee57f1125eccc75d15204c85814f313e74c05fe409ca8eb9f4ec3231213ab07b
+"
+poly-056,poly,KILLED,L130: 1 -> 0,unit tests,59.0,FAIL: test_powmod (gen43_trackb.tests.test_stage_b65_mutation_gaps.TestPoly.test_powmod)
+poly-057,poly,KILLED,L133: 1 -> 0,timeout,301.7,detector exceeded 300 s
+poly-058,poly,SURVIVED,L138: LtE -> Lt,,57.0,
+poly-059,poly,SURVIVED,L138: 0 -> 1,,60.4,
+poly-060,poly,KILLED,L141: 0 -> 1,selftest,1.3,"ators-null', 'R2-F3-generators-not-list', 'R2-F3-generator-missing-p', 'R2-F3-generator-not-dict', 'R2-F3-generator-interval-3-entries', 'R2-F3-generator-interval-1-entry', 'R2-F3-one-valid-generator']
+deterministic SHA256SUMS sha256: 13216b0072c940310177a50482041c87e26457692bc97d1b8a6e8308ef3041a5
+"
+poly-061,poly,SURVIVED,L145: LtE -> Lt,,61.4,
+poly-062,poly,KILLED,L145: Or -> And,selftest,1.2,"ators-null', 'R2-F3-generators-not-list', 'R2-F3-generator-missing-p', 'R2-F3-generator-not-dict', 'R2-F3-generator-interval-3-entries', 'R2-F3-generator-interval-1-entry', 'R2-F3-one-valid-generator']
+deterministic SHA256SUMS sha256: bcbf75d46849e9efd2b647ce5211517200b6c831d01109e479c528aaddc34c13
+"
+poly-063,poly,SURVIVED,L145: 0 -> 1,,60.6,
+poly-064,poly,KILLED,L145: Eq -> NotEq,selftest,1.2,"ators-null', 'R2-F3-generators-not-list', 'R2-F3-generator-missing-p', 'R2-F3-generator-not-dict', 'R2-F3-generator-interval-3-entries', 'R2-F3-generator-interval-1-entry', 'R2-F3-one-valid-generator']
+deterministic SHA256SUMS sha256: bcbf75d46849e9efd2b647ce5211517200b6c831d01109e479c528aaddc34c13
+"
+poly-065,poly,KILLED,L145: 0 -> 1,selftest,1.3,"ators-null', 'R2-F3-generators-not-list', 'R2-F3-generator-missing-p', 'R2-F3-generator-not-dict', 'R2-F3-generator-interval-3-entries', 'R2-F3-generator-interval-1-entry', 'R2-F3-one-valid-generator']
+deterministic SHA256SUMS sha256: bcbf75d46849e9efd2b647ce5211517200b6c831d01109e479c528aaddc34c13
+"
+poly-066,poly,KILLED,L150: 1 -> 0,unit tests,63.9,ERROR: test_sturm_of_constant (gen43_trackb.tests.test_stage_b65_mutation_gaps.TestPoly.test_sturm_of_constant)
+poly-067,poly,KILLED,L151: 1 -> 0,selftest,1.2,"ible-rank-wrongclaim', 'C4-reducible-sqrt3-rank', 'R1-A-interval-two-roots', 'R1-A-adversarial-factor-cofactor-kept', 'R1-A-adversarial-factor-theta-3-zero', 'R1-A-adversarial-factor-wrong-zero-claim']
+deterministic SHA256SUMS sha256: 183d51433f96c63a17f1f2a4f4ac0ab5caf9e2affd2d102ddf89a50bc5fe42ff
+"
+poly-068,poly,KILLED,L152: `not` removed,selftest,1.3,"ible-rank-wrongclaim', 'C4-reducible-sqrt3-rank', 'R1-A-interval-two-roots', 'R1-A-adversarial-factor-cofactor-kept', 'R1-A-adversarial-factor-theta-3-zero', 'R1-A-adversarial-factor-wrong-zero-claim']
+deterministic SHA256SUMS sha256: 183d51433f96c63a17f1f2a4f4ac0ab5caf9e2affd2d102ddf89a50bc5fe42ff
+"
+poly-069,poly,KILLED,L159: Sub -> Add,selftest,1.2,"ators-null', 'R2-F3-generators-not-list', 'R2-F3-generator-missing-p', 'R2-F3-generator-not-dict', 'R2-F3-generator-interval-3-entries', 'R2-F3-generator-interval-1-entry', 'R2-F3-one-valid-generator']
+deterministic SHA256SUMS sha256: f635805a1cdbf18e1ba8893cb93adb9dfe7c36391afc65b74da7e6040e88bd1b
+"
+poly-070,poly,SURVIVED,L159: Gt -> GtE,,60.1,
+poly-071,poly,KILLED,L159: 0 -> 1,selftest,1.1," 'C4-reducible-rank2', 'C4-reducible-rank1', 'C4-reducible-rank-wrongclaim', 'R1-A-adversarial-factor-cofactor-kept', 'R1-A-adversarial-factor-theta-3-zero', 'R1-A-adversarial-factor-wrong-zero-claim']
+deterministic SHA256SUMS sha256: 740e10a942f692295e32f929092190e18a2b415e6337216b2da6140fb0aeacb2
+"
+poly-072,poly,SURVIVED,L159: Lt -> LtE,,63.7,
+poly-073,poly,KILLED,L159: 0 -> 1,selftest,1.2,"dle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['C4-reducible-theta-2-zero', 'C4-reducible-theta-1-pos', 'C4-reducible-rank2', 'C4-reducible-rank1', 'C4-reducible-rank-wrongclaim']
+deterministic SHA256SUMS sha256: d2d42a1330725bcb81baf3c4f2aa92de0a09ed540de16ab8624dd52f05bfe282
+"
+poly-074,poly,KILLED,L165: 1 -> 0,selftest,1.2,"ators-null', 'R2-F3-generators-not-list', 'R2-F3-generator-missing-p', 'R2-F3-generator-not-dict', 'R2-F3-generator-interval-3-entries', 'R2-F3-generator-interval-1-entry', 'R2-F3-one-valid-generator']
+deterministic SHA256SUMS sha256: f635805a1cdbf18e1ba8893cb93adb9dfe7c36391afc65b74da7e6040e88bd1b
+"
+poly-075,poly,KILLED,L165: 1 -> 0,selftest,1.1,"ators-null', 'R2-F3-generators-not-list', 'R2-F3-generator-missing-p', 'R2-F3-generator-not-dict', 'R2-F3-generator-interval-3-entries', 'R2-F3-generator-interval-1-entry', 'R2-F3-one-valid-generator']
+deterministic SHA256SUMS sha256: f635805a1cdbf18e1ba8893cb93adb9dfe7c36391afc65b74da7e6040e88bd1b
+"
+poly-076,poly,KILLED,L165: NotEq -> Eq,selftest,1.3,"ators-null', 'R2-F3-generators-not-list', 'R2-F3-generator-missing-p', 'R2-F3-generator-not-dict', 'R2-F3-generator-interval-3-entries', 'R2-F3-generator-interval-1-entry', 'R2-F3-one-valid-generator']
+deterministic SHA256SUMS sha256: abb6181c7ee11d5dc0c81722e39c9e95159ec19548879e14bce34724f655de37
+"
+poly-077,poly,KILLED,L173: `not` removed,selftest,1.3,"ators-null', 'R2-F3-generators-not-list', 'R2-F3-generator-missing-p', 'R2-F3-generator-not-dict', 'R2-F3-generator-interval-3-entries', 'R2-F3-generator-interval-1-entry', 'R2-F3-one-valid-generator']
+deterministic SHA256SUMS sha256: 588217f12aa28a2ef7547f74541f9525f25f3ffb7a161b2146ee41c014ba5113
+"
+poly-078,poly,KILLED,L173: Lt -> LtE,unit tests,64.0,FAIL: test_count_roots_argument_checks (gen43_trackb.tests.test_stage_b65_mutation_gaps.TestPoly.test_count_roots_argument_checks)
+poly-079,poly,KILLED,L175: Eq -> NotEq,selftest,1.3,"ators-null', 'R2-F3-generators-not-list', 'R2-F3-generator-missing-p', 'R2-F3-generator-not-dict', 'R2-F3-generator-interval-3-entries', 'R2-F3-generator-interval-1-entry', 'R2-F3-one-valid-generator']
+deterministic SHA256SUMS sha256: c46cbb8f35b0be4faf4a990ac67729b116a032aa52f4a8271d56e48d9d02d097
+"
+poly-080,poly,KILLED,L175: Or -> And,unit tests,63.0,FAIL: test_count_roots_argument_checks (gen43_trackb.tests.test_stage_b65_mutation_gaps.TestPoly.test_count_roots_argument_checks)
+poly-081,poly,KILLED,L175: 0 -> 1,selftest,1.4,"replacement races)
+  criterion (R3-M0) PASS  [7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['C1-lowdeg-x3m3xp1']
+deterministic SHA256SUMS sha256: 5b6f294e9dbd7ca7bb9aee819826dda997f9dbc1d5c6166cafeea8891bb50246
+"
+poly-082,poly,KILLED,L175: Eq -> NotEq,selftest,1.2,"ators-null', 'R2-F3-generators-not-list', 'R2-F3-generator-missing-p', 'R2-F3-generator-not-dict', 'R2-F3-generator-interval-3-entries', 'R2-F3-generator-interval-1-entry', 'R2-F3-one-valid-generator']
+deterministic SHA256SUMS sha256: c46cbb8f35b0be4faf4a990ac67729b116a032aa52f4a8271d56e48d9d02d097
+"
+poly-083,poly,KILLED,L175: 0 -> 1,selftest,1.3,"est must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['C3-primitive-sqrt2-sqrt3', 'C4-reducible-quartic-x2m3-zero', 'C4-reducible-sqrt3-rank']
+deterministic SHA256SUMS sha256: c97653c3f9929c03bcbfce70df800050f3618a95a32e0d7e1f9e6227c33e2cd2
+"
+poly-084,poly,KILLED,L177: `not` removed,selftest,1.4,"ators-null', 'R2-F3-generators-not-list', 'R2-F3-generator-missing-p', 'R2-F3-generator-not-dict', 'R2-F3-generator-interval-3-entries', 'R2-F3-generator-interval-1-entry', 'R2-F3-one-valid-generator']
+deterministic SHA256SUMS sha256: bcbf75d46849e9efd2b647ce5211517200b6c831d01109e479c528aaddc34c13
+"
+poly-085,poly,KILLED,L179: Or -> And,selftest,1.5,"ators-null', 'R2-F3-generators-not-list', 'R2-F3-generator-missing-p', 'R2-F3-generator-not-dict', 'R2-F3-generator-interval-3-entries', 'R2-F3-generator-interval-1-entry', 'R2-F3-one-valid-generator']
+deterministic SHA256SUMS sha256: 75edb929a3e9d073d01945e9feb20d373bf8bbe3e1b15b54109038d72eca6800
+"
+poly-086,poly,KILLED,L180: Sub -> Add,selftest,1.4,"terion (R3-M0) PASS  [7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['C1-lowdeg-x3m3xp1', 'C1-modular-x5mxm1-p5']
+deterministic SHA256SUMS sha256: 134b5c5a195a8bf596a014ed7ae1a093719c88dbe2151a7e50f33baf4054965e
+"
+poly-087,poly,KILLED,L196: `not` removed,selftest,1.5,"m1-p2-only', 'C5-x4p1-modular-fails', 'C5-biquadratic-via-modular-fails', 'C5-CFIELD-reducible-x2m3xp2', 'R1-I-repeated-factor-modular', 'R1-I-cubic-rational-root-1/2', 'R2-F3-cfield-interval-1-entry']
+deterministic SHA256SUMS sha256: 700a90d6a1dc666634e9c3b2f05ae2e49726ed77cc5e83cc50ea08f1cc34e73c
+"
+poly-088,poly,KILLED,L198: 1 -> 0,selftest,1.6,"ratic-via-modular-fails', 'C5-CFIELD-reducible-x2m3xp2', 'R1-I-repeated-factor-modular', 'R1-I-cubic-rational-root-1/2', 'R1-I-prime-as-string', 'R1-I-primes-not-list', 'R2-F3-cfield-interval-1-entry']
+deterministic SHA256SUMS sha256: d2141651fa2cac7f1ff05ca061fb600ec8f8a8ec3ff5c0ae66cfa1b9c024f8e5
+"
+poly-089,poly,KILLED,L201: Mult -> Add,selftest,1.3,"(R3-M0) PASS  [7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['C1-lowdeg-reducible-x2m4', 'C1-modular-x5mxm1-p5']
+deterministic SHA256SUMS sha256: 0c4671f99eeedb650496f55563123a3f93e23d44f8c225642e8c1a8ae3d143c1
+"
+poly-090,poly,KILLED,L202: 0 -> 1,unit tests,63.7,FAIL: test_primitive_int (gen43_trackb.tests.test_stage_b65_mutation_gaps.TestPoly.test_primitive_int)
+poly-091,poly,SURVIVED,L206: Lt -> LtE,,61.8,
+poly-092,poly,KILLED,L206: 1 -> 0,unit tests,61.8,FAIL: test_primitive_int (gen43_trackb.tests.test_stage_b65_mutation_gaps.TestPoly.test_primitive_int)
+poly-093,poly,SURVIVED,L206: 0 -> 1,,64.4,
+aeval-000,aeval,KILLED,L27: Lt -> LtE,unit tests,60.3,ERROR: test_linear_defining_polynomial (gen43_trackb.tests.test_stage_b63_core.AEvalRationalTheta.test_linear_defining_polynomial)
+aeval-001,aeval,KILLED,L27: 1 -> 0,selftest,1.3,"ment races)
+  criterion (R3-M0) PASS  [7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['R1-A-constant-polynomial']
+deterministic SHA256SUMS sha256: 864aa2b0f61dc19fe66187e178ebf6bdfca23407abc6746c7f363599f0d9d6bd
+"
+aeval-002,aeval,KILLED,L32: `not` removed,selftest,1.4,"ators-null', 'R2-F3-generators-not-list', 'R2-F3-generator-missing-p', 'R2-F3-generator-not-dict', 'R2-F3-generator-interval-3-entries', 'R2-F3-generator-interval-1-entry', 'R2-F3-one-valid-generator']
+deterministic SHA256SUMS sha256: afd5439ea299689a5e827b3b876fc555b2da8558e68099b9ce3c4dafcad5d621
+"
+aeval-003,aeval,KILLED,L32: Lt -> LtE,unit tests,61.6,ERROR: test_empty_interval_is_aeval_error (gen43_trackb.tests.test_stage_b65_mutation_gaps.TestAEval.test_empty_interval_is_aeval_error)
+aeval-004,aeval,KILLED,L34: Eq -> NotEq,selftest,1.3,"ators-null', 'R2-F3-generators-not-list', 'R2-F3-generator-missing-p', 'R2-F3-generator-not-dict', 'R2-F3-generator-interval-3-entries', 'R2-F3-generator-interval-1-entry', 'R2-F3-one-valid-generator']
+deterministic SHA256SUMS sha256: 13216b0072c940310177a50482041c87e26457692bc97d1b8a6e8308ef3041a5
+"
+aeval-005,aeval,KILLED,L34: Or -> And,unit tests,64.4,ERROR: test_non_isolating_interval_is_rejected (gen43_trackb.tests.test_stage_b62_properties.AlgebraicNumberProperties.test_non_isolating_interval_is_rejected)
+aeval-006,aeval,KILLED,L34: 0 -> 1,selftest,1.3,"replacement races)
+  criterion (R3-M0) PASS  [7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['C1-lowdeg-x3m3xp1']
+deterministic SHA256SUMS sha256: 2a6c789a42bbf66aa3d4af9df27f28f429dce4cf4a87a811fa31e0adddeb1649
+"
+aeval-007,aeval,KILLED,L34: Eq -> NotEq,selftest,1.2,"ators-null', 'R2-F3-generators-not-list', 'R2-F3-generator-missing-p', 'R2-F3-generator-not-dict', 'R2-F3-generator-interval-3-entries', 'R2-F3-generator-interval-1-entry', 'R2-F3-one-valid-generator']
+deterministic SHA256SUMS sha256: 9f4fa03cd2c3b58b23d273a4b209aae76c4ab8b8ac656c8f40699a7085d1cd46
+"
+aeval-008,aeval,KILLED,L34: 0 -> 1,unit tests,61.3,ERROR: test_aeval_sign_matches_qsqrt_sign (gen43_trackb.tests.test_stage_a.TestAlgebraic.test_aeval_sign_matches_qsqrt_sign)
+aeval-009,aeval,KILLED,L37: NotEq -> Eq,selftest,1.4,"ators-null', 'R2-F3-generators-not-list', 'R2-F3-generator-missing-p', 'R2-F3-generator-not-dict', 'R2-F3-generator-interval-3-entries', 'R2-F3-generator-interval-1-entry', 'R2-F3-one-valid-generator']
+deterministic SHA256SUMS sha256: bd96a0be7e7b9e1710c967d6042190591c24ce58ca99ff7d2cc8f21889f4d314
+"
+aeval-010,aeval,KILLED,L37: 1 -> 0,selftest,1.3,"ators-null', 'R2-F3-generators-not-list', 'R2-F3-generator-missing-p', 'R2-F3-generator-not-dict', 'R2-F3-generator-interval-3-entries', 'R2-F3-generator-interval-1-entry', 'R2-F3-one-valid-generator']
+deterministic SHA256SUMS sha256: 703e4d840686c4874aa7f751f5d7fd691360bdb40b71f110cb2d3f811dbea37e
+"
+aeval-011,aeval,KILLED,L51: Lt -> LtE,selftest,1.4,"fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['C4-reducible-theta-2-zero', 'R1-A-adversarial-factor-theta-3-zero']
+deterministic SHA256SUMS sha256: d48d1592517e0a8bc06421220922ce38e3b91f87ce8f8b6db420e223282d6750
+"
+aeval-012,aeval,SURVIVED,L51: 1 -> 0,,62.4,
+aeval-013,aeval,SURVIVED,L52: False -> True,,63.4,
+aeval-014,aeval,KILLED,L53: Eq -> NotEq,selftest,1.3,"a-1-pos', 'C4-reducible-quartic-x2m3-zero', 'C4-reducible-quartic-x2m2-pos', 'R1-A-adversarial-factor-cofactor-kept', 'R1-A-adversarial-factor-theta-3-zero', 'R1-A-adversarial-factor-wrong-zero-claim']
+deterministic SHA256SUMS sha256: 9a390f063b7e4194b1492f0131157f0e5c09f63d21e66abc2939c01f41620856
+"
+aeval-015,aeval,KILLED,L53: 1 -> 0,selftest,1.2,"a-1-pos', 'C4-reducible-quartic-x2m3-zero', 'C4-reducible-quartic-x2m2-pos', 'R1-A-adversarial-factor-cofactor-kept', 'R1-A-adversarial-factor-theta-3-zero', 'R1-A-adversarial-factor-wrong-zero-claim']
+deterministic SHA256SUMS sha256: 9a390f063b7e4194b1492f0131157f0e5c09f63d21e66abc2939c01f41620856
+"
+aeval-016,aeval,KILLED,L57: Eq -> NotEq,unit tests,61.7,FAIL: test_exact_operations_at_rational_theta (gen43_trackb.tests.test_stage_b63_core.AEvalRationalTheta.test_exact_operations_at_rational_theta)
+aeval-017,aeval,KILLED,L57: 0 -> 1,unit tests,60.6,FAIL: test_exact_operations_at_rational_theta (gen43_trackb.tests.test_stage_b63_core.AEvalRationalTheta.test_exact_operations_at_rational_theta)
+aeval-018,aeval,KILLED,L59: `not` removed,selftest,1.3,"cible-rank2', 'C4-reducible-rank1', 'C4-reducible-sqrt3-rank', 'C6-S1-algebraic-point', 'R1-A-adversarial-factor-cofactor-kept', 'R1-A-adversarial-factor-wrong-zero-claim', 'R2-F3-one-valid-generator']
+deterministic SHA256SUMS sha256: 102b418de2219387d5b2662d6bcc0aede10661c5125cf43dd1e8ed70e21366ee
+"
+aeval-019,aeval,KILLED,L60: True -> False,selftest,187.1,"['C2-sqrt2-theta2m2-zero', 'C2-cbrt2-theta3m2-zero', 'C3-primitive-sqrt2-sqrt3', 'C4-reducible-rank1', 'C4-reducible-rank-wrongclaim', 'R1-A-repeated-root-squarefree-part', 'R2-F3-one-valid-generator']
+deterministic SHA256SUMS sha256: f2c848892e23a4b83a266cae439610fcacf174991c94a120764bed6f39875c87
+"
+aeval-020,aeval,KILLED,L62: Eq -> NotEq,selftest,257.3,"(no traversal, absolute, drive or subdirectory names)
+FAILURES: ['C4-reducible-quartic-x2m3-zero', 'C4-reducible-rank2', 'C4-reducible-rank1', 'C4-reducible-rank-wrongclaim', 'C4-reducible-sqrt3-rank']
+deterministic SHA256SUMS sha256: aacdf14c64f2dca15051f04973e397144893e656f108a3874740026395d39b50
+"
+aeval-021,aeval,KILLED,L62: 0 -> 1,selftest,1.4,"s]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['C4-reducible-rank2', 'C4-reducible-rank1', 'C4-reducible-rank-wrongclaim']
+deterministic SHA256SUMS sha256: c312ba5c8a0bd632d225b702eae13ef3463ce2032e972d26ddc231bdb4dbc53e
+"
+aeval-022,aeval,KILLED,L63: False -> True,selftest,1.2,"-cbrt2-theta2m3/2-pos', 'C2-aeval-3m2theta-pos', 'C3-primitive-sqrt2-sqrt3', 'C4-reducible-rank2', 'C4-reducible-rank1', 'C4-reducible-sqrt3-rank', 'C6-S1-algebraic-point', 'R2-F3-one-valid-generator']
+deterministic SHA256SUMS sha256: 6258dbea2d02cd088d60fb66c10c43aa226796c9c151868e43590eb9dbbdce32
+"
+aeval-023,aeval,KILLED,L67: True -> False,selftest,39.7,"(no traversal, absolute, drive or subdirectory names)
+FAILURES: ['C4-reducible-quartic-x2m3-zero', 'C4-reducible-rank2', 'C4-reducible-rank1', 'C4-reducible-rank-wrongclaim', 'C4-reducible-sqrt3-rank']
+deterministic SHA256SUMS sha256: 94f90c0e68c2b4827a5084a87f41e54c7850c1b0a13d940ee06ae29af25c0b75
+"
+aeval-024,aeval,KILLED,L68: 0 -> 1,selftest,1.3,"rsal, absolute, drive or subdirectory names)
+FAILURES: ['C4-reducible-theta-1-pos', 'C4-reducible-quartic-x2m2-pos', 'R1-A-adversarial-factor-cofactor-kept', 'R1-A-adversarial-factor-wrong-zero-claim']
+deterministic SHA256SUMS sha256: adebbdb798a2fbff77bd6e9079f225c01172f50f474e5a0bbb2aa9696ddc03c0
+"
+aeval-025,aeval,KILLED,L70: False -> True,selftest,1.3,"rsal, absolute, drive or subdirectory names)
+FAILURES: ['C4-reducible-theta-1-pos', 'C4-reducible-quartic-x2m2-pos', 'R1-A-adversarial-factor-cofactor-kept', 'R1-A-adversarial-factor-wrong-zero-claim']
+deterministic SHA256SUMS sha256: 11a77ff78dcf98739be1cec392b5539f62d1ff746ca6c1063a16aba186764e52
+"
+aeval-026,aeval,KILLED,L76: 1 -> 0,unit tests,60.5,FAIL: test_exact_operations_at_rational_theta (gen43_trackb.tests.test_stage_b63_core.AEvalRationalTheta.test_exact_operations_at_rational_theta)
+aeval-027,aeval,KILLED,L79: NotEq -> Eq,selftest,1.3,"plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['C4-reducible-rank2', 'C4-reducible-rank1', 'C4-reducible-rank-wrongclaim', 'C4-reducible-sqrt3-rank']
+deterministic SHA256SUMS sha256: 757f075901e2658bd8c39ec520df1f7562a3699867f38cd672ce52f31e530ae6
+"
+aeval-028,aeval,KILLED,L90: Add -> Sub,selftest,1.3,"imal-pos', 'C2-cbrt2-theta2m3/2-pos', 'C2-aeval-3m2theta-pos', 'C3-primitive-sqrt2-sqrt3', 'C3-primitive-wrong-root', 'C6-S1-algebraic-point', 'C6-algebraic-point-correct', 'R2-F3-one-valid-generator']
+deterministic SHA256SUMS sha256: f88d53bedfcc22d8a340c2f6f00969ab016df20de1a74dff4464dc7d46002aa5
+"
+aeval-029,aeval,KILLED,L92: Eq -> NotEq,selftest,1.3,"traversal, absolute, drive or subdirectory names)
+FAILURES: ['C2-sqrt2-near-decimal-neg', 'C2-aeval-3m2theta-pos', 'C3-primitive-sqrt2-sqrt3', 'C6-algebraic-point-correct', 'R2-F3-one-valid-generator']
+deterministic SHA256SUMS sha256: 804b342198e113d60bec2fde3eb3bb986d4015d7b9537787d37bd39b803f08ef
+"
+aeval-030,aeval,KILLED,L92: 0 -> 1,unit tests,59.6,ERROR: test_degree_zero_rejected (gen43_trackb.tests.test_stage_b63_core.AEvalRationalTheta.test_degree_zero_rejected) | ERROR: test_detects_rational_theta (gen43_trackb.tests.test_stage_b63_core.AEvalRationalTheta.test_detects_rational_theta)
+aeval-031,aeval,KILLED,L96: Eq -> NotEq,selftest,7.6,"traversal, absolute, drive or subdirectory names)
+FAILURES: ['C2-sqrt2-near-decimal-neg', 'C2-aeval-3m2theta-pos', 'C3-primitive-sqrt2-sqrt3', 'C6-algebraic-point-correct', 'R2-F3-one-valid-generator']
+deterministic SHA256SUMS sha256: 10a5ebb3289a1d9943aaad1a408a6e2809386f1ac57a39c32aef68ae6d6b7650
+"
+aeval-032,aeval,KILLED,L96: 1 -> 0,selftest,7.7,"traversal, absolute, drive or subdirectory names)
+FAILURES: ['C2-sqrt2-near-decimal-neg', 'C2-aeval-3m2theta-pos', 'C3-primitive-sqrt2-sqrt3', 'C6-algebraic-point-correct', 'R2-F3-one-valid-generator']
+deterministic SHA256SUMS sha256: 10a5ebb3289a1d9943aaad1a408a6e2809386f1ac57a39c32aef68ae6d6b7650
+"
+aeval-033,aeval,KILLED,L106: 0 -> 1,unit tests,61.8,ERROR: test_refine_limit_is_exact (gen43_trackb.tests.test_stage_b65_mutation_gaps.TestAEval.test_refine_limit_is_exact)
+aeval-034,aeval,KILLED,L107: And -> Or,unit tests,167.2,ERROR: test_enclosure_contains_numeric_value (gen43_trackb.tests.test_stage_b62_properties.AlgebraicNumberProperties.test_enclosure_contains_numeric_value) | ERROR: test_enclose_default_width (gen43_trackb.tests.test_stage_b65_mutation_gaps.TestAEval.test_enclose_default_width)
+aeval-035,aeval,KILLED,L107: Gt -> GtE,unit tests,63.1,ERROR: test_refine_limit_is_exact (gen43_trackb.tests.test_stage_b65_mutation_gaps.TestAEval.test_refine_limit_is_exact) | FAIL: test_refine_reaches_exact_width_without_extra_step (gen43_trackb.tests.test_stage_b65_mutation_gaps.TestAEval.test_refine_reaches_exact_width_without_extra_step)
+aeval-036,aeval,KILLED,L107: Sub -> Add,unit tests,181.9,ERROR: test_enclosure_contains_numeric_value (gen43_trackb.tests.test_stage_b62_properties.AlgebraicNumberProperties.test_enclosure_contains_numeric_value) | ERROR: test_enclose_default_width (gen43_trackb.tests.test_stage_b65_mutation_gaps.TestAEval.test_enclose_default_width)
+aeval-037,aeval,KILLED,L109: 1 -> 0,unit tests,60.3,FAIL: test_refine_limit_is_exact (gen43_trackb.tests.test_stage_b65_mutation_gaps.TestAEval.test_refine_limit_is_exact)
+aeval-038,aeval,KILLED,L110: Gt -> GtE,unit tests,58.7,ERROR: test_refine_limit_is_exact (gen43_trackb.tests.test_stage_b65_mutation_gaps.TestAEval.test_refine_limit_is_exact)
+aeval-039,aeval,KILLED,L113: 1 -> 0,unit tests,99.7,ERROR: test_enclose_default_width (gen43_trackb.tests.test_stage_b65_mutation_gaps.TestAEval.test_enclose_default_width)
+aeval-040,aeval,KILLED,L124: 0 -> 1,selftest,1.2,"ILURES: ['C2-sqrt2-theta2m2-zero', 'C2-cbrt2-theta3m2-zero', 'C4-reducible-theta-2-zero', 'C4-reducible-quartic-x2m3-zero', 'R1-A-repeated-root-squarefree-part', 'R1-A-adversarial-factor-theta-3-zero']
+deterministic SHA256SUMS sha256: 19466518565df66008b0f63caef0bfd9642f02af6b2bdca3b59ae110547affd9
+"
+aeval-041,aeval,KILLED,L127: 0 -> 1,unit tests,62.4,ERROR: test_sign_limit_is_exact (gen43_trackb.tests.test_stage_b65_mutation_gaps.TestAEval.test_sign_limit_is_exact)
+aeval-042,aeval,KILLED,L128: True -> False,selftest,1.2,"'C4-reducible-quartic-x2m2-pos', 'C6-S1-algebraic-point', 'C6-algebraic-point-correct', 'R1-A-adversarial-factor-cofactor-kept', 'R1-A-adversarial-factor-wrong-zero-claim', 'R2-F3-one-valid-generator']
+deterministic SHA256SUMS sha256: 9a5ac4e5c7d3e8b8f6f2d0046403b230e0565013374d5ab61922101b9c00e650
+"
+aeval-043,aeval,KILLED,L131: Sub -> Add,unit tests,62.4,FAIL: test_exact_operations_at_rational_theta (gen43_trackb.tests.test_stage_b63_core.AEvalRationalTheta.test_exact_operations_at_rational_theta)
+aeval-044,aeval,SURVIVED,L131: Gt -> GtE,,63.9,
+aeval-045,aeval,KILLED,L131: 0 -> 1,unit tests,61.7,FAIL: test_exact_operations_at_rational_theta (gen43_trackb.tests.test_stage_b63_core.AEvalRationalTheta.test_exact_operations_at_rational_theta)
+aeval-046,aeval,SURVIVED,L131: Lt -> LtE,,62.8,
+aeval-047,aeval,KILLED,L131: 0 -> 1,unit tests,62.3,FAIL: test_exact_operations_at_rational_theta (gen43_trackb.tests.test_stage_b63_core.AEvalRationalTheta.test_exact_operations_at_rational_theta)
+aeval-048,aeval,KILLED,L136: 1 -> 0,unit tests,63.4,FAIL: test_refinement_exhaustion_is_error_not_certified (gen43_trackb.tests.test_stage_a.TestR1AEval.test_refinement_exhaustion_is_error_not_certified) | FAIL: test_sign_limit_is_exact (gen43_trackb.tests.test_stage_b65_mutation_gaps.TestAEval.test_sign_limit_is_exact)
+aeval-049,aeval,KILLED,L137: Gt -> GtE,unit tests,63.2,ERROR: test_sign_limit_is_exact (gen43_trackb.tests.test_stage_b65_mutation_gaps.TestAEval.test_sign_limit_is_exact)
+aeval-050,aeval,KILLED,L156: Or -> And,unit tests,61.3,ERROR: test_generator_check_rejections (gen43_trackb.tests.test_stage_b63_core.MutationScanSurvivors.test_generator_check_rejections)
+aeval-051,aeval,KILLED,L156: `not` removed,selftest,1.2,"0) PASS  [7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['C3-primitive-sqrt2-sqrt3', 'R2-F3-one-valid-generator']
+deterministic SHA256SUMS sha256: fc0bc6a1c185650106307448933aef992b89aec3067cb61247210a25e8b37fa5
+"
+aeval-052,aeval,KILLED,L156: Lt -> LtE,unit tests,62.7,ERROR: test_generator_check_rejections (gen43_trackb.tests.test_stage_b63_core.MutationScanSurvivors.test_generator_check_rejections)
+aeval-053,aeval,KILLED,L156: Eq -> NotEq,selftest,1.2,"0) PASS  [7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['C3-primitive-sqrt2-sqrt3', 'R2-F3-one-valid-generator']
+deterministic SHA256SUMS sha256: fc0bc6a1c185650106307448933aef992b89aec3067cb61247210a25e8b37fa5
+"
+aeval-054,aeval,KILLED,L156: 0 -> 1,unit tests,63.0,ERROR: test_generator_check_rejections (gen43_trackb.tests.test_stage_b63_core.MutationScanSurvivors.test_generator_check_rejections)
+aeval-055,aeval,KILLED,L156: Eq -> NotEq,selftest,1.3,"0) PASS  [7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['C3-primitive-sqrt2-sqrt3', 'R2-F3-one-valid-generator']
+deterministic SHA256SUMS sha256: fc0bc6a1c185650106307448933aef992b89aec3067cb61247210a25e8b37fa5
+"
+aeval-056,aeval,KILLED,L156: 0 -> 1,selftest,1.2,"ment races)
+  criterion (R3-M0) PASS  [7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['C3-primitive-sqrt2-sqrt3']
+deterministic SHA256SUMS sha256: 44b57dd8fd347f8698baa63e0a0b86b1ddc8a2ae20c296469678b5694580c624
+"
+aeval-057,aeval,KILLED,L157: False -> True,unit tests,60.0,FAIL: test_generator_check_rejections (gen43_trackb.tests.test_stage_b63_core.MutationScanSurvivors.test_generator_check_rejections)
+aeval-058,aeval,KILLED,L158: NotEq -> Eq,selftest,1.2,"0) PASS  [7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['C3-primitive-sqrt2-sqrt3', 'R2-F3-one-valid-generator']
+deterministic SHA256SUMS sha256: 4d4df167717170b3cb620a030d0f6f6aa6e84a66c22cda816429ff92d0c63c67
+"
+aeval-059,aeval,KILLED,L158: 1 -> 0,selftest,1.2,"0) PASS  [7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['C3-primitive-sqrt2-sqrt3', 'R2-F3-one-valid-generator']
+deterministic SHA256SUMS sha256: 4d4df167717170b3cb620a030d0f6f6aa6e84a66c22cda816429ff92d0c63c67
+"
+aeval-060,aeval,KILLED,L159: False -> True,unit tests,61.0,FAIL: test_generator_check_rejections (gen43_trackb.tests.test_stage_b63_core.MutationScanSurvivors.test_generator_check_rejections)
+aeval-061,aeval,KILLED,L160: `not` removed,selftest,1.2,"0) PASS  [7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['C3-primitive-sqrt2-sqrt3', 'R2-F3-one-valid-generator']
+deterministic SHA256SUMS sha256: 355e349af236a19837c7e58c18002831898f427153bbc05f337ca72f662acfc3
+"
+aeval-062,aeval,KILLED,L161: False -> True,selftest,1.2,"races)
+  criterion (R3-M0) PASS  [7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['C3-primitive-wrong-expression']
+deterministic SHA256SUMS sha256: 939dd8e0333d487d027b57a1d968c1b3607e26420b3995da33fbf0edf2e7838b
+"
+aeval-063,aeval,SURVIVED,L162: LtE -> Lt,,61.8,
+aeval-064,aeval,KILLED,L162: Or -> And,selftest,1.2,"ement races)
+  criterion (R3-M0) PASS  [7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['C3-primitive-wrong-root']
+deterministic SHA256SUMS sha256: 83bd0586af9a96158c8073d02a5422b4f90d60e0bad9f21172b0d9c3eb8776e3
+"
+aeval-065,aeval,KILLED,L162: 0 -> 1,selftest,1.1,"0) PASS  [7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['C3-primitive-sqrt2-sqrt3', 'R2-F3-one-valid-generator']
+deterministic SHA256SUMS sha256: c6e3de443d4999a9a4414e02262630b9a4398072c8baf3ae74df5c25e7375f7c
+"
+aeval-066,aeval,SURVIVED,L162: LtE -> Lt,,61.0,
+aeval-067,aeval,KILLED,L162: 0 -> 1,selftest,1.2,"0) PASS  [7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['C3-primitive-sqrt2-sqrt3', 'R2-F3-one-valid-generator']
+deterministic SHA256SUMS sha256: c6e3de443d4999a9a4414e02262630b9a4398072c8baf3ae74df5c25e7375f7c
+"
+aeval-068,aeval,KILLED,L163: False -> True,selftest,1.2,"ement races)
+  criterion (R3-M0) PASS  [7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['C3-primitive-wrong-root']
+deterministic SHA256SUMS sha256: 365d076c4d57ffae0dab693ac13aa76b4590856cff7d0e0e932e7ec4e13080a7
+"
+aeval-069,aeval,KILLED,L164: True -> False,selftest,1.2,"0) PASS  [7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['C3-primitive-sqrt2-sqrt3', 'R2-F3-one-valid-generator']
+deterministic SHA256SUMS sha256: 30d2e646c4ca9ba4076008850072c3ec65b28b55b191d60b95d1fed0c7b4afa1
+"
+mpoly-000,mpoly,KILLED,L19: Or -> And,selftest,1.3,"ed-inclusion', 'R1-K-bad-inverse-approximation', 'R1-B-rational-den-vanishes-in-box', 'B-F-hash-association', 'B-H-transitive-dependency', 'B-N-domain-broader-than-dependency', 'B-N2-domain-contained']
+deterministic SHA256SUMS sha256: f8d1383189cbfb053286da822e3afd858ffb5cd452ffe13fcdc96802aa09dc9d
+"
+mpoly-001,mpoly,KILLED,L23: NotEq -> Eq,selftest,1.5,"pendent-of-cycle', 'B-L-malformed-depends-on', 'B-M-missing-dependency', 'B-N-domain-broader-than-dependency', 'B-N2-domain-contained', 'B-O-dependency-on-malformed-certificate', 'B-P-certified-chain']
+deterministic SHA256SUMS sha256: 6c22f8bd32b026f7329bc1ab23261adf81479eebecb4c2f5f2fceca45ceb3b2e
+"
+mpoly-002,mpoly,KILLED,L23: Or -> And,unit tests,61.6,FAIL: test_misc_exact_helpers (gen43_trackb.tests.test_stage_b63_core.MutationScanSurvivors.test_misc_exact_helpers)
+mpoly-003,mpoly,KILLED,L23: Lt -> LtE,selftest,1.2,"pendent-of-cycle', 'B-L-malformed-depends-on', 'B-M-missing-dependency', 'B-N-domain-broader-than-dependency', 'B-N2-domain-contained', 'B-O-dependency-on-malformed-certificate', 'B-P-certified-chain']
+deterministic SHA256SUMS sha256: 1063c87a8854e4d19ec43f2e7a529af9e9998949ac89184e9d9975f0ecd92b4f
+"
+mpoly-004,mpoly,KILLED,L23: 0 -> 1,selftest,1.1,"pendent-of-cycle', 'B-L-malformed-depends-on', 'B-M-missing-dependency', 'B-N-domain-broader-than-dependency', 'B-N2-domain-contained', 'B-O-dependency-on-malformed-certificate', 'B-P-certified-chain']
+deterministic SHA256SUMS sha256: 1063c87a8854e4d19ec43f2e7a529af9e9998949ac89184e9d9975f0ecd92b4f
+"
+mpoly-005,mpoly,KILLED,L25: Add -> Sub,timeout,300.3,detector exceeded 300 s
+mpoly-006,mpoly,KILLED,L25: 0 -> 1,timeout,300.2,detector exceeded 300 s
+mpoly-007,mpoly,KILLED,L26: Eq -> NotEq,selftest,1.2,"ed-inclusion', 'R1-K-bad-inverse-approximation', 'R1-B-rational-den-vanishes-in-box', 'B-F-hash-association', 'B-H-transitive-dependency', 'B-N-domain-broader-than-dependency', 'B-N2-domain-contained']
+deterministic SHA256SUMS sha256: f8d1383189cbfb053286da822e3afd858ffb5cd452ffe13fcdc96802aa09dc9d
+"
+mpoly-008,mpoly,KILLED,L26: 0 -> 1,selftest,1.3,"width-at-root', 'R1-K-zero-width-not-root', 'R1-K-root-on-boundary-closed-inclusion', 'B-F-hash-association', 'B-H-transitive-dependency', 'B-N-domain-broader-than-dependency', 'B-N2-domain-contained']
+deterministic SHA256SUMS sha256: 8f7b197ac7d613443a2db25d9106aec64e9b761ab18a08c24b954b501418f8b4
+"
+mpoly-009,mpoly,KILLED,L31: Mult -> Add,selftest,1.3,"', 'R1-B-boundary-equality-nonstrict', 'R1-B-rational-den-vanishes-in-box', 'R1-B-inequality-unknown-bound', 'R1-B-inequality-unknown-op', 'B-N-domain-broader-than-dependency', 'B-N2-domain-contained']
+deterministic SHA256SUMS sha256: 77c3eb7839849c7c988a0a452cd3d526e283d59261fd71913877eb6812e790bd
+"
+mpoly-010,mpoly,KILLED,L31: 0 -> 1,selftest,1.3,"itive-on-box', 'X-S6-minor-vanishes-in-box', 'X-sign-on-box', 'X-dep-base-small-domain', 'X-dep-domain-not-contained', 'X-dep-on-refuted', 'B-N-domain-broader-than-dependency', 'B-N2-domain-contained']
+deterministic SHA256SUMS sha256: 4bda6d55fab781d0035b997991fd750d411236cda5118a62417867cb468beb3f
+"
+mpoly-011,mpoly,KILLED,L35: Mult -> Add,selftest,1.4,"ain-not-contained', 'X-dep-on-refuted', 'R1-B-boundary-equality-nonstrict', 'R1-B-inequality-unknown-bound', 'R1-B-inequality-unknown-op', 'B-N-domain-broader-than-dependency', 'B-N2-domain-contained']
+deterministic SHA256SUMS sha256: 715d9571b6d49c2dd57505ba259b772da0429efa9b0d4776e18b95cd6b99cf8d
+"
+mpoly-012,mpoly,KILLED,L35: 0 -> 1,unit tests,55.6,FAIL: test_enclosure_contains_exact_samples (gen43_trackb.tests.test_stage_a.TestBernstein.test_enclosure_contains_exact_samples) | FAIL: test_affine_substitution (gen43_trackb.tests.test_stage_b62_properties.MultivariatePolyProperties.test_affine_substitution)
+mpoly-013,mpoly,KILLED,L36: 1 -> 0,selftest,1.2,"races)
+  criterion (R3-M0) PASS  [7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['C6-S2-cubic-interior-extremum']
+deterministic SHA256SUMS sha256: cb69265093f750dc5bf6faa396b08609e52cc849f6fb9037bdbd874093c223ff
+"
+mpoly-014,mpoly,KILLED,L37: 1 -> 0,selftest,1.2,"races)
+  criterion (R3-M0) PASS  [7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['C6-S2-cubic-interior-extremum']
+deterministic SHA256SUMS sha256: cb69265093f750dc5bf6faa396b08609e52cc849f6fb9037bdbd874093c223ff
+"
+mpoly-015,mpoly,KILLED,L40: `not` removed,selftest,1.2,"', 'B-F-hash-association', 'B-H-transitive-dependency', 'B-K-dependent-of-cycle', 'B-L-malformed-depends-on', 'B-M-missing-dependency', 'B-O-dependency-on-malformed-certificate', 'B-P-certified-chain']
+deterministic SHA256SUMS sha256: c0aa182bfcf7143aacc4667a5cc3506671ff72e82eea4fb8173240eac3153888
+"
+mpoly-016,mpoly,KILLED,L43: And -> Or,unit tests,60.9,FAIL: test_misc_exact_helpers (gen43_trackb.tests.test_stage_b63_core.MutationScanSurvivors.test_misc_exact_helpers)
+mpoly-017,mpoly,KILLED,L43: Eq -> NotEq,unit tests,60.4,FAIL: test_exact_division_inverts_multiplication (gen43_trackb.tests.test_stage_b62_properties.MultivariatePolyProperties.test_exact_division_inverts_multiplication) | FAIL: test_ring_axioms (gen43_trackb.tests.test_stage_b62_properties.MultivariatePolyProperties.test_ring_axioms)
+mpoly-018,mpoly,KILLED,L43: Eq -> NotEq,unit tests,59.6,FAIL: test_exact_division_inverts_multiplication (gen43_trackb.tests.test_stage_b62_properties.MultivariatePolyProperties.test_exact_division_inverts_multiplication) | FAIL: test_ring_axioms (gen43_trackb.tests.test_stage_b62_properties.MultivariatePolyProperties.test_ring_axioms)
+mpoly-019,mpoly,KILLED,L49: Add -> Sub,timeout,300.2,detector exceeded 300 s
+mpoly-020,mpoly,KILLED,L49: 0 -> 1,selftest,1.1,"e name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['C6-S1-radius-understated', 'C6-cubic-correct-subdivided', 'B-F-hash-association', 'B-H-transitive-dependency']
+deterministic SHA256SUMS sha256: a8332ff64e81a84ebfa9672fe6821e36db29e589079bdedddfb5b97dcb775c54
+"
+mpoly-021,mpoly,KILLED,L59: Add -> Sub,selftest,1.4,"', 'B-F-hash-association', 'B-H-transitive-dependency', 'B-K-dependent-of-cycle', 'B-L-malformed-depends-on', 'B-M-missing-dependency', 'B-O-dependency-on-malformed-certificate', 'B-P-certified-chain']
+deterministic SHA256SUMS sha256: 0ec5cb11195b90dc2ab817e142ef77a2e569020b28e4f4c1915d3b591a5eabdd
+"
+mpoly-022,mpoly,KILLED,L62: Sub -> Add,selftest,1.2,"ment races)
+  criterion (R3-M0) PASS  [7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['C6-S1-radius-understated']
+deterministic SHA256SUMS sha256: a0471ab520943330a07c43b8d4109c35260859c79247c49f05a499ba0dd2a18d
+"
+mpoly-023,mpoly,KILLED,L65: `not` removed,selftest,1.3,"ain-not-contained', 'X-dep-on-refuted', 'R1-B-boundary-equality-nonstrict', 'R1-B-inequality-unknown-bound', 'R1-B-inequality-unknown-op', 'B-N-domain-broader-than-dependency', 'B-N2-domain-contained']
+deterministic SHA256SUMS sha256: 56a89baf6b6d34e2f062d51425a87a8eb5036da62b8c337ef97db6fa3b2b7ac9
+"
+mpoly-024,mpoly,KILLED,L67: Mult -> Add,selftest,1.7,"-negative-den-normalized', 'C7-crossing1d-unique', 'C7-crossing1d-algebraic-constant', 'X-S6-minor-only-at-sample-point', 'X-sign-on-box', 'R1-B-inequality-unknown-bound', 'R1-B-inequality-unknown-op']
+deterministic SHA256SUMS sha256: 668ae1aa252585b4c3671bf3b2f4f4187fb7dc1a0446a3f3d238fcc2cc2a9522
+"
+mpoly-025,mpoly,KILLED,L71: Add -> Sub,selftest,1.3,"ain-not-contained', 'X-dep-on-refuted', 'R1-B-boundary-equality-nonstrict', 'R1-B-inequality-unknown-bound', 'R1-B-inequality-unknown-op', 'B-N-domain-broader-than-dependency', 'B-N2-domain-contained']
+deterministic SHA256SUMS sha256: 314d6ad8d3e126e512a2a1608ce9de0d4eae37c0cdccf71df64ef1c81bdd317a
+"
+mpoly-026,mpoly,KILLED,L72: Add -> Sub,timeout,300.3,detector exceeded 300 s
+mpoly-027,mpoly,KILLED,L72: 0 -> 1,timeout,300.2,detector exceeded 300 s
+mpoly-028,mpoly,KILLED,L72: Mult -> Add,timeout,300.3,detector exceeded 300 s
+mpoly-029,mpoly,KILLED,L78: 1 -> 0,selftest,1.2,"must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['C6-S2-cubic-interior-extremum', 'C7-crossing1d-unique', 'C7-crossing1d-algebraic-constant']
+deterministic SHA256SUMS sha256: deb3d52500118c63ba3461fa13baa3ecff6cef818ec323fee49dbf4b3b36805c
+"
+mpoly-030,mpoly,KILLED,L80: Mult -> Add,selftest,1.6,"'C6-cubic-correct-subdivided', 'C6-rational-positive-den', 'C6-rational-negative-den-normalized', 'C7-crossing1d-unique', 'X-sign-on-box', 'R1-B-inequality-unknown-bound', 'R1-B-inequality-unknown-op']
+deterministic SHA256SUMS sha256: 95c0f253077b5f56b2cf580fb1d7be9a03bdd651943b080b1b24cf0c4f4abd14
+"
+mpoly-031,mpoly,KILLED,L84: Mult -> Add,selftest,1.1,"ain-not-contained', 'X-dep-on-refuted', 'R1-B-boundary-equality-nonstrict', 'R1-B-inequality-unknown-bound', 'R1-B-inequality-unknown-op', 'B-N-domain-broader-than-dependency', 'B-N2-domain-contained']
+deterministic SHA256SUMS sha256: 715d9571b6d49c2dd57505ba259b772da0429efa9b0d4776e18b95cd6b99cf8d
+"
+mpoly-032,mpoly,KILLED,L84: 0 -> 1,unit tests,59.7,FAIL: test_misc_exact_helpers (gen43_trackb.tests.test_stage_b63_core.MutationScanSurvivors.test_misc_exact_helpers) | FAIL: test_bernstein_degree_zero_variable (gen43_trackb.tests.test_stage_b65_mutation_gaps.TestMpolyLinalg.test_bernstein_degree_zero_variable)
+mpoly-033,mpoly,KILLED,L87: max -> min,selftest,1.2,"races)
+  criterion (R3-M0) PASS  [7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['C6-S2-cubic-interior-extremum']
+deterministic SHA256SUMS sha256: cb69265093f750dc5bf6faa396b08609e52cc849f6fb9037bdbd874093c223ff
+"
+mpoly-034,mpoly,KILLED,L95: 1 -> 0,selftest,1.2,"['C7-sqrt2-all-certified', 'C7-no-root-box', 'C7-algebraic-constant-enclosure', 'R1-F1-only-KUN-no-root-box', 'R1-F1-only-KEX-sqrt2', 'R1-F1-default-all-four', 'R1-K-root-on-boundary-closed-inclusion']
+deterministic SHA256SUMS sha256: 9e37fc3ef176db5b42a6e4a1f70c16043a67b1f10865eface7a3be8b342f2214
+"
+mpoly-035,mpoly,KILLED,L96: Mult -> Add,selftest,1.2,"'C7-sqrt2-all-certified', 'C7-circle-line-2d', 'C7-algebraic-constant-enclosure', 'C7-crossing1d-two-roots', 'R1-F1-only-KEX-sqrt2', 'R1-K-zero-width-at-root', 'R1-K-root-on-boundary-closed-inclusion']
+deterministic SHA256SUMS sha256: a021f1d351c5f049eb6637ebcf93ecc1e1780b4e370fa72287a8beead498c0e3
+"
+mpoly-036,mpoly,KILLED,L101: 0 -> 1,selftest,1.2,"e-2d', 'X-S6-minor-only-at-sample-point', 'R1-F1-only-KEX-sqrt2', 'R1-K-zero-width-at-root', 'R1-K-root-on-boundary-closed-inclusion', 'R1-B-degenerate-box-zero-value', 'R1-B-boundary-equality-strict']
+deterministic SHA256SUMS sha256: bccc1210545e692fab971ebb7125f4c7189d95cc9869a0ec530d2b44b945c07f
+"
+mpoly-037,mpoly,KILLED,L112: 0 -> 1,selftest,1.3,"ILURES: ['C7-sqrt2-all-certified', 'C7-circle-line-2d', 'C7-algebraic-constant-enclosure', 'X-inverse-norm', 'R1-F1-only-KEX-sqrt2', 'R1-K-zero-width-at-root', 'R1-K-root-on-boundary-closed-inclusion']
+deterministic SHA256SUMS sha256: b166e11a2b994488cb0a9a4b2baa7767c378f9f405a8810204a4086905935a31
+"
+mpoly-038,mpoly,KILLED,L117: Mult -> Add,selftest,1.3,"M0) PASS  [7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['C7-circle-line-2d', 'C7-algebraic-constant-enclosure']
+deterministic SHA256SUMS sha256: efc0e78f7fbb935ee610458f1deeb87194af49987745ff3e7c76ccd585285334
+"
+mpoly-039,mpoly,KILLED,L118: Add -> Sub,selftest,1.4,"sure', 'X-inverse-norm', 'R1-F1-only-KUN-no-root-box', 'R1-F1-only-KEX-sqrt2', 'R1-F1-default-all-four', 'R1-K-zero-width-at-root', 'R1-K-zero-width-not-root', 'R1-K-root-on-boundary-closed-inclusion']
+deterministic SHA256SUMS sha256: 31f93f4f309f4bd6cd851dc40b375e09ebdb3d624a49aab44cf3e05b9128c774
+"
+mpoly-040,mpoly,KILLED,L126: 0 -> 1,selftest,1.4,"races)
+  criterion (R3-M0) PASS  [7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['C6-S2-cubic-interior-extremum']
+deterministic SHA256SUMS sha256: 851a26cba1859149dc384e7803f4c583fb4209222776b24a248edb9bfb538155
+"
+mpoly-041,mpoly,KILLED,L129: Add -> Sub,selftest,1.3,"bic-interior-extremum', 'C6-rational-positive-den', 'C6-rational-negative-den-normalized', 'X-dep-domain-not-contained', 'X-dep-on-refuted', 'R1-B-boundary-equality-nonstrict', 'B-N2-domain-contained']
+deterministic SHA256SUMS sha256: 88292fcd10bd5a3de14b30882a608d4d8ef07b9d15a1c05828d9305adce9488e
+"
+mpoly-042,mpoly,KILLED,L129: Mult -> Add,selftest,1.8,"ubdivided', 'C6-rational-positive-den', 'C6-rational-negative-den-normalized', 'C7-crossing1d-unique', 'C7-crossing1d-algebraic-constant', 'R1-B-inequality-unknown-bound', 'R1-B-inequality-unknown-op']
+deterministic SHA256SUMS sha256: be3f4ed5e0193229ce41878673d545a0ba9e61ebefd723d2da982b74c72c3b02
+"
+mpoly-043,mpoly,KILLED,L129: Sub -> Add,selftest,1.4,"must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['C6-S2-cubic-interior-extremum', 'C7-crossing1d-unique', 'C7-crossing1d-algebraic-constant']
+deterministic SHA256SUMS sha256: 25f2755a1d20457a1758ac16328fa122896ea5cbd9a5bbc7a9531d5f60bceb33
+"
+mpoly-044,mpoly,KILLED,L138: Mult -> Add,selftest,1.7,"t races)
+  criterion (R3-M0) PASS  [7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['C6-cubic-correct-subdivided']
+deterministic SHA256SUMS sha256: e4a8afb390d52738124fe3c3cfdcaceedcaf230bd1ba0ee6dcd50f7e58d9636f
+"
+mpoly-045,mpoly,KILLED,L139: Add -> Sub,selftest,2.3,"ain-not-contained', 'X-dep-on-refuted', 'R1-B-boundary-equality-nonstrict', 'R1-B-inequality-unknown-bound', 'R1-B-inequality-unknown-op', 'B-N-domain-broader-than-dependency', 'B-N2-domain-contained']
+deterministic SHA256SUMS sha256: 4d51052bf2399d87406cda43cd6e6a07dc8167d68e300303bab73af647ca4ef5
+"
+mpoly-046,mpoly,KILLED,L150: max -> min,timeout,301.3,detector exceeded 300 s
+mpoly-047,mpoly,KILLED,L152: `not` removed,selftest,1.3,"ement races)
+  criterion (R3-M0) PASS  [7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['X-minor-positive-on-box']
+deterministic SHA256SUMS sha256: 973b37c70adc933ac977aec17d2c48a6734fcf48ecc6082a72bbebf685dddfcc
+"
+mpoly-048,mpoly,KILLED,L153: max -> min,unit tests,253.0,ERROR: test_bareiss_matches_numeric_det (gen43_trackb.tests.test_stage_a.TestLinalgAndFields.test_bareiss_matches_numeric_det) | ERROR: test_exact_division_inverts_multiplication (gen43_trackb.tests.test_stage_b62_properties.MultivariatePolyProperties.test_exact_division_inverts_multiplication)
+mpoly-049,mpoly,KILLED,L154: Lt -> LtE,selftest,1.3,"0) PASS  [7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['X-minor-positive-on-box', 'X-S6-minor-vanishes-in-box']
+deterministic SHA256SUMS sha256: cac1e35e024935b40da4792c995de0a8da78ed3b5ca674e228e2e232c26c71f5
+"
+mpoly-050,mpoly,KILLED,L156: Sub -> Add,timeout,301.3,detector exceeded 300 s
+mpoly-051,mpoly,KILLED,L158: Add -> Sub,selftest,1.2,"ement races)
+  criterion (R3-M0) PASS  [7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['X-minor-positive-on-box']
+deterministic SHA256SUMS sha256: 6c15d3955b73a7ad737192f658657e063b763bdabd95ec5a537a56cfde5396e5
+"
+mpoly-052,mpoly,KILLED,L159: Sub -> Add,timeout,300.2,detector exceeded 300 s
+mpoly-053,mpoly,KILLED,L159: Mult -> Add,timeout,300.2,detector exceeded 300 s
+mpoly-054,mpoly,KILLED,L170: Or -> And,unit tests,62.0,FAIL: test_misc_exact_helpers (gen43_trackb.tests.test_stage_b63_core.MutationScanSurvivors.test_misc_exact_helpers)
+mpoly-055,mpoly,KILLED,L170: `not` removed,selftest,1.4,"pendent-of-cycle', 'B-L-malformed-depends-on', 'B-M-missing-dependency', 'B-N-domain-broader-than-dependency', 'B-N2-domain-contained', 'B-O-dependency-on-malformed-certificate', 'B-P-certified-chain']
+deterministic SHA256SUMS sha256: 5d4099fdf91c31a5d456a123803c6863bcb844c42a74aa954b820e0aedf978c4
+"
+mpoly-056,mpoly,KILLED,L170: Lt -> LtE,unit tests,59.1,ERROR: test_misc_exact_helpers (gen43_trackb.tests.test_stage_b63_core.MutationScanSurvivors.test_misc_exact_helpers)
+mpoly-057,mpoly,KILLED,L170: 0 -> 1,unit tests,58.5,ERROR: test_misc_exact_helpers (gen43_trackb.tests.test_stage_b63_core.MutationScanSurvivors.test_misc_exact_helpers)
+mpoly-058,mpoly,KILLED,L172: `not` removed,selftest,1.4,"pendent-of-cycle', 'B-L-malformed-depends-on', 'B-M-missing-dependency', 'B-N-domain-broader-than-dependency', 'B-N2-domain-contained', 'B-O-dependency-on-malformed-certificate', 'B-P-certified-chain']
+deterministic SHA256SUMS sha256: 8500381b345457cda04b56b51dc25ed0bd8b1dd79bf579342c90bdb76a57350b
+"
+mpoly-059,mpoly,KILLED,L176: Or -> And,selftest,1.1,"eplacement races)
+  criterion (R3-M0) PASS  [7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['R1-B-exponent-bool']
+deterministic SHA256SUMS sha256: f26b7bf72075b22bffe762f9f982e27d749a694c1a906c94f955f2cf69c910e3
+"
+mpoly-060,mpoly,KILLED,L176: `not` removed,selftest,1.4,"pendent-of-cycle', 'B-L-malformed-depends-on', 'B-M-missing-dependency', 'B-N-domain-broader-than-dependency', 'B-N2-domain-contained', 'B-O-dependency-on-malformed-certificate', 'B-P-certified-chain']
+deterministic SHA256SUMS sha256: 8c1e8be74d61f928c900c1b49646145731d79ddba3a60ee312d25e455065c00c
+"
+mpoly-061,mpoly,KILLED,L176: Or -> And,selftest,1.1,"eplacement races)
+  criterion (R3-M0) PASS  [7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['R1-B-exponent-bool']
+deterministic SHA256SUMS sha256: f26b7bf72075b22bffe762f9f982e27d749a694c1a906c94f955f2cf69c910e3
+"
+mpoly-062,mpoly,KILLED,L176: `not` removed,selftest,1.1,"pendent-of-cycle', 'B-L-malformed-depends-on', 'B-M-missing-dependency', 'B-N-domain-broader-than-dependency', 'B-N2-domain-contained', 'B-O-dependency-on-malformed-certificate', 'B-P-certified-chain']
+deterministic SHA256SUMS sha256: 8c1e8be74d61f928c900c1b49646145731d79ddba3a60ee312d25e455065c00c
+"
+mpoly-063,mpoly,KILLED,L191: max -> min,selftest,1.2,"races)
+  criterion (R3-M0) PASS  [7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['C6-S2-cubic-interior-extremum']
+deterministic SHA256SUMS sha256: cb69265093f750dc5bf6faa396b08609e52cc849f6fb9037bdbd874093c223ff
+"
+mpoly-064,mpoly,KILLED,L191: 0 -> 1,unit tests,59.6,FAIL: test_bernstein_degree_zero_variable (gen43_trackb.tests.test_stage_b65_mutation_gaps.TestMpolyLinalg.test_bernstein_degree_zero_variable)
+mpoly-065,mpoly,KILLED,L197: Add -> Sub,selftest,1.3,"ain-not-contained', 'X-dep-on-refuted', 'R1-B-boundary-equality-nonstrict', 'R1-B-inequality-unknown-bound', 'R1-B-inequality-unknown-op', 'B-N-domain-broader-than-dependency', 'B-N2-domain-contained']
+deterministic SHA256SUMS sha256: 365e068d7b001b495883543ba78f40fbb0fbb61e4cc0eae8628cb382a94bb57e
+"
+mpoly-066,mpoly,KILLED,L197: Add -> Sub,selftest,1.2,"X-minor-positive-on-box', 'X-dep-base-small-domain', 'X-dep-domain-not-contained', 'X-dep-on-refuted', 'R1-B-boundary-equality-nonstrict', 'B-N-domain-broader-than-dependency', 'B-N2-domain-contained']
+deterministic SHA256SUMS sha256: 593a917015bd729041a0455728e3c2dce7a045bc57ad72d0fc6c454617700076
+"
+mpoly-067,mpoly,KILLED,L197: 1 -> 0,selftest,1.3,"es)
+  criterion (R3-M0) PASS  [7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['C7-crossing1d-algebraic-constant']
+deterministic SHA256SUMS sha256: bded26bd87397c664d8ecfcd8f8253e40d23040519696adb0f3d826bc8452e1e
+"
+mpoly-068,mpoly,KILLED,L199: 0 -> 1,selftest,1.2,"races)
+  criterion (R3-M0) PASS  [7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['C6-S2-cubic-interior-extremum']
+deterministic SHA256SUMS sha256: 851a26cba1859149dc384e7803f4c583fb4209222776b24a248edb9bfb538155
+"
+mpoly-069,mpoly,KILLED,L201: LtE -> Lt,selftest,1.4,"ebraic-constant', 'X-minor-positive-on-box', 'X-sign-on-box', 'X-dep-base-small-domain', 'X-dep-domain-not-contained', 'X-dep-on-refuted', 'B-N-domain-broader-than-dependency', 'B-N2-domain-contained']
+deterministic SHA256SUMS sha256: bf656ff179840cd4ff6be91f6fcf10ff8556782c1d0abeaf87f8ef31d2844c06
+"
+mpoly-070,mpoly,KILLED,L202: 1 -> 0,selftest,1.3,"ebraic-constant', 'X-minor-positive-on-box', 'X-sign-on-box', 'X-dep-base-small-domain', 'X-dep-domain-not-contained', 'X-dep-on-refuted', 'B-N-domain-broader-than-dependency', 'B-N2-domain-contained']
+deterministic SHA256SUMS sha256: 39f3d6045e52b36aa2b11e0dc6ae865c513dd62666baceadc36181436c034b5f
+"
+mpoly-071,mpoly,KILLED,L205: Mult -> Add,selftest,1.2,"races)
+  criterion (R3-M0) PASS  [7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['C6-S2-cubic-interior-extremum']
+deterministic SHA256SUMS sha256: 34b93473ad8f8ab11d9add5654c6c0258823ef1f1a86b10a044b49ef955405cb
+"
+mpoly-072,mpoly,KILLED,L214: Add -> Sub,selftest,1.2,"ict', 'R1-B-boundary-equality-strict', 'R1-B-rational-den-vanishes-in-box', 'R1-B-inequality-unknown-bound', 'R1-B-inequality-unknown-op', 'B-N-domain-broader-than-dependency', 'B-N2-domain-contained']
+deterministic SHA256SUMS sha256: 698f13b0eb612463c9376fce094d9c9eac97d54de0d9c857861c759bf7446697
+"
+linalg-000,linalg,KILLED,L13: 1 -> 0,selftest,1.3,"ly-KUN-no-root-box', 'R1-F1-only-KEX-sqrt2', 'R1-F1-default-all-four', 'R1-K-zero-width-at-root', 'R1-K-zero-width-not-root', 'R1-K-root-on-boundary-closed-inclusion', 'R1-K-bad-inverse-approximation']
+deterministic SHA256SUMS sha256: 0ec3227f2969735afee9be07e7e431247486e417711523d2c0b7343f3ca08403
+"
+linalg-001,linalg,KILLED,L15: NotEq -> Eq,selftest,1.1,"ly-KUN-no-root-box', 'R1-F1-only-KEX-sqrt2', 'R1-F1-default-all-four', 'R1-K-zero-width-at-root', 'R1-K-zero-width-not-root', 'R1-K-root-on-boundary-closed-inclusion', 'R1-K-bad-inverse-approximation']
+deterministic SHA256SUMS sha256: 0ec3227f2969735afee9be07e7e431247486e417711523d2c0b7343f3ca08403
+"
+linalg-002,linalg,KILLED,L15: 0 -> 1,selftest,1.2,"no traversal, absolute, drive or subdirectory names)
+FAILURES: ['C7-algebraic-constant-enclosure', 'R1-K-zero-width-at-root', 'R1-K-root-on-boundary-closed-inclusion', 'R1-K-bad-inverse-approximation']
+deterministic SHA256SUMS sha256: a9870e6c5f315db651092c582cc9525ade373f168625ea4ca4970c6378003729
+"
+linalg-003,linalg,KILLED,L17: 0 -> 1,selftest,1.2," (R3-M0) PASS  [7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['C7-singular-Y-trap', 'R1-F1-only-KEX-singular-Y']
+deterministic SHA256SUMS sha256: e659543f887e3cc7efdb3717797b442799db7225b07fd5eb9080fcc606ca0648
+"
+linalg-004,linalg,KILLED,L18: NotEq -> Eq,unit tests,61.0,ERROR: test_bareiss_pivot_search_starts_below (gen43_trackb.tests.test_stage_b65_mutation_gaps.TestMpolyLinalg.test_bareiss_pivot_search_starts_below) | FAIL: test_bareiss_matches_numeric_det (gen43_trackb.tests.test_stage_a.TestLinalgAndFields.test_bareiss_matches_numeric_det)
+linalg-005,linalg,KILLED,L22: Add -> Sub,selftest,1.3,"ly-KEX-no-root-box', 'R1-F1-only-KEX-sqrt2', 'R1-F1-default-all-four', 'R1-K-zero-width-at-root', 'R1-K-zero-width-not-root', 'R1-K-root-on-boundary-closed-inclusion', 'R1-K-bad-inverse-approximation']
+deterministic SHA256SUMS sha256: 7fa3d3a73943276e03f7ce9be9970f183205f4c47b256fe4b2db2c9988b67c1f
+"
+linalg-006,linalg,KILLED,L22: 1 -> 0,selftest,1.2,"replacement races)
+  criterion (R3-M0) PASS  [7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['C7-circle-line-2d']
+deterministic SHA256SUMS sha256: 5b39e2ee0c00714ee8e7ec3997c1093f4e164e7479b5143e55e0bfa6caf8af1c
+"
+linalg-007,linalg,KILLED,L25: Sub -> Add,selftest,1.2,"replacement races)
+  criterion (R3-M0) PASS  [7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['C7-circle-line-2d']
+deterministic SHA256SUMS sha256: 6542e42c80858e3a4924c8ba6617a1677c89cf9c2e1acf24ace9669ef44f4ed7
+"
+linalg-008,linalg,KILLED,L25: Mult -> Add,unit tests,61.4,FAIL: test_bareiss_matches_numeric_det (gen43_trackb.tests.test_stage_a.TestLinalgAndFields.test_bareiss_matches_numeric_det) | FAIL: test_rational_det_and_rank (gen43_trackb.tests.test_stage_b62_properties.MatrixProperties.test_rational_det_and_rank)
+linalg-009,linalg,KILLED,L31: 0 -> 1,unit tests,61.3,ERROR: test_rational_det_and_rank (gen43_trackb.tests.test_stage_b62_properties.MatrixProperties.test_rational_det_and_rank)
+linalg-010,linalg,SURVIVED,L31: 0 -> 1,,61.9,
+linalg-011,linalg,KILLED,L32: 0 -> 1,unit tests,58.9,FAIL: test_rank_q_matches_construction (gen43_trackb.tests.test_stage_a.TestLinalgAndFields.test_rank_q_matches_construction) | FAIL: test_rational_det_and_rank (gen43_trackb.tests.test_stage_b62_properties.MatrixProperties.test_rational_det_and_rank)
+linalg-012,linalg,KILLED,L34: NotEq -> Eq,unit tests,60.1,FAIL: test_rank_q_matches_construction (gen43_trackb.tests.test_stage_a.TestLinalgAndFields.test_rank_q_matches_construction) | FAIL: test_rational_det_and_rank (gen43_trackb.tests.test_stage_b62_properties.MatrixProperties.test_rational_det_and_rank)
+linalg-013,linalg,KILLED,L34: 0 -> 1,unit tests,58.4,ERROR: test_rank_q_matches_construction (gen43_trackb.tests.test_stage_a.TestLinalgAndFields.test_rank_q_matches_construction) | ERROR: test_rational_det_and_rank (gen43_trackb.tests.test_stage_b62_properties.MatrixProperties.test_rational_det_and_rank)
+linalg-014,linalg,KILLED,L39: And -> Or,unit tests,59.0,ERROR: test_rank_q_matches_construction (gen43_trackb.tests.test_stage_a.TestLinalgAndFields.test_rank_q_matches_construction) | ERROR: test_rational_det_and_rank (gen43_trackb.tests.test_stage_b62_properties.MatrixProperties.test_rational_det_and_rank)
+linalg-015,linalg,KILLED,L39: NotEq -> Eq,unit tests,61.2,FAIL: test_rank_q_matches_construction (gen43_trackb.tests.test_stage_a.TestLinalgAndFields.test_rank_q_matches_construction)
+linalg-016,linalg,KILLED,L39: NotEq -> Eq,unit tests,61.7,FAIL: test_rank_q_matches_construction (gen43_trackb.tests.test_stage_a.TestLinalgAndFields.test_rank_q_matches_construction)
+linalg-017,linalg,KILLED,L39: 0 -> 1,unit tests,60.6,FAIL: test_rank_q_matches_construction (gen43_trackb.tests.test_stage_a.TestLinalgAndFields.test_rank_q_matches_construction)
+linalg-018,linalg,KILLED,L41: Sub -> Add,unit tests,61.8,FAIL: test_rank_q_matches_construction (gen43_trackb.tests.test_stage_a.TestLinalgAndFields.test_rank_q_matches_construction)
+linalg-019,linalg,KILLED,L41: Mult -> Add,unit tests,59.1,FAIL: test_rank_q_matches_construction (gen43_trackb.tests.test_stage_a.TestLinalgAndFields.test_rank_q_matches_construction)
+linalg-020,linalg,KILLED,L42: 1 -> 0,unit tests,62.8,FAIL: test_rational_det_and_rank (gen43_trackb.tests.test_stage_b62_properties.MatrixProperties.test_rational_det_and_rank)
+linalg-021,linalg,KILLED,L49: 0 -> 1,unit tests,62.4,ERROR: test_misc_exact_helpers (gen43_trackb.tests.test_stage_b63_core.MutationScanSurvivors.test_misc_exact_helpers)
+linalg-022,linalg,SURVIVED,L49: 0 -> 1,,61.2,
+linalg-023,linalg,KILLED,L50: 0 -> 1,selftest,1.2,"3-M0) PASS  [7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['C4-reducible-rank1', 'C4-reducible-rank-wrongclaim']
+deterministic SHA256SUMS sha256: cf259186b1aa9be0580dfc6e589dbd1065950efbe3d43bbed85103733fa41d2a
+"
+linalg-024,linalg,KILLED,L52: `not` removed,selftest,1.2,"plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['C4-reducible-rank2', 'C4-reducible-rank1', 'C4-reducible-rank-wrongclaim', 'C4-reducible-sqrt3-rank']
+deterministic SHA256SUMS sha256: 80bda673faa6ee94610e9e8ebd5a92db02cb762a0f16e76cf11e927179ee567e
+"
+linalg-025,linalg,KILLED,L58: And -> Or,unit tests,62.9,FAIL: test_sqrt2_basics_even_with_reducible_defining_poly (gen43_trackb.tests.test_stage_b62_properties.AlgebraicNumberProperties.test_sqrt2_basics_even_with_reducible_defining_poly)
+linalg-026,linalg,KILLED,L58: NotEq -> Eq,unit tests,61.7,FAIL: test_sqrt2_basics_even_with_reducible_defining_poly (gen43_trackb.tests.test_stage_b62_properties.AlgebraicNumberProperties.test_sqrt2_basics_even_with_reducible_defining_poly)
+linalg-027,linalg,KILLED,L58: `not` removed,unit tests,61.5,FAIL: test_sqrt2_basics_even_with_reducible_defining_poly (gen43_trackb.tests.test_stage_b62_properties.AlgebraicNumberProperties.test_sqrt2_basics_even_with_reducible_defining_poly)
+linalg-028,linalg,KILLED,L61: 1 -> 0,selftest,1.2,"xtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['C4-reducible-rank2', 'C4-reducible-rank1', 'C4-reducible-sqrt3-rank']
+deterministic SHA256SUMS sha256: 71674afcc49549c51b825d404cfb45f40c24bb76a0af6fb3275d490036618bdc
+"
+linalg-029,linalg,KILLED,L68: Eq -> NotEq,selftest,1.2," must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['X-minor-positive-on-box', 'X-S6-minor-vanishes-in-box', 'X-S6-minor-only-at-sample-point']
+deterministic SHA256SUMS sha256: f6f5781a3540e156dd34fb35cd501110b8c6dc92abb252a76af1d4e5c4311d22
+"
+linalg-030,linalg,KILLED,L68: 0 -> 1,selftest,1.2,"ces)
+  criterion (R3-M0) PASS  [7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['X-S6-minor-only-at-sample-point']
+deterministic SHA256SUMS sha256: 9fe6d5d90936b28d60f3e05af9e41437f614f75498751a3624ae932696332880
+"
+linalg-031,linalg,KILLED,L70: 0 -> 1,selftest,1.3,"ces)
+  criterion (R3-M0) PASS  [7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['X-S6-minor-only-at-sample-point']
+deterministic SHA256SUMS sha256: ccaa0c5615e66228a861fd5be193b107580f00a1309e5e1996405e2816cf7672
+"
+linalg-032,linalg,KILLED,L70: 0 -> 1,selftest,1.1,"ces)
+  criterion (R3-M0) PASS  [7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['X-S6-minor-only-at-sample-point']
+deterministic SHA256SUMS sha256: ccaa0c5615e66228a861fd5be193b107580f00a1309e5e1996405e2816cf7672
+"
+linalg-033,linalg,KILLED,L72: 1 -> 0,selftest,1.4,"ement races)
+  criterion (R3-M0) PASS  [7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['X-minor-positive-on-box']
+deterministic SHA256SUMS sha256: b414f9b8cf7cf3279e88246a2274a2912bf36262bd6d70127d1b55a0cb26d1c7
+"
+linalg-034,linalg,KILLED,L73: 1 -> 0,selftest,1.3,"0) PASS  [7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['X-minor-positive-on-box', 'X-S6-minor-vanishes-in-box']
+deterministic SHA256SUMS sha256: aa396dfb68d65af8dd379000df2512bc3c76d7ef7b1e4f0e3921f789b56d93ed
+"
+linalg-035,linalg,KILLED,L74: Sub -> Add,selftest,1.2," must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['X-minor-positive-on-box', 'X-S6-minor-vanishes-in-box', 'X-S6-minor-only-at-sample-point']
+deterministic SHA256SUMS sha256: 6167326ed3123d6f0b8ea386ccc8110670c871cc45b95b64b46da7c8998ee8f0
+"
+linalg-036,linalg,SURVIVED,L74: 1 -> 0,,63.7,
+linalg-037,linalg,KILLED,L76: Add -> Sub,unit tests,60.6,FAIL: test_bareiss_pivot_search_starts_below (gen43_trackb.tests.test_stage_b65_mutation_gaps.TestMpolyLinalg.test_bareiss_pivot_search_starts_below)
+linalg-038,linalg,SURVIVED,L76: 1 -> 0,,62.9,
+linalg-039,linalg,KILLED,L76: `not` removed,unit tests,63.9,FAIL: test_bareiss_matches_numeric_det (gen43_trackb.tests.test_stage_a.TestLinalgAndFields.test_bareiss_matches_numeric_det) | FAIL: test_bareiss_pivot_search_starts_below (gen43_trackb.tests.test_stage_b65_mutation_gaps.TestMpolyLinalg.test_bareiss_pivot_search_starts_below)
+linalg-040,linalg,KILLED,L78: 0 -> 1,unit tests,62.3,FAIL: test_bareiss_singular_column (gen43_trackb.tests.test_stage_b65_mutation_gaps.TestMpolyLinalg.test_bareiss_singular_column)
+linalg-041,linalg,KILLED,L81: Add -> Sub,unit tests,65.1,FAIL: test_bareiss_matches_numeric_det (gen43_trackb.tests.test_stage_a.TestLinalgAndFields.test_bareiss_matches_numeric_det)
+linalg-042,linalg,KILLED,L81: 1 -> 0,unit tests,61.3,FAIL: test_bareiss_matches_numeric_det (gen43_trackb.tests.test_stage_a.TestLinalgAndFields.test_bareiss_matches_numeric_det)
+linalg-043,linalg,KILLED,L82: Add -> Sub,unit tests,61.9,FAIL: test_bareiss_matches_numeric_det (gen43_trackb.tests.test_stage_a.TestLinalgAndFields.test_bareiss_matches_numeric_det)
+linalg-044,linalg,KILLED,L82: 1 -> 0,unit tests,61.4,FAIL: test_bareiss_matches_numeric_det (gen43_trackb.tests.test_stage_a.TestLinalgAndFields.test_bareiss_matches_numeric_det)
+linalg-045,linalg,KILLED,L83: Mult -> Add,unit tests,61.3,FAIL: test_bareiss_matches_numeric_det (gen43_trackb.tests.test_stage_a.TestLinalgAndFields.test_bareiss_matches_numeric_det) | FAIL: test_bareiss_pivot_search_starts_below (gen43_trackb.tests.test_stage_b65_mutation_gaps.TestMpolyLinalg.test_bareiss_pivot_search_starts_below)
+linalg-046,linalg,KILLED,L83: Sub -> Add,unit tests,62.0,FAIL: test_bareiss_matches_numeric_det (gen43_trackb.tests.test_stage_a.TestLinalgAndFields.test_bareiss_matches_numeric_det)
+linalg-047,linalg,KILLED,L83: Mult -> Add,selftest,1.2,"ement races)
+  criterion (R3-M0) PASS  [7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['X-minor-positive-on-box']
+deterministic SHA256SUMS sha256: 4e699bbb9b59ab09e25a3387b10a1ce0aa8d83c79f790b14f233057316f27910
+"
+linalg-048,linalg,KILLED,L85: Mult -> Add,selftest,1.2,"ces)
+  criterion (R3-M0) PASS  [7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['X-S6-minor-only-at-sample-point']
+deterministic SHA256SUMS sha256: a4d367649f7b34344a3b62592cca537392ac16d52c38f333863da5e1cc46bd34
+"
+linalg-049,linalg,KILLED,L85: Sub -> Add,selftest,1.2," must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['X-minor-positive-on-box', 'X-S6-minor-vanishes-in-box', 'X-S6-minor-only-at-sample-point']
+deterministic SHA256SUMS sha256: 6167326ed3123d6f0b8ea386ccc8110670c871cc45b95b64b46da7c8998ee8f0
+"
+linalg-050,linalg,KILLED,L85: 1 -> 0,selftest,1.2," must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['X-minor-positive-on-box', 'X-S6-minor-vanishes-in-box', 'X-S6-minor-only-at-sample-point']
+deterministic SHA256SUMS sha256: 6167326ed3123d6f0b8ea386ccc8110670c871cc45b95b64b46da7c8998ee8f0
+"
+linalg-051,linalg,KILLED,L85: Sub -> Add,selftest,1.2," must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['X-minor-positive-on-box', 'X-S6-minor-vanishes-in-box', 'X-S6-minor-only-at-sample-point']
+deterministic SHA256SUMS sha256: 6167326ed3123d6f0b8ea386ccc8110670c871cc45b95b64b46da7c8998ee8f0
+"
+linalg-052,linalg,KILLED,L85: 1 -> 0,selftest,1.4," must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['X-minor-positive-on-box', 'X-S6-minor-vanishes-in-box', 'X-S6-minor-only-at-sample-point']
+deterministic SHA256SUMS sha256: 6167326ed3123d6f0b8ea386ccc8110670c871cc45b95b64b46da7c8998ee8f0
+"
+linalg-053,linalg,KILLED,L92: 0 -> 1,selftest,1.3,"ut replacement races)
+  criterion (R3-M0) PASS  [7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['X-inverse-norm']
+deterministic SHA256SUMS sha256: c03305a5417984fe49a9d125391104706e5ce603436d03ea257641c352648bd9
+"
+linalg-054,linalg,KILLED,L94: 0 -> 1,selftest,1.4,"ut replacement races)
+  criterion (R3-M0) PASS  [7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['X-inverse-norm']
+deterministic SHA256SUMS sha256: 02528c57d8daf1f941f8ff54d8332a915aa7b521756f31019c724fdec450126a
+"
+linalg-055,linalg,KILLED,L96: 1 -> 0,selftest,1.3,"ut replacement races)
+  criterion (R3-M0) PASS  [7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['X-inverse-norm']
+deterministic SHA256SUMS sha256: 02528c57d8daf1f941f8ff54d8332a915aa7b521756f31019c724fdec450126a
+"
+linalg-056,linalg,KILLED,L96: Eq -> NotEq,selftest,1.2,"ut replacement races)
+  criterion (R3-M0) PASS  [7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['X-inverse-norm']
+deterministic SHA256SUMS sha256: 789c45aeb52aba61e2f4da63e52c5ed9b9deb8512584e67a00552da2198b6825
+"
+linalg-057,linalg,KILLED,L96: 0 -> 1,selftest,1.2,"ut replacement races)
+  criterion (R3-M0) PASS  [7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['X-inverse-norm']
+deterministic SHA256SUMS sha256: 02528c57d8daf1f941f8ff54d8332a915aa7b521756f31019c724fdec450126a
+"
+linalg-058,linalg,KILLED,L98: Sub -> Add,selftest,1.3,"ut replacement races)
+  criterion (R3-M0) PASS  [7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['X-inverse-norm']
+deterministic SHA256SUMS sha256: 789c45aeb52aba61e2f4da63e52c5ed9b9deb8512584e67a00552da2198b6825
+"
+linalg-059,linalg,KILLED,L98: Mult -> Add,selftest,1.3,"ut replacement races)
+  criterion (R3-M0) PASS  [7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['X-inverse-norm']
+deterministic SHA256SUMS sha256: 3061fd6217fc708410f2c7af1693ac3f3f00b6193f943768a04990e659005952
+"
+linalg-060,linalg,KILLED,L100: max -> min,unit tests,62.8,FAIL: test_inverse_norm_bound_takes_worst_row (gen43_trackb.tests.test_stage_b65_mutation_gaps.TestMpolyLinalg.test_inverse_norm_bound_takes_worst_row)
+qsqrt-000,qsqrt,KILLED,L18: Or -> And,selftest,1.3,"replacement races)
+  criterion (R3-M0) PASS  [7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['R1-Q-rep-d-string']
+deterministic SHA256SUMS sha256: e77fa69a3756e192b36678d6ea67c4bdc7b18f595696ef786ae56c859412b32e
+"
+qsqrt-001,qsqrt,KILLED,L18: `not` removed,selftest,1.3,"nstant-enclosure', 'C7-crossing1d-algebraic-constant', 'M1-lam2=1/2-m=1', 'M1-S3-wrong-branch', 'R1-K-constant-bits-negative', 'R1-Q-rep-d-string', 'R1-Q-sign-close-call', 'R1-Q-sign-close-call-wrong']
+deterministic SHA256SUMS sha256: 29be4a2e360dbf2233b50ce54430911d98dcfd60319390ea8aea6f05d02b54c6
+"
+qsqrt-002,qsqrt,KILLED,L20: LtE -> Lt,selftest,1.3,"eplacement races)
+  criterion (R3-M0) PASS  [7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['C9-rep-d1-rejected']
+deterministic SHA256SUMS sha256: 90b673bafd14d0771c0fd6653619fb4ea79be6d750a3b9dd029f0a17de874647
+"
+qsqrt-003,qsqrt,KILLED,L20: 1 -> 0,selftest,1.3,"eplacement races)
+  criterion (R3-M0) PASS  [7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['C9-rep-d1-rejected']
+deterministic SHA256SUMS sha256: 90b673bafd14d0771c0fd6653619fb4ea79be6d750a3b9dd029f0a17de874647
+"
+qsqrt-004,qsqrt,KILLED,L22: `not` removed,selftest,1.3,"ng1d-algebraic-constant', 'C9-rep-d4-rejected', 'M1-lam2=1/2-m=1', 'M1-S3-wrong-branch', 'R1-K-constant-bits-negative', 'R1-Q-rep-d8-noncanonical', 'R1-Q-sign-close-call', 'R1-Q-sign-close-call-wrong']
+deterministic SHA256SUMS sha256: 652145be4d36609e22eaf24751e6a6434f3879414846ca1a3062f033895f4028
+"
+qsqrt-005,qsqrt,KILLED,L30: LtE -> Lt,selftest,1.3,"eplacement races)
+  criterion (R3-M0) PASS  [7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['R1-Q-radicand-zero']
+deterministic SHA256SUMS sha256: 14056a124754f9f242074fbe59dbaace297bc7486bc79ce5db20a783c0590fa4
+"
+qsqrt-006,qsqrt,KILLED,L30: 0 -> 1,selftest,0.5,
+qsqrt-007,qsqrt,KILLED,L33: Mult -> Add,selftest,1.4," absolute, drive or subdirectory names)
+FAILURES: ['C9-normalize-4/9-is-QQ', 'C9-normalize-1-is-QQ', 'C9-normalize-8/3', 'M1-lam2=1/2-m=1', 'M1-lam2=3/8-m=2-rational', 'R1-Q-normalize-equivalent-50/9']
+deterministic SHA256SUMS sha256: 8952524e4fac793c8a3b8170f9ce8fe39ea72ea979ae99e9b0fe9d6053287ae4
+"
+qsqrt-008,qsqrt,KILLED,L35: Eq -> NotEq,selftest,1.4,"s)
+FAILURES: ['C9-normalize-4/9-is-QQ', 'C9-normalize-4/9-claimed-QSQRT-d1', 'C9-normalize-1-is-QQ', 'C9-normalize-8/3', 'M1-lam2=1/2-m=1', 'M1-lam2=3/8-m=2-rational', 'R1-Q-normalize-equivalent-50/9']
+deterministic SHA256SUMS sha256: 8521a91ba6c1a39981ae3dc539b259a96646cfcce0503230faf5a4be4db4df7b
+"
+qsqrt-009,qsqrt,KILLED,L35: 1 -> 0,selftest,1.2,"ame inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['C9-normalize-4/9-is-QQ', 'C9-normalize-4/9-claimed-QSQRT-d1', 'C9-normalize-1-is-QQ', 'M1-lam2=3/8-m=2-rational']
+deterministic SHA256SUMS sha256: e9cd24c0ed2754657b577c6d54652a7865ad4920a36d80c710fe131d2085fb30
+"
+qsqrt-010,qsqrt,KILLED,L44: And -> Or,unit tests,61.9,FAIL: test_aeval_sign_matches_qsqrt_sign (gen43_trackb.tests.test_stage_a.TestAlgebraic.test_aeval_sign_matches_qsqrt_sign) | FAIL: test_sqrt_enclosure_and_qsqrt_sign (gen43_trackb.tests.test_stage_b62_properties.NumberTheoryProperties.test_sqrt_enclosure_and_qsqrt_sign)
+qsqrt-011,qsqrt,KILLED,L44: Eq -> NotEq,unit tests,62.3,FAIL: test_aeval_sign_matches_qsqrt_sign (gen43_trackb.tests.test_stage_a.TestAlgebraic.test_aeval_sign_matches_qsqrt_sign) | FAIL: test_sqrt_enclosure_and_qsqrt_sign (gen43_trackb.tests.test_stage_b62_properties.NumberTheoryProperties.test_sqrt_enclosure_and_qsqrt_sign)
+qsqrt-012,qsqrt,KILLED,L44: 0 -> 1,unit tests,63.1,FAIL: test_qsqrt_sign_zero_parts (gen43_trackb.tests.test_stage_b63_core.MutationScanSurvivors.test_qsqrt_sign_zero_parts)
+qsqrt-013,qsqrt,KILLED,L44: Eq -> NotEq,unit tests,63.9,FAIL: test_aeval_sign_matches_qsqrt_sign (gen43_trackb.tests.test_stage_a.TestAlgebraic.test_aeval_sign_matches_qsqrt_sign) | FAIL: test_sqrt_enclosure_and_qsqrt_sign (gen43_trackb.tests.test_stage_b62_properties.NumberTheoryProperties.test_sqrt_enclosure_and_qsqrt_sign)
+qsqrt-014,qsqrt,KILLED,L44: 0 -> 1,unit tests,61.4,FAIL: test_qsqrt_sign_zero_parts (gen43_trackb.tests.test_stage_b63_core.MutationScanSurvivors.test_qsqrt_sign_zero_parts)
+qsqrt-015,qsqrt,KILLED,L45: 0 -> 1,selftest,1.2,"put replacement races)
+  criterion (R3-M0) PASS  [7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['C2-qsqrt-zero']
+deterministic SHA256SUMS sha256: 4a6a20efbaea0da44d5ac5c5ce88a1f67e18ee6ca0377a480ed1e3c664474f32
+"
+qsqrt-016,qsqrt,KILLED,L46: Sub -> Add,selftest,1.2,"3-M0) PASS  [7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['R1-Q-sign-close-call', 'R1-Q-sign-close-call-wrong']
+deterministic SHA256SUMS sha256: d21e4186c872d02d3b4b3ebaa1de7b7fc2865a8774eb61560827250987468dfd
+"
+qsqrt-017,qsqrt,SURVIVED,L46: Gt -> GtE,,65.1,
+qsqrt-018,qsqrt,KILLED,L46: 0 -> 1,unit tests,63.1,FAIL: test_qsqrt_sign_zero_parts (gen43_trackb.tests.test_stage_b63_core.MutationScanSurvivors.test_qsqrt_sign_zero_parts) | FAIL: test_sign_when_square_gap_is_small (gen43_trackb.tests.test_stage_b65_mutation_gaps.TestQsqrtNumth.test_sign_when_square_gap_is_small)
+qsqrt-019,qsqrt,SURVIVED,L46: Lt -> LtE,,62.7,
+qsqrt-020,qsqrt,KILLED,L46: 0 -> 1,unit tests,63.1,FAIL: test_qsqrt_sign_zero_parts (gen43_trackb.tests.test_stage_b63_core.MutationScanSurvivors.test_qsqrt_sign_zero_parts)
+qsqrt-021,qsqrt,KILLED,L46: Sub -> Add,selftest,1.3,"acement races)
+  criterion (R3-M0) PASS  [7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['C2-qsqrt-1m-sqrt2-neg']
+deterministic SHA256SUMS sha256: 25c35a220ee7fe2c94cfb88e4baf5aa4ad4e83714245b8c5998f8d960a57b450
+"
+qsqrt-022,qsqrt,SURVIVED,L46: Gt -> GtE,,62.3,
+qsqrt-023,qsqrt,KILLED,L46: 0 -> 1,unit tests,61.2,FAIL: test_sqrt_enclosure_and_qsqrt_sign (gen43_trackb.tests.test_stage_b62_properties.NumberTheoryProperties.test_sqrt_enclosure_and_qsqrt_sign) | FAIL: test_qsqrt_sign_zero_parts (gen43_trackb.tests.test_stage_b63_core.MutationScanSurvivors.test_qsqrt_sign_zero_parts)
+qsqrt-024,qsqrt,SURVIVED,L46: Lt -> LtE,,63.2,
+qsqrt-025,qsqrt,KILLED,L46: 0 -> 1,unit tests,61.9,FAIL: test_sqrt_enclosure_and_qsqrt_sign (gen43_trackb.tests.test_stage_b62_properties.NumberTheoryProperties.test_sqrt_enclosure_and_qsqrt_sign) | FAIL: test_qsqrt_sign_zero_parts (gen43_trackb.tests.test_stage_b63_core.MutationScanSurvivors.test_qsqrt_sign_zero_parts)
+qsqrt-026,qsqrt,KILLED,L47: Eq -> NotEq,selftest,1.2," R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['C2-qsqrt-3m2sqrt2-pos', 'R1-Q-sign-close-call', 'R1-Q-sign-close-call-wrong']
+deterministic SHA256SUMS sha256: e11120483828de3a44601a345a9e233a5c3ff9455ba1fe2e702479763d22dd41
+"
+qsqrt-027,qsqrt,KILLED,L47: 0 -> 1,selftest,1.1,"acement races)
+  criterion (R3-M0) PASS  [7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['C2-qsqrt-3m2sqrt2-pos']
+deterministic SHA256SUMS sha256: f2f81b7f7658026a03ec187f9a8599118d245c9cde5b46f03e26a235fefd01e3
+"
+qsqrt-028,qsqrt,KILLED,L49: Eq -> NotEq,selftest,1.1,"acement races)
+  criterion (R3-M0) PASS  [7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['C2-qsqrt-1m-sqrt2-neg']
+deterministic SHA256SUMS sha256: 25c35a220ee7fe2c94cfb88e4baf5aa4ad4e83714245b8c5998f8d960a57b450
+"
+qsqrt-029,qsqrt,KILLED,L49: Or -> And,unit tests,62.6,FAIL: test_aeval_sign_matches_qsqrt_sign (gen43_trackb.tests.test_stage_a.TestAlgebraic.test_aeval_sign_matches_qsqrt_sign) | FAIL: test_sqrt_enclosure_and_qsqrt_sign (gen43_trackb.tests.test_stage_b62_properties.NumberTheoryProperties.test_sqrt_enclosure_and_qsqrt_sign)
+qsqrt-030,qsqrt,KILLED,L49: 0 -> 1,unit tests,63.0,FAIL: test_aeval_sign_matches_qsqrt_sign (gen43_trackb.tests.test_stage_a.TestAlgebraic.test_aeval_sign_matches_qsqrt_sign) | FAIL: test_sqrt_enclosure_and_qsqrt_sign (gen43_trackb.tests.test_stage_b62_properties.NumberTheoryProperties.test_sqrt_enclosure_and_qsqrt_sign)
+qsqrt-031,qsqrt,KILLED,L49: Eq -> NotEq,selftest,1.3,"acement races)
+  criterion (R3-M0) PASS  [7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['C2-qsqrt-1m-sqrt2-neg']
+deterministic SHA256SUMS sha256: 25c35a220ee7fe2c94cfb88e4baf5aa4ad4e83714245b8c5998f8d960a57b450
+"
+qsqrt-032,qsqrt,KILLED,L51: Mult -> Add,selftest,1.2,"lain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['C2-qsqrt-3m2sqrt2-pos', 'C2-qsqrt-1m-sqrt2-neg', 'R1-Q-sign-close-call', 'R1-Q-sign-close-call-wrong']
+deterministic SHA256SUMS sha256: 22f34d584f62d70a326b948217e09f87db40ceba31e641ed7b4d92938ddc0428
+"
+qsqrt-033,qsqrt,KILLED,L51: Sub -> Add,selftest,1.3,"acement races)
+  criterion (R3-M0) PASS  [7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['C2-qsqrt-1m-sqrt2-neg']
+deterministic SHA256SUMS sha256: 25c35a220ee7fe2c94cfb88e4baf5aa4ad4e83714245b8c5998f8d960a57b450
+"
+qsqrt-034,qsqrt,KILLED,L51: Mult -> Add,unit tests,63.5,FAIL: test_aeval_sign_matches_qsqrt_sign (gen43_trackb.tests.test_stage_a.TestAlgebraic.test_aeval_sign_matches_qsqrt_sign) | FAIL: test_sign_when_square_gap_is_small (gen43_trackb.tests.test_stage_b65_mutation_gaps.TestQsqrtNumth.test_sign_when_square_gap_is_small)
+qsqrt-035,qsqrt,KILLED,L51: Mult -> Add,selftest,1.3,"acement races)
+  criterion (R3-M0) PASS  [7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['C2-qsqrt-1m-sqrt2-neg']
+deterministic SHA256SUMS sha256: 25c35a220ee7fe2c94cfb88e4baf5aa4ad4e83714245b8c5998f8d960a57b450
+"
+qsqrt-036,qsqrt,KILLED,L52: Mult -> Add,selftest,1.3,"res]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['C2-qsqrt-3m2sqrt2-pos', 'C2-qsqrt-1m-sqrt2-neg', 'R1-Q-sign-close-call']
+deterministic SHA256SUMS sha256: 2583f8f2c2f2f69b764293bfcc8452f3e6780ca1d4e899913908833bdf910b82
+"
+qsqrt-037,qsqrt,KILLED,L52: Sub -> Add,selftest,1.3,"acement races)
+  criterion (R3-M0) PASS  [7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['C2-qsqrt-1m-sqrt2-neg']
+deterministic SHA256SUMS sha256: 25c35a220ee7fe2c94cfb88e4baf5aa4ad4e83714245b8c5998f8d960a57b450
+"
+qsqrt-038,qsqrt,SURVIVED,L52: Gt -> GtE,,61.9,
+qsqrt-039,qsqrt,KILLED,L52: 0 -> 1,selftest,1.3,"on (R3-M0) PASS  [7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['C2-qsqrt-3m2sqrt2-pos', 'R1-Q-sign-close-call']
+deterministic SHA256SUMS sha256: 11bc9f59c3d71dc6dd4327b1fb4720a6a8ff204dc4999cbaa8431d26be543aca
+"
+qsqrt-040,qsqrt,SURVIVED,L52: Lt -> LtE,,61.4,
+qsqrt-041,qsqrt,KILLED,L52: 0 -> 1,unit tests,62.6,FAIL: test_sign_when_square_gap_is_small (gen43_trackb.tests.test_stage_b65_mutation_gaps.TestQsqrtNumth.test_sign_when_square_gap_is_small)
+qsqrt-042,qsqrt,KILLED,L57: Add -> Sub,selftest,1.3,"xtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['C7-algebraic-constant-enclosure', 'C7-crossing1d-algebraic-constant']
+deterministic SHA256SUMS sha256: 2bfe0fec509f8459e5c25583ba203b479dc0839de16beb012dbfe506dea0ace0
+"
+qsqrt-043,qsqrt,KILLED,L57: Mult -> Add,selftest,1.2,"xtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['C7-algebraic-constant-enclosure', 'C7-crossing1d-algebraic-constant']
+deterministic SHA256SUMS sha256: 6cfbfc0d9f0150128e6093def4fcef5630f0fb84dfc0702b9b0df0d6b6328e17
+"
+numth-000,numth,KILLED,L14: LtE -> Lt,unit tests,61.9,FAIL: test_square_decomposition_rejects_zero (gen43_trackb.tests.test_stage_b65_mutation_gaps.TestQsqrtNumth.test_square_decomposition_rejects_zero)
+numth-001,numth,KILLED,L14: 0 -> 1,selftest,1.2,"lacement races)
+  criterion (R3-M0) PASS  [7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['C9-normalize-1-is-QQ']
+deterministic SHA256SUMS sha256: b27e321ce217e49c9214fb3f3f81040409057d086fd29289ca984671ae99f1b1
+"
+numth-002,numth,KILLED,L16: 1 -> 0,selftest,1.2,"rmalize-8/3', 'M1-lam2=1/2-m=1', 'M1-lam2=3/8-m=2-rational', 'M1-S3-wrong-branch', 'R1-K-constant-bits-negative', 'R1-Q-sign-close-call', 'R1-Q-sign-close-call-wrong', 'R1-Q-normalize-equivalent-50/9']
+deterministic SHA256SUMS sha256: 0d31cd0c68116166414eecfe71890e8407dde1fc41fef69d969aac26a664a8aa
+"
+numth-003,numth,KILLED,L16: 1 -> 0,selftest,1.2," absolute, drive or subdirectory names)
+FAILURES: ['C9-normalize-4/9-is-QQ', 'C9-normalize-1-is-QQ', 'C9-normalize-8/3', 'M1-lam2=1/2-m=1', 'M1-lam2=3/8-m=2-rational', 'R1-Q-normalize-equivalent-50/9']
+deterministic SHA256SUMS sha256: c824cc46c9246f1654ab43c2b468eedda894d01dff73d019fc9ebe15c4a3735a
+"
+numth-004,numth,KILLED,L17: LtE -> Lt,selftest,1.2,": manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['C9-normalize-4/9-is-QQ', 'C9-rep-d4-rejected', 'R1-Q-normalize-equivalent-50/9']
+deterministic SHA256SUMS sha256: 82fb05cfe13758650aeeb8267d1a4537149104777aa783a6ffaf7de627d4eeb2
+"
+numth-005,numth,KILLED,L17: Mult -> Add,unit tests,63.9,ERROR: test_square_decomposition_large_prime (gen43_trackb.tests.test_stage_b65_mutation_gaps.TestQsqrtNumth.test_square_decomposition_large_prime)
+numth-006,numth,SURVIVED,L18: Gt -> GtE,,61.1,
+numth-007,numth,KILLED,L20: 0 -> 1,selftest,1.3," the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['C2-qsqrt-zero', 'C9-normalize-4/9-is-QQ', 'C9-normalize-8/3', 'M1-lam2=3/8-m=2-rational', 'R1-Q-normalize-equivalent-50/9']
+deterministic SHA256SUMS sha256: b6038b710230ef1c6918177e7db6d8cbbd70c9cab08b41d4c4187ee121a68369
+"
+numth-008,numth,KILLED,L21: Eq -> NotEq,selftest,1.3,"or subdirectory names)
+FAILURES: ['C9-normalize-4/9-is-QQ', 'C9-normalize-8/3', 'C9-normalize-12-noncanonical-claim', 'C9-rep-d4-rejected', 'R1-Q-rep-d8-noncanonical', 'R1-Q-normalize-equivalent-50/9']
+deterministic SHA256SUMS sha256: 581de20d6bd370b0b970e6584f06cfa3dbb04f0f508225e49018643394bc7ad6
+"
+numth-009,numth,KILLED,L21: 0 -> 1,selftest,1.3,"or subdirectory names)
+FAILURES: ['C9-normalize-4/9-is-QQ', 'C9-normalize-8/3', 'C9-normalize-12-noncanonical-claim', 'C9-rep-d4-rejected', 'R1-Q-rep-d8-noncanonical', 'R1-Q-normalize-equivalent-50/9']
+deterministic SHA256SUMS sha256: 1cb9d31c311ca460f7302cc9949e4c1684709dd719fa5f1a8a2dd3871805b13c
+"
+numth-010,numth,KILLED,L23: 1 -> 0,selftest,1.3,"te, drive or subdirectory names)
+FAILURES: ['C9-normalize-4/9-is-QQ', 'C9-normalize-8/3', 'C9-rep-d4-rejected', 'M1-lam2=3/8-m=2-rational', 'R1-Q-rep-d8-noncanonical', 'R1-Q-normalize-equivalent-50/9']
+deterministic SHA256SUMS sha256: 6e6899df28d80957064edf31f0a09a2eb756a63347576c58361877114c6e3a32
+"
+numth-011,numth,KILLED,L27: 1 -> 0,timeout,300.3,detector exceeded 300 s
+numth-012,numth,KILLED,L27: Eq -> NotEq,selftest,1.3,"PASS  [7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['C9-normalize-4/9-is-QQ', 'R1-Q-normalize-equivalent-50/9']
+deterministic SHA256SUMS sha256: 553dc166a07d8e821363def4e7f4405f9b7031568e84c804a282cb0d65b2ef4a
+"
+numth-013,numth,KILLED,L34: Eq -> NotEq,selftest,1.3,"ng1d-algebraic-constant', 'C9-rep-d4-rejected', 'M1-lam2=1/2-m=1', 'M1-S3-wrong-branch', 'R1-K-constant-bits-negative', 'R1-Q-rep-d8-noncanonical', 'R1-Q-sign-close-call', 'R1-Q-sign-close-call-wrong']
+deterministic SHA256SUMS sha256: 652145be4d36609e22eaf24751e6a6434f3879414846ca1a3062f033895f4028
+"
+numth-014,numth,KILLED,L34: 1 -> 0,selftest,1.3,"ro', 'C7-algebraic-constant-enclosure', 'C7-crossing1d-algebraic-constant', 'M1-lam2=1/2-m=1', 'M1-S3-wrong-branch', 'R1-K-constant-bits-negative', 'R1-Q-sign-close-call', 'R1-Q-sign-close-call-wrong']
+deterministic SHA256SUMS sha256: dfc8806a5622b978c7800696e7aa6ed417bb16a835c0fd980f00f549c016d819
+"
+numth-015,numth,KILLED,L39: Lt -> LtE,unit tests,61.9,FAIL: test_rational_squares (gen43_trackb.tests.test_stage_b63_core.NumberTheoryBruteForce.test_rational_squares)
+numth-016,numth,KILLED,L39: 0 -> 1,unit tests,59.5,FAIL: test_rational_squares (gen43_trackb.tests.test_stage_b63_core.NumberTheoryBruteForce.test_rational_squares)
+numth-017,numth,KILLED,L40: False -> True,unit tests,63.9,FAIL: test_rational_squares (gen43_trackb.tests.test_stage_b63_core.NumberTheoryBruteForce.test_rational_squares)
+numth-018,numth,KILLED,L42: And -> Or,selftest,1.3,"eplacement races)
+  criterion (R3-M0) PASS  [7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['C1-biquadratic-2-3']
+deterministic SHA256SUMS sha256: ec0097fa746687ffcccb4fc6e2dd9398b89cd9b23832030b964793746b689091
+"
+numth-019,numth,KILLED,L42: Eq -> NotEq,selftest,1.3,"eplacement races)
+  criterion (R3-M0) PASS  [7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['C1-biquadratic-2-3']
+deterministic SHA256SUMS sha256: ec0097fa746687ffcccb4fc6e2dd9398b89cd9b23832030b964793746b689091
+"
+numth-020,numth,KILLED,L42: Eq -> NotEq,selftest,1.2," PASS  [7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['C1-biquadratic-ab-square', 'R1-I-biquadratic-a-equals-b']
+deterministic SHA256SUMS sha256: 0c71e630bd05a7094786b3d0af5ea2877a0c72def34e8b7b6c7c3a7a22133e51
+"
+numth-021,numth,KILLED,L47: Lt -> LtE,unit tests,60.0,FAIL: test_is_prime_and_divisors (gen43_trackb.tests.test_stage_b63_core.NumberTheoryBruteForce.test_is_prime_and_divisors)
+numth-022,numth,KILLED,L48: False -> True,unit tests,63.3,FAIL: test_is_prime_and_divisors (gen43_trackb.tests.test_stage_b63_core.NumberTheoryBruteForce.test_is_prime_and_divisors)
+numth-023,numth,KILLED,L51: Eq -> NotEq,selftest,1.2,"lacement races)
+  criterion (R3-M0) PASS  [7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['C1-modular-x5mxm1-p5']
+deterministic SHA256SUMS sha256: 748ea9384033a99ee68bf75b245dffd5a1382a1bc338bd66e12a1402166a3165
+"
+numth-024,numth,KILLED,L51: 0 -> 1,selftest,1.1,"lacement races)
+  criterion (R3-M0) PASS  [7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['C1-modular-x5mxm1-p5']
+deterministic SHA256SUMS sha256: 748ea9384033a99ee68bf75b245dffd5a1382a1bc338bd66e12a1402166a3165
+"
+numth-025,numth,KILLED,L52: Eq -> NotEq,timeout,300.2,detector exceeded 300 s
+numth-026,numth,KILLED,L53: GtE -> Gt,unit tests,60.8,FAIL: test_miller_rabin_guard_at_bound (gen43_trackb.tests.test_stage_b65_mutation_gaps.TestQsqrtNumth.test_miller_rabin_guard_at_bound)
+numth-027,numth,KILLED,L55: Sub -> Add,unit tests,62.7,FAIL: test_miller_rabin_against_trial_division (gen43_trackb.tests.test_stage_b63_core.MutationScanSurvivors.test_miller_rabin_against_trial_division) | FAIL: test_is_prime_and_divisors (gen43_trackb.tests.test_stage_b63_core.NumberTheoryBruteForce.test_is_prime_and_divisors)
+numth-028,numth,KILLED,L55: 1 -> 0,unit tests,63.2,FAIL: test_miller_rabin_against_trial_division (gen43_trackb.tests.test_stage_b63_core.MutationScanSurvivors.test_miller_rabin_against_trial_division) | FAIL: test_is_prime_and_divisors (gen43_trackb.tests.test_stage_b63_core.NumberTheoryBruteForce.test_is_prime_and_divisors)
+numth-029,numth,SURVIVED,L55: 0 -> 1,,61.9,
+numth-030,numth,KILLED,L56: Eq -> NotEq,unit tests,59.8,FAIL: test_miller_rabin_against_trial_division (gen43_trackb.tests.test_stage_b63_core.MutationScanSurvivors.test_miller_rabin_against_trial_division)
+numth-031,numth,KILLED,L56: 0 -> 1,unit tests,59.2,FAIL: test_miller_rabin_against_trial_division (gen43_trackb.tests.test_stage_b63_core.MutationScanSurvivors.test_miller_rabin_against_trial_division)
+numth-032,numth,KILLED,L58: 1 -> 0,unit tests,60.4,FAIL: test_miller_rabin_against_trial_division (gen43_trackb.tests.test_stage_b63_core.MutationScanSurvivors.test_miller_rabin_against_trial_division) | FAIL: test_is_prime_and_divisors (gen43_trackb.tests.test_stage_b63_core.NumberTheoryBruteForce.test_is_prime_and_divisors)
+numth-033,numth,KILLED,L61: 1 -> 0,unit tests,59.8,FAIL: test_miller_rabin_against_trial_division (gen43_trackb.tests.test_stage_b63_core.MutationScanSurvivors.test_miller_rabin_against_trial_division) | FAIL: test_is_prime_and_divisors (gen43_trackb.tests.test_stage_b63_core.NumberTheoryBruteForce.test_is_prime_and_divisors)
+numth-034,numth,KILLED,L61: Sub -> Add,unit tests,61.8,FAIL: test_miller_rabin_against_trial_division (gen43_trackb.tests.test_stage_b63_core.MutationScanSurvivors.test_miller_rabin_against_trial_division) | FAIL: test_is_prime_and_divisors (gen43_trackb.tests.test_stage_b63_core.NumberTheoryBruteForce.test_is_prime_and_divisors)
+numth-035,numth,KILLED,L61: 1 -> 0,unit tests,61.1,FAIL: test_miller_rabin_against_trial_division (gen43_trackb.tests.test_stage_b63_core.MutationScanSurvivors.test_miller_rabin_against_trial_division) | FAIL: test_is_prime_and_divisors (gen43_trackb.tests.test_stage_b63_core.NumberTheoryBruteForce.test_is_prime_and_divisors)
+numth-036,numth,SURVIVED,L63: Sub -> Add,,62.8,
+numth-037,numth,SURVIVED,L63: 1 -> 0,,61.0,
+numth-038,numth,KILLED,L64: Mult -> Add,unit tests,63.2,FAIL: test_miller_rabin_against_trial_division (gen43_trackb.tests.test_stage_b63_core.MutationScanSurvivors.test_miller_rabin_against_trial_division) | FAIL: test_is_prime_and_divisors (gen43_trackb.tests.test_stage_b63_core.NumberTheoryBruteForce.test_is_prime_and_divisors)
+numth-039,numth,KILLED,L65: Eq -> NotEq,unit tests,62.3,FAIL: test_miller_rabin_against_trial_division (gen43_trackb.tests.test_stage_b63_core.MutationScanSurvivors.test_miller_rabin_against_trial_division) | FAIL: test_is_prime_and_divisors (gen43_trackb.tests.test_stage_b63_core.NumberTheoryBruteForce.test_is_prime_and_divisors)
+numth-040,numth,KILLED,L65: Sub -> Add,unit tests,61.9,FAIL: test_miller_rabin_against_trial_division (gen43_trackb.tests.test_stage_b63_core.MutationScanSurvivors.test_miller_rabin_against_trial_division) | FAIL: test_is_prime_and_divisors (gen43_trackb.tests.test_stage_b63_core.NumberTheoryBruteForce.test_is_prime_and_divisors)
+numth-041,numth,KILLED,L65: 1 -> 0,unit tests,62.8,FAIL: test_miller_rabin_against_trial_division (gen43_trackb.tests.test_stage_b63_core.MutationScanSurvivors.test_miller_rabin_against_trial_division) | FAIL: test_is_prime_and_divisors (gen43_trackb.tests.test_stage_b63_core.NumberTheoryBruteForce.test_is_prime_and_divisors)
+numth-042,numth,KILLED,L68: False -> True,unit tests,62.5,FAIL: test_miller_rabin_against_trial_division (gen43_trackb.tests.test_stage_b63_core.MutationScanSurvivors.test_miller_rabin_against_trial_division) | FAIL: test_is_prime_and_divisors (gen43_trackb.tests.test_stage_b63_core.NumberTheoryBruteForce.test_is_prime_and_divisors)
+numth-043,numth,KILLED,L69: True -> False,unit tests,60.7,FAIL: test_miller_rabin_against_trial_division (gen43_trackb.tests.test_stage_b63_core.MutationScanSurvivors.test_miller_rabin_against_trial_division) | FAIL: test_is_prime_and_divisors (gen43_trackb.tests.test_stage_b63_core.NumberTheoryBruteForce.test_is_prime_and_divisors)
+numth-044,numth,KILLED,L74: Eq -> NotEq,selftest,2.8,"rive or subdirectory names)
+FAILURES: ['C1-lowdeg-x3m2', 'C1-lowdeg-x3m3xp1', 'C1-lowdeg-reducible-x2m4', 'C5-CFIELD-reducible-x2m3xp2', 'R1-I-cubic-rational-root-1/2', 'R2-F3-cfield-interval-1-entry']
+deterministic SHA256SUMS sha256: 8ad855678c34f9509269650c22535bd150f29986e80fe996f0d7e7d312dfb00b
+"
+numth-045,numth,KILLED,L74: 0 -> 1,selftest,1.2,"rive or subdirectory names)
+FAILURES: ['C1-lowdeg-x3m2', 'C1-lowdeg-x3m3xp1', 'C1-lowdeg-reducible-x2m4', 'C5-CFIELD-reducible-x2m3xp2', 'R1-I-cubic-rational-root-1/2', 'R2-F3-cfield-interval-1-entry']
+deterministic SHA256SUMS sha256: 8ad855678c34f9509269650c22535bd150f29986e80fe996f0d7e7d312dfb00b
+"
+numth-046,numth,KILLED,L76: Gt -> GtE,unit tests,58.2,ERROR: test_divisors_at_limit (gen43_trackb.tests.test_stage_b65_mutation_gaps.TestQsqrtNumth.test_divisors_at_limit)
+numth-047,numth,KILLED,L79: 1 -> 0,selftest,1.2,"rive or subdirectory names)
+FAILURES: ['C1-lowdeg-x3m2', 'C1-lowdeg-x3m3xp1', 'C1-lowdeg-reducible-x2m4', 'C5-CFIELD-reducible-x2m3xp2', 'R1-I-cubic-rational-root-1/2', 'R2-F3-cfield-interval-1-entry']
+deterministic SHA256SUMS sha256: 18f8eeb1b188a10eb563b3a82b32644d9bea334dd62169abe4af545f72036b18
+"
+numth-048,numth,KILLED,L80: LtE -> Lt,selftest,1.2,"t must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['C1-lowdeg-reducible-x2m4', 'C5-CFIELD-reducible-x2m3xp2', 'R1-I-cubic-rational-root-1/2']
+deterministic SHA256SUMS sha256: 02ba4aa8084a5bb7ddce82987843e8fda47648a081d0b91134014accd6f588c6
+"
+numth-049,numth,KILLED,L80: Mult -> Add,selftest,1.2,"t must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['C1-lowdeg-reducible-x2m4', 'C5-CFIELD-reducible-x2m3xp2', 'R1-I-cubic-rational-root-1/2']
+deterministic SHA256SUMS sha256: 02ba4aa8084a5bb7ddce82987843e8fda47648a081d0b91134014accd6f588c6
+"
+numth-050,numth,KILLED,L81: Eq -> NotEq,selftest,1.2,"t must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['C1-lowdeg-reducible-x2m4', 'C5-CFIELD-reducible-x2m3xp2', 'R1-I-cubic-rational-root-1/2']
+deterministic SHA256SUMS sha256: 02ba4aa8084a5bb7ddce82987843e8fda47648a081d0b91134014accd6f588c6
+"
+numth-051,numth,KILLED,L81: 0 -> 1,selftest,1.2,"t must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['C1-lowdeg-reducible-x2m4', 'C5-CFIELD-reducible-x2m3xp2', 'R1-I-cubic-rational-root-1/2']
+deterministic SHA256SUMS sha256: 02ba4aa8084a5bb7ddce82987843e8fda47648a081d0b91134014accd6f588c6
+"
+numth-052,numth,KILLED,L83: Mult -> Add,selftest,1.3," races)
+  criterion (R3-M0) PASS  [7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['R1-I-cubic-rational-root-1/2']
+deterministic SHA256SUMS sha256: fffac8b43618093224962403d14f4eb6e12f39bd7a257508bed8462068083709
+"
+numth-053,numth,KILLED,L83: NotEq -> Eq,selftest,1.2," races)
+  criterion (R3-M0) PASS  [7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['R1-I-cubic-rational-root-1/2']
+deterministic SHA256SUMS sha256: fffac8b43618093224962403d14f4eb6e12f39bd7a257508bed8462068083709
+"
+numth-054,numth,KILLED,L85: 1 -> 0,timeout,301.5,detector exceeded 300 s
+numth-055,numth,KILLED,L86: Add -> Sub,selftest,1.2,"rive or subdirectory names)
+FAILURES: ['C1-lowdeg-x3m2', 'C1-lowdeg-x3m3xp1', 'C1-lowdeg-reducible-x2m4', 'C5-CFIELD-reducible-x2m3xp2', 'R1-I-cubic-rational-root-1/2', 'R2-F3-cfield-interval-1-entry']
+deterministic SHA256SUMS sha256: 45e86f978d2f3a1a66b03177cd38e43425cbcdb51cec0fe8c14ea7ac6aeda7a2
+"
+numth-056,numth,KILLED,L86: 1 -> 0,selftest,1.2,"rive or subdirectory names)
+FAILURES: ['C1-lowdeg-x3m2', 'C1-lowdeg-x3m3xp1', 'C1-lowdeg-reducible-x2m4', 'C5-CFIELD-reducible-x2m3xp2', 'R1-I-cubic-rational-root-1/2', 'R2-F3-cfield-interval-1-entry']
+deterministic SHA256SUMS sha256: af7f5b34184585dc8aec285c923776bb00ac12803f18428a0d7615ce620850c5
+"
+numth-057,numth,KILLED,L91: 1 -> 0,selftest,1.3,"xtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['C7-algebraic-constant-enclosure', 'C7-crossing1d-algebraic-constant']
+deterministic SHA256SUMS sha256: 2c120cf699a22b171a0da3605e1ff34e9496acbbddfc5220f182ad548e8fae8f
+"
+numth-058,numth,KILLED,L92: Mult -> Add,selftest,1.2,"xtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['C7-algebraic-constant-enclosure', 'C7-crossing1d-algebraic-constant']
+deterministic SHA256SUMS sha256: d09fa410146b3adfe4205c10c1ced0dcb9a209f8621e33778e9cde044d0dbf68
+"
+numth-059,numth,KILLED,L92: Mult -> Add,selftest,1.4,"es)
+  criterion (R3-M0) PASS  [7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['C7-crossing1d-algebraic-constant']
+deterministic SHA256SUMS sha256: 81e1639dff92710902fa7415d16b449bbcd144c05efe58d625f21e4664b3a5a1
+"
+numth-060,numth,KILLED,L94: Eq -> NotEq,unit tests,56.8,FAIL: test_sqrt_enclosure_and_qsqrt_sign (gen43_trackb.tests.test_stage_b62_properties.NumberTheoryProperties.test_sqrt_enclosure_and_qsqrt_sign) | FAIL: test_misc_exact_helpers (gen43_trackb.tests.test_stage_b63_core.MutationScanSurvivors.test_misc_exact_helpers)
+numth-061,numth,KILLED,L94: Mult -> Add,unit tests,57.0,FAIL: test_misc_exact_helpers (gen43_trackb.tests.test_stage_b63_core.MutationScanSurvivors.test_misc_exact_helpers)
+numth-062,numth,KILLED,L94: Mult -> Add,unit tests,56.3,FAIL: test_misc_exact_helpers (gen43_trackb.tests.test_stage_b63_core.MutationScanSurvivors.test_misc_exact_helpers)
+numth-063,numth,KILLED,L94: Mult -> Add,unit tests,56.1,FAIL: test_misc_exact_helpers (gen43_trackb.tests.test_stage_b63_core.MutationScanSurvivors.test_misc_exact_helpers)
+numth-064,numth,KILLED,L94: Add -> Sub,selftest,1.2,"xtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)
+FAILURES: ['C7-algebraic-constant-enclosure', 'C7-crossing1d-algebraic-constant']
+deterministic SHA256SUMS sha256: c988b27f3adfa18e3a37f016f5658387093346e79b627b855fe6d66b43b32e2c
+"
+numth-065,numth,KILLED,L94: 1 -> 0,unit tests,54.8,FAIL: test_sqrt_enclosure_and_qsqrt_sign (gen43_trackb.tests.test_stage_b62_properties.NumberTheoryProperties.test_sqrt_enclosure_and_qsqrt_sign) | FAIL: test_misc_exact_helpers (gen43_trackb.tests.test_stage_b63_core.MutationScanSurvivors.test_misc_exact_helpers)

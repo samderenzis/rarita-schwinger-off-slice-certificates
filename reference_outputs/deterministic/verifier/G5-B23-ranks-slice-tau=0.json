@@ -1,0 +1,20 @@
+{
+ "batch_index": 24,
+ "certificate_sha256": "83eec3ad1c91a5de16b057f840ca146705d1c36927c71480d62331cf8b70692b",
+ "claim_id": "G5-B23-ranks-slice-tau=0",
+ "details": {
+  "geometric_multiplicity": 4,
+  "ranks": [
+   12,
+   8,
+   8
+  ],
+  "weyr": [
+   4
+  ]
+ },
+ "input_hashes_status": "VERIFIED against M0 record",
+ "reason": "exact rank sequence of (A - r)^k at the point",
+ "verdict": "CERTIFIED",
+ "verifier_version": "gen43-mv/0.7.2-B6.2"
+}

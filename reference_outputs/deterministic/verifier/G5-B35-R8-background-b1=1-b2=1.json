@@ -1,0 +1,10 @@
+{
+ "batch_index": 81,
+ "certificate_sha256": "5464a9f0731ff401fd95976cebd532bbd0eb5767d02339a550a142a5630535d7",
+ "claim_id": "G5-B35-R8-background-b1=1-b2=1",
+ "details": {},
+ "input_hashes_status": "VERIFIED against M0 record",
+ "reason": "rows 0..3 of A - r are supported in columns 0..3 and rows 8..11 in columns 8..11; the 4x4 diagonal blocks 0..3 and 8..11 of A - r have rank <= 2 identically (all 3x3 minors vanish), so rank M_r <= 2 + 4 + 2 = 8 wherever d0 != 0 (r = |xi'| = 1 + tau^2)",
+ "verdict": "CERTIFIED",
+ "verifier_version": "gen43-mv/0.7.2-B6.2"
+}

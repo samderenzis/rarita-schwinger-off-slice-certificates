@@ -1,0 +1,10 @@
+{
+ "batch_index": 20,
+ "certificate_sha256": "cf0c03490eda38dc5da5577be89354a9dcae6a8d61c995ec398424e82e7dd517",
+ "claim_id": "G5-B19-C1-square",
+ "details": {},
+ "input_hashes_status": "VERIFIED against M0 record",
+ "reason": "C1^2 = pip^2 |xi|^2 I4 and tr C1 = 0",
+ "verdict": "CERTIFIED",
+ "verifier_version": "gen43-mv/0.7.2-B6.2"
+}

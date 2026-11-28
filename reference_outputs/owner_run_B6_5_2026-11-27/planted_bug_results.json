@@ -1,0 +1,1737 @@
+{
+ "title": "GEN43 planted-bug results",
+ "verdict": "COMPLETE_PASS",
+ "verdict_detail": {
+  "verdict": "COMPLETE_PASS",
+  "caught": 144,
+  "selected": 144,
+  "registered": 144,
+  "not_caught": [],
+  "not_applied": [],
+  "unfinished": [],
+  "not_selected": []
+ },
+ "baseline": {
+  "A": {
+   "passed": true,
+   "pipeline_passed": true,
+   "unit_tests_passed": true,
+   "returncode": 0,
+   "unit_returncode": 0,
+   "runtime_s": 106.4,
+   "stdout_tail": "[53 fixtures]  R1 hardening: boxes, Krawczyk edges, matrices, AEVAL, irreducibility, QSQRT input contracts\n  criterion (R-M0) PASS  [11 fixtures]  R1 M0 security: traversal, absolute/drive paths, duplicates, ambiguous anchor, malformed/empty manifest\n  criterion (R2-F3) PASS  [21 fixtures]  R2 Finding 3: empty/incomplete evidence collections never CERTIFIED (generators, intervals, subdivisions, ...)\n  criterion (R2-F4) PASS  [5 fixtures]  R2 Finding 4: M0 hashes and parses the same authenticated bytes (manifest/input replacement races)\n  criterion (R3-M0) PASS  [7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names)\nALL PASS\ndeterministic SHA256SUMS sha256: 7ac8bb547170ffc85d85412dd6508aa419b60f68a9855a88efa1f6ddb09e4fca\n",
+   "stderr_tail": "",
+   "unit_tail": [
+    "Ran 213 tests in 104.824s",
+    "OK (skipped=7)"
+   ]
+  },
+  "B": {
+   "passed": true,
+   "pipeline_passed": true,
+   "unit_tests_passed": true,
+   "returncode": 0,
+   "unit_returncode": 0,
+   "runtime_s": 216.3,
+   "stdout_tail": "-mu=79/500..4/25            CERTIFIED    inputs VERIFIED against M0 record\n    G5-B40-tiling-mu=7/50..71/500            CERTIFIED    inputs VERIFIED against M0 record\n    G5-B40-tiling-mu=81/500..41/250          CERTIFIED    inputs VERIFIED against M0 record\n    G5-B40-tiling-mu=83/500..21/125          CERTIFIED    inputs VERIFIED against M0 record\n    G5-B41-zero-speed-mu=1/10-tau=1/2        CERTIFIED    inputs VERIFIED against M0 record\n    G5-B41-zero-speed-mu=1/10-tau=9/10       CERTIFIED    inputs VERIFIED against M0 record\n    G5-B41-zero-speed-mu=3/25-tau=1/10       CERTIFIED    inputs VERIFIED against M0 record\nnegative controls: 98/98 give the expected verdict\nSTAGE B CHECKS ALL PASS\ndeterministic SHA256SUMS sha256: 5a8f011953b481883795b34eb9b34b892477e28907ee4a722df57b6bb0835369\n",
+   "stderr_tail": "",
+   "unit_tail": [
+    "Ran 185 tests in 103.016s",
+    "OK (skipped=5)"
+   ]
+  }
+ },
+ "fingerprint": {
+  "runner_sha256": "30b9f89b8f27d823626bd2a92489475e3b8f09bc950d92c2b63f1e20a059d9f1",
+  "package_manifest_sha256": "7eab31ca43d19acb13de5da2ce3fb67ae4d3465b4b6322616d856c52c92c1ef8",
+  "mutant_lists_sha256": {
+   "planted_bug_check": "51bee3eb44815a9c903aa9b40a8b51c45768f988de35c94c48dc9c2d7b0ab07f",
+   "planted_bug_check_b": "862f5f16c308929a51d72c2db362aea46831521ff93d9ee5d0e55ae23beffa65"
+  },
+  "zip_sha256": "5d92969c8755c3d799910d561379c193b53b114c5a069790ac4f2c265ba362d4"
+ },
+ "environment": {
+  "runner_version": "1.0.2",
+  "python": "3.14.7 (tags/v3.14.7:823f032, Aug  5 2026, 10:51:32) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "machine": "AMD64",
+  "processor": "AMD64 Family 26 Model 68 Stepping 0, AuthenticAMD",
+  "logical_cpus": 24,
+  "workers": 10,
+  "time_utc": "2026-11-27T19:55:11Z"
+ },
+ "interrupted": false,
+ "wall_time_s": 2525.9,
+ "selection": {
+  "suite": "all",
+  "group": null,
+  "only": null
+ },
+ "provenance_note": "A CAUGHT mutant shows that one planted defect in the verifier is detected by the pipeline or the unit tests. It tests the verifier, not the physics, and is not human review.",
+ "results": [
+  {
+   "id": "A-01",
+   "suite": "A",
+   "group": "A",
+   "name": "K-EX ignores K-Y",
+   "file": "mv/krawczyk.py",
+   "status": "CAUGHT",
+   "detector": "selftest",
+   "detail": "3-M0) PASS  [7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names) | FAILURES: ['C7-singular-Y-trap', 'R1-F1-only-KEX-singular-Y'] | deterministic SHA256SUMS sha256: 23a3613cb30568c54d93c848a9d8dea13a48bb8b267e631c54d1d41015d562f7",
+   "runtime_s": 1.6
+  },
+  {
+   "id": "A-02",
+   "suite": "A",
+   "group": "A",
+   "name": "K-UN ignores beta",
+   "file": "mv/krawczyk.py",
+   "status": "CAUGHT",
+   "detector": "selftest",
+   "detail": "ixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names) | FAILURES: ['C7-wide-box-contraction-fails', 'R1-K-bad-inverse-approximation'] | deterministic SHA256SUMS sha256: 66b6833bb7c4f9677131f0fc6f85815171f1cb25ccbf4774ce260263f97d33eb",
+   "runtime_s": 1.1
+  },
+  {
+   "id": "A-03",
+   "suite": "A",
+   "group": "A",
+   "name": "K-RG ignores beta",
+   "file": "mv/krawczyk.py",
+   "status": "CAUGHT",
+   "detector": "selftest",
+   "detail": " must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names) | FAILURES: ['C7-singular-Y-trap', 'C7-wide-box-contraction-fails', 'R1-K-bad-inverse-approximation'] | deterministic SHA256SUMS sha256: 243f9f2501655b8a2dc24516179c0f3320128725910ad4d3a9048e03ef36be1a",
+   "runtime_s": 1.2
+  },
+  {
+   "id": "A-04",
+   "suite": "A",
+   "group": "A",
+   "name": "containment trusts generator endpoints",
+   "file": "mv/verifier.py",
+   "status": "CAUGHT",
+   "detector": "selftest",
+   "detail": " | FAILURES: ['C6-S1-radius-understated', 'C6-S2-inward-rounding', 'C6-S2-cubic-interior-extremum', 'C6-rational-den-sign-misdeclared', 'R1-B-rational-den-vanishes-in-box', 'R1-B-rational-delta-zero'] | deterministic SHA256SUMS sha256: 9648118f121cbca2800a45d336284e111a628bbbb9c634d664e2b7f2df89991d",
+   "runtime_s": 1.2
+  },
+  {
+   "id": "A-05",
+   "suite": "A",
+   "group": "A",
+   "name": "modular cert accepts any degree set",
+   "file": "mv/irreducible.py",
+   "status": "CAUGHT",
+   "detector": "selftest",
+   "detail": "must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names) | FAILURES: ['C1-modular-x5mxm1-p2-only', 'C5-x4p1-modular-fails', 'C5-biquadratic-via-modular-fails'] | deterministic SHA256SUMS sha256: c5f73350116ded875f12a523da4828f309d78e8192a3c4b6bf427c01fecf1347",
+   "runtime_s": 1.2
+  },
+  {
+   "id": "A-06",
+   "suite": "A",
+   "group": "A",
+   "name": "lowdeg skips rational-root search",
+   "file": "mv/irreducible.py",
+   "status": "CAUGHT",
+   "detector": "selftest",
+   "detail": "ust be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names) | FAILURES: ['C1-lowdeg-reducible-x2m4', 'C5-CFIELD-reducible-x2m3xp2', 'R1-I-cubic-rational-root-1/2'] | deterministic SHA256SUMS sha256: 5114aa4b511cd00cd67567611d8ed673f0c697f8ef28bbbfed16d7c8fcd9c22a",
+   "runtime_s": 1.2
+  },
+  {
+   "id": "A-07",
+   "suite": "A",
+   "group": "A",
+   "name": "biquadratic skips non-square test",
+   "file": "mv/irreducible.py",
+   "status": "CAUGHT",
+   "detector": "selftest",
+   "detail": "SS  [7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names) | FAILURES: ['C1-biquadratic-ab-square', 'R1-I-biquadratic-a-equals-b'] | deterministic SHA256SUMS sha256: cb641577fbc7293bdc58835ba72758ff4c1ceeb5a9f9b9a2a03178b56121febb",
+   "runtime_s": 1.2
+  },
+  {
+   "id": "A-08",
+   "suite": "A",
+   "group": "A",
+   "name": "QSQRT accepts d = 1",
+   "file": "mv/qsqrt.py",
+   "status": "CAUGHT",
+   "detector": "selftest",
+   "detail": "  criterion (R3-M0) PASS  [7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names) | FAILURES: ['C9-rep-d1-rejected'] | deterministic SHA256SUMS sha256: 1c9b5b5a8b02301e986aaaa66e068f66f6fec52ccf3174b9f2bfc8144fbb4366",
+   "runtime_s": 1.1
+  },
+  {
+   "id": "A-09",
+   "suite": "A",
+   "group": "A",
+   "name": "QSQRT normalize ignores squares",
+   "file": "mv/qsqrt.py",
+   "status": "CAUGHT",
+   "detector": "selftest",
+   "detail": " inside the bundle (no traversal, absolute, drive or subdirectory names) | FAILURES: ['C9-normalize-4/9-is-QQ', 'C9-normalize-4/9-claimed-QSQRT-d1', 'C9-normalize-1-is-QQ', 'M1-lam2=3/8-m=2-rational'] | deterministic SHA256SUMS sha256: cc973d5b8ed6246c4bcf96f2dfed7894857bbbc48d6156ee67e6360b272ee524",
+   "runtime_s": 1.3
+  },
+  {
+   "id": "A-10",
+   "suite": "A",
+   "group": "A",
+   "name": "M0 skips the trust anchor comparison",
+   "file": "m0_provenance.py",
+   "status": "CAUGHT",
+   "detector": "selftest",
+   "detail": "M0) PASS  [7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names) | FAILURES: ['M0-mismatched-anchor', 'M0-consistent-replacement'] | deterministic SHA256SUMS sha256: 26f8c1fb40bc8d266dbf4e5f779ce3a257de92935ec080bb2e0ba121815564c6",
+   "runtime_s": 1.1
+  },
+  {
+   "id": "A-11",
+   "suite": "A",
+   "group": "A",
+   "name": "M0 accepts anchor inside bundle",
+   "file": "m0_provenance.py",
+   "status": "CAUGHT",
+   "detector": "selftest",
+   "detail": "  criterion (R3-M0) PASS  [7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names) | FAILURES: ['M0-anchor-inside-bundle'] | deterministic SHA256SUMS sha256: 2f69bb34e72562bcf0025d8148c8f82bf014f9dbe4ed01a0ec171649292c4ee4",
+   "runtime_s": 1.3
+  },
+  {
+   "id": "A-12",
+   "suite": "A",
+   "group": "A",
+   "name": "M0 ignores per-file mismatch",
+   "file": "m0_provenance.py",
+   "status": "CAUGHT",
+   "detector": "selftest",
+   "detail": "ndle (no traversal, absolute, drive or subdirectory names) | FAILURES: ['M0-file-tampered', 'R2-M0-manifest-replaced-after-read', 'R2-M0-input-now-tampered', 'R2-M0-partial-failure-returns-no-inputs'] | deterministic SHA256SUMS sha256: 5edbef689e60136efe54172cb484a4f16c170c01b5c845fe348d20474651eeb7",
+   "runtime_s": 1.3
+  },
+  {
+   "id": "A-13",
+   "suite": "A",
+   "group": "A",
+   "name": "Sturm count off by one",
+   "file": "mv/poly.py",
+   "status": "CAUGHT",
+   "detector": "selftest",
+   "detail": "tors-null', 'R2-F3-generators-not-list', 'R2-F3-generator-missing-p', 'R2-F3-generator-not-dict', 'R2-F3-generator-interval-3-entries', 'R2-F3-generator-interval-1-entry', 'R2-F3-one-valid-generator'] | deterministic SHA256SUMS sha256: c63c51103b19024a5610ecb8d6a902be3362b553d160a398ed9f1e87e895c59f",
+   "runtime_s": 1.2
+  },
+  {
+   "id": "A-14",
+   "suite": "A",
+   "group": "A",
+   "name": "crossing uniqueness ignores derivative",
+   "file": "mv/verifier.py",
+   "status": "CAUGHT",
+   "detector": "selftest",
+   "detail": "  criterion (R3-M0) PASS  [7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names) | FAILURES: ['C7-crossing1d-two-roots'] | deterministic SHA256SUMS sha256: 59383b3d6ae1d34cb2ab14259719f61dacdd5090ed300de088e60b134d404efc",
+   "runtime_s": 1.3
+  },
+  {
+   "id": "A-15",
+   "suite": "A",
+   "group": "A",
+   "name": "crossing existence ignores endpoint signs",
+   "file": "mv/verifier.py",
+   "status": "CAUGHT",
+   "detector": "selftest",
+   "detail": "  criterion (R3-M0) PASS  [7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names) | FAILURES: ['C7-crossing1d-two-roots'] | deterministic SHA256SUMS sha256: b9da1031978391a6fcdb1d4c3daaad1e905c3fb63db50c6c6c0947750adbc603",
+   "runtime_s": 1.3
+  },
+  {
+   "id": "A-16",
+   "suite": "A",
+   "group": "A",
+   "name": "tiling ignores gaps",
+   "file": "mv/boxcheck.py",
+   "status": "CAUGHT",
+   "detector": "selftest",
+   "detail": "(R3-M0) PASS  [7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names) | FAILURES: ['X-tiling-gap', 'R1-B-declared-subdivision-gap'] | deterministic SHA256SUMS sha256: 359f7ed3ed1dea2c8c09315957bfcc96b5e6be61a94e4fdeaa124ed8cdeb105a",
+   "runtime_s": 1.2
+  },
+  {
+   "id": "A-17",
+   "suite": "A",
+   "group": "A",
+   "name": "tiling ignores overlaps",
+   "file": "mv/boxcheck.py",
+   "status": "CAUGHT",
+   "detector": "selftest",
+   "detail": "es]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names) | FAILURES: ['X-tiling-overlap-and-gap-equal-volume', 'R1-B-tiling-duplicate-boxes'] | deterministic SHA256SUMS sha256: 74949688adb0c23e1d5468cd8dd84f743f4990c93312dfdb176fc7fae61df193",
+   "runtime_s": 1.3
+  },
+  {
+   "id": "A-18",
+   "suite": "A",
+   "group": "A",
+   "name": "AEVAL keeps wrong factor on split",
+   "file": "mv/aeval.py",
+   "status": "CAUGHT",
+   "detector": "selftest",
+   "detail": "-1-pos', 'C4-reducible-quartic-x2m3-zero', 'C4-reducible-quartic-x2m2-pos', 'R1-A-adversarial-factor-cofactor-kept', 'R1-A-adversarial-factor-theta-3-zero', 'R1-A-adversarial-factor-wrong-zero-claim'] | deterministic SHA256SUMS sha256: ba2c8f69dab24d4965bffd9588106d7265591dfe9e3dba8e930f827747d205ec",
+   "runtime_s": 1.3
+  },
+  {
+   "id": "A-19",
+   "suite": "A",
+   "group": "A",
+   "name": "Bernstein accepts min >= -1/10",
+   "file": "mv/boxcheck.py",
+   "status": "CAUGHT",
+   "detector": "selftest",
+   "detail": "  criterion (R3-M0) PASS  [7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names) | FAILURES: ['C6-S2-cubic-interior-extremum'] | deterministic SHA256SUMS sha256: 27046b34751cb8755af70a57b0a6d2a6a356cc3b13aff2005968f11ad7aa52d2",
+   "runtime_s": 1.2
+  },
+  {
+   "id": "A-20",
+   "suite": "A",
+   "group": "A",
+   "name": "rational containment ignores den sign",
+   "file": "mv/boxcheck.py",
+   "status": "CAUGHT",
+   "detector": "selftest",
+   "detail": "criterion (R3-M0) PASS  [7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names) | FAILURES: ['C6-rational-negative-den-normalized'] | deterministic SHA256SUMS sha256: 326bc3e47784ab573c7f17368310a18f9f02f9172417cae0cc4b09c3724943e3",
+   "runtime_s": 1.3
+  },
+  {
+   "id": "A-21",
+   "suite": "A",
+   "group": "A",
+   "name": "dependency rule ignored",
+   "file": "mv/verifier.py",
+   "status": "CAUGHT",
+   "detector": "selftest",
+   "detail": "d', 'B-E-dependency-on-duplicated-id', 'B-H-transitive-dependency', 'B-K-dependent-of-cycle', 'B-M-missing-dependency', 'B-N-domain-broader-than-dependency', 'B-O-dependency-on-malformed-certificate'] | deterministic SHA256SUMS sha256: 6e69fa7c89efb071f3af486439d9997e29b0d2a37a9e64d65fbfcd55c4f90474",
+   "runtime_s": 1.3
+  },
+  {
+   "id": "A-22",
+   "suite": "A",
+   "group": "A",
+   "name": "generator interval check skipped",
+   "file": "mv/aeval.py",
+   "status": "CAUGHT",
+   "detector": "selftest",
+   "detail": "  criterion (R3-M0) PASS  [7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names) | FAILURES: ['C3-primitive-wrong-root'] | deterministic SHA256SUMS sha256: 507f91a4084e6c7271a1dc63e921bf95bb16ee81f4cf74fd11c6399d7df00b60",
+   "runtime_s": 1.3
+  },
+  {
+   "id": "A-23",
+   "suite": "A",
+   "group": "A",
+   "name": "q_slice branch check skipped",
+   "file": "mv/verifier.py",
+   "status": "CAUGHT",
+   "detector": "selftest",
+   "detail": "  criterion (R3-M0) PASS  [7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names) | FAILURES: ['M1-S3-wrong-branch'] | deterministic SHA256SUMS sha256: 502b5aa741cf8ef69c4126f9cec62df0a7c119c0a885611daa4c71239a6285f3",
+   "runtime_s": 1.3
+  },
+  {
+   "id": "A-24",
+   "suite": "A",
+   "group": "A",
+   "name": "float accepted",
+   "file": "canon.py",
+   "status": "CAUGHT",
+   "detector": "selftest",
+   "detail": "  criterion (R3-M0) PASS  [7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names) | FAILURES: ['X-float-rejected'] | deterministic SHA256SUMS sha256: 4b3a26fde3b21f1433af00b3e02a355fa11e2b83e57ecbf28c07972c7f46f447",
+   "runtime_s": 1.2
+  },
+  {
+   "id": "A-25",
+   "suite": "A",
+   "group": "A",
+   "name": "R1 F1: empty claims list allowed",
+   "file": "mv/verifier.py",
+   "status": "CAUGHT",
+   "detector": "selftest",
+   "detail": "  criterion (R3-M0) PASS  [7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names) | FAILURES: ['R1-F1-claims-empty'] | deterministic SHA256SUMS sha256: 0510df96d924180c0ff6e3ac38702761877191d477ff8f5985e01466801d690b",
+   "runtime_s": 1.2
+  },
+  {
+   "id": "A-26",
+   "suite": "A",
+   "group": "A",
+   "name": "R1 F1: unknown sub-claims allowed",
+   "file": "mv/verifier.py",
+   "status": "CAUGHT",
+   "detector": "selftest",
+   "detail": " be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names) | FAILURES: ['R1-F1-claims-blank', 'R1-F1-claims-unknown', 'R1-F1-claims-mixed', 'R1-F1-claims-lowercase'] | deterministic SHA256SUMS sha256: 1bb77ffe1f984f5bdf11757e45e269737cb7036deda71548d8f52bfbc37a35ea",
+   "runtime_s": 1.4
+  },
+  {
+   "id": "A-27",
+   "suite": "A",
+   "group": "A",
+   "name": "R1 F1: duplicate sub-claims allowed",
+   "file": "mv/verifier.py",
+   "status": "CAUGHT",
+   "detector": "selftest",
+   "detail": "  criterion (R3-M0) PASS  [7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names) | FAILURES: ['R1-F1-claims-duplicate'] | deterministic SHA256SUMS sha256: b43c3875b437df17b4dd0547f26f1221b3a968123a3f0f789c4175c960012a06",
+   "runtime_s": 1.4
+  },
+  {
+   "id": "A-28",
+   "suite": "A",
+   "group": "A",
+   "name": "R1 F2: duplicate ids not detected",
+   "file": "mv/verifier.py",
+   "status": "CAUGHT",
+   "detector": "selftest",
+   "detail": "rectory names) | FAILURES: ['B-A-identical-ids-both-valid', 'B-B-invalid-then-valid-duplicate', 'B-C-valid-then-invalid-duplicate', 'B-E-dependency-on-duplicated-id', 'B-G-case-insensitive-duplicate'] | deterministic SHA256SUMS sha256: d927f572777cba39b14f4e8316d6e6f0da657cedc0a0b8b3b59560af87c611e0",
+   "runtime_s": 1.4
+  },
+  {
+   "id": "A-29",
+   "suite": "A",
+   "group": "A",
+   "name": "R1 F2: case-sensitive duplicate check",
+   "file": "mv/verifier.py",
+   "status": "CAUGHT",
+   "detector": "selftest",
+   "detail": "  criterion (R3-M0) PASS  [7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names) | FAILURES: ['B-G-case-insensitive-duplicate'] | deterministic SHA256SUMS sha256: 051da165fa6f5dacb76adea9983b1416f341fea7a7433d88e004587519281156",
+   "runtime_s": 1.4
+  },
+  {
+   "id": "A-30",
+   "suite": "A",
+   "group": "A",
+   "name": "R1 F2: invalid ids accepted",
+   "file": "mv/verifier.py",
+   "status": "CAUGHT",
+   "detector": "selftest",
+   "detail": "  criterion (R3-M0) PASS  [7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names) | FAILURES: ['B-D2-empty-and-space-ids'] | deterministic SHA256SUMS sha256: 68a830ca5183022684bd1a81fde1abbbc334aece7a694abb21ae5fe567882294",
+   "runtime_s": 1.4
+  },
+  {
+   "id": "A-31",
+   "suite": "A",
+   "group": "A",
+   "name": "R1 D3: dependencies not transitive",
+   "file": "mv/verifier.py",
+   "status": "CAUGHT",
+   "detector": "selftest",
+   "detail": ") PASS  [7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names) | FAILURES: ['B-H-transitive-dependency', 'B-K-dependent-of-cycle'] | deterministic SHA256SUMS sha256: f745edc02a502cfdecd9c4988549afed4e85fea99407d89aec7204d9b2ba16b6",
+   "runtime_s": 1.4
+  },
+  {
+   "id": "A-32",
+   "suite": "A",
+   "group": "A",
+   "name": "R1 D4: cycles not rejected",
+   "file": "mv/verifier.py",
+   "status": "CAUGHT",
+   "detector": "selftest",
+   "detail": "",
+   "runtime_s": 0.8
+  },
+  {
+   "id": "A-33",
+   "suite": "A",
+   "group": "A",
+   "name": "R1 D5: ragged matrices accepted",
+   "file": "mv/verifier.py",
+   "status": "CAUGHT",
+   "detector": "selftest",
+   "detail": "  criterion (R3-M0) PASS  [7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names) | FAILURES: ['R1-K-Y-ragged', 'R1-M-ragged-rank'] | deterministic SHA256SUMS sha256: 811f1bb5522ffa147992840f740f0d90adf538e8cb0ba967a6740901db3d04d1",
+   "runtime_s": 1.4
+  },
+  {
+   "id": "A-34",
+   "suite": "A",
+   "group": "A",
+   "name": "R1 D7: negative indices accepted",
+   "file": "mv/verifier.py",
+   "status": "CAUGHT",
+   "detector": "selftest",
+   "detail": "0) PASS  [7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names) | FAILURES: ['R1-M-minor-negative-index', 'R1-M-minor-bool-index'] | deterministic SHA256SUMS sha256: 1e2729edd058e3401cb82d81e3eb9d242f8101d5ece19a2e3a14e234f952c04f",
+   "runtime_s": 1.3
+  },
+  {
+   "id": "A-35",
+   "suite": "A",
+   "group": "A",
+   "name": "R1 D8: bool exponents accepted",
+   "file": "mv/mpoly.py",
+   "status": "CAUGHT",
+   "detector": "selftest",
+   "detail": "  criterion (R3-M0) PASS  [7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names) | FAILURES: ['R1-B-exponent-bool'] | deterministic SHA256SUMS sha256: 654482f8e6ea611f3e48d0675738dc43fe8dcb42f2bff388d893820c7a14278e",
+   "runtime_s": 1.3
+  },
+  {
+   "id": "A-36",
+   "suite": "A",
+   "group": "A",
+   "name": "R1 D9: unknown inequality bound accepted",
+   "file": "mv/verifier.py",
+   "status": "CAUGHT",
+   "detector": "selftest",
+   "detail": "[7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names) | FAILURES: ['R1-B-inequality-unknown-bound', 'R1-B-inequality-unknown-op'] | deterministic SHA256SUMS sha256: b9e452da87ec52cb49c88a5aca1c04d2e94f49baa42b17ed256813c2423441d9",
+   "runtime_s": 1.2
+  },
+  {
+   "id": "A-37",
+   "suite": "A",
+   "group": "A",
+   "name": "R1: unknown sign string accepted",
+   "file": "mv/verifier.py",
+   "status": "CAUGHT",
+   "detector": "selftest",
+   "detail": "  criterion (R3-M0) PASS  [7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names) | FAILURES: ['R1-B-unknown-sign-string'] | deterministic SHA256SUMS sha256: 8827658467e49aea81bdf3083f2ba9c25253d3ac2ec8b635d71c22c65a6074c1",
+   "runtime_s": 1.3
+  },
+  {
+   "id": "A-38",
+   "suite": "A",
+   "group": "A",
+   "name": "R1 D12: depth cap removed",
+   "file": "mv/verifier.py",
+   "status": "CAUGHT",
+   "detector": "selftest",
+   "detail": "  criterion (R3-M0) PASS  [7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names) | FAILURES: ['R1-B-max-depth-over-cap'] | deterministic SHA256SUMS sha256: 3a73614c584c067de87c90b5ddab434f7b5cf85df4388a9873d26b2caf4c88f5",
+   "runtime_s": 1.3
+  },
+  {
+   "id": "A-39",
+   "suite": "A",
+   "group": "A",
+   "name": "R1 M0: duplicate manifest entries accepted",
+   "file": "m0_provenance.py",
+   "status": "CAUGHT",
+   "detector": "selftest",
+   "detail": ") PASS  [7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names) | FAILURES: ['R1-M0-duplicate-entry', 'R1-M0-duplicate-entry-case'] | deterministic SHA256SUMS sha256: a117d92643128d38dc11685f8183a85256c6f8ee5f0f916035156b1964f69915",
+   "runtime_s": 1.3
+  },
+  {
+   "id": "A-40",
+   "suite": "A",
+   "group": "A",
+   "name": "R1 M0: drive/absolute names accepted",
+   "file": "m0_provenance.py",
+   "status": "CAUGHT",
+   "detector": "selftest",
+   "detail": "  criterion (R3-M0) PASS  [7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names) | FAILURES: ['R1-M0-drive-qualified'] | deterministic SHA256SUMS sha256: e943faf5a1748c0e13eb5eb37c2cab7fcbdb26ff6188467b7c4f4a3a0662791c",
+   "runtime_s": 1.3
+  },
+  {
+   "id": "A-41",
+   "suite": "A",
+   "group": "A",
+   "name": "R2 F3: empty generator list allowed",
+   "file": "mv/verifier.py",
+   "status": "CAUGHT",
+   "detector": "selftest",
+   "detail": "le name inside the bundle (no traversal, absolute, drive or subdirectory names) | FAILURES: ['R2-F3-generators-empty', 'R2-F3-generators-missing', 'R2-F3-generators-null', 'R2-F3-generators-not-list'] | deterministic SHA256SUMS sha256: f06a870e2eef1e6c08125c3a621c5182a136404ddaf968f26827aa8d648ee641",
+   "runtime_s": 1.4
+  },
+  {
+   "id": "A-42",
+   "suite": "A",
+   "group": "A",
+   "name": "R2 F3: extra interval entries ignored",
+   "file": "mv/verifier.py",
+   "status": "CAUGHT",
+   "detector": "selftest",
+   "detail": "e name inside the bundle (no traversal, absolute, drive or subdirectory names) | FAILURES: ['R2-F3-generator-interval-3-entries', 'R2-F3-aeval-interval-3-entries', 'R2-F3-crossing-interval-3-entries'] | deterministic SHA256SUMS sha256: a4abdb13bd0b08a7f1eb06fc027d6975f4212dfab89e9b971880c23965d9b1a6",
+   "runtime_s": 1.4
+  },
+  {
+   "id": "A-43",
+   "suite": "A",
+   "group": "A",
+   "name": "R2 F3: empty evidence lists allowed",
+   "file": "mv/verifier.py",
+   "status": "CAUGHT",
+   "detector": "selftest",
+   "detail": "irectory names) | FAILURES: ['R2-F3-generators-empty', 'R2-F3-subdivision-empty', 'R2-F3-enclosure-subdivision-empty', 'R2-F3-tiling-leaves-empty', 'R2-F3-rhs-product-empty', 'R2-F3-minor-rows-empty'] | deterministic SHA256SUMS sha256: a667b74119e6d00f1c715eb4338310e389a0410ce41a0d70973dc2d9de052ef6",
+   "runtime_s": 1.3
+  },
+  {
+   "id": "A-44",
+   "suite": "A",
+   "group": "A",
+   "name": "R2: empty batch passes structure",
+   "file": "mv/verifier.py",
+   "status": "CAUGHT",
+   "detector": "selftest",
+   "detail": "  criterion (R3-M0) PASS  [7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names) | FAILURES: ['B-R2-empty-batch'] | deterministic SHA256SUMS sha256: 656eb6796ce02813b7785d78f511b2ab56d62ec0dc0563144460b6990d604aa7",
+   "runtime_s": 1.3
+  },
+  {
+   "id": "A-45",
+   "suite": "A",
+   "group": "A",
+   "name": "R2: malformed input_hashes accepted",
+   "file": "mv/verifier.py",
+   "status": "CAUGHT",
+   "detector": "selftest",
+   "detail": "  criterion (R3-M0) PASS  [7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names) | FAILURES: ['R2-F3-input-hashes-malformed'] | deterministic SHA256SUMS sha256: e2a110494a5f12d6656a826ee28b04489f2c5ce643ff2e1079f885026fefadeb",
+   "runtime_s": 1.3
+  },
+  {
+   "id": "A-46",
+   "suite": "A",
+   "group": "A",
+   "name": "R2 F4: manifest re-read after hashing (TOCTOU)",
+   "file": "m0_provenance.py",
+   "status": "CAUGHT",
+   "detector": "selftest",
+   "detail": " criterion (R3-M0) PASS  [7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names) | FAILURES: ['R2-M0-manifest-replaced-after-read'] | deterministic SHA256SUMS sha256: 330041b03ba9ff2c5df9497a66a854b7429d3081c3bc545952a8e7807bf89029",
+   "runtime_s": 1.3
+  },
+  {
+   "id": "A-47",
+   "suite": "A",
+   "group": "A",
+   "name": "R2 F4: replaced input not detected",
+   "file": "m0_provenance.py",
+   "status": "CAUGHT",
+   "detector": "unit tests",
+   "detail": "Ran 213 tests in 143.950s | FAILED (failures=1, skipped=7)",
+   "failing_tests": [
+    "test_input_atomically_replaced_during_read_detected"
+   ],
+   "runtime_s": 146.1
+  },
+  {
+   "id": "A-48",
+   "suite": "A",
+   "group": "A",
+   "name": "R2 F4: inputs returned on failure",
+   "file": "m0_provenance.py",
+   "status": "CAUGHT",
+   "detector": "selftest",
+   "detail": "erion (R3-M0) PASS  [7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names) | FAILURES: ['R2-M0-partial-failure-returns-no-inputs'] | deterministic SHA256SUMS sha256: c0d73eae10110dfcd4684e9513803620669e2c31fe31c062913ee8a585c6053c",
+   "runtime_s": 1.3
+  },
+  {
+   "id": "A-49",
+   "suite": "A",
+   "group": "A",
+   "name": "R3: manifest name not validated",
+   "file": "m0_provenance.py",
+   "status": "CAUGHT",
+   "detector": "selftest",
+   "detail": "es) | FAILURES: ['R3-M0-manifest-name-traversal', 'R3-M0-manifest-name-subdir', 'R3-M0-manifest-name-backslash', 'R3-M0-manifest-name-drive', 'R3-M0-manifest-name-dotdot', 'R3-M0-manifest-name-empty'] | deterministic SHA256SUMS sha256: 5c78a80d927f7a3e6666ae89595b0b52b05a336be48db89d8ea3d1ad8e66f5cc",
+   "runtime_s": 1.3
+  },
+  {
+   "id": "A-50",
+   "suite": "A",
+   "group": "A",
+   "name": "R3: manifest read outside containment",
+   "file": "m0_provenance.py",
+   "status": "CAUGHT",
+   "detector": "selftest",
+   "detail": " criterion (R3-M0) PASS  [7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names) | FAILURES: ['R2-M0-manifest-replaced-after-read'] | deterministic SHA256SUMS sha256: b0256ab2bfbd1b81a534736d2fcd4ad7a8682ab90ef3e27b7943c8183c91e3b5",
+   "runtime_s": 1.3
+  },
+  {
+   "id": "A-51",
+   "suite": "A",
+   "group": "A",
+   "name": "R1 M0: ambiguous anchor accepted",
+   "file": "m0_provenance.py",
+   "status": "CAUGHT",
+   "detector": "selftest",
+   "detail": "  criterion (R3-M0) PASS  [7 fixtures]  R3: manifest must be a plain file name inside the bundle (no traversal, absolute, drive or subdirectory names) | FAILURES: ['R1-M0-both-anchor-forms'] | deterministic SHA256SUMS sha256: f2c1bc06b1eb6831581c438d2f61647797732b4b96c8b45d9098fe62c1586aca",
+   "runtime_s": 1.2
+  },
+  {
+   "id": "B1-01",
+   "suite": "B",
+   "group": "B1",
+   "name": "T lam*c1 = i lt/8 instead of i lt/16",
+   "file": "mv/g5.py",
+   "status": "CAUGHT",
+   "detector": "pipeline",
+   "detail": "negative controls: 81/98 give the expected verdict | STAGE B CHECKS: FAILURES (see deterministic/) | deterministic SHA256SUMS sha256: 21ef7ef852734aa9d31138d8e47d21ed7d2067adfeab1931eba241f3b333c593",
+   "runtime_s": 85.0
+  },
+  {
+   "id": "B1-02",
+   "suite": "B",
+   "group": "B1",
+   "name": "T q = (1+eps) lt m/2 instead of /3",
+   "file": "mv/g5.py",
+   "status": "CAUGHT",
+   "detector": "pipeline",
+   "detail": "negative controls: 81/98 give the expected verdict | STAGE B CHECKS: FAILURES (see deterministic/) | deterministic SHA256SUMS sha256: 21ef7ef852734aa9d31138d8e47d21ed7d2067adfeab1931eba241f3b333c593",
+   "runtime_s": 85.5
+  },
+  {
+   "id": "B1-03",
+   "suite": "B",
+   "group": "B1",
+   "name": "T Ein sign flipped",
+   "file": "mv/g5.py",
+   "status": "CAUGHT",
+   "detector": "pipeline",
+   "detail": "negative controls: 91/98 give the expected verdict | STAGE B CHECKS: FAILURES (see deterministic/) | deterministic SHA256SUMS sha256: 2e8fef80a0c8cc0cd5c4b180fa76c25c43cd44395c6c659e4f426dd3acaf3a06",
+   "runtime_s": 55.3
+  },
+  {
+   "id": "B1-04",
+   "suite": "B",
+   "group": "B1",
+   "name": "T X uses Gl Fs - Fs Gl/3 (order swapped)",
+   "file": "mv/g5.py",
+   "status": "CAUGHT",
+   "detector": "pipeline",
+   "detail": "negative controls: 81/98 give the expected verdict | STAGE B CHECKS: FAILURES (see deterministic/) | deterministic SHA256SUMS sha256: 21ef7ef852734aa9d31138d8e47d21ed7d2067adfeab1931eba241f3b333c593",
+   "runtime_s": 85.7
+  },
+  {
+   "id": "B1-05",
+   "suite": "B",
+   "group": "B1",
+   "name": "T Bnum adj(S0) S^k term sign flipped",
+   "file": "mv/g5.py",
+   "status": "CAUGHT",
+   "detector": "pipeline",
+   "detail": "negative controls: 97/98 give the expected verdict | STAGE B CHECKS: FAILURES (see deterministic/) | deterministic SHA256SUMS sha256: 105c2bee970dfef113da7e083ffae5253f00ac7ecec3400ead4b8a1482b197e5",
+   "runtime_s": 188.3
+  },
+  {
+   "id": "B1-06",
+   "suite": "B",
+   "group": "B1",
+   "name": "T Bnum pi' term dropped",
+   "file": "mv/g5.py",
+   "status": "CAUGHT",
+   "detector": "pipeline",
+   "detail": "negative controls: 97/98 give the expected verdict | STAGE B CHECKS: FAILURES (see deterministic/) | deterministic SHA256SUMS sha256: 510d4df5af624e2a9531b59b8c658d302dcb225bea988ed6779484ada58b2ab2",
+   "runtime_s": 181.4
+  },
+  {
+   "id": "B1-07",
+   "suite": "B",
+   "group": "B1",
+   "name": "T F_34 = b1 instead of b2",
+   "file": "mv/g5.py",
+   "status": "CAUGHT",
+   "detector": "pipeline",
+   "detail": "negative controls: 91/98 give the expected verdict | STAGE B CHECKS: FAILURES (see deterministic/) | deterministic SHA256SUMS sha256: a519dddfbadf9ade64b9e2c4a00599ab11a51bcf6c3e9c7fe2187287db67e922",
+   "runtime_s": 49.8
+  },
+  {
+   "id": "B1-08",
+   "suite": "B",
+   "group": "B1",
+   "name": "T Gamma^4 built from sigma1",
+   "file": "mv/g5.py",
+   "status": "CAUGHT",
+   "detector": "pipeline",
+   "detail": "negative controls: 81/98 give the expected verdict | STAGE B CHECKS: FAILURES (see deterministic/) | deterministic SHA256SUMS sha256: 31f6ac0a3dc2ceb4cd40ee32e5b78106a734fe11434ffa696ac22afc1275709f",
+   "runtime_s": 78.9
+  },
+  {
+   "id": "B1-09",
+   "suite": "B",
+   "group": "B1",
+   "name": "T eta_00 = +1",
+   "file": "mv/g5.py",
+   "status": "CAUGHT",
+   "detector": "pipeline",
+   "detail": "negative controls: 81/98 give the expected verdict | STAGE B CHECKS: FAILURES (see deterministic/) | deterministic SHA256SUMS sha256: 2f6eac3a985f4018b481106b82bf86cfdf66b727fca1a2e5fd82b60fd3a24caa",
+   "runtime_s": 69.2
+  },
+  {
+   "id": "B1-10",
+   "suite": "B",
+   "group": "B1",
+   "name": "T M uses Gamma^{a0k} (code Mmat sign)",
+   "file": "mv/g5.py",
+   "status": "CAUGHT",
+   "detector": "pipeline",
+   "detail": "negative controls: 97/98 give the expected verdict | STAGE B CHECKS: FAILURES (see deterministic/) | deterministic SHA256SUMS sha256: 564362fcee60dfaf3119163e49b27fdbce1fb93607e0c009b15d356bd5797b3d",
+   "runtime_s": 190.4
+  },
+  {
+   "id": "B1-11",
+   "suite": "B",
+   "group": "B1",
+   "name": "T S^rho q-term coefficient i q instead of i q/2",
+   "file": "mv/g5.py",
+   "status": "CAUGHT",
+   "detector": "pipeline",
+   "detail": "negative controls: 81/98 give the expected verdict | STAGE B CHECKS: FAILURES (see deterministic/) | deterministic SHA256SUMS sha256: 21ef7ef852734aa9d31138d8e47d21ed7d2067adfeab1931eba241f3b333c593",
+   "runtime_s": 86.9
+  },
+  {
+   "id": "B1-12",
+   "suite": "B",
+   "group": "B1",
+   "name": "T chart K top block sign flipped",
+   "file": "mv/g5_claims.py",
+   "status": "CAUGHT",
+   "detector": "pipeline",
+   "detail": "negative controls: 89/98 give the expected verdict | STAGE B CHECKS: FAILURES (see deterministic/) | deterministic SHA256SUMS sha256: bef3a73ad4e3be02a120578a0393e224c7b4a629f8ca04770b1d4059ffa33592",
+   "runtime_s": 44.3
+  },
+  {
+   "id": "B1-13",
+   "suite": "B",
+   "group": "B1",
+   "name": "C LLdag comparison skipped",
+   "file": "mv/g5_claims.py",
+   "status": "CAUGHT",
+   "detector": "pipeline",
+   "detail": "negative controls: 97/98 give the expected verdict | STAGE B CHECKS: FAILURES (see deterministic/) | deterministic SHA256SUMS sha256: 55bc7a0d94e38a4d8de4976fd82a6ac786d169b5811f27664999dad45ced20d4",
+   "runtime_s": 188.8
+  },
+  {
+   "id": "B1-14",
+   "suite": "B",
+   "group": "B1",
+   "name": "C reduction comparison skipped",
+   "file": "mv/g5_claims.py",
+   "status": "CAUGHT",
+   "detector": "unit tests",
+   "detail": "Ran 185 tests in 173.671s | FAILED (failures=1, skipped=5)",
+   "failing_tests": [
+    "test_reduction_rejects_wrong_C1"
+   ],
+   "runtime_s": 366.0
+  },
+  {
+   "id": "B1-15",
+   "suite": "B",
+   "group": "B1",
+   "name": "C detS0 factorization not compared",
+   "file": "mv/g5_claims.py",
+   "status": "CAUGHT",
+   "detector": "pipeline",
+   "detail": "negative controls: 96/98 give the expected verdict | STAGE B CHECKS: FAILURES (see deterministic/) | deterministic SHA256SUMS sha256: bf8b9d9c85f76a415c0a890b161787a3ea2bcde0253dd83a142305300ceee1c8",
+   "runtime_s": 191.7
+  },
+  {
+   "id": "B1-16",
+   "suite": "B",
+   "group": "B1",
+   "name": "C detS0 box: factor sign not required",
+   "file": "mv/g5_claims.py",
+   "status": "CAUGHT",
+   "detector": "unit tests",
+   "detail": "Ran 185 tests in 176.954s | FAILED (failures=1, skipped=5)",
+   "failing_tests": [
+    "test_detS0_box_unproven_sign_is_inconclusive"
+   ],
+   "runtime_s": 372.1
+  },
+  {
+   "id": "B1-17",
+   "suite": "B",
+   "group": "B1",
+   "name": "C zero-block check skipped",
+   "file": "mv/g5_claims.py",
+   "status": "CAUGHT",
+   "detector": "pipeline",
+   "detail": "negative controls: 96/98 give the expected verdict | STAGE B CHECKS: FAILURES (see deterministic/) | deterministic SHA256SUMS sha256: b55f31bb20ce1e96b64970b14350ab1f164995d9e907015fbab4db6a5b4591ea",
+   "runtime_s": 192.1
+  },
+  {
+   "id": "B1-18",
+   "suite": "B",
+   "group": "B1",
+   "name": "C R8 uses 4x4 minors (vacuous)",
+   "file": "mv/g5_claims.py",
+   "status": "CAUGHT",
+   "detector": "unit tests",
+   "detail": "Ran 185 tests in 174.137s | FAILED (failures=1, skipped=5)",
+   "failing_tests": [
+    "test_R8_rejects_rank3_block"
+   ],
+   "runtime_s": 361.7
+  },
+  {
+   "id": "B1-19",
+   "suite": "B",
+   "group": "B1",
+   "name": "C dispersion middle block not compared",
+   "file": "mv/g5_claims.py",
+   "status": "CAUGHT",
+   "detector": "pipeline",
+   "detail": "negative controls: 97/98 give the expected verdict | STAGE B CHECKS: FAILURES (see deterministic/) | deterministic SHA256SUMS sha256: 583c54afad1c39a054004327fad82622c7038d22d6833ac65f6febe1e8a14960",
+   "runtime_s": 193.8
+  },
+  {
+   "id": "B1-20",
+   "suite": "B",
+   "group": "B1",
+   "name": "C frozen lc comparison skipped",
+   "file": "mv/g5_claims.py",
+   "status": "CAUGHT",
+   "detector": "pipeline",
+   "detail": "negative controls: 97/98 give the expected verdict | STAGE B CHECKS: FAILURES (see deterministic/) | deterministic SHA256SUMS sha256: 604db56bd81d4edf06723e5a03aa6a36c95fcd8475f50656cb094f89ff2a1ac8",
+   "runtime_s": 190.4
+  },
+  {
+   "id": "B1-21",
+   "suite": "B",
+   "group": "B1",
+   "name": "C frozen double-root check skipped",
+   "file": "mv/g5_claims.py",
+   "status": "CAUGHT",
+   "detector": "pipeline",
+   "detail": "negative controls: 97/98 give the expected verdict | STAGE B CHECKS: FAILURES (see deterministic/) | deterministic SHA256SUMS sha256: be2fed6b3f4967fcc048374036cfd55beed041ef0d23d04c6e1c45d013fe60a8",
+   "runtime_s": 190.1
+  },
+  {
+   "id": "B1-22",
+   "suite": "B",
+   "group": "B1",
+   "name": "C dependence claims ignored",
+   "file": "mv/g5_claims.py",
+   "status": "CAUGHT",
+   "detector": "pipeline",
+   "detail": "negative controls: 92/98 give the expected verdict | STAGE B CHECKS: FAILURES (see deterministic/) | deterministic SHA256SUMS sha256: 708112503e76398ad9a6b5887400fae88ab6a4ee3631fcbad3ae23e808bd6e52",
+   "runtime_s": 190.5
+  },
+  {
+   "id": "B1-23",
+   "suite": "B",
+   "group": "B1",
+   "name": "C input hash mismatch ignored",
+   "file": "mv/verifier.py",
+   "status": "CAUGHT",
+   "detector": "pipeline",
+   "detail": "negative controls: 97/98 give the expected verdict | STAGE B CHECKS: FAILURES (see deterministic/) | deterministic SHA256SUMS sha256: ba042eea56c400314e3e0eb5f353c954b9dab8c1443f06251d79fd16feb7f697",
+   "runtime_s": 195.2
+  },
+  {
+   "id": "B1-24",
+   "suite": "B",
+   "group": "B1",
+   "name": "C G-5 unbound claim not lowered",
+   "file": "mv/verifier.py",
+   "status": "CAUGHT",
+   "detector": "pipeline",
+   "detail": "negative controls: 97/98 give the expected verdict | STAGE B CHECKS: FAILURES (see deterministic/) | deterministic SHA256SUMS sha256: e3ef16079e7171f018a28f97874933f6a7a57dd230030c3849ce5681ed3b4406",
+   "runtime_s": 189.9
+  },
+  {
+   "id": "B1-25",
+   "suite": "B",
+   "group": "B1",
+   "name": "C QQI allowed for any claim",
+   "file": "mv/verifier.py",
+   "status": "CAUGHT",
+   "detector": "pipeline",
+   "detail": "negative controls: 97/98 give the expected verdict | STAGE B CHECKS: FAILURES (see deterministic/) | deterministic SHA256SUMS sha256: 7a085d46b43b9e613ecb5b9e936aa11461f21379a7732293191f9ca0d0f4d25f",
+   "runtime_s": 191.3
+  },
+  {
+   "id": "B1-26",
+   "suite": "B",
+   "group": "B1",
+   "name": "C ray branch not required",
+   "file": "mv/g5_claims.py",
+   "status": "CAUGHT",
+   "detector": "pipeline",
+   "detail": "negative controls: 97/98 give the expected verdict | STAGE B CHECKS: FAILURES (see deterministic/) | deterministic SHA256SUMS sha256: 4a61d3aa34f7a69282edd9edf52ff4092f805d71fe807568373f64d94df7e3c5",
+   "runtime_s": 191.6
+  },
+  {
+   "id": "B1-27",
+   "suite": "B",
+   "group": "B1",
+   "name": "C owner zip digest not compared",
+   "file": "stageb/bundle_m0.py",
+   "status": "CAUGHT",
+   "detector": "unit tests",
+   "detail": "Ran 185 tests in 170.235s | FAILED (failures=2, skipped=5)",
+   "failing_tests": [
+    "test_consistent_replacement_inside_zip_detected_by_owner_digest",
+    "test_wrong_owner_digest"
+   ],
+   "runtime_s": 365.5
+  },
+  {
+   "id": "B1-28",
+   "suite": "B",
+   "group": "B1",
+   "name": "C M0 manifest name match (not fullmatch)",
+   "file": "m0_provenance.py",
+   "status": "CAUGHT",
+   "detector": "unit tests",
+   "detail": "Ran 185 tests in 173.489s | FAILED (failures=1, skipped=5)",
+   "failing_tests": [
+    "test_trailing_newline_manifest_name_rejected"
+   ],
+   "runtime_s": 364.9
+  },
+  {
+   "id": "B2-01",
+   "suite": "B",
+   "group": "B2",
+   "name": "C B2 chart cover positivity skipped",
+   "file": "mv/g5_claims.py",
+   "status": "CAUGHT",
+   "detector": "pipeline",
+   "detail": "negative controls: 97/98 give the expected verdict | STAGE B CHECKS: FAILURES (see deterministic/) | deterministic SHA256SUMS sha256: 4ef1d5fb2cc1c2a877693d05075a941772f4d8c2d727bcf72b84c63dc0129371",
+   "runtime_s": 197.0
+  },
+  {
+   "id": "B2-02",
+   "suite": "B",
+   "group": "B2",
+   "name": "C B2 chart-2 delta factors not compared",
+   "file": "mv/g5_claims.py",
+   "status": "CAUGHT",
+   "detector": "pipeline",
+   "detail": "negative controls: 97/98 give the expected verdict | STAGE B CHECKS: FAILURES (see deterministic/) | deterministic SHA256SUMS sha256: 156b3863fa0cb4b33a2b94465106bd26a357e8644e3162d92e5ca9baced071a5",
+   "runtime_s": 193.0
+  },
+  {
+   "id": "B2-03",
+   "suite": "B",
+   "group": "B2",
+   "name": "C B2 rotation P identity not compared",
+   "file": "mv/g5_claims.py",
+   "status": "CAUGHT",
+   "detector": "pipeline",
+   "detail": "negative controls: 97/98 give the expected verdict | STAGE B CHECKS: FAILURES (see deterministic/) | deterministic SHA256SUMS sha256: e8c1cd8cd3553186756a9bc4dd87ff9c0fb14f5977af9ad255cbf94b689eabbc",
+   "runtime_s": 185.8
+  },
+  {
+   "id": "B2-04",
+   "suite": "B",
+   "group": "B2",
+   "name": "C B2 rotation spinor sign ignored",
+   "file": "mv/g5_claims.py",
+   "status": "CAUGHT",
+   "detector": "pipeline",
+   "detail": "negative controls: 97/98 give the expected verdict | STAGE B CHECKS: FAILURES (see deterministic/) | deterministic SHA256SUMS sha256: 42e18b059faebe253842b014e94d02db445ad640a2b9cc86371757b918ee50fb",
+   "runtime_s": 195.6
+  },
+  {
+   "id": "B2-05",
+   "suite": "B",
+   "group": "B2",
+   "name": "T B2 chart builder uses +L_k L_rest",
+   "file": "mv/g5.py",
+   "status": "CAUGHT",
+   "detector": "pipeline",
+   "detail": "negative controls: 98/98 give the expected verdict | STAGE B CHECKS: FAILURES (see deterministic/) | deterministic SHA256SUMS sha256: ff811971d816d3fb085fa44973fd9309977501ce6288bac08dcea627f0e5b2e2",
+   "runtime_s": 190.0
+  },
+  {
+   "id": "B3-01",
+   "suite": "B",
+   "group": "B3",
+   "name": "C B3 parity witness not compared",
+   "file": "mv/g5_claims_b3.py",
+   "status": "CAUGHT",
+   "detector": "pipeline",
+   "detail": "negative controls: 97/98 give the expected verdict | STAGE B CHECKS: FAILURES (see deterministic/) | deterministic SHA256SUMS sha256: 36d1fb28f2bfca35cb04bf6c98df6f3323fca275c8fd8b82e48151062b718df5",
+   "runtime_s": 189.1
+  },
+  {
+   "id": "B3-02",
+   "suite": "B",
+   "group": "B3",
+   "name": "C B3 B07z zero blocks not checked",
+   "file": "mv/g5_claims_b3.py",
+   "status": "CAUGHT",
+   "detector": "pipeline",
+   "detail": "negative controls: 97/98 give the expected verdict | STAGE B CHECKS: FAILURES (see deterministic/) | deterministic SHA256SUMS sha256: 6d9f1a8c8420ee413258fd1cde3a2c8bee5e43cb0ab332f4dd836374fb9e4983",
+   "runtime_s": 192.3
+  },
+  {
+   "id": "B3-03",
+   "suite": "B",
+   "group": "B3",
+   "name": "C B3 slice multiplicity not compared",
+   "file": "mv/g5_claims_b3.py",
+   "status": "CAUGHT",
+   "detector": "pipeline",
+   "detail": "negative controls: 97/98 give the expected verdict | STAGE B CHECKS: FAILURES (see deterministic/) | deterministic SHA256SUMS sha256: b84935ca32b5b9a0b36a41ffc1f71e7fe009d1b9dd446db88995d3758b59abc7",
+   "runtime_s": 191.2
+  },
+  {
+   "id": "B3-04",
+   "suite": "B",
+   "group": "B3",
+   "name": "C B3 endpoint cross-chart not compared",
+   "file": "mv/g5_claims_b3.py",
+   "status": "CAUGHT",
+   "detector": "unit tests",
+   "detail": "Ran 185 tests in 172.715s | FAILED (failures=1, skipped=5)",
+   "failing_tests": [
+    "test_endpoint_rejects_chart_disagreement"
+   ],
+   "runtime_s": 357.4
+  },
+  {
+   "id": "B3-05",
+   "suite": "B",
+   "group": "B3",
+   "name": "C B3 crossing polynomial not compared",
+   "file": "mv/g5_claims_b3.py",
+   "status": "CAUGHT",
+   "detector": "pipeline",
+   "detail": "negative controls: 97/98 give the expected verdict | STAGE B CHECKS: FAILURES (see deterministic/) | deterministic SHA256SUMS sha256: fdd98d550e1ff3119a24ed10d286bf17931af07d946d1113a05cbea11e6ae5bf",
+   "runtime_s": 183.6
+  },
+  {
+   "id": "B3-06",
+   "suite": "B",
+   "group": "B3",
+   "name": "C B3 critical root not checked",
+   "file": "mv/g5_claims_b3.py",
+   "status": "CAUGHT",
+   "detector": "pipeline",
+   "detail": "negative controls: 97/98 give the expected verdict | STAGE B CHECKS: FAILURES (see deterministic/) | deterministic SHA256SUMS sha256: 18d697054e390cedbdff38bb71b1084d6cb70a3a7845e5a2f7eb396a023b2d30",
+   "runtime_s": 183.7
+  },
+  {
+   "id": "B3-07",
+   "suite": "B",
+   "group": "B3",
+   "name": "C B3 rank sequence not compared",
+   "file": "mv/g5_claims_b3.py",
+   "status": "CAUGHT",
+   "detector": "pipeline",
+   "detail": "negative controls: 95/98 give the expected verdict | STAGE B CHECKS: FAILURES (see deterministic/) | deterministic SHA256SUMS sha256: 3598d376d6892dde020d5ed44037316cf4a7c1006b4a1e43e6a17f7727468918",
+   "runtime_s": 183.9
+  },
+  {
+   "id": "B3-08",
+   "suite": "B",
+   "group": "B3",
+   "name": "C B3 chain relation not checked",
+   "file": "mv/g5_claims_b3.py",
+   "status": "CAUGHT",
+   "detector": "pipeline",
+   "detail": "negative controls: 97/98 give the expected verdict | STAGE B CHECKS: FAILURES (see deterministic/) | deterministic SHA256SUMS sha256: 6747b79a086065032674934ac386de750935d6a584581d63bd1a271f397eed25",
+   "runtime_s": 184.6
+  },
+  {
+   "id": "B3-09",
+   "suite": "B",
+   "group": "B3",
+   "name": "T B3 QSQRT sign rule inverted",
+   "file": "mv/g5_claims_b3.py",
+   "status": "CAUGHT",
+   "detector": "unit tests",
+   "detail": "Ran 185 tests in 175.228s | FAILED (failures=4, skipped=5)",
+   "failing_tests": [
+    "test_exact_signs_in_quadratic_field"
+   ],
+   "runtime_s": 359.0
+  },
+  {
+   "id": "B3-10",
+   "suite": "B",
+   "group": "B3",
+   "name": "C B3 root class not compared",
+   "file": "mv/g5_claims_b3.py",
+   "status": "CAUGHT",
+   "detector": "pipeline",
+   "detail": "negative controls: 95/98 give the expected verdict | STAGE B CHECKS: FAILURES (see deterministic/) | deterministic SHA256SUMS sha256: d163734a017b6442c1222d6633bbc06786c9921a7f3cf747139cbc29307b0783",
+   "runtime_s": 183.9
+  },
+  {
+   "id": "B3-11",
+   "suite": "B",
+   "group": "B3",
+   "name": "C B3 S0 entries not compared",
+   "file": "mv/g5_claims_b3.py",
+   "status": "CAUGHT",
+   "detector": "pipeline",
+   "detail": "negative controls: 97/98 give the expected verdict | STAGE B CHECKS: FAILURES (see deterministic/) | deterministic SHA256SUMS sha256: 5c60c9959b148acc2d36d40f9627da3dd368a7c113ae71e6555be8375918580e",
+   "runtime_s": 188.6
+  },
+  {
+   "id": "B3-12",
+   "suite": "B",
+   "group": "B3",
+   "name": "C B3 spectral parity not compared",
+   "file": "mv/g5_claims_b3.py",
+   "status": "CAUGHT",
+   "detector": "pipeline",
+   "detail": "negative controls: 97/98 give the expected verdict | STAGE B CHECKS: FAILURES (see deterministic/) | deterministic SHA256SUMS sha256: 97a39ce33a96561e267ff12b25ac36f6d19e37f344cf53cfb2fa001f6511657c",
+   "runtime_s": 185.8
+  },
+  {
+   "id": "B3-13",
+   "suite": "B",
+   "group": "B3",
+   "name": "C B3 C1 square not compared",
+   "file": "mv/g5_claims_b3.py",
+   "status": "CAUGHT",
+   "detector": "unit tests",
+   "detail": "Ran 185 tests in 170.435s | FAILED (failures=1, skipped=5)",
+   "failing_tests": [
+    "test_C1_square_rejects_scaled_C1"
+   ],
+   "runtime_s": 358.5
+  },
+  {
+   "id": "B3-14",
+   "suite": "B",
+   "group": "B3",
+   "name": "C B3 homogeneity not compared",
+   "file": "mv/g5_claims_b3.py",
+   "status": "CAUGHT",
+   "detector": "unit tests",
+   "detail": "Ran 185 tests in 170.977s | FAILED (failures=1, skipped=5)",
+   "failing_tests": [
+    "test_homogeneity_rejects_inhomogeneous_P"
+   ],
+   "runtime_s": 361.1
+  },
+  {
+   "id": "B4-01",
+   "suite": "B",
+   "group": "B4",
+   "name": "C B4 threshold divisibility not checked",
+   "file": "mv/g5_claims_b4.py",
+   "status": "CAUGHT",
+   "detector": "pipeline",
+   "detail": "negative controls: 97/98 give the expected verdict | STAGE B CHECKS: FAILURES (see deterministic/) | deterministic SHA256SUMS sha256: 5ea32a81b70e17cc67efa83c2f07ac40c48bb3519888a92f914e7c255491e37b",
+   "runtime_s": 187.4
+  },
+  {
+   "id": "B4-02",
+   "suite": "B",
+   "group": "B4",
+   "name": "C B4 threshold interval not checked",
+   "file": "mv/g5_claims_b4.py",
+   "status": "CAUGHT",
+   "detector": "pipeline",
+   "detail": "negative controls: 97/98 give the expected verdict | STAGE B CHECKS: FAILURES (see deterministic/) | deterministic SHA256SUMS sha256: dfda93f2e41e42c6679c53cd2339b2f2e951e759b8c3f6b91f46e9cc87e9dd72",
+   "runtime_s": 187.8
+  },
+  {
+   "id": "B4-03",
+   "suite": "B",
+   "group": "B4",
+   "name": "C B4 window root count not compared",
+   "file": "mv/g5_claims_b4.py",
+   "status": "CAUGHT",
+   "detector": "pipeline",
+   "detail": "negative controls: 97/98 give the expected verdict | STAGE B CHECKS: FAILURES (see deterministic/) | deterministic SHA256SUMS sha256: f9bbf891e94cdf8b5574c9c3bc1c767901ed2fdee8ddc8e023921ce1de309f6c",
+   "runtime_s": 190.5
+  },
+  {
+   "id": "B4-04",
+   "suite": "B",
+   "group": "B4",
+   "name": "C B4 window isolation not checked",
+   "file": "mv/g5_claims_b4.py",
+   "status": "CAUGHT",
+   "detector": "pipeline",
+   "detail": "negative controls: 97/98 give the expected verdict | STAGE B CHECKS: FAILURES (see deterministic/) | deterministic SHA256SUMS sha256: efd0c1e4b5aaf433eb86511ab44fbcafd52d7ef0144261016aab6f547c57d505",
+   "runtime_s": 186.6
+  },
+  {
+   "id": "B4-05",
+   "suite": "B",
+   "group": "B4",
+   "name": "C B4 real-roots box accepts unproven",
+   "file": "mv/g5_claims_b4.py",
+   "status": "CAUGHT",
+   "detector": "pipeline",
+   "detail": "negative controls: 97/98 give the expected verdict | STAGE B CHECKS: FAILURES (see deterministic/) | deterministic SHA256SUMS sha256: e2f140782cfdcb346d104a6c91038d4d16452a2683f62dd6fdca39aedf926b4f",
+   "runtime_s": 189.2
+  },
+  {
+   "id": "B4-06",
+   "suite": "B",
+   "group": "B4",
+   "name": "C B4 real-roots box ignores d0 sign",
+   "file": "mv/g5_claims_b4.py",
+   "status": "CAUGHT",
+   "detector": "unit tests",
+   "detail": "Ran 185 tests in 172.920s | FAILED (failures=1, skipped=5)",
+   "failing_tests": [
+    "test_real_roots_box_needs_d0_sign"
+   ],
+   "runtime_s": 362.4
+  },
+  {
+   "id": "B4-07",
+   "suite": "B",
+   "group": "B4",
+   "name": "C B4 double-root y0 not checked",
+   "file": "mv/g5_claims_b4.py",
+   "status": "CAUGHT",
+   "detector": "pipeline",
+   "detail": "negative controls: 97/98 give the expected verdict | STAGE B CHECKS: FAILURES (see deterministic/) | deterministic SHA256SUMS sha256: 680343db5ead87ba0a70a1f616cb134b7f86157121ddce0bc3f257f7ba4bfffb",
+   "runtime_s": 190.0
+  },
+  {
+   "id": "B4-08",
+   "suite": "B",
+   "group": "B4",
+   "name": "C B4 double-root ranks not compared",
+   "file": "mv/g5_claims_b4.py",
+   "status": "CAUGHT",
+   "detector": "pipeline",
+   "detail": "negative controls: 97/98 give the expected verdict | STAGE B CHECKS: FAILURES (see deterministic/) | deterministic SHA256SUMS sha256: 4014fa14b1132fbb69c3bea86c8f8c7ba0e90e8731e3ab928597f1ab89b82c0a",
+   "runtime_s": 190.7
+  },
+  {
+   "id": "B4-09",
+   "suite": "B",
+   "group": "B4",
+   "name": "C B4 full-P ranks not compared",
+   "file": "mv/g5_claims_b4.py",
+   "status": "CAUGHT",
+   "detector": "pipeline",
+   "detail": "negative controls: 97/98 give the expected verdict | STAGE B CHECKS: FAILURES (see deterministic/) | deterministic SHA256SUMS sha256: 994892c4b16640f69830f97f827522ef550fe1ed9a74fba4904a7ae7a3f9ef86",
+   "runtime_s": 189.6
+  },
+  {
+   "id": "B4-10",
+   "suite": "B",
+   "group": "B4",
+   "name": "T B4 full-P uses r = tau^2",
+   "file": "mv/g5_claims_b4.py",
+   "status": "CAUGHT",
+   "detector": "pipeline",
+   "detail": "negative controls: 98/98 give the expected verdict | STAGE B CHECKS: FAILURES (see deterministic/) | deterministic SHA256SUMS sha256: 5359f5977f22bf5872fd9f1c829b0b78a771db595e818a48fd483d306e74d226",
+   "runtime_s": 186.0
+  },
+  {
+   "id": "B5-01",
+   "suite": "B",
+   "group": "B5",
+   "name": "C B5 theta exponent mapping (a + b)",
+   "file": "mv/g5_claims_b5.py",
+   "status": "CAUGHT",
+   "detector": "pipeline",
+   "detail": "negative controls: 98/98 give the expected verdict | STAGE B CHECKS: FAILURES (see deterministic/) | deterministic SHA256SUMS sha256: bfcf2a51b2c7866cbdc2cb9ec7c9422cd5ed1120f72f508fb266bb7a2e2b4640",
+   "runtime_s": 186.7
+  },
+  {
+   "id": "B5-02",
+   "suite": "B",
+   "group": "B5",
+   "name": "C B5 realification sign dropped",
+   "file": "mv/g5_claims_b5.py",
+   "status": "CAUGHT",
+   "detector": "pipeline",
+   "detail": "negative controls: 98/98 give the expected verdict | STAGE B CHECKS: FAILURES (see deterministic/) | deterministic SHA256SUMS sha256: 48cdeeb7ba749038581b9753ed5c539d4dde52a28751ba7bdfe93dc0079fc1c6",
+   "runtime_s": 188.2
+  },
+  {
+   "id": "B5-03",
+   "suite": "B",
+   "group": "B5",
+   "name": "C B5 rank not halved",
+   "file": "mv/g5_claims_b5.py",
+   "status": "CAUGHT",
+   "detector": "pipeline",
+   "detail": "negative controls: 98/98 give the expected verdict | STAGE B CHECKS: FAILURES (see deterministic/) | deterministic SHA256SUMS sha256: 8164e16dd649f4f01415536f07e6a08004d44d0209aebeaa4c295273da55fef5",
+   "runtime_s": 185.9
+  },
+  {
+   "id": "B5-04",
+   "suite": "B",
+   "group": "B5",
+   "name": "C B5 require_crossing ignored",
+   "file": "mv/g5_claims_b5.py",
+   "status": "CAUGHT",
+   "detector": "pipeline",
+   "detail": "negative controls: 97/98 give the expected verdict | STAGE B CHECKS: FAILURES (see deterministic/) | deterministic SHA256SUMS sha256: ba7f836e02a2ef54a716fff2b591eb276ef5ef7caf20233fde3b726cb12517c4",
+   "runtime_s": 187.3
+  },
+  {
+   "id": "B5-05",
+   "suite": "B",
+   "group": "B5",
+   "name": "C B5 simple-root check skipped",
+   "file": "mv/g5_claims_b5.py",
+   "status": "CAUGHT",
+   "detector": "unit tests",
+   "detail": "Ran 185 tests in 171.310s | FAILED (failures=1, skipped=5)",
+   "failing_tests": [
+    "test_crossing_needs_simple_root"
+   ],
+   "runtime_s": 360.0
+  },
+  {
+   "id": "B5-06",
+   "suite": "B",
+   "group": "B5",
+   "name": "C B5 A2_minus_y0 check skipped",
+   "file": "mv/g5_claims_b5.py",
+   "status": "CAUGHT",
+   "detector": "pipeline",
+   "detail": "negative controls: 97/98 give the expected verdict | STAGE B CHECKS: FAILURES (see deterministic/) | deterministic SHA256SUMS sha256: 58b551c81eefc1ed8450c3ff28ca112a660b2701ba16cd05a03ad08eefcd4ef4",
+   "runtime_s": 190.1
+  },
+  {
+   "id": "B5-07",
+   "suite": "B",
+   "group": "B5",
+   "name": "C B5 theta ranks not compared",
+   "file": "mv/g5_claims_b5.py",
+   "status": "CAUGHT",
+   "detector": "pipeline",
+   "detail": "negative controls: 95/98 give the expected verdict | STAGE B CHECKS: FAILURES (see deterministic/) | deterministic SHA256SUMS sha256: 47a916effe455d5dfaefc8d7607170ae85b7720ca176576ecf0707540e537997",
+   "runtime_s": 188.1
+  },
+  {
+   "id": "B5-08",
+   "suite": "B",
+   "group": "B5",
+   "name": "T B5 crossing shift r^2",
+   "file": "mv/g5_claims_b5.py",
+   "status": "CAUGHT",
+   "detector": "pipeline",
+   "detail": "negative controls: 98/98 give the expected verdict | STAGE B CHECKS: FAILURES (see deterministic/) | deterministic SHA256SUMS sha256: 48cdeeb7ba749038581b9753ed5c539d4dde52a28751ba7bdfe93dc0079fc1c6",
+   "runtime_s": 187.6
+  },
+  {
+   "id": "B5-09",
+   "suite": "B",
+   "group": "B5",
+   "name": "C B5 S^2 check skipped",
+   "file": "mv/g5_claims_b5.py",
+   "status": "CAUGHT",
+   "detector": "pipeline",
+   "detail": "negative controls: 96/98 give the expected verdict | STAGE B CHECKS: FAILURES (see deterministic/) | deterministic SHA256SUMS sha256: 779bd152bce2d620c5bd0ce551cc97133c9103a63ca7000b6c6f1ea8fd893be8",
+   "runtime_s": 189.6
+  },
+  {
+   "id": "B5-10",
+   "suite": "B",
+   "group": "B5",
+   "name": "C B5 c > 0 check skipped",
+   "file": "mv/g5_claims_b5.py",
+   "status": "CAUGHT",
+   "detector": "pipeline",
+   "detail": "negative controls: 97/98 give the expected verdict | STAGE B CHECKS: FAILURES (see deterministic/) | deterministic SHA256SUMS sha256: 86d0dd03b948d72dceed45550376f68138f6b47f047566d70f17c0537637c31d",
+   "runtime_s": 190.7
+  },
+  {
+   "id": "B5-11",
+   "suite": "B",
+   "group": "B5",
+   "name": "C B5 R > 0 check skipped",
+   "file": "mv/g5_claims_b5.py",
+   "status": "CAUGHT",
+   "detector": "unit tests",
+   "detail": "Ran 185 tests in 173.518s | FAILED (failures=1, skipped=5)",
+   "failing_tests": [
+    "test_sq_box_needs_R_positive"
+   ],
+   "runtime_s": 348.8
+  },
+  {
+   "id": "B5-12",
+   "suite": "B",
+   "group": "B5",
+   "name": "C B5 sq-box accepts unproven",
+   "file": "mv/g5_claims_b5.py",
+   "status": "CAUGHT",
+   "detector": "unit tests",
+   "detail": "Ran 185 tests in 175.414s | FAILED (failures=1, skipped=5)",
+   "failing_tests": [
+    "test_sq_box_unproven_is_inconclusive"
+   ],
+   "runtime_s": 367.2
+  },
+  {
+   "id": "B6-01",
+   "suite": "B",
+   "group": "B6",
+   "name": "C B6 a0 square identity not checked",
+   "file": "mv/g5_claims_b6.py",
+   "status": "CAUGHT",
+   "detector": "pipeline",
+   "detail": "negative controls: 96/98 give the expected verdict | STAGE B CHECKS: FAILURES (see deterministic/) | deterministic SHA256SUMS sha256: 1f5bb3e012b2c2fe8aea2966bb479553676bc5d4db92d170707834ef95b8e87e",
+   "runtime_s": 188.2
+  },
+  {
+   "id": "B6-02",
+   "suite": "B",
+   "group": "B6",
+   "name": "C B6 c0 > 0 not checked",
+   "file": "mv/g5_claims_b6.py",
+   "status": "CAUGHT",
+   "detector": "pipeline",
+   "detail": "negative controls: 97/98 give the expected verdict | STAGE B CHECKS: FAILURES (see deterministic/) | deterministic SHA256SUMS sha256: 8006f54dc459eb8583c5e5a2217afd6f9b5de70034d67fd1babffdeff74a5ad9",
+   "runtime_s": 186.5
+  },
+  {
+   "id": "B6-03",
+   "suite": "B",
+   "group": "B6",
+   "name": "C B6 d0 sign requirement dropped",
+   "file": "mv/g5_claims_b6.py",
+   "status": "CAUGHT",
+   "detector": "pipeline",
+   "detail": "negative controls: 97/98 give the expected verdict | STAGE B CHECKS: FAILURES (see deterministic/) | deterministic SHA256SUMS sha256: 43ae81a842c47a330e3af9061492ae5a157445f747ccf90c66c38500ee792a97",
+   "runtime_s": 189.8
+  },
+  {
+   "id": "B6-04",
+   "suite": "B",
+   "group": "B6",
+   "name": "C B6 S^2 identity not checked",
+   "file": "mv/g5_claims_b6.py",
+   "status": "CAUGHT",
+   "detector": "pipeline",
+   "detail": "negative controls: 97/98 give the expected verdict | STAGE B CHECKS: FAILURES (see deterministic/) | deterministic SHA256SUMS sha256: 4db16e4dc650a37fe0b7322caed45583447c4ea0b2a81f4332f1ede9b783ade9",
+   "runtime_s": 192.6
+  },
+  {
+   "id": "B6-05",
+   "suite": "B",
+   "group": "B6",
+   "name": "C B6 plain D > 0 not proven",
+   "file": "mv/g5_claims_b6.py",
+   "status": "CAUGHT",
+   "detector": "unit tests",
+   "detail": "Ran 185 tests in 170.191s | FAILED (failures=1, skipped=5)",
+   "failing_tests": [
+    "test_each_box_subproof_is_required"
+   ],
+   "runtime_s": 358.7
+  },
+  {
+   "id": "B6-06",
+   "suite": "B",
+   "group": "B6",
+   "name": "C B6 R > 0 not proven",
+   "file": "mv/g5_claims_b6.py",
+   "status": "CAUGHT",
+   "detector": "unit tests",
+   "detail": "Ran 185 tests in 173.240s | FAILED (failures=1, skipped=5)",
+   "failing_tests": [
+    "test_each_box_subproof_is_required"
+   ],
+   "runtime_s": 316.0
+  },
+  {
+   "id": "B6-07",
+   "suite": "B",
+   "group": "B6",
+   "name": "C B6 d0 > 0 not proven",
+   "file": "mv/g5_claims_b6.py",
+   "status": "CAUGHT",
+   "detector": "unit tests",
+   "detail": "Ran 185 tests in 174.674s | FAILED (failures=2, skipped=5)",
+   "failing_tests": [
+    "test_each_box_subproof_is_required"
+   ],
+   "runtime_s": 362.2
+  },
+  {
+   "id": "B6-08",
+   "suite": "B",
+   "group": "B6",
+   "name": "C B6 -a1 > 0 not proven",
+   "file": "mv/g5_claims_b6.py",
+   "status": "CAUGHT",
+   "detector": "unit tests",
+   "detail": "Ran 185 tests in 172.823s | FAILED (failures=2, skipped=5)",
+   "failing_tests": [
+    "test_each_box_subproof_is_required"
+   ],
+   "runtime_s": 352.4
+  },
+  {
+   "id": "B6-09",
+   "suite": "B",
+   "group": "B6",
+   "name": "C B6 box accepts unproven",
+   "file": "mv/g5_claims_b6.py",
+   "status": "CAUGHT",
+   "detector": "unit tests",
+   "detail": "Ran 185 tests in 171.838s | FAILED (failures=1, skipped=5)",
+   "failing_tests": [
+    "test_box_unproven_is_inconclusive"
+   ],
+   "runtime_s": 359.7
+  },
+  {
+   "id": "B6-10",
+   "suite": "B",
+   "group": "B6",
+   "name": "C B6 zero-speed a0 = 0 not checked",
+   "file": "mv/g5_claims_b6.py",
+   "status": "CAUGHT",
+   "detector": "pipeline",
+   "detail": "negative controls: 97/98 give the expected verdict | STAGE B CHECKS: FAILURES (see deterministic/) | deterministic SHA256SUMS sha256: d41c9b36ac0460e358ca918c0006630625625de478cf41698638de997205e265",
+   "runtime_s": 186.9
+  },
+  {
+   "id": "B6-11",
+   "suite": "B",
+   "group": "B6",
+   "name": "C B6 zero-speed a1 != 0 not checked",
+   "file": "mv/g5_claims_b6.py",
+   "status": "CAUGHT",
+   "detector": "unit tests",
+   "detail": "Ran 185 tests in 176.686s | FAILED (failures=1, skipped=5)",
+   "failing_tests": [
+    "test_zero_speed_needs_simple_y_root"
+   ],
+   "runtime_s": 366.6
+  },
+  {
+   "id": "B6-12",
+   "suite": "B",
+   "group": "B6",
+   "name": "C B6 zero-speed ranks not compared",
+   "file": "mv/g5_claims_b6.py",
+   "status": "CAUGHT",
+   "detector": "pipeline",
+   "detail": "negative controls: 97/98 give the expected verdict | STAGE B CHECKS: FAILURES (see deterministic/) | deterministic SHA256SUMS sha256: ec64111c21ba0946263062f809c87136ef0170963bda1b5f6ecad2e680c32cb6",
+   "runtime_s": 190.5
+  },
+  {
+   "id": "B6-13",
+   "suite": "B",
+   "group": "B6",
+   "name": "T B6 zero-speed ranks of A^k start at A^2",
+   "file": "mv/g5_claims_b6.py",
+   "status": "CAUGHT",
+   "detector": "unit tests",
+   "detail": "Ran 185 tests in 171.312s | FAILED (failures=3, skipped=5)",
+   "failing_tests": [
+    "test_jordan_block_at_zero",
+    "test_jordan_block_of_size_three",
+    "test_jordan_block_with_imaginary_entry"
+   ],
+   "runtime_s": 362.0
+  },
+  {
+   "id": "B6-14",
+   "suite": "B",
+   "group": "B6",
+   "name": "C B6 M0 raw zip name (orig_filename) not checked",
+   "file": "stageb/bundle_m0.py",
+   "status": "CAUGHT",
+   "detector": "unit tests",
+   "detail": "Ran 185 tests in 168.051s | FAILED (failures=1, errors=1, skipped=5)",
+   "failing_tests": [
+    "test_backslash_member",
+    "test_raw_name_checked"
+   ],
+   "runtime_s": 358.4
+  },
+  {
+   "id": "B6-15",
+   "suite": "B",
+   "group": "B6",
+   "name": "C B6 claimed flip-invariance of d0*A not compared",
+   "file": "mv/g5_claims.py",
+   "status": "CAUGHT",
+   "detector": "pipeline",
+   "detail": "negative controls: 97/98 give the expected verdict | STAGE B CHECKS: FAILURES (see deterministic/) | deterministic SHA256SUMS sha256: e82637b9a726c98cb0a32846b4dbee343e3656b5f847202e1954657dda9bc418",
+   "runtime_s": 187.9
+  },
+  {
+   "id": "B6-16",
+   "suite": "B",
+   "group": "B6",
+   "name": "C B6 claimed Qhat dependence not compared",
+   "file": "mv/g5_claims.py",
+   "status": "CAUGHT",
+   "detector": "pipeline",
+   "detail": "negative controls: 97/98 give the expected verdict | STAGE B CHECKS: FAILURES (see deterministic/) | deterministic SHA256SUMS sha256: 1f7774c2e9e9d5e00232d333169658a7ba4ea578605a661f94bdfafb18027451",
+   "runtime_s": 187.5
+  },
+  {
+   "id": "B6-17",
+   "suite": "B",
+   "group": "B6",
+   "name": "C B6 chart-2 delta factor product not compared",
+   "file": "mv/g5_claims.py",
+   "status": "CAUGHT",
+   "detector": "pipeline",
+   "detail": "negative controls: 97/98 give the expected verdict | STAGE B CHECKS: FAILURES (see deterministic/) | deterministic SHA256SUMS sha256: 312c09c50ae8f4af6d38b71e1f62f211780080a0f037579def86803bb82f07dc",
+   "runtime_s": 189.8
+  },
+  {
+   "id": "B6-18",
+   "suite": "B",
+   "group": "B6",
+   "name": "C B6 critical-mu0 product not compared",
+   "file": "mv/g5_claims_b3.py",
+   "status": "CAUGHT",
+   "detector": "pipeline",
+   "detail": "negative controls: 97/98 give the expected verdict | STAGE B CHECKS: FAILURES (see deterministic/) | deterministic SHA256SUMS sha256: 0f61d05611233975748ba48ccd54e264481ca3f879a0570c1b3b46bb821e5aa9",
+   "runtime_s": 189.4
+  },
+  {
+   "id": "B6-19",
+   "suite": "B",
+   "group": "B6",
+   "name": "C B6 Jordan chain v1 = 0 accepted",
+   "file": "mv/g5_claims_b3.py",
+   "status": "CAUGHT",
+   "detector": "pipeline",
+   "detail": "negative controls: 97/98 give the expected verdict | STAGE B CHECKS: FAILURES (see deterministic/) | deterministic SHA256SUMS sha256: 9a205bcaab3ef9e3afeff8462ab5c6d017e778532e66c728ee52c4ee0e914fa9",
+   "runtime_s": 189.4
+  },
+  {
+   "id": "B6-20",
+   "suite": "B",
+   "group": "B6",
+   "name": "C B6 claimed evenness in mu not compared",
+   "file": "mv/g5_claims_b3.py",
+   "status": "CAUGHT",
+   "detector": "pipeline",
+   "detail": "negative controls: 97/98 give the expected verdict | STAGE B CHECKS: FAILURES (see deterministic/) | deterministic SHA256SUMS sha256: a892653b05238dac27c3541610f9884b03316ca8832c62c2fd837eb25409be4c",
+   "runtime_s": 183.9
+  },
+  {
+   "id": "B6-21",
+   "suite": "B",
+   "group": "B6",
+   "name": "C B6 unknown handler verdict passed through",
+   "file": "mv/verifier.py",
+   "status": "CAUGHT",
+   "detector": "unit tests",
+   "detail": "Ran 185 tests in 139.221s | FAILED (failures=1, skipped=5)",
+   "failing_tests": [
+    "test_unknown_handler_verdict_is_error"
+   ],
+   "runtime_s": 321.3
+  },
+  {
+   "id": "B6-22",
+   "suite": "B",
+   "group": "B6",
+   "name": "C B6 downstream inequality not enforced",
+   "file": "mv/verifier.py",
+   "status": "CAUGHT",
+   "detector": "unit tests",
+   "detail": "Ran 185 tests in 140.320s | FAILED (failures=1, skipped=5)",
+   "failing_tests": [
+    "test_false_downstream_inequality_is_refuted"
+   ],
+   "runtime_s": 320.7
+  },
+  {
+   "id": "B6-23",
+   "suite": "B",
+   "group": "B6",
+   "name": "T B6 interval product drops cross terms",
+   "file": "mv/interval.py",
+   "status": "CAUGHT",
+   "detector": "unit tests",
+   "detail": "Ran 185 tests in 127.116s | FAILED (failures=2, skipped=5)",
+   "failing_tests": [
+    "test_interval_extension_encloses_values",
+    "test_operations_enclose_pointwise_results"
+   ],
+   "runtime_s": 297.2
+  },
+  {
+   "id": "B6-24",
+   "suite": "B",
+   "group": "B6",
+   "name": "T B6 box proof uses the largest Bernstein coefficient (unsound)",
+   "file": "mv/boxcheck.py",
+   "status": "CAUGHT",
+   "detector": "pipeline",
+   "detail": "negative controls: 97/98 give the expected verdict | STAGE B CHECKS: FAILURES (see deterministic/) | deterministic SHA256SUMS sha256: e2f140782cfdcb346d104a6c91038d4d16452a2683f62dd6fdca39aedf926b4f",
+   "runtime_s": 130.4
+  }
+ ]
+}

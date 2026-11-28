@@ -1,0 +1,15 @@
+{
+ "batch_index": 0,
+ "certificate_sha256": "ee72a50e2db7e645a0bc8b83ca7e5491defa0a548b989a1b60f6d0ac614844e8",
+ "claim_id": "G5-B00-clifford",
+ "details": {
+  "det_M": [
+   "81",
+   "0"
+  ]
+ },
+ "input_hashes_status": "VERIFIED against M0 record",
+ "reason": "Clifford relations hold; M = Gamma^{0ak} = -Mmat; det M equals the claim",
+ "verdict": "CERTIFIED",
+ "verifier_version": "gen43-mv/0.7.2-B6.2"
+}

@@ -1,0 +1,31 @@
+{
+ "batch_index": 7,
+ "certificate_sha256": "5c1603beeb4f91513d1f50074218e15be31f13e38eca3bddac2524b010dbb981",
+ "claim_id": "G5-B07-restricted-PK-KA",
+ "details": {
+  "computed_dependence": {
+   "d0": [
+    "eps",
+    "mu"
+   ],
+   "d0A": [
+    "eps",
+    "mu",
+    "tau"
+   ],
+   "d0P_numerator": [
+    "eps",
+    "mu",
+    "pip",
+    "tau"
+   ]
+  },
+  "d0A_sha256": "61a50f3ba9c4abefe4f414c70233ca7c255646a094f9a928d612d1fdf5790a8f",
+  "has_odd_mu_terms": true,
+  "invariant_mu_eps_flip": true
+ },
+ "input_hashes_status": "VERIFIED against M0 record",
+ "reason": "P K = K A exactly with A = (Ahat/delta)/d0, Ahat = rows 4..15 of M^-1 (d0 P) K; d0 A is polynomial, independent of pip, with the claimed zero blocks",
+ "verdict": "CERTIFIED",
+ "verifier_version": "gen43-mv/0.7.2-B6.2"
+}

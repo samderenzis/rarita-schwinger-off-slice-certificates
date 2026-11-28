@@ -1,0 +1,12 @@
+{
+ "batch_index": 17,
+ "certificate_sha256": "4f8092d482a9892c21701bf90b80328086d3bd2bc31e9e71d80585a4f6b864cf",
+ "claim_id": "G5-B16-slice-multiplicity",
+ "details": {
+  "r": "101/100"
+ },
+ "input_hashes_status": "VERIFIED against M0 record",
+ "reason": "at the slice crossing Qhat = d0 (x^2 - r^2)^2 exactly; with the dispersion identity, algebraic multiplicity = 4 (light factor) + 2 (Qhat) = 6 at +r and at -r",
+ "verdict": "CERTIFIED",
+ "verifier_version": "gen43-mv/0.7.2-B6.2"
+}

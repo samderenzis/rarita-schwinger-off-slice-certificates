@@ -1,0 +1,16 @@
+{
+ "batch_index": 327,
+ "certificate_sha256": "ea1a30da0a1e7a3221e6338b72146c9f73c4b853717d5539edf30c997ef06b52",
+ "claim_id": "G5-B41-zero-speed-mu=3/25-tau=1/10",
+ "details": {
+  "ranks": [
+   12,
+   10,
+   10
+  ]
+ },
+ "input_hashes_status": "VERIFIED against M0 record",
+ "reason": "x = 0 is a characteristic root of algebraic multiplicity 2; ranks of A^k: [12, 10, 10]",
+ "verdict": "CERTIFIED",
+ "verifier_version": "gen43-mv/0.7.2-B6.2"
+}

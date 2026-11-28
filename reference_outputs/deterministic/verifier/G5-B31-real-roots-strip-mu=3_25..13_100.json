@@ -1,0 +1,17 @@
+{
+ "batch_index": 64,
+ "certificate_sha256": "75dc44977d742895ee62923138543c074a15111bc74327d58276d7cc3525485d",
+ "claim_id": "G5-B31-real-roots-strip-mu=3/25..13/100",
+ "details": {
+  "status": {
+   "-s a1 > 0": "PROVEN",
+   "D > 0": "PROVEN",
+   "s a0 > 0": "PROVEN",
+   "s d0 > 0": "PROVEN"
+  }
+ },
+ "input_hashes_status": "VERIFIED against M0 record",
+ "reason": "on the whole box both extra roots y = x^2 are real and positive (D > 0, signs of d0, a0, a1 fixed): all 12 eigenvalues of A are real",
+ "verdict": "CERTIFIED",
+ "verifier_version": "gen43-mv/0.7.2-B6.2"
+}

@@ -1,0 +1,90 @@
+interval-007  L45: Sub -> Add        KILLED mutation test_rsub
+interval-014  L55: Or -> And         KILLED mutation test_pow_rejects_negative_and_non_integer
+interval-023  L62: GtE -> Gt         SURVIVED
+interval-024  L62: 0 -> 1            KILLED mutation test_even_power_of_positive_interval_is_tight
+interval-025  L64: LtE -> Lt         SURVIVED
+interval-044  L85: Gt -> GtE         KILLED mutation test_sign_is_zero_when_touching_zero
+interval-047  L85: Lt -> LtE         KILLED mutation test_sign_is_zero_when_touching_zero
+interval-048  L85: 0 -> 1            KILLED mutation test_sign_is_zero_when_touching_zero,test_sign_of_small_one_signed_intervals
+interval-049  L85: 0 -> 1            KILLED mutation test_sign_is_zero_when_touching_zero,test_sign_of_small_one_signed_intervals
+boxcheck-008  L45: 0 -> 1            SURVIVED
+boxcheck-009  L47: 0 -> 1            KILLED mutation test_contain_poly_default_depth_zero,test_contain_rational_default_depth_zero,test_depth_budget_is_exact
+boxcheck-010  L48: 0 -> 1            KILLED mutation test_leaf_count_reported
+boxcheck-013  L57: Gt -> GtE         KILLED mutation test_depth_budget_is_exact,test_leaf_count_reported,test_strict_needs_positive_minimum
+boxcheck-017  L58: 1 -> 0            KILLED mutation test_leaf_count_reported
+boxcheck-019  L62: Add -> Sub        KILLED(timeout) mutation
+boxcheck-020  L62: 1 -> 0            SURVIVED
+boxcheck-021  L62: Add -> Sub        KILLED(timeout) mutation
+boxcheck-022  L62: 1 -> 0            SURVIVED
+boxcheck-043  L103: 0 -> 1           KILLED mutation test_contain_poly_default_depth_zero,test_contain_poly_details_are_dicts
+boxcheck-056  L113: 1 -> 0           KILLED mutation test_contain_poly_details_are_dicts
+boxcheck-057  L113: 1 -> 0           KILLED mutation test_contain_poly_details_are_dicts
+boxcheck-058  L116: 0 -> 1           KILLED mutation test_contain_rational_default_depth_zero
+boxcheck-065  L126: Sub -> Add       KILLED mutation test_denominator_margin_is_enforced
+boxcheck-070  L128: 1 -> 0           KILLED mutation test_denominator_margin_is_enforced
+boxcheck-073  L130: Mult -> Add      KILLED mutation test_upper_bound_uses_hi_times_D
+boxcheck-075  L131: 0 -> 1           KILLED mutation test_refuted_side_gives_failed_with_details
+boxcheck-076  L131: 0 -> 1           KILLED mutation test_upper_bound_uses_hi_times_D
+boxcheck-077  L132: 1 -> 0           KILLED mutation test_refuted_side_gives_failed_with_details
+boxcheck-078  L132: 1 -> 0           KILLED mutation test_refuted_side_gives_failed_with_details
+boxcheck-083  L135: 1 -> 0           KILLED mutation test_not_proven_details
+boxcheck-084  L135: 1 -> 0           KILLED mutation test_not_proven_details
+poly-016      L50: Or -> And         SURVIVED
+poly-022      L52: Sub -> Add        SURVIVED
+poly-023      L52: 1 -> 0            SURVIVED
+poly-032      L65: Sub -> Add        SURVIVED
+poly-034      L65: 0 -> 1            SURVIVED
+poly-056      L130: 1 -> 0           KILLED mutation test_powmod
+poly-057      L133: 1 -> 0           KILLED(timeout) mutation
+poly-058      L138: LtE -> Lt        SURVIVED
+poly-059      L138: 0 -> 1           SURVIVED
+poly-061      L145: LtE -> Lt        SURVIVED
+poly-063      L145: 0 -> 1           SURVIVED
+poly-066      L150: 1 -> 0           KILLED mutation test_sturm_of_constant
+poly-070      L159: Gt -> GtE        SURVIVED
+poly-072      L159: Lt -> LtE        SURVIVED
+poly-078      L173: Lt -> LtE        KILLED mutation test_count_roots_argument_checks
+poly-080      L175: Or -> And        KILLED mutation test_count_roots_argument_checks
+poly-090      L202: 0 -> 1           KILLED mutation test_primitive_int
+poly-091      L206: Lt -> LtE        SURVIVED
+poly-092      L206: 1 -> 0           KILLED mutation test_primitive_int
+poly-093      L206: 0 -> 1           SURVIVED
+aeval-003     L32: Lt -> LtE         SURVIVED
+aeval-012     L51: 1 -> 0            SURVIVED
+aeval-013     L52: False -> True     SURVIVED
+aeval-033     L106: 0 -> 1           KILLED mutation test_refine_limit_is_exact
+aeval-035     L107: Gt -> GtE        KILLED mutation test_refine_limit_is_exact,test_refine_reaches_exact_width_without_extra_step
+aeval-037     L109: 1 -> 0           KILLED mutation test_refine_limit_is_exact
+aeval-038     L110: Gt -> GtE        KILLED mutation test_refine_limit_is_exact
+aeval-039     L113: 1 -> 0           KILLED(timeout) mutation
+aeval-041     L127: 0 -> 1           KILLED mutation test_sign_limit_is_exact
+aeval-044     L131: Gt -> GtE        SURVIVED
+aeval-046     L131: Lt -> LtE        SURVIVED
+aeval-049     L137: Gt -> GtE        KILLED mutation test_sign_limit_is_exact
+aeval-063     L162: LtE -> Lt        SURVIVED
+aeval-066     L162: LtE -> Lt        SURVIVED
+mpoly-064     L191: 0 -> 1           KILLED mutation test_bernstein_degree_zero_variable
+linalg-010    L31: 0 -> 1            SURVIVED
+linalg-022    L49: 0 -> 1            SURVIVED
+linalg-036    L74: 1 -> 0            SURVIVED
+linalg-037    L76: Add -> Sub        KILLED mutation test_bareiss_pivot_search_starts_below
+linalg-038    L76: 1 -> 0            SURVIVED
+linalg-040    L78: 0 -> 1            KILLED mutation test_bareiss_singular_column
+linalg-060    L100: max -> min       KILLED mutation test_inverse_norm_bound_takes_worst_row
+qsqrt-017     L46: Gt -> GtE         SURVIVED
+qsqrt-019     L46: Lt -> LtE         SURVIVED
+qsqrt-022     L46: Gt -> GtE         SURVIVED
+qsqrt-024     L46: Lt -> LtE         SURVIVED
+qsqrt-038     L52: Gt -> GtE         SURVIVED
+qsqrt-040     L52: Lt -> LtE         SURVIVED
+qsqrt-041     L52: 0 -> 1            KILLED mutation test_sign_when_square_gap_is_small
+numth-000     L14: LtE -> Lt         KILLED mutation test_square_decomposition_rejects_zero
+numth-005     L17: Mult -> Add       KILLED mutation test_square_decomposition_large_prime
+numth-006     L18: Gt -> GtE         SURVIVED
+numth-026     L53: GtE -> Gt         KILLED mutation test_miller_rabin_guard_at_bound
+numth-029     L55: 0 -> 1            SURVIVED
+numth-036     L63: Sub -> Add        SURVIVED
+numth-037     L63: 1 -> 0            SURVIVED
+numth-046     L76: Gt -> GtE         KILLED mutation test_divisors_at_limit
+killed now: 49 / 88
+follow-up after adding tests (same method): boxcheck-008 KILLED, boxcheck-020 KILLED, boxcheck-022 KILLED, aeval-003 KILLED -> 53/88

@@ -1,0 +1,238 @@
+{
+ "tool": "g5-svscaling/1.0.0",
+ "status": "NUM",
+ "rows": [
+  {
+   "claim_id": "G5-B36-offslice-crossing-tau=11/100-eps-approx-0.3447",
+   "slopes": [
+    2.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "rounded": [
+    2,
+    1,
+    1,
+    1
+   ],
+   "expected": [
+    2,
+    1,
+    1,
+    1
+   ],
+   "small_sv_at_1e-10": [
+    "7.043e-20",
+    "5.079e-12",
+    "9.891e-11",
+    "9.902e-11"
+   ],
+   "verdict": "AGREE"
+  },
+  {
+   "claim_id": "G5-B36-offslice-crossing-tau=1/10-eps-approx-9.9579",
+   "slopes": [
+    2.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "rounded": [
+    2,
+    1,
+    1,
+    1
+   ],
+   "expected": [
+    2,
+    1,
+    1,
+    1
+   ],
+   "small_sv_at_1e-10": [
+    "2.402e-20",
+    "3.09e-11",
+    "9.367e-11",
+    "9.936e-11"
+   ],
+   "verdict": "AGREE"
+  },
+  {
+   "claim_id": "G5-B36-offslice-crossing-tau=1/20-eps-approx-1.7454",
+   "slopes": [
+    2.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "rounded": [
+    2,
+    1,
+    1,
+    1
+   ],
+   "expected": [
+    2,
+    1,
+    1,
+    1
+   ],
+   "small_sv_at_1e-10": [
+    "1.104e-19",
+    "3.053e-11",
+    "9.875e-11",
+    "9.975e-11"
+   ],
+   "verdict": "AGREE"
+  },
+  {
+   "claim_id": "G5-B36-offslice-crossing-tau=9/100-eps-approx-0.3533",
+   "slopes": [
+    2.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "rounded": [
+    2,
+    1,
+    1,
+    1
+   ],
+   "expected": [
+    2,
+    1,
+    1,
+    1
+   ],
+   "small_sv_at_1e-10": [
+    "7.99e-20",
+    "4.695e-12",
+    "9.91e-11",
+    "9.923e-11"
+   ],
+   "verdict": "AGREE"
+  },
+  {
+   "claim_id": "G5-B37-tau0-double-root-mu=137/1000",
+   "slopes": [
+    1.0,
+    1.0
+   ],
+   "rounded": [
+    1,
+    1
+   ],
+   "expected": [
+    1,
+    1
+   ],
+   "small_sv_at_1e-10": [
+    "9.833e-12",
+    "1.925e-11"
+   ],
+   "verdict": "AGREE"
+  },
+  {
+   "claim_id": "G5-B37-tau0-double-root-mu=13/100",
+   "slopes": [
+    1.0,
+    1.0
+   ],
+   "rounded": [
+    1,
+    1
+   ],
+   "expected": [
+    1,
+    1
+   ],
+   "small_sv_at_1e-10": [
+    "4.428e-15",
+    "1.223e-11"
+   ],
+   "verdict": "AGREE"
+  },
+  {
+   "claim_id": "G5-B37-tau0-double-root-mu=1/10",
+   "slopes": [
+    1.0,
+    1.0
+   ],
+   "rounded": [
+    1,
+    1
+   ],
+   "expected": [
+    1,
+    1
+   ],
+   "small_sv_at_1e-10": [
+    "5.115e-14",
+    "3.502e-12"
+   ],
+   "verdict": "AGREE"
+  },
+  {
+   "claim_id": "G5-B41-zero-speed-mu=1/10-tau=1/2",
+   "slopes": [
+    1.0,
+    1.0
+   ],
+   "rounded": [
+    1,
+    1
+   ],
+   "expected": [
+    1,
+    1
+   ],
+   "small_sv_at_1e-10": [
+    "3.218e-12",
+    "3.266e-11"
+   ],
+   "verdict": "AGREE"
+  },
+  {
+   "claim_id": "G5-B41-zero-speed-mu=1/10-tau=9/10",
+   "slopes": [
+    1.0,
+    1.0
+   ],
+   "rounded": [
+    1,
+    1
+   ],
+   "expected": [
+    1,
+    1
+   ],
+   "small_sv_at_1e-10": [
+    "6.228e-11",
+    "6.576e-11"
+   ],
+   "verdict": "AGREE"
+  },
+  {
+   "claim_id": "G5-B41-zero-speed-mu=3/25-tau=1/10",
+   "slopes": [
+    1.0,
+    1.0
+   ],
+   "rounded": [
+    1,
+    1
+   ],
+   "expected": [
+    1,
+    1
+   ],
+   "small_sv_at_1e-10": [
+    "5.403e-12",
+    "4.988e-11"
+   ],
+   "verdict": "AGREE"
+  }
+ ]
+}

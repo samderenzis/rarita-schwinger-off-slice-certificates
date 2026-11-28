@@ -1,0 +1,19 @@
+{
+ "batch_index": 1,
+ "certificate_sha256": "19086c9e0bdd74132c4bea23652892ea299b06ca72098b5b02b3df323a6acccb",
+ "claim_id": "G5-B01-LLdag-general",
+ "details": {
+  "computed_dependence": {
+   "L": [
+    "xi1",
+    "xi2",
+    "xi3",
+    "xi4"
+   ]
+  }
+ },
+ "input_hashes_status": "VERIFIED against M0 record",
+ "reason": "L L^dag = 3 |xi|^2 I4 exactly (xi real)",
+ "verdict": "CERTIFIED",
+ "verifier_version": "gen43-mv/0.7.2-B6.2"
+}

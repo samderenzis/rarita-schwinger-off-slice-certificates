@@ -1,0 +1,23 @@
+{
+ "batch_index": 4,
+ "certificate_sha256": "7c349c5f25b11ab5e6a15537190bee421acca9ea9b30edbfa1de9936609738c1",
+ "claim_id": "G5-B04-detS0-factorization",
+ "details": {
+  "computed_dependence": {
+   "S0": [
+    "eps",
+    "mu"
+   ],
+   "detS0": [
+    "eps",
+    "mu"
+   ]
+  },
+  "even_in_mu": true,
+  "invariant_mu_eps_flip": true
+ },
+ "input_hashes_status": "VERIFIED against M0 record",
+ "reason": "det S0 equals the claimed product of factors (exact, real, depends on mu, eps only)",
+ "verdict": "CERTIFIED",
+ "verifier_version": "gen43-mv/0.7.2-B6.2"
+}

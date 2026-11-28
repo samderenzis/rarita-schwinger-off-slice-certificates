@@ -1,0 +1,10 @@
+{
+ "batch_index": 15,
+ "certificate_sha256": "8c7c53e63e5470c5e7cf677e3771554b0e5fd838e655fcf6709ab46ad8637541",
+ "claim_id": "G5-B14-rotation-equivariance",
+ "details": {},
+ "input_hashes_status": "VERIFIED against M0 record",
+ "reason": "P, L and C1 are equivariant under rotations of xi in the stated planes (any real t = tan(theta/2)), with Shat = R (x) S invertible; hence A(R xi) is similar to A(xi)",
+ "verdict": "CERTIFIED",
+ "verifier_version": "gen43-mv/0.7.2-B6.2"
+}

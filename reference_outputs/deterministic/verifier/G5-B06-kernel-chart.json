@@ -1,0 +1,22 @@
+{
+ "batch_index": 6,
+ "certificate_sha256": "af8a04f4b908dec6d3cced26a857b358a2bd57d0d27800045eb68cee20209857",
+ "claim_id": "G5-B06-kernel-chart",
+ "details": {
+  "computed_dependence": {
+   "K": [
+    "tau"
+   ],
+   "L": [
+    "tau"
+   ],
+   "delta": [
+    "tau"
+   ]
+  }
+ },
+ "input_hashes_status": "VERIFIED against M0 record",
+ "reason": "K = [-L1 L234; delta I12] with L1^2 = delta I4 and L K = 0 identically; rows 4..15 are delta I12, so rank K = 12 wherever delta != 0, and with rank L = 4 the columns of K span ker L",
+ "verdict": "CERTIFIED",
+ "verifier_version": "gen43-mv/0.7.2-B6.2"
+}

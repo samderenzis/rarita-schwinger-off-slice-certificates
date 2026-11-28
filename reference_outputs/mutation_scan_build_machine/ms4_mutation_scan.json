@@ -1,0 +1,48 @@
+{
+ "title": "GEN43 mutation scan",
+ "version": "1.0.0",
+ "baseline_pass": true,
+ "modules": [
+  "interval",
+  "boxcheck",
+  "poly",
+  "aeval",
+  "mpoly",
+  "linalg",
+  "qsqrt",
+  "numth"
+ ],
+ "detector_tests": [
+  "gen43_trackb.tests.test_stage_a",
+  "gen43_trackb.tests.test_stage_b1",
+  "gen43_trackb.tests.test_stage_b62_properties",
+  "gen43_trackb.tests.test_stage_b63_core"
+ ],
+ "killed": 2,
+ "total": 2,
+ "score": 1.0,
+ "wall_time_s": 115.0,
+ "note": "SURVIVED mutants are blind spots OR equivalent mutants; each must be inspected.",
+ "results": [
+  {
+   "id": "poly-007",
+   "module": "poly",
+   "index": 7,
+   "mutation": "L28: 1 -> 0",
+   "status": "KILLED",
+   "detector": "unit tests",
+   "detail": "FAIL: test_misc_exact_helpers (gen43_trackb.tests.test_stage_b63_core.MutationScanSurvivors.test_misc_exact_helpers)",
+   "runtime_s": 57.3
+  },
+  {
+   "id": "qsqrt-012",
+   "module": "qsqrt",
+   "index": 12,
+   "mutation": "L44: 0 -> 1",
+   "status": "KILLED",
+   "detector": "unit tests",
+   "detail": "FAIL: test_qsqrt_sign_zero_parts (gen43_trackb.tests.test_stage_b63_core.MutationScanSurvivors.test_qsqrt_sign_zero_parts)",
+   "runtime_s": 56.6
+  }
+ ]
+}
