@@ -3,7 +3,7 @@
 ![Status](https://img.shields.io/badge/status-AI--reviewed_·_not_human--verified-yellow?style=flat-square)
 ![Release](https://img.shields.io/badge/release-B6.6.1-blue?style=flat-square)
 
-> **This is AI-collaborative work. It was reviewed by two AI systems (ChatGPT and Perplexity). No human expert has verified it.** Passing the checks below shows that the stated exact claims are certified by the included verifier. It does not establish anything beyond those claims.
+> **This is AI-collaborative work. It was built by Claude (Anthropic) under the owner's direction, and reviewed by two other AI systems (ChatGPT and Perplexity). No human expert has verified it.** Passing the checks below shows that the stated exact claims are certified by the included verifier. It does not establish anything beyond those claims.
 
 ## What this is
 
@@ -59,6 +59,7 @@ New here, relative to the off-slice repository:
 
 ## Review and reproduction
 
+- **Who did what.** Sam DeRenzis (owner) directed the work, authorized each stage and re-ran every check on his own PC. Claude (Anthropic) wrote the verifier, certificates, tests and reports. Because Claude built it, its own checks are not counted as independent review; the independent review was done by ChatGPT and Perplexity.
 - **AI review (2026-11-27):** ChatGPT did the main review: a blind derivation of det S⁰, an independent re-implementation at fresh points, a calibration copy with three planted defects (it found both code defects and missed the planted overclaim, so its overclaim review counts for less), and a full audit. Perplexity checked the claims, the code and the literature. Outcome: **accepted with items**. The code, test and wording items were addressed in B6.6 and B6.6.1; the open research items are listed under [Open items](#open-items). Record: [`review/GEN43_STAGE_B_REVIEW_RECORD_2026-11-27_1715.md`](review/GEN43_STAGE_B_REVIEW_RECORD_2026-11-27_1715.md), with every reply in [`review/`](review/). AI agreement is not human review.
 - **Owner reproduction (2026-11-27):** the owner re-ran every check on his own Windows PC (Python 3.14). All results matched the build machine: 226 tests OK (3 symlink tests skipped on Windows), planted bugs 147/147 caught, mutation scan 522/557 with exactly the 35 expected survivors. The results, with personal paths redacted, are in [`reference_outputs/owner_run_B6_6_1_2026-11-27/`](reference_outputs/owner_run_B6_6_1_2026-11-27/). This shows the code is reproducible, not that the mathematics is correct.
 - **History:** the Stage B reports and addenda are kept unedited in this folder (`GEN43_STAGE_B_*`). Later addenda supersede earlier ones where they conflict. The B6.6 addendum lists the errata, and the B6.6.1 addendum records a test-masking mistake that the owner's own run exposed (146/147) and its fix. A later erratum, [`GEN43_STAGE_B_ERRATUM_WITNESS_COVECTOR_2026-11-27_2130.md`](GEN43_STAGE_B_ERRATUM_WITNESS_COVECTOR_2026-11-27_2130.md), corrects the paper's witness covector as written in two documents; no result is affected.
@@ -115,8 +116,9 @@ python tools\mutation_scan.py --workers 10
 - 3 unresolved Miller–Rabin mutants in the mutation scan;
 - the DPW secondary constraint (not tested);
 - the Velo–Zwanziger flat-space benchmark, including the Porrati–Rahman √(3/2) normalization question;
-- whether the paper's Theorem 4.4 extends off the slice;
-- **independent human expert review** of everything here.
+- whether the paper's Theorem 4.4 extends off the slice.
+
+**Review status:** AI review only (ChatGPT, Perplexity). No human expert review has been done or is planned, and every result is labelled accordingly.
 
 ## Layout
 

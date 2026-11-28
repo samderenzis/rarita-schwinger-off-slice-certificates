@@ -18,7 +18,7 @@ keywords:
   - Jordan block
   - exact arithmetic
   - certificates
-abstract: "Exact-arithmetic certificates, an independent standard-library verifier, and verifier self-tests (planted bugs, mutation scan) for the principal symbol of the charged, Pauli-coupled massive Rarita-Schwinger G-5 model off the Pauli slice. Certified: all characteristic roots real on boxes covering about 97.5% of the region C0 for mu in [0.10, 0.17]; Jordan type J2 + 3J1 (not diagonalizable) at 4 off-slice light-cone crossings; a closed form for det S0. Whether the paper's Theorem 4.4 extends off the slice is a hypothesis, not shown. AI-collaborative; reviewed by ChatGPT and Perplexity; not human-verified."
+abstract: "Exact-arithmetic certificates, an independent standard-library verifier, and verifier self-tests (planted bugs, mutation scan) for the principal symbol of the charged, Pauli-coupled massive Rarita-Schwinger G-5 model off the Pauli slice. Certified: all characteristic roots real on boxes covering about 97.5% of the region C0 for mu in [0.10, 0.17]; Jordan type J2 + 3J1 (not diagonalizable) at 4 off-slice light-cone crossings; a closed form for det S0. Whether the paper's Theorem 4.4 extends off the slice is a hypothesis, not shown. AI-collaborative: built with Claude (Anthropic) under the owner's direction, reviewed by ChatGPT and Perplexity; not human-verified."
 references:
   - type: software
     title: "rarita-schwinger-well-posedness"
