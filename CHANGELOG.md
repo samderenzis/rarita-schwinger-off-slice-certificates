@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased (2026-11-27): documentation only
+No code, certificate, test or reference output changed. The B6.6.1 package files listed in `SHA256SUMS` are unchanged.
+- New: `GEN43_STAGE_B_ERRATUM_WITNESS_COVECTOR_2026-11-27_2130.md`. Two documents wrote the paper's witness covector as (99/20, 0, 1, 0) at τ = 9/11; the correct value is (20/99, 0, 1, 0) at τ = 1/10. The code and certificates always used the correct value. The two documents are kept unedited.
+- README: new section "How this connects to the other repositories" (common conventions; what is re-derived from the paper and the off-slice repository, and what is new); the History bullet and the Layout table mention the erratum.
+
 ## B6.6.1 (package 0.7.8-stageB-B6.6.1), 2026-11-27: first public release
 
 - First upload to this repository. Content is the B6.6.1 package (`GEN43_TRACKB_STAGE_B_B6_6_1_2026-11-27_1825.zip`, SHA-256 `7629505fdd64ebf47ed1c9439b2b8e6aa930079e896dc4caa726e191b841dbae`), unchanged.

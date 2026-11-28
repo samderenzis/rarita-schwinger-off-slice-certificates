@@ -37,11 +37,31 @@ The γ-matrix identity det[γ^μ(a_μ + γ⁵b_μ)] = (a+b)²(a−b)² used in t
 
 **Not shown:** anything over whole surfaces or open sets beyond the certified boxes; μ < 0.10; the thin sliver between the certified boxes and the boundary of C₀; which part of well-posedness fails; any physical consequence. See [Open items](#open-items).
 
+## How this connects to the other repositories
+
+All three repositories describe the same object. The paper's witness covector ξ* = (20/99, 0, 1, 0) is the direction τ = 1/10 of the family ξ′(τ) = (2τ, 0, 1 − τ², 0) used here, and ε = 0 is the paper's Pauli slice q = λ√(2/3)·m, so ε here is the off-slice repository's ε, with q = (1 + ε)·λ√(2/3)·m. Here μ = √6·λ·m, and μ² = 823/47648 at the witness.
+
+**The paper** ([rarita-schwinger-well-posedness](https://github.com/samderenzis/rarita-schwinger-well-posedness), unchanged by this work). At the witness this repository certifies again, in its own verifier, the algebraic multiplicity 6 at the crossing (B16) and the type J₂ ⊕ J₂ ⊕ 2J₁ on ker L (B22). The paper's OUTLOOK lists the crossing-cone claim (A4) as unaudited; these certificates cover it at the witness point only. They share the frozen model definitions with the paper's code, so an error in those definitions would be shared rather than caught.
+
+**The off-slice repository** ([rarita-schwinger-off-slice](https://github.com/samderenzis/rarita-schwinger-off-slice), snapshot of 2026-11-25, used here only through the hash-checked frozen zip):
+
+| Off-slice result | Here | Agreement |
+|---|---|---|
+| det S⁰ at the witness, zeros at ε ≈ ±8.823, ±10.118 | B10, and the closed form for det S⁰ (B04) | exact |
+| Thresholds ε_L ≈ 2.6674, ε_U ≈ 6.2912 | B29: ε_L = 2.667449016, ε_U = 6.291211595 | exact |
+| Theorem J: J₂ ⊕ 3J₁ at both split crossings for 0 < \|ε\| ≤ ε_L / ε_U | B36 at three points inside those ranges (ε ≈ 0.3447, 0.3533, 1.7454) | exact at those points |
+| No real crossing for ε_U < \|ε\| < ≈ 8.746 (exploratory there) | none of the 40 sampled crossings falls there | consistent (numerical) |
+| Triple crossings at ε ≈ 10.133, 10.397, type J₃ ⊕ 3J₁ (external GEN43 certificate) | located (B4 report, S5) | location agrees; the J₃ type is **not** re-checked here |
+
+New here, relative to the off-slice repository:
+- **Crossings between and beyond the det S⁰ zeros.** Of the 40 sampled crossings, 6 lie between the two zeros (8.823 < |ε| < 10.118) and 14 beyond 10.118 (up to |ε| ≈ 10.54). Its table in `audit/JORDAN_STRUCTURE_COMPLETE.md` does not cover these ranges. All 20 show J₂ ⊕ 3J₁ (NUM); the one at ε ≈ 9.958 (ε² = 81608/823, τ = 1/10) is EXACT (B36). All lie outside C₀.
+- **Real roots near the slice, and non-real roots beyond.** See [What it shows](#what-it-shows).
+
 ## Review and reproduction
 
 - **AI review (2026-11-27):** ChatGPT did the main review: a blind derivation of det S⁰, an independent re-implementation at fresh points, a calibration copy with three planted defects (it found both code defects and missed the planted overclaim, so its overclaim review counts for less), and a full audit. Perplexity checked the claims, the code and the literature. Outcome: **accepted with items**. The code, test and wording items were addressed in B6.6 and B6.6.1; the open research items are listed under [Open items](#open-items). Record: [`review/GEN43_STAGE_B_REVIEW_RECORD_2026-11-27_1715.md`](review/GEN43_STAGE_B_REVIEW_RECORD_2026-11-27_1715.md), with every reply in [`review/`](review/). AI agreement is not human review.
 - **Owner reproduction (2026-11-27):** the owner re-ran every check on his own Windows PC (Python 3.14). All results matched the build machine: 226 tests OK (3 symlink tests skipped on Windows), planted bugs 147/147 caught, mutation scan 522/557 with exactly the 35 expected survivors. The results, with personal paths redacted, are in [`reference_outputs/owner_run_B6_6_1_2026-11-27/`](reference_outputs/owner_run_B6_6_1_2026-11-27/). This shows the code is reproducible, not that the mathematics is correct.
-- **History:** the Stage B reports and addenda are kept unedited in this folder (`GEN43_STAGE_B_*`). Later addenda supersede earlier ones where they conflict. The B6.6 addendum lists the errata, and the B6.6.1 addendum records a test-masking mistake that the owner's own run exposed (146/147) and its fix.
+- **History:** the Stage B reports and addenda are kept unedited in this folder (`GEN43_STAGE_B_*`). Later addenda supersede earlier ones where they conflict. The B6.6 addendum lists the errata, and the B6.6.1 addendum records a test-masking mistake that the owner's own run exposed (146/147) and its fix. A later erratum, [`GEN43_STAGE_B_ERRATUM_WITNESS_COVECTOR_2026-11-27_2130.md`](GEN43_STAGE_B_ERRATUM_WITNESS_COVECTOR_2026-11-27_2130.md), corrects the paper's witness covector as written in two documents; no result is affected.
 
 ## Verdict meanings
 
@@ -111,7 +131,7 @@ python tools\mutation_scan.py --workers 10
 | Numerical cross-checks (NUM) | `tools/g5_crosscheck_16d.py`, `tools/g5_svscaling.py`, `tools/g5_crossing_curve.py`, `tools/g5_deep_explore.py` |
 | Reference outputs (build machine and owner runs) | `reference_outputs/` |
 | AI review record and replies | `review/` |
-| Reports and addenda (unedited history) | `GEN43_STAGE_B_*.md`, `KNOWN_ISSUES_B6.md`, `GEN43_THM44_HYPOTHESIS_TABLE_2026-11-27_0315.md` |
+| Reports, addenda and errata (unedited history) | `GEN43_STAGE_B_*.md`, `KNOWN_ISSUES_B6.md`, `GEN43_THM44_HYPOTHESIS_TABLE_2026-11-27_0315.md` |
 | Stage-specific READMEs | `README_STAGE_B.md`, `README_STAGE_A.md` |
 
 ## Ground rules
