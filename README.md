@@ -2,6 +2,7 @@
 
 ![Status](https://img.shields.io/badge/status-AI--reviewed_·_not_human--verified-yellow?style=flat-square)
 ![Release](https://img.shields.io/badge/release-B0-blue?style=flat-square)
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24645483-blue?style=flat-square)](https://doi.org/10.5281/zenodo.24645483)
 
 > **This is AI-collaborative work. It was built by Claude (Anthropic) under the owner's direction, and reviewed by two other AI systems (ChatGPT and Perplexity). No human expert has verified it.** Passing the checks below shows that the stated exact claims are certified by the included verifier. It does not establish anything beyond those claims.
 
@@ -100,7 +101,7 @@ Use `verify_batch` (or the `stageb` command) for final verdicts. `verify()` on a
 
 **You need:**
 - **Python 3.10 or newer.** The verifier uses the standard library only.
-- **The frozen input bundle** `rarita-schwinger-off-slice_github_2026-11-25_2230.zip`, SHA-256 `5d92969c8755c3d799910d561379c193b53b114c5a069790ac4f2c265ba362d4`. It is attached to this repository's [release B6.6.1](https://github.com/samderenzis/rarita-schwinger-off-slice-certificates/releases). Its hash is checked before anything runs; a GitHub "Download ZIP" of the off-slice repository will not have this hash.
+- **The frozen input bundle** `rarita-schwinger-off-slice_github_2026-11-25_2230.zip`, SHA-256 `5d92969c8755c3d799910d561379c193b53b114c5a069790ac4f2c265ba362d4`. It is attached to this repository's releases [B6.6.1](https://github.com/samderenzis/rarita-schwinger-off-slice-certificates/releases/tag/B6.6.1) and [B0](https://github.com/samderenzis/rarita-schwinger-off-slice-certificates/releases/tag/B0). Its hash is checked before anything runs; a GitHub "Download ZIP" of the off-slice repository will not have this hash.
 - **SymPy 1.14 and mpmath:** only for the generator, the numerical cross-checks and some tests. Those tests are skipped without them.
 
 **Run, from this folder (Windows paths shown):**
@@ -178,6 +179,10 @@ python tools\mutation_scan.py --workers 10
 ## License
 
 The code is under the [MIT License](LICENSE). Written material (reports, notes, review records) is under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+## Citation
+
+Archived on Zenodo. Concept DOI (all versions; resolves to the latest): [10.5281/zenodo.24645483](https://doi.org/10.5281/zenodo.24645483). Release B0: [10.5281/zenodo.24645484](https://doi.org/10.5281/zenodo.24645484). Release B6.6.1 was published before the Zenodo archive was enabled and has no DOI. See also [`CITATION.cff`](CITATION.cff).
 
 ## Contact
 

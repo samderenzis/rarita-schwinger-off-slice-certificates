@@ -1,5 +1,8 @@
 # Changelog
 
+## After release B0 (2026-11-29): DOI added (documentation only)
+- Zenodo archived release B0: version DOI 10.5281/zenodo.24645484; concept DOI (all versions) 10.5281/zenodo.24645483. README: DOI badge, a Citation section, and the frozen bundle is now also attached to release B0. CITATION.cff: both DOIs. Release B6.6.1 predates the Zenodo archive and has no DOI.
+
 ## Release B0 (package 0.8.0-stageB-B0), 2026-11-29: documentation and one exploratory audit
 No certificate, verifier, B0 code, test or reference output changed.
 - New: `GEN43_THM44_HYPOTHESIS_STATUS_2026-11-29_0100.md`, the current status of the Theorem 4.4 hypotheses at the four B36 points. It updates, without editing, the table of 2026-11-27. Status of the extension: still HYP; every point-specific and machine-checkable hypothesis is now covered (H2, H4, H11 with q free; H3, H12 by Stage B0); the analytic hypotheses (notably H8) and the theorem's proof are not machine-checked.

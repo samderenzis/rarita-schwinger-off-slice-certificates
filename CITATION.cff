@@ -6,6 +6,14 @@ authors:
     given-names: "Sam"
     email: "waitandhope123@gmail.com"
 type: software
+doi: "10.5281/zenodo.24645483"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24645483"
+    description: "Zenodo concept DOI (all versions; resolves to the latest release)"
+  - type: doi
+    value: "10.5281/zenodo.24645484"
+    description: "Zenodo DOI of release B0"
 repository-code: "https://github.com/samderenzis/rarita-schwinger-off-slice-certificates"
 license: MIT
 version: "0.8.0-stageB-B0"
