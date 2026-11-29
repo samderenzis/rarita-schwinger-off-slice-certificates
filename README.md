@@ -14,7 +14,7 @@ It continues two earlier repositories:
 - [rarita-schwinger-well-posedness](https://github.com/samderenzis/rarita-schwinger-well-posedness): the paper (release v1.0.11, paper version 2), with the obstruction proved at one exact point **on** the Pauli slice. Unchanged by this work.
 - [rarita-schwinger-off-slice](https://github.com/samderenzis/rarita-schwinger-off-slice): the exploratory off-slice continuation (snapshot of 2026-11-25). This repository checks its inputs against that snapshot by hash and does not modify it.
 
-Internally this is the GEN43 project, Track B, Stage B, revision **B6.6.1** (package `0.7.8-stageB-B6.6.1`, verifier `gen43-mv/0.7.3-B6.6`).
+Internally this is the GEN43 project, Track B, Stage B, revision **B6.6.1** (package `0.7.8-stageB-B6.6.1`, verifier `gen43-mv/0.7.3-B6.6`), plus the **Stage B0** add-on (package `0.8.0-stageB-B0`, checker `gen43-mv-b0/0.8.0`; see [Stage B0](#stage-b0-pointwise-hypotheses-of-theorem-44)). B0 adds new files only; no B6.6.1 file was changed.
 
 ## What it shows
 
@@ -31,7 +31,8 @@ Status labels:
 | The same J2 ⊕ 3J1 pattern at 38 off-slice crossings sampled along the crossing curve (μ = μ_w, τ ∈ [1/50, 7/10]); J2 ⊕ J2 ⊕ 2J1 where two crossings merge on the Pauli slice (τ = 1/10, ε = 0). | NUM |
 | τ = 0 double roots (B37) and zero-speed points (B41) are semisimple **at the 3 + 3 certified points** (not over whole surfaces). | EXACT at points |
 | det S⁰ = ∏ over σ₀, σ₁₂ = ±1 of [s + i(σ₀g + σ₁₂c₁₂ + σ₀σ₁₂c₃₄)], independent of τ; all 35 B6 strip bounds lie inside C₀. Confirmed by a blind derivation from a second AI model family and by an independent re-implementation (see the review record). | EXACT |
-| The paper's Theorem 4.4 extends off the slice | **HYP** (not shown) |
+| **Stage B0:** at the same 4 off-slice crossings, det S⁰ ≠ 0 (H3) and an explicit Jordan chain v → w with (P − r)v = 0, (P − r)w = v, v ≠ 0 (H12); dims ker Bʲ = (4, 5, 5), multiplicity 5; the same chain at π′ ∈ {0, 1/3, 1/2, 1} | EXACT at 4 points (B42–B45) |
+| The paper's Theorem 4.4 extends off the slice | **HYP** (not shown; B0 covers two of its hypotheses at 4 points only) |
 
 The γ-matrix identity det[γ^μ(a_μ + γ⁵b_μ)] = (a+b)²(a−b)² used in the det S⁰ argument is due to Deser and Waldron (hep-th/0112182, §2.1). It is also used in arXiv:2606.17139, eqs. 14–16.
 
@@ -63,6 +64,26 @@ New here, relative to the off-slice repository:
 - **AI review (2026-11-27):** ChatGPT did the main review: a blind derivation of det S⁰, an independent re-implementation at fresh points, a calibration copy with three planted defects (it found both code defects and missed the planted overclaim, so its overclaim review counts for less), and a full audit. Perplexity checked the claims, the code and the literature. Outcome: **accepted with items**. The code, test and wording items were addressed in B6.6 and B6.6.1; the open research items are listed under [Open items](#open-items). Record: [`review/GEN43_STAGE_B_REVIEW_RECORD_2026-11-27_1715.md`](review/GEN43_STAGE_B_REVIEW_RECORD_2026-11-27_1715.md), with every reply in [`review/`](review/). AI agreement is not human review.
 - **Owner reproduction (2026-11-27):** the owner re-ran every check on his own Windows PC (Python 3.14). All results matched the build machine: 226 tests OK (3 symlink tests skipped on Windows), planted bugs 147/147 caught, mutation scan 522/557 with exactly the 35 expected survivors. The results, with personal paths redacted, are in [`reference_outputs/owner_run_B6_6_1_2026-11-27/`](reference_outputs/owner_run_B6_6_1_2026-11-27/). This shows the code is reproducible, not that the mathematics is correct.
 - **History:** the Stage B reports and addenda are kept unedited in this folder (`GEN43_STAGE_B_*`). Later addenda supersede earlier ones where they conflict. The B6.6 addendum lists the errata, and the B6.6.1 addendum records a test-masking mistake that the owner's own run exposed (146/147) and its fix. A later erratum, [`GEN43_STAGE_B_ERRATUM_WITNESS_COVECTOR_2026-11-27_2130.md`](GEN43_STAGE_B_ERRATUM_WITNESS_COVECTOR_2026-11-27_2130.md), corrects the paper's witness covector as written in two documents; no result is affected.
+
+## Stage B0: pointwise hypotheses of Theorem 4.4
+
+Stage B0 certifies, at the four B36 crossings (τ ∈ {11/100, 9/100, 1/20, 1/10}), two hypotheses of the paper's Theorem 4.4: **H3** (det S⁰ ≠ 0) and **H12** (an explicit Jordan chain), plus the kernel structure and π′-invariance. It was pre-registered before any code was written; the planning documents, the owner's decisions and the approved addenda are in [`b0_docs/`](b0_docs/).
+
+- **Code:** `gen43_trackb_b0/` (checker, generator, controls, batch driver, tests) and `tools_b0/` (planted bugs, mutation scan, det S⁰ map, run recorder). The checker registers four new claim types with the unchanged B6.6.1 verifier and uses exact arithmetic in Q(i)[θ]/(p), with no inversion of ring elements.
+- **Owner run (S10, 2026-11-28/29, Windows, Python 3.14):** `B0 CHECKS ALL PASS` (28/28 certificates CERTIFIED; all 22 negative controls gave their pre-registered verdict; the 328 B6.6.1 verdicts unchanged); unit tests 226 + 27 OK; planted bugs 147/147, and 8/8 pre-registered B0 planted bugs caught; mutation scan of the new code 316/440 killed (survivors classified in the results record). Outputs, with personal paths redacted, are in [`reference_outputs/owner_run_B0_2026-11-28/`](reference_outputs/owner_run_B0_2026-11-28/). Record: [`b0_docs/GEN43_STAGE_B0_RESULTS_RECORD_2026-11-29_0030.md`](b0_docs/GEN43_STAGE_B0_RESULTS_RECORD_2026-11-29_0030.md).
+- **Deviations, approved by the owner (Addendum 2):** pre-registered control O5 could not be built on the registered data and was replaced by O5R; the generator uses the standard library instead of SymPy and shares `g5.py` with the checker; a new B0 mutation-scan tool replaces the planned command.
+- **Limits:** pointwise at four points only; generator and checker share the model code; the independent checker exists only as a specification ([`b0_docs/GEN43_B0_C4_INDEPENDENT_CHECKER_SPECIFICATION_2026-11-28_2125.md`](b0_docs/GEN43_B0_C4_INDEPENDENT_CHECKER_SPECIFICATION_2026-11-28_2125.md)); AI review only.
+
+**Run B0** (same frozen zip and digest as below):
+
+```
+python -m gen43_trackb_b0 run --zip PATH\TO\rarita-schwinger-off-slice_github_2026-11-25_2230.zip --owner-zip-digest 5d92969c8755c3d799910d561379c193b53b114c5a069790ac4f2c265ba362d4 --out outB0
+python -m unittest discover -s gen43_trackb_b0\tests -t .
+python tools_b0\run_planted_b0.py --zip PATH\TO\rarita-schwinger-off-slice_github_2026-11-25_2230.zip --owner-zip-digest 5d92969c8755c3d799910d561379c193b53b114c5a069790ac4f2c265ba362d4 --workers 10
+python tools_b0\mutation_scan_b0.py --zip PATH\TO\rarita-schwinger-off-slice_github_2026-11-25_2230.zip --owner-zip-digest 5d92969c8755c3d799910d561379c193b53b114c5a069790ac4f2c265ba362d4 --workers 10
+```
+
+Expected: `B0 CHECKS ALL PASS` with deterministic SHA256SUMS sha256 `663576d5565d3b99392dad4be86b978b19ea72badbcd1367352584191dc33507` (identical on Windows and Linux); B0 unit tests OK (7 pipeline tests are skipped unless `GEN43_B0_ZIP` and `GEN43_B0_DIGEST` are set); `RUN_PLANTED_B0: COMPLETE_PASS`; mutation scan `killed 316/440`.
 
 ## Verdict meanings
 
@@ -116,7 +137,9 @@ python tools\mutation_scan.py --workers 10
 - 3 unresolved Miller–Rabin mutants in the mutation scan;
 - the DPW secondary constraint (not tested);
 - the Velo–Zwanziger flat-space benchmark, including the Porrati–Rahman √(3/2) normalization question;
-- whether the paper's Theorem 4.4 extends off the slice.
+- an independent B0 checker written from the C4 specification;
+- B0 mutation-scan test gaps (malformed-input guards, reducible-quartic branches; see the B0 results record);
+- whether the paper's Theorem 4.4 extends off the slice (B0 certifies H3 and H12 at 4 points only).
 
 **Review status:** AI review only (ChatGPT, Perplexity). No human expert review has been done or is planned, and every result is labelled accordingly.
 
@@ -132,6 +155,9 @@ python tools\mutation_scan.py --workers 10
 | Verifier self-tests (planted bugs, mutation scan) | `tools/planted_bug_runner.py` (see `tools/RUNNER_README.txt`), `tools/mutation_scan.py`, `tools/b64_mutation_check.py` |
 | Numerical cross-checks (NUM) | `tools/g5_crosscheck_16d.py`, `tools/g5_svscaling.py`, `tools/g5_crossing_curve.py`, `tools/g5_deep_explore.py` |
 | Reference outputs (build machine and owner runs) | `reference_outputs/` |
+| Stage B0 add-on: checker, generator, controls, tests | `gen43_trackb_b0/` |
+| Stage B0 tools (planted bugs B7, mutation scan, det S⁰ map, run recorder) | `tools_b0/` |
+| Stage B0 planning, decisions, addenda, release and results records | `b0_docs/` |
 | AI review record and replies | `review/` |
 | Reports, addenda and errata (unedited history) | `GEN43_STAGE_B_*.md`, `KNOWN_ISSUES_B6.md`, `GEN43_THM44_HYPOTHESIS_TABLE_2026-11-27_0315.md` |
 | Stage-specific READMEs | `README_STAGE_B.md`, `README_STAGE_A.md` |

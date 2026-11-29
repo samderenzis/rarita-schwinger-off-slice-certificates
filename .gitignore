@@ -13,6 +13,10 @@ venv/
 /sv_out.json
 /cc_out.json
 /b64mut_out.json
+/outB0/
+/b0_planted_out/
+/mutation_scan_b0/
+/b0_detS0_map.json
 # OS files
 .DS_Store
 Thumbs.db

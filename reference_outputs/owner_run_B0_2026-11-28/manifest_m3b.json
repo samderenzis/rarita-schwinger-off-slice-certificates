@@ -1,0 +1,21 @@
+{
+ "command": [
+  "py",
+  "-3.14",
+  "-m",
+  "unittest",
+  "discover",
+  "-s",
+  "gen43_trackb_b0\\tests",
+  "-t",
+  "."
+ ],
+ "end_utc": "2026-11-29T05:00:54.495257+00:00",
+ "exit_code": 0,
+ "outputs_sha256": {},
+ "peak_memory_mb": 18.4,
+ "platform": "Windows-11-10.0.26300-SP0",
+ "python": "3.14.7 (tags/v3.14.7:823f032, Aug  5 2026, 10:51:32) [MSC v.1944 64 bit (AMD64)]",
+ "start_utc": "2026-11-29T04:59:00.582449+00:00",
+ "wall_seconds": 113.9
+}

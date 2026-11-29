@@ -1,5 +1,12 @@
 # Changelog
 
+## Stage B0 (package 0.8.0-stageB-B0), 2026-11-29: new files only
+No B6.6.1 file, certificate, test or reference output changed. The files listed in `SHA256SUMS` are unchanged.
+- New: `gen43_trackb_b0/` and `tools_b0/`, from the Stage B0 code release `GEN43_TRACKB_STAGE_B0_2026-11-28_2150.zip` (SHA-256 `3067b8a6c7e18cc9c92f9d0851d15192f487baaa2f8b6f20738d935d149a5b60`).
+- New: `b0_docs/` with the B0 pre-registration v2, Addenda 1 and 2, Amendment 1, the owner decisions record, the final implementation specification, the C4 independent-checker specification, the release record and the results record.
+- New: `reference_outputs/owner_run_B0_2026-11-28/` with the owner's S10 run: the 28 B0 certificates, 22 controls, the B0 report, the planted-bug, mutation-scan and det S⁰ map results, and the run manifests (personal paths redacted). The 378 per-claim verdict files are not included; re-running B0 recreates them, and their list hashes to `663576d5…3507`.
+- README: Stage B0 section, results row, layout rows and open items. `.gitignore`: B0 output folders.
+
 ## Unreleased (2026-11-27): documentation only
 No code, certificate, test or reference output changed. The B6.6.1 package files listed in `SHA256SUMS` are unchanged.
 - New: `GEN43_STAGE_B_ERRATUM_WITNESS_COVECTOR_2026-11-27_2130.md`. Two documents wrote the paper's witness covector as (99/20, 0, 1, 0) at τ = 9/11; the correct value is (20/99, 0, 1, 0) at τ = 1/10. The code and certificates always used the correct value. The two documents are kept unedited.

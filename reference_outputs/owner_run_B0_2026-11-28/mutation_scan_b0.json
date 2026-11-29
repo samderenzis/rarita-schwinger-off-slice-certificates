@@ -1,0 +1,5438 @@
+{
+ "killed": 316,
+ "modules": "checker,qitheta",
+ "rows": [
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100",
+    "G5-B45-structure-piprime-1_3-tau=11/100"
+   ],
+   "id": "checker-000",
+   "mutation": "L32: 1 -> 0",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100",
+    "G5-B45-structure-piprime-1_3-tau=11/100"
+   ],
+   "id": "checker-001",
+   "mutation": "L32: 0 -> 1",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100",
+    "G5-B45-structure-piprime-1_3-tau=11/100"
+   ],
+   "id": "checker-002",
+   "mutation": "L32: 0 -> 1",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100",
+    "G5-B45-structure-piprime-1_3-tau=11/100"
+   ],
+   "id": "checker-003",
+   "mutation": "L32: 0 -> 1",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100",
+    "G5-B45-structure-piprime-1_3-tau=11/100"
+   ],
+   "id": "checker-004",
+   "mutation": "L33: 0 -> 1",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100",
+    "G5-B45-structure-piprime-1_3-tau=11/100"
+   ],
+   "id": "checker-005",
+   "mutation": "L33: 1 -> 0",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100",
+    "G5-B45-structure-piprime-1_3-tau=11/100"
+   ],
+   "id": "checker-006",
+   "mutation": "L33: 0 -> 1",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100",
+    "G5-B45-structure-piprime-1_3-tau=11/100"
+   ],
+   "id": "checker-007",
+   "mutation": "L33: 1 -> 0",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100",
+    "G5-B45-structure-piprime-1_3-tau=11/100"
+   ],
+   "id": "checker-008",
+   "mutation": "L34: 1 -> 0",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100",
+    "G5-B45-structure-piprime-1_3-tau=11/100"
+   ],
+   "id": "checker-009",
+   "mutation": "L34: 0 -> 1",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100",
+    "G5-B45-structure-piprime-1_3-tau=11/100"
+   ],
+   "id": "checker-010",
+   "mutation": "L40: 0 -> 1",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100",
+    "G5-B45-structure-piprime-1_3-tau=11/100"
+   ],
+   "id": "checker-011",
+   "mutation": "L41: 1 -> 0",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100",
+    "G5-B45-structure-piprime-1_3-tau=11/100"
+   ],
+   "id": "checker-012",
+   "mutation": "L48: 0 -> 1",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B44-detS0-point-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100"
+   ],
+   "id": "checker-013",
+   "mutation": "L81: And -> Or",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B44-detS0-point-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100"
+   ],
+   "id": "checker-014",
+   "mutation": "L81: `not` removed",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100",
+    "G5-B45-structure-piprime-1_3-tau=11/100"
+   ],
+   "id": "checker-015",
+   "mutation": "L92: 0 -> 1",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100",
+    "G5-B45-structure-piprime-1_3-tau=11/100"
+   ],
+   "id": "checker-016",
+   "mutation": "L92: 1 -> 0",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100",
+    "G5-B45-structure-piprime-1_3-tau=11/100"
+   ],
+   "id": "checker-017",
+   "mutation": "L96: Eq -> NotEq",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100",
+    "G5-B45-structure-piprime-1_3-tau=11/100"
+   ],
+   "id": "checker-018",
+   "mutation": "L101: Mult -> Add",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100",
+    "G5-B45-structure-piprime-1_3-tau=11/100"
+   ],
+   "id": "checker-019",
+   "mutation": "L102: 1 -> 0",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100",
+    "G5-B45-structure-piprime-1_3-tau=11/100"
+   ],
+   "id": "checker-020",
+   "mutation": "L103: 1 -> 0",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100",
+    "G5-B45-structure-piprime-1_3-tau=11/100"
+   ],
+   "id": "checker-021",
+   "mutation": "L104: Eq -> NotEq",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100",
+    "G5-B45-structure-piprime-1_3-tau=11/100"
+   ],
+   "id": "checker-022",
+   "mutation": "L106: 0 -> 1",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100",
+    "G5-B45-structure-piprime-1_3-tau=11/100"
+   ],
+   "id": "checker-023",
+   "mutation": "L109: Add -> Sub",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100",
+    "G5-B45-structure-piprime-1_3-tau=11/100"
+   ],
+   "id": "checker-024",
+   "mutation": "L109: Mult -> Add",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100",
+    "G5-B45-structure-piprime-1_3-tau=11/100"
+   ],
+   "id": "checker-025",
+   "mutation": "L109: Sub -> Add",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100",
+    "G5-B45-structure-piprime-1_3-tau=11/100"
+   ],
+   "id": "checker-026",
+   "mutation": "L109: 1 -> 0",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100",
+    "G5-B45-structure-piprime-1_3-tau=11/100"
+   ],
+   "id": "checker-027",
+   "mutation": "L109: Add -> Sub",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100",
+    "G5-B45-structure-piprime-1_3-tau=11/100"
+   ],
+   "id": "checker-028",
+   "mutation": "L109: Mult -> Add",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100",
+    "G5-B45-structure-piprime-1_3-tau=11/100"
+   ],
+   "id": "checker-029",
+   "mutation": "L109: Sub -> Add",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100",
+    "G5-B45-structure-piprime-1_3-tau=11/100"
+   ],
+   "id": "checker-030",
+   "mutation": "L109: 1 -> 0",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100",
+    "G5-B45-structure-piprime-1_3-tau=11/100"
+   ],
+   "id": "checker-031",
+   "mutation": "L116: Mult -> Add",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100",
+    "G5-B45-structure-piprime-1_3-tau=11/100"
+   ],
+   "id": "checker-032",
+   "mutation": "L117: 1 -> 0",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100",
+    "G5-B45-structure-piprime-1_3-tau=11/100"
+   ],
+   "id": "checker-033",
+   "mutation": "L118: 1 -> 0",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100",
+    "G5-B45-structure-piprime-1_3-tau=11/100"
+   ],
+   "id": "checker-034",
+   "mutation": "L119: Eq -> NotEq",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100",
+    "G5-B45-structure-piprime-1_3-tau=11/100"
+   ],
+   "id": "checker-035",
+   "mutation": "L121: 0 -> 1",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100",
+    "G5-B45-structure-piprime-1_3-tau=11/100"
+   ],
+   "id": "checker-036",
+   "mutation": "L124: Add -> Sub",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100",
+    "G5-B45-structure-piprime-1_3-tau=11/100"
+   ],
+   "id": "checker-037",
+   "mutation": "L124: Mult -> Add",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100",
+    "G5-B45-structure-piprime-1_3-tau=11/100"
+   ],
+   "id": "checker-038",
+   "mutation": "L124: Sub -> Add",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100",
+    "G5-B45-structure-piprime-1_3-tau=11/100"
+   ],
+   "id": "checker-039",
+   "mutation": "L124: 1 -> 0",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100",
+    "G5-B45-structure-piprime-1_3-tau=11/100"
+   ],
+   "id": "checker-040",
+   "mutation": "L124: Add -> Sub",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100",
+    "G5-B45-structure-piprime-1_3-tau=11/100"
+   ],
+   "id": "checker-041",
+   "mutation": "L124: Mult -> Add",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100",
+    "G5-B45-structure-piprime-1_3-tau=11/100"
+   ],
+   "id": "checker-042",
+   "mutation": "L124: Sub -> Add",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100",
+    "G5-B45-structure-piprime-1_3-tau=11/100"
+   ],
+   "id": "checker-043",
+   "mutation": "L124: 1 -> 0",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100",
+    "G5-B45-structure-piprime-1_3-tau=11/100"
+   ],
+   "id": "checker-044",
+   "mutation": "L138: NotEq -> Eq",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100",
+    "G5-B45-structure-piprime-1_3-tau=11/100"
+   ],
+   "id": "checker-045",
+   "mutation": "L142: NotEq -> Eq",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100",
+    "G5-B45-structure-piprime-1_3-tau=11/100"
+   ],
+   "id": "checker-046",
+   "mutation": "L146: NotEq -> Eq",
+   "status": "KILLED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "checker-047",
+   "mutation": "L146: Or -> And",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100",
+    "G5-B45-structure-piprime-1_3-tau=11/100"
+   ],
+   "id": "checker-048",
+   "mutation": "L146: Eq -> NotEq",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100",
+    "G5-B45-structure-piprime-1_3-tau=11/100"
+   ],
+   "id": "checker-049",
+   "mutation": "L150: NotEq -> Eq",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100",
+    "G5-B45-structure-piprime-1_3-tau=11/100"
+   ],
+   "id": "checker-050",
+   "mutation": "L152: NotEq -> Eq",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100",
+    "G5-B45-structure-piprime-1_3-tau=11/100"
+   ],
+   "id": "checker-051",
+   "mutation": "L155: NotEq -> Eq",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100",
+    "G5-B45-structure-piprime-1_3-tau=11/100"
+   ],
+   "id": "checker-052",
+   "mutation": "L192: Eq -> NotEq",
+   "status": "KILLED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "checker-053",
+   "mutation": "L192: Or -> And",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B44-detS0-point-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100"
+   ],
+   "id": "checker-054",
+   "mutation": "L217: NotEq -> Eq",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B44-detS0-point-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100"
+   ],
+   "id": "checker-055",
+   "mutation": "L219: 0 -> 1",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B44-detS0-point-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100"
+   ],
+   "id": "checker-056",
+   "mutation": "L219: 1 -> 0",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B44-detS0-point-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100"
+   ],
+   "id": "checker-057",
+   "mutation": "L220: `not` removed",
+   "status": "KILLED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "checker-058",
+   "mutation": "L220: Lt -> LtE",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B44-detS0-point-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100"
+   ],
+   "id": "checker-059",
+   "mutation": "L224: `not` removed",
+   "status": "KILLED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "checker-060",
+   "mutation": "L224: 0 -> 1",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "checker-061",
+   "mutation": "L224: LtE -> Lt",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "checker-062",
+   "mutation": "L224: LtE -> Lt",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "checker-063",
+   "mutation": "L226: Lt -> LtE",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "checker-064",
+   "mutation": "L226: Or -> And",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "checker-065",
+   "mutation": "L226: 1 -> 0",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-NEG-SS-1-tau=11/100"
+   ],
+   "id": "checker-066",
+   "mutation": "L226: Lt -> LtE",
+   "status": "KILLED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "checker-067",
+   "mutation": "L226: 1 -> 0",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B44-detS0-point-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100"
+   ],
+   "id": "checker-068",
+   "mutation": "L241: NotEq -> Eq",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B44-detS0-point-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100"
+   ],
+   "id": "checker-069",
+   "mutation": "L241: 1 -> 0",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B44-detS0-point-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100"
+   ],
+   "id": "checker-070",
+   "mutation": "L248: `not` removed",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B44-detS0-point-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100"
+   ],
+   "id": "checker-071",
+   "mutation": "L252: `not` removed",
+   "status": "KILLED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "checker-072",
+   "mutation": "L252: Lt -> LtE",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=9/100",
+    "G5-B43-structure-tau=9/100",
+    "G5-B44-detS0-point-tau=9/100",
+    "G5-B45-structure-piprime-0-tau=9/100"
+   ],
+   "id": "checker-073",
+   "mutation": "L252: Mult -> Add",
+   "status": "KILLED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "checker-074",
+   "mutation": "L252: 0 -> 1",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "checker-075",
+   "mutation": "L255: GtE -> Gt",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "checker-076",
+   "mutation": "L255: 1 -> 0",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "unit",
+   "evidence": [
+    "gen43_trackb_b0.tests.test_synthetic_b0.TFactor.test_T_FACTSEL",
+    "gen43_trackb_b0.tests.test_synthetic_b0.TFactor.test_T_IRRED_true_factor_passes"
+   ],
+   "id": "checker-077",
+   "mutation": "L256: Eq -> NotEq",
+   "status": "KILLED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "checker-078",
+   "mutation": "L256: Or -> And",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "checker-079",
+   "mutation": "L256: 0 -> 1",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "unit",
+   "evidence": [
+    "gen43_trackb_b0.tests.test_synthetic_b0.TFactor.test_T_FACTSEL",
+    "gen43_trackb_b0.tests.test_synthetic_b0.TFactor.test_T_IRRED_true_factor_passes"
+   ],
+   "id": "checker-080",
+   "mutation": "L256: Eq -> NotEq",
+   "status": "KILLED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "checker-081",
+   "mutation": "L256: 0 -> 1",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "unit",
+   "evidence": [
+    "gen43_trackb_b0.tests.test_synthetic_b0.TFactor.test_T_FACTSEL",
+    "gen43_trackb_b0.tests.test_synthetic_b0.TFactor.test_T_IRRED_true_factor_passes"
+   ],
+   "id": "checker-082",
+   "mutation": "L256: NotEq -> Eq",
+   "status": "KILLED"
+  },
+  {
+   "detector": "unit",
+   "evidence": [
+    "gen43_trackb_b0.tests.test_synthetic_b0.TFactor.test_T_FACTSEL",
+    "gen43_trackb_b0.tests.test_synthetic_b0.TFactor.test_T_IRRED_true_factor_passes"
+   ],
+   "id": "checker-083",
+   "mutation": "L256: 0 -> 1",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B44-detS0-point-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100"
+   ],
+   "id": "checker-084",
+   "mutation": "L260: False -> True",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B44-detS0-point-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100"
+   ],
+   "id": "checker-085",
+   "mutation": "L272: NotEq -> Eq",
+   "status": "KILLED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "checker-086",
+   "mutation": "L272: Or -> And",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B44-detS0-point-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100"
+   ],
+   "id": "checker-087",
+   "mutation": "L272: NotEq -> Eq",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B44-detS0-point-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100"
+   ],
+   "id": "checker-088",
+   "mutation": "L276: And -> Or",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B44-detS0-point-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100"
+   ],
+   "id": "checker-089",
+   "mutation": "L277: NotEq -> Eq",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B44-detS0-point-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100"
+   ],
+   "id": "checker-090",
+   "mutation": "L277: 1 -> 0",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B44-detS0-point-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100"
+   ],
+   "id": "checker-091",
+   "mutation": "L279: Add -> Sub",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B44-detS0-point-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100"
+   ],
+   "id": "checker-092",
+   "mutation": "L279: 0 -> 1",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B44-detS0-point-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100"
+   ],
+   "id": "checker-093",
+   "mutation": "L288: NotEq -> Eq",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B44-detS0-point-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100"
+   ],
+   "id": "checker-094",
+   "mutation": "L290: 0 -> 1",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B44-detS0-point-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100"
+   ],
+   "id": "checker-095",
+   "mutation": "L291: NotEq -> Eq",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B44-detS0-point-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100"
+   ],
+   "id": "checker-096",
+   "mutation": "L295: NotEq -> Eq",
+   "status": "KILLED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "checker-097",
+   "mutation": "L295: Or -> And",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B44-detS0-point-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100"
+   ],
+   "id": "checker-098",
+   "mutation": "L295: NotEq -> Eq",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B44-detS0-point-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100"
+   ],
+   "id": "checker-099",
+   "mutation": "L297: NotEq -> Eq",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B44-detS0-point-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100"
+   ],
+   "id": "checker-100",
+   "mutation": "L299: NotEq -> Eq",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-NEG-SB-tau=11/100"
+   ],
+   "id": "checker-101",
+   "mutation": "L299: Or -> And",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B44-detS0-point-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100"
+   ],
+   "id": "checker-102",
+   "mutation": "L299: NotEq -> Eq",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B44-detS0-point-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100"
+   ],
+   "id": "checker-103",
+   "mutation": "L301: And -> Or",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B45-structure-piprime-1_3-NEG-SG-tau=11/100"
+   ],
+   "id": "checker-104",
+   "mutation": "L301: Or -> And",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B45-structure-piprime-0-tau=11/100",
+    "G5-B45-structure-piprime-1_3-tau=11/100",
+    "G5-B45-structure-piprime-1_2-tau=11/100",
+    "G5-B45-structure-piprime-1-tau=11/100"
+   ],
+   "id": "checker-105",
+   "mutation": "L301: NotEq -> Eq",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100",
+    "G5-B45-structure-piprime-1_3-tau=11/100"
+   ],
+   "id": "checker-106",
+   "mutation": "L311: NotEq -> Eq",
+   "status": "KILLED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "checker-107",
+   "mutation": "L311: Or -> And",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100",
+    "G5-B45-structure-piprime-1_3-tau=11/100"
+   ],
+   "id": "checker-108",
+   "mutation": "L311: NotEq -> Eq",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100",
+    "G5-B45-structure-piprime-1_3-tau=11/100"
+   ],
+   "id": "checker-109",
+   "mutation": "L317: NotEq -> Eq",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100",
+    "G5-B45-structure-piprime-1_3-tau=11/100"
+   ],
+   "id": "checker-110",
+   "mutation": "L317: Mult -> Add",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100",
+    "G5-B45-structure-piprime-1_3-tau=11/100"
+   ],
+   "id": "checker-111",
+   "mutation": "L317: 1 -> 0",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100",
+    "G5-B45-structure-piprime-1_3-tau=11/100"
+   ],
+   "id": "checker-112",
+   "mutation": "L320: NotEq -> Eq",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100",
+    "G5-B45-structure-piprime-1_3-tau=11/100"
+   ],
+   "id": "checker-113",
+   "mutation": "L320: Mult -> Add",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100",
+    "G5-B45-structure-piprime-1_3-tau=11/100"
+   ],
+   "id": "checker-114",
+   "mutation": "L320: 0 -> 1",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100",
+    "G5-B45-structure-piprime-1_3-tau=11/100"
+   ],
+   "id": "checker-115",
+   "mutation": "L320: 1 -> 0",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100",
+    "G5-B45-structure-piprime-1_3-tau=11/100"
+   ],
+   "id": "checker-116",
+   "mutation": "L320: Sub -> Add",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100",
+    "G5-B45-structure-piprime-1_3-tau=11/100"
+   ],
+   "id": "checker-117",
+   "mutation": "L320: Mult -> Add",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100",
+    "G5-B45-structure-piprime-1_3-tau=11/100"
+   ],
+   "id": "checker-118",
+   "mutation": "L320: 0 -> 1",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100",
+    "G5-B45-structure-piprime-1_3-tau=11/100"
+   ],
+   "id": "checker-119",
+   "mutation": "L323: NotEq -> Eq",
+   "status": "KILLED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "checker-120",
+   "mutation": "L323: Or -> And",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100",
+    "G5-B45-structure-piprime-1_3-tau=11/100"
+   ],
+   "id": "checker-121",
+   "mutation": "L323: 0 -> 1",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100",
+    "G5-B45-structure-piprime-1_3-tau=11/100"
+   ],
+   "id": "checker-122",
+   "mutation": "L323: NotEq -> Eq",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100",
+    "G5-B45-structure-piprime-1_3-tau=11/100"
+   ],
+   "id": "checker-123",
+   "mutation": "L323: 1 -> 0",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100",
+    "G5-B45-structure-piprime-1_3-tau=11/100"
+   ],
+   "id": "checker-124",
+   "mutation": "L323: NotEq -> Eq",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100",
+    "G5-B45-structure-piprime-1_3-tau=11/100"
+   ],
+   "id": "checker-125",
+   "mutation": "L328: NotEq -> Eq",
+   "status": "KILLED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "checker-126",
+   "mutation": "L328: Or -> And",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100",
+    "G5-B45-structure-piprime-1_3-tau=11/100"
+   ],
+   "id": "checker-127",
+   "mutation": "L328: Mult -> Add",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100",
+    "G5-B45-structure-piprime-1_3-tau=11/100"
+   ],
+   "id": "checker-128",
+   "mutation": "L329: NotEq -> Eq",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100",
+    "G5-B45-structure-piprime-1_3-tau=11/100"
+   ],
+   "id": "checker-129",
+   "mutation": "L329: Mult -> Add",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100",
+    "G5-B45-structure-piprime-1_3-tau=11/100"
+   ],
+   "id": "checker-130",
+   "mutation": "L329: Mult -> Add",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100",
+    "G5-B45-structure-piprime-1_3-tau=11/100"
+   ],
+   "id": "checker-131",
+   "mutation": "L329: 0 -> 1",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100",
+    "G5-B45-structure-piprime-1_3-tau=11/100"
+   ],
+   "id": "checker-132",
+   "mutation": "L329: 1 -> 0",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100",
+    "G5-B45-structure-piprime-1_3-tau=11/100"
+   ],
+   "id": "checker-133",
+   "mutation": "L329: Sub -> Add",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100",
+    "G5-B45-structure-piprime-1_3-tau=11/100"
+   ],
+   "id": "checker-134",
+   "mutation": "L329: Mult -> Add",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100",
+    "G5-B45-structure-piprime-1_3-tau=11/100"
+   ],
+   "id": "checker-135",
+   "mutation": "L329: 0 -> 1",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100",
+    "G5-B45-structure-piprime-1_3-tau=11/100"
+   ],
+   "id": "checker-136",
+   "mutation": "L337: NotEq -> Eq",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100",
+    "G5-B45-structure-piprime-1_3-tau=11/100"
+   ],
+   "id": "checker-137",
+   "mutation": "L337: 1 -> 0",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100",
+    "G5-B45-structure-piprime-1_3-tau=11/100"
+   ],
+   "id": "checker-138",
+   "mutation": "L337: Add -> Sub",
+   "status": "KILLED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "checker-139",
+   "mutation": "L351: `not` removed",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "checker-140",
+   "mutation": "L351: And -> Or",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "checker-141",
+   "mutation": "L351: Eq -> NotEq",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "checker-142",
+   "mutation": "L353: 0 -> 1",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "checker-143",
+   "mutation": "L353: 1 -> 0",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "checker-144",
+   "mutation": "L354: NotEq -> Eq",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B44-detS0-point-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100"
+   ],
+   "id": "checker-145",
+   "mutation": "L361: NotEq -> Eq",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-NEG-O5R-tau=11/100"
+   ],
+   "id": "checker-146",
+   "mutation": "L378: 0 -> 1",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-NEG-O5R-tau=11/100"
+   ],
+   "id": "checker-147",
+   "mutation": "L378: 1 -> 0",
+   "status": "KILLED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "checker-148",
+   "mutation": "L382: Or -> And",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-NEG-O5R-tau=11/100"
+   ],
+   "id": "checker-149",
+   "mutation": "L382: `not` removed",
+   "status": "KILLED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "checker-150",
+   "mutation": "L382: Lt -> LtE",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "unit",
+   "evidence": [
+    "gen43_trackb_b0.tests.test_synthetic_b0.TIntervals.test_T_O5_SYNTHETIC"
+   ],
+   "id": "checker-151",
+   "mutation": "L382: LtE -> Lt",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-NEG-O5R-tau=11/100"
+   ],
+   "id": "checker-152",
+   "mutation": "L382: LtE -> Lt",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-NEG-O5R-tau=11/100"
+   ],
+   "id": "checker-153",
+   "mutation": "L382: `not` removed",
+   "status": "KILLED"
+  },
+  {
+   "detector": "unit",
+   "evidence": [
+    "gen43_trackb_b0.tests.test_synthetic_b0.TIntervals.test_T_O5_SYNTHETIC"
+   ],
+   "id": "checker-154",
+   "mutation": "L382: 0 -> 1",
+   "status": "KILLED"
+  },
+  {
+   "detector": "unit",
+   "evidence": [
+    "gen43_trackb_b0.tests.test_synthetic_b0.TIntervals.test_T_O5_SYNTHETIC"
+   ],
+   "id": "checker-155",
+   "mutation": "L382: LtE -> Lt",
+   "status": "KILLED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "checker-156",
+   "mutation": "L382: LtE -> Lt",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B44-detS0-point-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100"
+   ],
+   "id": "checker-157",
+   "mutation": "L393: Eq -> NotEq",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B44-detS0-point-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100"
+   ],
+   "id": "checker-158",
+   "mutation": "L395: Eq -> NotEq",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100",
+    "G5-B45-structure-piprime-1_3-tau=11/100",
+    "G5-B45-structure-piprime-1_2-tau=11/100"
+   ],
+   "id": "checker-159",
+   "mutation": "L415: `not` removed",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100",
+    "G5-B45-structure-piprime-1_3-tau=11/100",
+    "G5-B45-structure-piprime-1_2-tau=11/100"
+   ],
+   "id": "checker-160",
+   "mutation": "L415: 0 -> 1",
+   "status": "KILLED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "checker-161",
+   "mutation": "L415: Lt -> LtE",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100",
+    "G5-B45-structure-piprime-1_3-tau=11/100",
+    "G5-B45-structure-piprime-1_2-tau=11/100"
+   ],
+   "id": "checker-162",
+   "mutation": "L415: LtE -> Lt",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100",
+    "G5-B45-structure-piprime-1_3-tau=11/100",
+    "G5-B45-structure-piprime-1_2-tau=11/100"
+   ],
+   "id": "checker-163",
+   "mutation": "L422: `not` removed",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100",
+    "G5-B45-structure-piprime-1_3-tau=11/100",
+    "G5-B45-structure-piprime-1_2-tau=11/100"
+   ],
+   "id": "checker-164",
+   "mutation": "L427: 0 -> 1",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100",
+    "G5-B45-structure-piprime-1_3-tau=11/100",
+    "G5-B45-structure-piprime-1_2-tau=11/100"
+   ],
+   "id": "checker-165",
+   "mutation": "L429: `not` removed",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100",
+    "G5-B45-structure-piprime-1_3-tau=11/100",
+    "G5-B45-structure-piprime-1_2-tau=11/100"
+   ],
+   "id": "checker-166",
+   "mutation": "L432: `not` removed",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100",
+    "G5-B45-structure-piprime-1_3-tau=11/100",
+    "G5-B45-structure-piprime-1_2-tau=11/100"
+   ],
+   "id": "checker-167",
+   "mutation": "L438: `not` removed",
+   "status": "KILLED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "checker-168",
+   "mutation": "L438: And -> Or",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100",
+    "G5-B45-structure-piprime-1_3-tau=11/100",
+    "G5-B45-structure-piprime-1_2-tau=11/100"
+   ],
+   "id": "checker-169",
+   "mutation": "L447: Eq -> NotEq",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100",
+    "G5-B45-structure-piprime-1_3-tau=11/100",
+    "G5-B45-structure-piprime-1_2-tau=11/100"
+   ],
+   "id": "checker-170",
+   "mutation": "L449: Eq -> NotEq",
+   "status": "KILLED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "checker-171",
+   "mutation": "L468: Or -> And",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "checker-172",
+   "mutation": "L468: `not` removed",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "checker-173",
+   "mutation": "L468: NotEq -> Eq",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "checker-174",
+   "mutation": "L468: 1 -> 0",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B45-structure-piprime-0-tau=11/100",
+    "G5-B45-structure-piprime-1_3-tau=11/100",
+    "G5-B45-structure-piprime-1_2-tau=11/100",
+    "G5-B45-structure-piprime-1-tau=11/100"
+   ],
+   "id": "checker-175",
+   "mutation": "L490: 1 -> 0",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B45-structure-piprime-0-tau=11/100",
+    "G5-B45-structure-piprime-1_3-tau=11/100",
+    "G5-B45-structure-piprime-1_2-tau=11/100",
+    "G5-B45-structure-piprime-1-tau=11/100"
+   ],
+   "id": "checker-176",
+   "mutation": "L490: 0 -> 1",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B44-detS0-point-tau=11/100",
+    "G5-B44-detS0-point-tau=9/100",
+    "G5-B44-detS0-point-tau=1/20",
+    "G5-B44-detS0-point-tau=1/10"
+   ],
+   "id": "checker-177",
+   "mutation": "L521: NotEq -> Eq",
+   "status": "KILLED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "checker-178",
+   "mutation": "L532: 0 -> 1",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "checker-179",
+   "mutation": "L542: Or -> And",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B43-structure-tau=11/100",
+    "G5-B43-structure-tau=9/100",
+    "G5-B43-structure-tau=1/20",
+    "G5-B43-structure-tau=1/10"
+   ],
+   "id": "checker-180",
+   "mutation": "L542: `not` removed",
+   "status": "KILLED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "checker-181",
+   "mutation": "L542: 0 -> 1",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "checker-182",
+   "mutation": "L542: LtE -> Lt",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B43-structure-tau=11/100",
+    "G5-B43-structure-tau=9/100",
+    "G5-B43-structure-tau=1/20",
+    "G5-B43-structure-tau=1/10"
+   ],
+   "id": "checker-183",
+   "mutation": "L542: LtE -> Lt",
+   "status": "KILLED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "checker-184",
+   "mutation": "L542: min -> max",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B43-structure-tau=11/100",
+    "G5-B43-structure-tau=9/100",
+    "G5-B43-structure-tau=1/20",
+    "G5-B43-structure-tau=1/10"
+   ],
+   "id": "checker-185",
+   "mutation": "L542: NotEq -> Eq",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B43-structure-tau=11/100",
+    "G5-B43-structure-tau=9/100",
+    "G5-B43-structure-tau=1/20",
+    "G5-B43-structure-tau=1/10"
+   ],
+   "id": "checker-186",
+   "mutation": "L542: NotEq -> Eq",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B43-structure-tau=11/100",
+    "G5-B43-structure-tau=9/100",
+    "G5-B43-structure-tau=1/20",
+    "G5-B43-structure-tau=1/10"
+   ],
+   "id": "checker-187",
+   "mutation": "L542: NotEq -> Eq",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B43-structure-tau=11/100",
+    "G5-B43-structure-tau=9/100",
+    "G5-B43-structure-tau=1/20",
+    "G5-B43-structure-tau=1/10"
+   ],
+   "id": "checker-188",
+   "mutation": "L542: Sub -> Add",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B43-structure-tau=11/100",
+    "G5-B43-structure-tau=9/100",
+    "G5-B43-structure-tau=1/20",
+    "G5-B43-structure-tau=1/10"
+   ],
+   "id": "checker-189",
+   "mutation": "L544: NotEq -> Eq",
+   "status": "KILLED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "checker-190",
+   "mutation": "L544: Or -> And",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B43-structure-tau=11/100",
+    "G5-B43-structure-tau=9/100",
+    "G5-B43-structure-tau=1/20",
+    "G5-B43-structure-tau=1/10"
+   ],
+   "id": "checker-191",
+   "mutation": "L544: NotEq -> Eq",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B43-structure-tau=11/100",
+    "G5-B43-structure-tau=9/100",
+    "G5-B43-structure-tau=1/20",
+    "G5-B43-structure-tau=1/10"
+   ],
+   "id": "checker-192",
+   "mutation": "L544: `not` removed",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B43-structure-tau=11/100",
+    "G5-B43-structure-tau=9/100",
+    "G5-B43-structure-tau=1/20",
+    "G5-B43-structure-tau=1/10"
+   ],
+   "id": "checker-193",
+   "mutation": "L544: 0 -> 1",
+   "status": "KILLED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "checker-194",
+   "mutation": "L544: Lt -> LtE",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B43-structure-tau=11/100",
+    "G5-B43-structure-tau=9/100",
+    "G5-B43-structure-tau=1/20",
+    "G5-B43-structure-tau=1/10"
+   ],
+   "id": "checker-195",
+   "mutation": "L544: LtE -> Lt",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B43-structure-tau=11/100",
+    "G5-B43-structure-tau=9/100",
+    "G5-B43-structure-tau=1/20",
+    "G5-B43-structure-tau=1/10"
+   ],
+   "id": "checker-196",
+   "mutation": "L545: `not` removed",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B43-structure-tau=11/100",
+    "G5-B43-structure-tau=9/100",
+    "G5-B43-structure-tau=1/20",
+    "G5-B43-structure-tau=1/10"
+   ],
+   "id": "checker-197",
+   "mutation": "L545: 0 -> 1",
+   "status": "KILLED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "checker-198",
+   "mutation": "L545: Lt -> LtE",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B43-structure-tau=11/100",
+    "G5-B43-structure-tau=9/100",
+    "G5-B43-structure-tau=1/20",
+    "G5-B43-structure-tau=1/10"
+   ],
+   "id": "checker-199",
+   "mutation": "L545: LtE -> Lt",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B43-structure-tau=11/100",
+    "G5-B43-structure-tau=9/100",
+    "G5-B43-structure-tau=1/20",
+    "G5-B43-structure-tau=1/10"
+   ],
+   "id": "checker-200",
+   "mutation": "L549: NotEq -> Eq",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B43-structure-tau=11/100",
+    "G5-B43-structure-tau=9/100",
+    "G5-B43-structure-tau=1/20",
+    "G5-B43-structure-tau=1/10"
+   ],
+   "id": "checker-201",
+   "mutation": "L552: `not` removed",
+   "status": "KILLED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "checker-202",
+   "mutation": "L554: Sub -> Add",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B43-structure-tau=11/100",
+    "G5-B43-structure-tau=9/100",
+    "G5-B43-structure-tau=1/20",
+    "G5-B43-structure-tau=1/10"
+   ],
+   "id": "checker-203",
+   "mutation": "L555: Sub -> Add",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B43-structure-tau=11/100",
+    "G5-B43-structure-tau=9/100",
+    "G5-B43-structure-tau=1/20",
+    "G5-B43-structure-tau=1/10"
+   ],
+   "id": "checker-204",
+   "mutation": "L556: NotEq -> Eq",
+   "status": "KILLED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "checker-205",
+   "mutation": "L556: Or -> And",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B43-structure-tau=11/100",
+    "G5-B43-structure-tau=9/100",
+    "G5-B43-structure-tau=1/20",
+    "G5-B43-structure-tau=1/10"
+   ],
+   "id": "checker-206",
+   "mutation": "L556: NotEq -> Eq",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B43-structure-tau=11/100",
+    "G5-B43-structure-tau=9/100",
+    "G5-B43-structure-tau=1/20",
+    "G5-B43-structure-tau=1/10"
+   ],
+   "id": "checker-207",
+   "mutation": "L556: NotEq -> Eq",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B43-structure-tau=11/100",
+    "G5-B43-structure-tau=9/100",
+    "G5-B43-structure-tau=1/20",
+    "G5-B43-structure-tau=1/10"
+   ],
+   "id": "checker-208",
+   "mutation": "L556: NotEq -> Eq",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B43-structure-tau=11/100",
+    "G5-B43-structure-tau=9/100",
+    "G5-B43-structure-tau=1/20",
+    "G5-B43-structure-tau=1/10"
+   ],
+   "id": "checker-209",
+   "mutation": "L559: NotEq -> Eq",
+   "status": "KILLED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "checker-210",
+   "mutation": "L566: Or -> And",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B43-structure-tau=11/100",
+    "G5-B43-structure-tau=9/100",
+    "G5-B43-structure-tau=1/20",
+    "G5-B43-structure-tau=1/10"
+   ],
+   "id": "checker-211",
+   "mutation": "L566: NotEq -> Eq",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B43-structure-tau=11/100",
+    "G5-B43-structure-tau=9/100",
+    "G5-B43-structure-tau=1/20",
+    "G5-B43-structure-tau=1/10"
+   ],
+   "id": "checker-212",
+   "mutation": "L566: 1 -> 0",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B43-structure-tau=11/100",
+    "G5-B43-structure-tau=9/100",
+    "G5-B43-structure-tau=1/20",
+    "G5-B43-structure-tau=1/10"
+   ],
+   "id": "checker-213",
+   "mutation": "L578: 0 -> 1",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B43-structure-tau=11/100",
+    "G5-B43-structure-tau=9/100",
+    "G5-B43-structure-tau=1/20",
+    "G5-B43-structure-tau=1/10"
+   ],
+   "id": "checker-214",
+   "mutation": "L579: Eq -> NotEq",
+   "status": "KILLED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "checker-215",
+   "mutation": "L583: And -> Or",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B43-structure-tau=11/100",
+    "G5-B43-structure-tau=9/100",
+    "G5-B43-structure-tau=1/20",
+    "G5-B43-structure-tau=1/10"
+   ],
+   "id": "checker-216",
+   "mutation": "L583: 1 -> 0",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B43-structure-tau=11/100",
+    "G5-B43-structure-tau=9/100",
+    "G5-B43-structure-tau=1/20",
+    "G5-B43-structure-tau=1/10"
+   ],
+   "id": "checker-217",
+   "mutation": "L586: NotEq -> Eq",
+   "status": "KILLED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "checker-218",
+   "mutation": "L586: Or -> And",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B43-structure-tau=11/100",
+    "G5-B43-structure-tau=9/100",
+    "G5-B43-structure-tau=1/20",
+    "G5-B43-structure-tau=1/10"
+   ],
+   "id": "checker-219",
+   "mutation": "L586: 1 -> 0",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B43-structure-tau=11/100",
+    "G5-B43-structure-tau=9/100",
+    "G5-B43-structure-tau=1/20",
+    "G5-B43-structure-tau=1/10"
+   ],
+   "id": "checker-220",
+   "mutation": "L586: NotEq -> Eq",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B43-structure-tau=11/100",
+    "G5-B43-structure-tau=9/100",
+    "G5-B43-structure-tau=1/20",
+    "G5-B43-structure-tau=1/10"
+   ],
+   "id": "checker-221",
+   "mutation": "L590: 1 -> 0",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B43-structure-tau=11/100",
+    "G5-B43-structure-tau=9/100",
+    "G5-B43-structure-tau=1/20",
+    "G5-B43-structure-tau=1/10"
+   ],
+   "id": "checker-222",
+   "mutation": "L591: Gt -> GtE",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B43-structure-tau=11/100",
+    "G5-B43-structure-tau=9/100",
+    "G5-B43-structure-tau=1/20",
+    "G5-B43-structure-tau=1/10"
+   ],
+   "id": "checker-223",
+   "mutation": "L591: 1 -> 0",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B43-structure-tau=11/100",
+    "G5-B43-structure-tau=9/100",
+    "G5-B43-structure-tau=1/20",
+    "G5-B43-structure-tau=1/10"
+   ],
+   "id": "checker-224",
+   "mutation": "L594: Sub -> Add",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B43-structure-tau=11/100",
+    "G5-B43-structure-tau=9/100",
+    "G5-B43-structure-tau=1/20",
+    "G5-B43-structure-tau=1/10"
+   ],
+   "id": "checker-225",
+   "mutation": "L595: NotEq -> Eq",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B43-structure-tau=11/100",
+    "G5-B43-structure-tau=9/100",
+    "G5-B43-structure-tau=1/20",
+    "G5-B43-structure-tau=1/10"
+   ],
+   "id": "checker-226",
+   "mutation": "L597: NotEq -> Eq",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B43-structure-tau=11/100",
+    "G5-B43-structure-tau=9/100",
+    "G5-B43-structure-tau=1/20",
+    "G5-B43-structure-tau=1/10"
+   ],
+   "id": "checker-227",
+   "mutation": "L597: 1 -> 0",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B43-structure-tau=11/100",
+    "G5-B43-structure-tau=9/100",
+    "G5-B43-structure-tau=1/20",
+    "G5-B43-structure-tau=1/10"
+   ],
+   "id": "checker-228",
+   "mutation": "L599: 1 -> 0",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B43-structure-tau=11/100",
+    "G5-B43-structure-tau=9/100",
+    "G5-B43-structure-tau=1/20",
+    "G5-B43-structure-tau=1/10"
+   ],
+   "id": "checker-229",
+   "mutation": "L600: NotEq -> Eq",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B43-structure-tau=11/100",
+    "G5-B43-structure-tau=9/100",
+    "G5-B43-structure-tau=1/20",
+    "G5-B43-structure-tau=1/10"
+   ],
+   "id": "checker-230",
+   "mutation": "L605: `not` removed",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B43-structure-tau=11/100",
+    "G5-B43-structure-tau=9/100",
+    "G5-B43-structure-tau=1/20",
+    "G5-B43-structure-tau=1/10"
+   ],
+   "id": "checker-231",
+   "mutation": "L610: NotEq -> Eq",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B43-structure-tau=11/100",
+    "G5-B43-structure-tau=9/100",
+    "G5-B43-structure-tau=1/20",
+    "G5-B43-structure-tau=1/10"
+   ],
+   "id": "checker-232",
+   "mutation": "L615: `not` removed",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B44-detS0-point-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100"
+   ],
+   "id": "qitheta-000",
+   "mutation": "L18: 0 -> 1",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100",
+    "G5-B45-structure-piprime-1_3-tau=11/100"
+   ],
+   "id": "qitheta-001",
+   "mutation": "L37: 0 -> 1",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100",
+    "G5-B45-structure-piprime-1_3-tau=11/100"
+   ],
+   "id": "qitheta-002",
+   "mutation": "L37: 1 -> 0",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100",
+    "G5-B45-structure-piprime-1_3-tau=11/100"
+   ],
+   "id": "qitheta-003",
+   "mutation": "L41: 0 -> 1",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100",
+    "G5-B45-structure-piprime-1_3-tau=11/100"
+   ],
+   "id": "qitheta-004",
+   "mutation": "L41: 0 -> 1",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100",
+    "G5-B45-structure-piprime-1_3-tau=11/100"
+   ],
+   "id": "qitheta-005",
+   "mutation": "L41: 1 -> 0",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100",
+    "G5-B45-structure-piprime-1_3-tau=11/100"
+   ],
+   "id": "qitheta-006",
+   "mutation": "L41: 1 -> 0",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100",
+    "G5-B45-structure-piprime-1_3-tau=11/100"
+   ],
+   "id": "qitheta-007",
+   "mutation": "L45: 0 -> 1",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100",
+    "G5-B45-structure-piprime-1_3-tau=11/100"
+   ],
+   "id": "qitheta-008",
+   "mutation": "L45: 0 -> 1",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100",
+    "G5-B45-structure-piprime-1_3-tau=11/100"
+   ],
+   "id": "qitheta-009",
+   "mutation": "L45: 1 -> 0",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100",
+    "G5-B45-structure-piprime-1_3-tau=11/100"
+   ],
+   "id": "qitheta-010",
+   "mutation": "L45: 1 -> 0",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B44-detS0-point-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100"
+   ],
+   "id": "qitheta-011",
+   "mutation": "L60: 0 -> 1",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B44-detS0-point-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100"
+   ],
+   "id": "qitheta-012",
+   "mutation": "L60: 1 -> 0",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B44-detS0-point-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100"
+   ],
+   "id": "qitheta-013",
+   "mutation": "L64: And -> Or",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B44-detS0-point-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100"
+   ],
+   "id": "qitheta-014",
+   "mutation": "L64: `not` removed",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B44-detS0-point-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100"
+   ],
+   "id": "qitheta-015",
+   "mutation": "L64: 0 -> 1",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100",
+    "G5-B45-structure-piprime-1_3-tau=11/100"
+   ],
+   "id": "qitheta-016",
+   "mutation": "L64: `not` removed",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100",
+    "G5-B45-structure-piprime-1_3-tau=11/100"
+   ],
+   "id": "qitheta-017",
+   "mutation": "L64: 1 -> 0",
+   "status": "KILLED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "qitheta-018",
+   "mutation": "L73: 0 -> 1",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "qitheta-019",
+   "mutation": "L73: 1 -> 0",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "qitheta-020",
+   "mutation": "L82: Or -> And",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "qitheta-021",
+   "mutation": "L90: 0 -> 1",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "qitheta-022",
+   "mutation": "L98: Or -> And",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B44-detS0-point-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100"
+   ],
+   "id": "qitheta-023",
+   "mutation": "L133: Eq -> NotEq",
+   "status": "KILLED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "qitheta-024",
+   "mutation": "L133: Or -> And",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "qitheta-025",
+   "mutation": "L133: 0 -> 1",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B44-detS0-point-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100"
+   ],
+   "id": "qitheta-026",
+   "mutation": "L133: Eq -> NotEq",
+   "status": "KILLED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "qitheta-027",
+   "mutation": "L133: 0 -> 1",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B44-detS0-point-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100"
+   ],
+   "id": "qitheta-028",
+   "mutation": "L141: `not` removed",
+   "status": "KILLED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "qitheta-029",
+   "mutation": "L142: False -> True",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B44-detS0-point-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100"
+   ],
+   "id": "qitheta-030",
+   "mutation": "L144: `not` removed",
+   "status": "KILLED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "qitheta-031",
+   "mutation": "L157: Lt -> LtE",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "qitheta-032",
+   "mutation": "L157: 1 -> 0",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "qitheta-033",
+   "mutation": "L158: False -> True",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "unit",
+   "evidence": [
+    "gen43_trackb_b0.tests.test_synthetic_b0.TFactor.test_T_IRRED_reducible_candidate_rejected_at_irred",
+    "gen43_trackb_b0.tests.test_synthetic_b0.TFactor.test_irreducibility_tests"
+   ],
+   "id": "qitheta-034",
+   "mutation": "L159: Eq -> NotEq",
+   "status": "KILLED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "qitheta-035",
+   "mutation": "L159: 1 -> 0",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "qitheta-036",
+   "mutation": "L160: True -> False",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=1/10",
+    "G5-B43-structure-tau=1/10",
+    "G5-B44-detS0-point-tau=1/10",
+    "G5-B45-structure-piprime-0-tau=1/10"
+   ],
+   "id": "qitheta-037",
+   "mutation": "L161: Eq -> NotEq",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=1/10",
+    "G5-B43-structure-tau=1/10",
+    "G5-B44-detS0-point-tau=1/10",
+    "G5-B45-structure-piprime-0-tau=1/10"
+   ],
+   "id": "qitheta-038",
+   "mutation": "L162: 0 -> 1",
+   "status": "KILLED"
+  },
+  {
+   "detector": "unit",
+   "evidence": [
+    "gen43_trackb_b0.tests.test_synthetic_b0.TFactor.test_irreducibility_tests"
+   ],
+   "id": "qitheta-039",
+   "mutation": "L162: 1 -> 0",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=1/10",
+    "G5-B43-structure-tau=1/10",
+    "G5-B44-detS0-point-tau=1/10",
+    "G5-B45-structure-piprime-0-tau=1/10"
+   ],
+   "id": "qitheta-040",
+   "mutation": "L163: `not` removed",
+   "status": "KILLED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "qitheta-041",
+   "mutation": "L163: Mult -> Add",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "unit",
+   "evidence": [
+    "gen43_trackb_b0.tests.test_synthetic_b0.TFactor.test_irreducibility_tests"
+   ],
+   "id": "qitheta-042",
+   "mutation": "L163: Sub -> Add",
+   "status": "KILLED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "qitheta-043",
+   "mutation": "L163: Mult -> Add",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "unit",
+   "evidence": [
+    "gen43_trackb_b0.tests.test_synthetic_b0.TFactor.test_irreducibility_tests"
+   ],
+   "id": "qitheta-044",
+   "mutation": "L163: Mult -> Add",
+   "status": "KILLED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "qitheta-045",
+   "mutation": "L164: And -> Or",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B44-detS0-point-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100"
+   ],
+   "id": "qitheta-046",
+   "mutation": "L164: Eq -> NotEq",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B44-detS0-point-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100"
+   ],
+   "id": "qitheta-047",
+   "mutation": "L164: Eq -> NotEq",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B44-detS0-point-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100"
+   ],
+   "id": "qitheta-048",
+   "mutation": "L164: 1 -> 0",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B44-detS0-point-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100"
+   ],
+   "id": "qitheta-049",
+   "mutation": "L164: 0 -> 1",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B44-detS0-point-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100"
+   ],
+   "id": "qitheta-050",
+   "mutation": "L164: Eq -> NotEq",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B44-detS0-point-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100"
+   ],
+   "id": "qitheta-051",
+   "mutation": "L164: 0 -> 1",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B44-detS0-point-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100"
+   ],
+   "id": "qitheta-052",
+   "mutation": "L165: 0 -> 1",
+   "status": "KILLED"
+  },
+  {
+   "detector": "unit",
+   "evidence": [
+    "gen43_trackb_b0.tests.test_synthetic_b0.TFactor.test_T_IRRED_reducible_candidate_rejected_at_irred",
+    "gen43_trackb_b0.tests.test_synthetic_b0.TFactor.test_irreducibility_tests"
+   ],
+   "id": "qitheta-053",
+   "mutation": "L166: Mult -> Add",
+   "status": "KILLED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "qitheta-054",
+   "mutation": "L166: Sub -> Add",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "unit",
+   "evidence": [
+    "gen43_trackb_b0.tests.test_synthetic_b0.TFactor.test_T_IRRED_reducible_candidate_rejected_at_irred",
+    "gen43_trackb_b0.tests.test_synthetic_b0.TFactor.test_irreducibility_tests"
+   ],
+   "id": "qitheta-055",
+   "mutation": "L166: Mult -> Add",
+   "status": "KILLED"
+  },
+  {
+   "detector": "unit",
+   "evidence": [
+    "gen43_trackb_b0.tests.test_synthetic_b0.TFactor.test_T_IRRED_reducible_candidate_rejected_at_irred",
+    "gen43_trackb_b0.tests.test_synthetic_b0.TFactor.test_irreducibility_tests"
+   ],
+   "id": "qitheta-056",
+   "mutation": "L166: Mult -> Add",
+   "status": "KILLED"
+  },
+  {
+   "detector": "unit",
+   "evidence": [
+    "gen43_trackb_b0.tests.test_synthetic_b0.TFactor.test_T_IRRED_reducible_candidate_rejected_at_irred",
+    "gen43_trackb_b0.tests.test_synthetic_b0.TFactor.test_irreducibility_tests"
+   ],
+   "id": "qitheta-057",
+   "mutation": "L167: False -> True",
+   "status": "KILLED"
+  },
+  {
+   "detector": "unit",
+   "evidence": [
+    "gen43_trackb_b0.tests.test_synthetic_b0.TFactor.test_irreducibility_tests"
+   ],
+   "id": "qitheta-058",
+   "mutation": "L169: 1 -> 0",
+   "status": "KILLED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "qitheta-059",
+   "mutation": "L169: 1 -> 0",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "unit",
+   "evidence": [
+    "gen43_trackb_b0.tests.test_synthetic_b0.TFactor.test_irreducibility_tests"
+   ],
+   "id": "qitheta-060",
+   "mutation": "L170: `not` removed",
+   "status": "KILLED"
+  },
+  {
+   "detector": "unit",
+   "evidence": [
+    "gen43_trackb_b0.tests.test_synthetic_b0.TFactor.test_irreducibility_tests"
+   ],
+   "id": "qitheta-061",
+   "mutation": "L172: Mult -> Add",
+   "status": "KILLED"
+  },
+  {
+   "detector": "unit",
+   "evidence": [
+    "gen43_trackb_b0.tests.test_synthetic_b0.TFactor.test_irreducibility_tests"
+   ],
+   "id": "qitheta-062",
+   "mutation": "L173: Mult -> Add",
+   "status": "KILLED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "qitheta-063",
+   "mutation": "L173: Sub -> Add",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B44-detS0-point-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100"
+   ],
+   "id": "qitheta-064",
+   "mutation": "L174: And -> Or",
+   "status": "KILLED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "qitheta-065",
+   "mutation": "L174: Gt -> GtE",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "unit",
+   "evidence": [
+    "gen43_trackb_b0.tests.test_synthetic_b0.TFactor.test_irreducibility_tests"
+   ],
+   "id": "qitheta-066",
+   "mutation": "L174: 0 -> 1",
+   "status": "KILLED"
+  },
+  {
+   "detector": "unit",
+   "evidence": [
+    "gen43_trackb_b0.tests.test_synthetic_b0.TFactor.test_irreducibility_tests"
+   ],
+   "id": "qitheta-067",
+   "mutation": "L175: False -> True",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B44-detS0-point-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100"
+   ],
+   "id": "qitheta-068",
+   "mutation": "L176: True -> False",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B44-detS0-point-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100"
+   ],
+   "id": "qitheta-069",
+   "mutation": "L185: Mult -> Add",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B44-detS0-point-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100"
+   ],
+   "id": "qitheta-070",
+   "mutation": "L185: NotEq -> Eq",
+   "status": "KILLED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "qitheta-071",
+   "mutation": "L185: Or -> And",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B44-detS0-point-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100"
+   ],
+   "id": "qitheta-072",
+   "mutation": "L185: Mult -> Add",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B44-detS0-point-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100"
+   ],
+   "id": "qitheta-073",
+   "mutation": "L185: NotEq -> Eq",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B44-detS0-point-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100"
+   ],
+   "id": "qitheta-074",
+   "mutation": "L196: 1 -> 0",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B44-detS0-point-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100"
+   ],
+   "id": "qitheta-075",
+   "mutation": "L212: Add -> Sub",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100",
+    "G5-B45-structure-piprime-1_3-tau=11/100"
+   ],
+   "id": "qitheta-076",
+   "mutation": "L212: Add -> Sub",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B43-structure-tau=11/100",
+    "G5-B43-structure-tau=9/100",
+    "G5-B43-structure-tau=1/20",
+    "G5-B43-structure-tau=1/10"
+   ],
+   "id": "qitheta-077",
+   "mutation": "L215: Sub -> Add",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B43-structure-tau=11/100",
+    "G5-B43-structure-tau=9/100",
+    "G5-B43-structure-tau=1/20",
+    "G5-B43-structure-tau=1/10"
+   ],
+   "id": "qitheta-078",
+   "mutation": "L215: Sub -> Add",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B43-structure-tau=11/100",
+    "G5-B42-explicit-chain-tau=9/100",
+    "G5-B43-structure-tau=9/100",
+    "G5-B45-structure-piprime-0-tau=9/100"
+   ],
+   "id": "qitheta-079",
+   "mutation": "L221: Mult -> Add",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B43-structure-tau=11/100",
+    "G5-B42-explicit-chain-tau=9/100",
+    "G5-B43-structure-tau=9/100",
+    "G5-B45-structure-piprime-0-tau=9/100"
+   ],
+   "id": "qitheta-080",
+   "mutation": "L221: Mult -> Add",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B43-structure-tau=11/100",
+    "G5-B43-structure-tau=9/100",
+    "G5-B42-explicit-chain-tau=1/20",
+    "G5-B43-structure-tau=1/20"
+   ],
+   "id": "qitheta-081",
+   "mutation": "L221: Mult -> Add",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B43-structure-tau=11/100",
+    "G5-B43-structure-tau=9/100",
+    "G5-B42-explicit-chain-tau=1/20",
+    "G5-B43-structure-tau=1/20"
+   ],
+   "id": "qitheta-082",
+   "mutation": "L221: Mult -> Add",
+   "status": "KILLED"
+  },
+  {
+   "detector": "unit",
+   "evidence": [
+    "gen43_trackb_b0.tests.test_synthetic_b0.TIntervals.test_T_O5_SYNTHETIC",
+    "gen43_trackb_b0.tests.test_synthetic_b0.TIntervals.test_T_REFINE"
+   ],
+   "id": "qitheta-083",
+   "mutation": "L222: min -> max",
+   "status": "KILLED"
+  },
+  {
+   "detector": "unit",
+   "evidence": [
+    "gen43_trackb_b0.tests.test_synthetic_b0.TIntervals.test_T_O5_SYNTHETIC",
+    "gen43_trackb_b0.tests.test_synthetic_b0.TIntervals.test_T_REFINE"
+   ],
+   "id": "qitheta-084",
+   "mutation": "L222: max -> min",
+   "status": "KILLED"
+  },
+  {
+   "detector": "unit",
+   "evidence": [
+    "gen43_trackb_b0.tests.test_synthetic_b0.TIntervals.test_T_O5_SYNTHETIC",
+    "gen43_trackb_b0.tests.test_synthetic_b0.TIntervals.test_T_REFINE"
+   ],
+   "id": "qitheta-085",
+   "mutation": "L225: LtE -> Lt",
+   "status": "KILLED"
+  },
+  {
+   "detector": "unit",
+   "evidence": [
+    "gen43_trackb_b0.tests.test_synthetic_b0.TIntervals.test_T_O5_SYNTHETIC",
+    "gen43_trackb_b0.tests.test_synthetic_b0.TIntervals.test_T_REFINE"
+   ],
+   "id": "qitheta-086",
+   "mutation": "L225: LtE -> Lt",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B43-structure-tau=11/100",
+    "G5-B43-structure-tau=9/100",
+    "G5-B43-structure-tau=1/20",
+    "G5-B43-structure-tau=1/10"
+   ],
+   "id": "qitheta-087",
+   "mutation": "L225: 0 -> 1",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B43-structure-tau=11/100",
+    "G5-B43-structure-tau=9/100",
+    "G5-B43-structure-tau=1/20",
+    "G5-B43-structure-tau=1/10"
+   ],
+   "id": "qitheta-088",
+   "mutation": "L230: 1 -> 0",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B43-structure-tau=11/100",
+    "G5-B43-structure-tau=9/100",
+    "G5-B43-structure-tau=1/20",
+    "G5-B43-structure-tau=1/10"
+   ],
+   "id": "qitheta-089",
+   "mutation": "L230: 1 -> 0",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B43-structure-tau=11/100",
+    "G5-B43-structure-tau=9/100",
+    "G5-B43-structure-tau=1/20",
+    "G5-B43-structure-tau=1/10"
+   ],
+   "id": "qitheta-090",
+   "mutation": "L235: 0 -> 1",
+   "status": "KILLED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "qitheta-091",
+   "mutation": "L236: min -> max",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B43-structure-tau=1/10"
+   ],
+   "id": "qitheta-092",
+   "mutation": "L241: 0 -> 1",
+   "status": "KILLED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "qitheta-093",
+   "mutation": "L243: Add -> Sub",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "unit",
+   "evidence": [
+    "gen43_trackb_b0.tests.test_synthetic_b0.TIntervals.test_T_O5_SYNTHETIC",
+    "gen43_trackb_b0.tests.test_synthetic_b0.TIntervals.test_T_REFINE"
+   ],
+   "id": "qitheta-094",
+   "mutation": "L243: Mult -> Add",
+   "status": "KILLED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "qitheta-095",
+   "mutation": "L255: Add -> Sub",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "qitheta-096",
+   "mutation": "L255: Add -> Sub",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "qitheta-097",
+   "mutation": "L258: Sub -> Add",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "qitheta-098",
+   "mutation": "L258: Sub -> Add",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B43-structure-tau=1/10"
+   ],
+   "id": "qitheta-099",
+   "mutation": "L261: Mult -> Add",
+   "status": "KILLED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "qitheta-100",
+   "mutation": "L261: Sub -> Add",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "qitheta-101",
+   "mutation": "L261: Mult -> Add",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "qitheta-102",
+   "mutation": "L261: Add -> Sub",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "qitheta-103",
+   "mutation": "L261: Mult -> Add",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B43-structure-tau=1/20",
+    "G5-B43-structure-tau=1/10"
+   ],
+   "id": "qitheta-104",
+   "mutation": "L261: Mult -> Add",
+   "status": "KILLED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "qitheta-105",
+   "mutation": "L264: And -> Or",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "qitheta-106",
+   "mutation": "L267: Add -> Sub",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "qitheta-107",
+   "mutation": "L267: Mult -> Add",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "qitheta-108",
+   "mutation": "L267: Mult -> Add",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "qitheta-109",
+   "mutation": "L272: Mult -> Add",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "qitheta-110",
+   "mutation": "L273: Mult -> Add",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B43-structure-tau=11/100",
+    "G5-B43-structure-tau=9/100",
+    "G5-B43-structure-tau=1/20",
+    "G5-B43-structure-tau=1/10"
+   ],
+   "id": "qitheta-111",
+   "mutation": "L273: Mult -> Add",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B43-structure-tau=11/100",
+    "G5-B43-structure-tau=9/100",
+    "G5-B43-structure-tau=1/20",
+    "G5-B43-structure-tau=1/10"
+   ],
+   "id": "qitheta-112",
+   "mutation": "L276: max -> min",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B44-detS0-point-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100"
+   ],
+   "id": "qitheta-113",
+   "mutation": "L280: 0 -> 1",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B43-structure-tau=11/100",
+    "G5-B43-structure-tau=9/100",
+    "G5-B43-structure-tau=1/20",
+    "G5-B43-structure-tau=1/10"
+   ],
+   "id": "qitheta-114",
+   "mutation": "L280: 1 -> 0",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B44-detS0-point-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100"
+   ],
+   "id": "qitheta-115",
+   "mutation": "L291: Eq -> NotEq",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-NEG-O5R-tau=11/100"
+   ],
+   "id": "qitheta-116",
+   "mutation": "L291: Or -> And",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B44-detS0-point-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100"
+   ],
+   "id": "qitheta-117",
+   "mutation": "L291: 0 -> 1",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B44-detS0-point-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100"
+   ],
+   "id": "qitheta-118",
+   "mutation": "L291: Eq -> NotEq",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=1/10",
+    "G5-B43-structure-tau=1/10",
+    "G5-B44-detS0-point-tau=1/10",
+    "G5-B45-structure-piprime-0-tau=1/10"
+   ],
+   "id": "qitheta-119",
+   "mutation": "L291: 0 -> 1",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B44-detS0-point-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100"
+   ],
+   "id": "qitheta-120",
+   "mutation": "L291: Eq -> NotEq",
+   "status": "KILLED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "qitheta-121",
+   "mutation": "L302: Add -> Sub",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "qitheta-122",
+   "mutation": "L304: Eq -> NotEq",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "qitheta-123",
+   "mutation": "L304: 0 -> 1",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "qitheta-124",
+   "mutation": "L306: Eq -> NotEq",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B44-detS0-point-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100"
+   ],
+   "id": "qitheta-125",
+   "mutation": "L313: Sub -> Add",
+   "status": "KILLED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "qitheta-126",
+   "mutation": "L313: Gt -> GtE",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B44-detS0-point-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100"
+   ],
+   "id": "qitheta-127",
+   "mutation": "L313: 0 -> 1",
+   "status": "KILLED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "qitheta-128",
+   "mutation": "L313: Lt -> LtE",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B44-detS0-point-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100"
+   ],
+   "id": "qitheta-129",
+   "mutation": "L313: 0 -> 1",
+   "status": "KILLED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "qitheta-130",
+   "mutation": "L323: 0 -> 1",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "qitheta-131",
+   "mutation": "L324: Add -> Sub",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "qitheta-132",
+   "mutation": "L324: 1 -> 0",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B44-detS0-point-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100"
+   ],
+   "id": "qitheta-133",
+   "mutation": "L326: Or -> And",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B44-detS0-point-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100"
+   ],
+   "id": "qitheta-134",
+   "mutation": "L326: `not` removed",
+   "status": "KILLED"
+  },
+  {
+   "detector": "unit",
+   "evidence": [
+    "gen43_trackb_b0.tests.test_synthetic_b0.TIntervals.test_T_O5_SYNTHETIC",
+    "gen43_trackb_b0.tests.test_synthetic_b0.TIntervals.test_T_REFINE"
+   ],
+   "id": "qitheta-135",
+   "mutation": "L326: `not` removed",
+   "status": "KILLED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "qitheta-136",
+   "mutation": "L332: 0 -> 1",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "qitheta-137",
+   "mutation": "L337: Add -> Sub",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "qitheta-138",
+   "mutation": "L337: 1 -> 0",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "qitheta-139",
+   "mutation": "L338: GtE -> Gt",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B43-structure-tau=11/100",
+    "G5-B43-structure-tau=9/100",
+    "G5-B43-structure-tau=1/20",
+    "G5-B43-structure-tau=1/10"
+   ],
+   "id": "qitheta-140",
+   "mutation": "L341: True -> False",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B43-structure-tau=11/100",
+    "G5-B43-structure-tau=9/100",
+    "G5-B43-structure-tau=1/20",
+    "G5-B43-structure-tau=1/10"
+   ],
+   "id": "qitheta-141",
+   "mutation": "L343: max -> min",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B43-structure-tau=11/100",
+    "G5-B43-structure-tau=9/100",
+    "G5-B43-structure-tau=1/20",
+    "G5-B43-structure-tau=1/10"
+   ],
+   "id": "qitheta-142",
+   "mutation": "L344: Eq -> NotEq",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B43-structure-tau=11/100",
+    "G5-B43-structure-tau=9/100",
+    "G5-B43-structure-tau=1/20",
+    "G5-B43-structure-tau=1/10"
+   ],
+   "id": "qitheta-143",
+   "mutation": "L344: 0 -> 1",
+   "status": "KILLED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "qitheta-144",
+   "mutation": "L345: False -> True",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B43-structure-tau=11/100",
+    "G5-B43-structure-tau=9/100",
+    "G5-B43-structure-tau=1/20",
+    "G5-B43-structure-tau=1/10"
+   ],
+   "id": "qitheta-145",
+   "mutation": "L348: Add -> Sub",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B43-structure-tau=11/100",
+    "G5-B43-structure-tau=9/100",
+    "G5-B43-structure-tau=1/20",
+    "G5-B43-structure-tau=1/10"
+   ],
+   "id": "qitheta-146",
+   "mutation": "L348: 1 -> 0",
+   "status": "KILLED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "qitheta-147",
+   "mutation": "L351: Sub -> Add",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "qitheta-148",
+   "mutation": "L351: Mult -> Add",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "qitheta-149",
+   "mutation": "L369: Sub -> Add",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B44-detS0-point-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100"
+   ],
+   "id": "qitheta-150",
+   "mutation": "L371: And -> Or",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B44-detS0-point-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100"
+   ],
+   "id": "qitheta-151",
+   "mutation": "L373: And -> Or",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B44-detS0-point-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100"
+   ],
+   "id": "qitheta-152",
+   "mutation": "L375: Sub -> Add",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B44-detS0-point-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100"
+   ],
+   "id": "qitheta-153",
+   "mutation": "L380: Add -> Sub",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B44-detS0-point-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100"
+   ],
+   "id": "qitheta-154",
+   "mutation": "L380: Mult -> Add",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B44-detS0-point-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100"
+   ],
+   "id": "qitheta-155",
+   "mutation": "L380: 0 -> 1",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100",
+    "G5-B45-structure-piprime-1_3-tau=11/100"
+   ],
+   "id": "qitheta-156",
+   "mutation": "L381: Add -> Sub",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B44-detS0-point-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100"
+   ],
+   "id": "qitheta-157",
+   "mutation": "L381: Mult -> Add",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B44-detS0-point-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100"
+   ],
+   "id": "qitheta-158",
+   "mutation": "L381: 1 -> 0",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B44-detS0-point-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100"
+   ],
+   "id": "qitheta-159",
+   "mutation": "L382: max -> min",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B44-detS0-point-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100"
+   ],
+   "id": "qitheta-160",
+   "mutation": "L382: Add -> Sub",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B44-detS0-point-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100"
+   ],
+   "id": "qitheta-161",
+   "mutation": "L382: Add -> Sub",
+   "status": "KILLED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "qitheta-162",
+   "mutation": "L382: 0 -> 1",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B44-detS0-point-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100"
+   ],
+   "id": "qitheta-163",
+   "mutation": "L383: Add -> Sub",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B44-detS0-point-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100"
+   ],
+   "id": "qitheta-164",
+   "mutation": "L383: 1 -> 0",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100",
+    "G5-B45-structure-piprime-1_3-tau=11/100"
+   ],
+   "id": "qitheta-165",
+   "mutation": "L383: Add -> Sub",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100",
+    "G5-B45-structure-piprime-1_3-tau=11/100"
+   ],
+   "id": "qitheta-166",
+   "mutation": "L383: 1 -> 0",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B44-detS0-point-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100"
+   ],
+   "id": "qitheta-167",
+   "mutation": "L389: Eq -> NotEq",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B44-detS0-point-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100"
+   ],
+   "id": "qitheta-168",
+   "mutation": "L389: 1 -> 0",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B44-detS0-point-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100"
+   ],
+   "id": "qitheta-169",
+   "mutation": "L393: `not` removed",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B44-detS0-point-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100"
+   ],
+   "id": "qitheta-170",
+   "mutation": "L399: NotEq -> Eq",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B44-detS0-point-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100"
+   ],
+   "id": "qitheta-171",
+   "mutation": "L409: `not` removed",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B44-detS0-point-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100"
+   ],
+   "id": "qitheta-172",
+   "mutation": "L412: And -> Or",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B44-detS0-point-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100"
+   ],
+   "id": "qitheta-173",
+   "mutation": "L412: Eq -> NotEq",
+   "status": "KILLED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "qitheta-174",
+   "mutation": "L412: 1 -> 0",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=1/10",
+    "G5-B43-structure-tau=1/10",
+    "G5-B44-detS0-point-tau=1/10",
+    "G5-B45-structure-piprime-0-tau=1/10"
+   ],
+   "id": "qitheta-175",
+   "mutation": "L412: 0 -> 1",
+   "status": "KILLED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "qitheta-176",
+   "mutation": "L419: max -> min",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "qitheta-177",
+   "mutation": "L419: 0 -> 1",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "qitheta-178",
+   "mutation": "L419: 1 -> 0",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "qitheta-179",
+   "mutation": "L420: Add -> Sub",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "qitheta-180",
+   "mutation": "L420: 0 -> 1",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "qitheta-181",
+   "mutation": "L420: Mult -> Add",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "qitheta-182",
+   "mutation": "L420: Sub -> Add",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "qitheta-183",
+   "mutation": "L420: 0 -> 1",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "qitheta-184",
+   "mutation": "L421: Add -> Sub",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "qitheta-185",
+   "mutation": "L421: 1 -> 0",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "qitheta-186",
+   "mutation": "L421: Mult -> Add",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "qitheta-187",
+   "mutation": "L421: Sub -> Add",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "qitheta-188",
+   "mutation": "L421: 1 -> 0",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B44-detS0-point-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100"
+   ],
+   "id": "qitheta-189",
+   "mutation": "L426: `not` removed",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B44-detS0-point-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100"
+   ],
+   "id": "qitheta-190",
+   "mutation": "L430: `not` removed",
+   "status": "KILLED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "qitheta-191",
+   "mutation": "L430: And -> Or",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B44-detS0-point-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100"
+   ],
+   "id": "qitheta-192",
+   "mutation": "L430: Eq -> NotEq",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B44-detS0-point-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100"
+   ],
+   "id": "qitheta-193",
+   "mutation": "L432: 0 -> 1",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B44-detS0-point-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100"
+   ],
+   "id": "qitheta-194",
+   "mutation": "L433: 1 -> 0",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B44-detS0-point-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100"
+   ],
+   "id": "qitheta-195",
+   "mutation": "L434: And -> Or",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B44-detS0-point-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100"
+   ],
+   "id": "qitheta-196",
+   "mutation": "L434: Eq -> NotEq",
+   "status": "KILLED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "qitheta-197",
+   "mutation": "L434: 1 -> 0",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100",
+    "G5-B45-structure-piprime-1_3-tau=11/100"
+   ],
+   "id": "qitheta-198",
+   "mutation": "L434: 0 -> 1",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100",
+    "G5-B45-structure-piprime-1_3-tau=11/100"
+   ],
+   "id": "qitheta-199",
+   "mutation": "L434: Eq -> NotEq",
+   "status": "KILLED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "qitheta-200",
+   "mutation": "L434: 1 -> 0",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B43-structure-tau=11/100",
+    "G5-B43-structure-tau=9/100",
+    "G5-B43-structure-tau=1/20",
+    "G5-B43-structure-tau=1/10"
+   ],
+   "id": "qitheta-201",
+   "mutation": "L434: 0 -> 1",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B44-detS0-point-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100"
+   ],
+   "id": "qitheta-202",
+   "mutation": "L436: And -> Or",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100",
+    "G5-B45-structure-piprime-1_3-tau=11/100"
+   ],
+   "id": "qitheta-203",
+   "mutation": "L436: Gt -> GtE",
+   "status": "KILLED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100",
+    "G5-B45-structure-piprime-1_3-tau=11/100"
+   ],
+   "id": "qitheta-204",
+   "mutation": "L446: `not` removed",
+   "status": "KILLED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "qitheta-205",
+   "mutation": "L446: And -> Or",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100",
+    "G5-B45-structure-piprime-1_3-tau=11/100"
+   ],
+   "id": "qitheta-206",
+   "mutation": "L446: Eq -> NotEq",
+   "status": "KILLED"
+  }
+ ],
+ "seconds": 501,
+ "survivors": [
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "checker-047",
+   "mutation": "L146: Or -> And",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "checker-053",
+   "mutation": "L192: Or -> And",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "checker-058",
+   "mutation": "L220: Lt -> LtE",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "checker-060",
+   "mutation": "L224: 0 -> 1",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "checker-061",
+   "mutation": "L224: LtE -> Lt",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "checker-062",
+   "mutation": "L224: LtE -> Lt",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "checker-063",
+   "mutation": "L226: Lt -> LtE",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "checker-064",
+   "mutation": "L226: Or -> And",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "checker-065",
+   "mutation": "L226: 1 -> 0",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "checker-067",
+   "mutation": "L226: 1 -> 0",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "checker-072",
+   "mutation": "L252: Lt -> LtE",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "checker-074",
+   "mutation": "L252: 0 -> 1",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "checker-075",
+   "mutation": "L255: GtE -> Gt",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "checker-076",
+   "mutation": "L255: 1 -> 0",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "checker-078",
+   "mutation": "L256: Or -> And",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "checker-079",
+   "mutation": "L256: 0 -> 1",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "checker-081",
+   "mutation": "L256: 0 -> 1",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "checker-086",
+   "mutation": "L272: Or -> And",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "checker-097",
+   "mutation": "L295: Or -> And",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "checker-107",
+   "mutation": "L311: Or -> And",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "checker-120",
+   "mutation": "L323: Or -> And",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "checker-126",
+   "mutation": "L328: Or -> And",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "checker-139",
+   "mutation": "L351: `not` removed",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "checker-140",
+   "mutation": "L351: And -> Or",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "checker-141",
+   "mutation": "L351: Eq -> NotEq",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "checker-142",
+   "mutation": "L353: 0 -> 1",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "checker-143",
+   "mutation": "L353: 1 -> 0",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "checker-144",
+   "mutation": "L354: NotEq -> Eq",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "checker-148",
+   "mutation": "L382: Or -> And",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "checker-150",
+   "mutation": "L382: Lt -> LtE",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "checker-156",
+   "mutation": "L382: LtE -> Lt",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "checker-161",
+   "mutation": "L415: Lt -> LtE",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "checker-168",
+   "mutation": "L438: And -> Or",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "checker-171",
+   "mutation": "L468: Or -> And",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "checker-172",
+   "mutation": "L468: `not` removed",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "checker-173",
+   "mutation": "L468: NotEq -> Eq",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "checker-174",
+   "mutation": "L468: 1 -> 0",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "checker-178",
+   "mutation": "L532: 0 -> 1",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "checker-179",
+   "mutation": "L542: Or -> And",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "checker-181",
+   "mutation": "L542: 0 -> 1",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "checker-182",
+   "mutation": "L542: LtE -> Lt",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "checker-184",
+   "mutation": "L542: min -> max",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "checker-190",
+   "mutation": "L544: Or -> And",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "checker-194",
+   "mutation": "L544: Lt -> LtE",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "checker-198",
+   "mutation": "L545: Lt -> LtE",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "checker-202",
+   "mutation": "L554: Sub -> Add",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "checker-205",
+   "mutation": "L556: Or -> And",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "checker-210",
+   "mutation": "L566: Or -> And",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "checker-215",
+   "mutation": "L583: And -> Or",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "checker-218",
+   "mutation": "L586: Or -> And",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "qitheta-018",
+   "mutation": "L73: 0 -> 1",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "qitheta-019",
+   "mutation": "L73: 1 -> 0",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "qitheta-020",
+   "mutation": "L82: Or -> And",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "qitheta-021",
+   "mutation": "L90: 0 -> 1",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "qitheta-022",
+   "mutation": "L98: Or -> And",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "qitheta-024",
+   "mutation": "L133: Or -> And",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "qitheta-025",
+   "mutation": "L133: 0 -> 1",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "qitheta-027",
+   "mutation": "L133: 0 -> 1",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "qitheta-029",
+   "mutation": "L142: False -> True",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "qitheta-031",
+   "mutation": "L157: Lt -> LtE",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "qitheta-032",
+   "mutation": "L157: 1 -> 0",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "qitheta-033",
+   "mutation": "L158: False -> True",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "qitheta-035",
+   "mutation": "L159: 1 -> 0",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "qitheta-036",
+   "mutation": "L160: True -> False",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "qitheta-041",
+   "mutation": "L163: Mult -> Add",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "qitheta-043",
+   "mutation": "L163: Mult -> Add",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "qitheta-045",
+   "mutation": "L164: And -> Or",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "qitheta-054",
+   "mutation": "L166: Sub -> Add",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "qitheta-059",
+   "mutation": "L169: 1 -> 0",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "qitheta-063",
+   "mutation": "L173: Sub -> Add",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "qitheta-065",
+   "mutation": "L174: Gt -> GtE",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "qitheta-071",
+   "mutation": "L185: Or -> And",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "qitheta-091",
+   "mutation": "L236: min -> max",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "qitheta-093",
+   "mutation": "L243: Add -> Sub",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "qitheta-095",
+   "mutation": "L255: Add -> Sub",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "qitheta-096",
+   "mutation": "L255: Add -> Sub",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "qitheta-097",
+   "mutation": "L258: Sub -> Add",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "qitheta-098",
+   "mutation": "L258: Sub -> Add",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "qitheta-100",
+   "mutation": "L261: Sub -> Add",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "qitheta-101",
+   "mutation": "L261: Mult -> Add",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "qitheta-102",
+   "mutation": "L261: Add -> Sub",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "qitheta-103",
+   "mutation": "L261: Mult -> Add",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "qitheta-105",
+   "mutation": "L264: And -> Or",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "qitheta-106",
+   "mutation": "L267: Add -> Sub",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "qitheta-107",
+   "mutation": "L267: Mult -> Add",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "qitheta-108",
+   "mutation": "L267: Mult -> Add",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "qitheta-109",
+   "mutation": "L272: Mult -> Add",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "qitheta-110",
+   "mutation": "L273: Mult -> Add",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "qitheta-121",
+   "mutation": "L302: Add -> Sub",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "qitheta-122",
+   "mutation": "L304: Eq -> NotEq",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "qitheta-123",
+   "mutation": "L304: 0 -> 1",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "qitheta-124",
+   "mutation": "L306: Eq -> NotEq",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "qitheta-126",
+   "mutation": "L313: Gt -> GtE",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "qitheta-128",
+   "mutation": "L313: Lt -> LtE",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "qitheta-130",
+   "mutation": "L323: 0 -> 1",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "qitheta-131",
+   "mutation": "L324: Add -> Sub",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "qitheta-132",
+   "mutation": "L324: 1 -> 0",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "qitheta-136",
+   "mutation": "L332: 0 -> 1",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "qitheta-137",
+   "mutation": "L337: Add -> Sub",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "qitheta-138",
+   "mutation": "L337: 1 -> 0",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "qitheta-139",
+   "mutation": "L338: GtE -> Gt",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "qitheta-144",
+   "mutation": "L345: False -> True",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "qitheta-147",
+   "mutation": "L351: Sub -> Add",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "qitheta-148",
+   "mutation": "L351: Mult -> Add",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "qitheta-149",
+   "mutation": "L369: Sub -> Add",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "qitheta-162",
+   "mutation": "L382: 0 -> 1",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "qitheta-174",
+   "mutation": "L412: 1 -> 0",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "qitheta-176",
+   "mutation": "L419: max -> min",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "qitheta-177",
+   "mutation": "L419: 0 -> 1",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "qitheta-178",
+   "mutation": "L419: 1 -> 0",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "qitheta-179",
+   "mutation": "L420: Add -> Sub",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "qitheta-180",
+   "mutation": "L420: 0 -> 1",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "qitheta-181",
+   "mutation": "L420: Mult -> Add",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "qitheta-182",
+   "mutation": "L420: Sub -> Add",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "qitheta-183",
+   "mutation": "L420: 0 -> 1",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "qitheta-184",
+   "mutation": "L421: Add -> Sub",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "qitheta-185",
+   "mutation": "L421: 1 -> 0",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "qitheta-186",
+   "mutation": "L421: Mult -> Add",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "qitheta-187",
+   "mutation": "L421: Sub -> Add",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "qitheta-188",
+   "mutation": "L421: 1 -> 0",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "qitheta-191",
+   "mutation": "L430: And -> Or",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "qitheta-197",
+   "mutation": "L434: 1 -> 0",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "qitheta-200",
+   "mutation": "L434: 1 -> 0",
+   "status": "SURVIVED"
+  },
+  {
+   "detector": "survived",
+   "evidence": [],
+   "id": "qitheta-205",
+   "mutation": "L446: And -> Or",
+   "status": "SURVIVED"
+  }
+ ],
+ "title": "GEN43 B0 mutation scan (supplementary; survivors need inspection)",
+ "total": 440
+}

@@ -1,0 +1,261 @@
+{
+ "control_notes": {
+  "O5": "NOT CONSTRUCTIBLE at any registered point: on every sub-interval of the registered isolating interval that contains theta*, the enclosure of Re d0 already excludes 0 (U-4). Nothing substituted. Replaced in the pre-registered set by O5R (Addendum 2)."
+ },
+ "detected_differently_than_expected": [],
+ "not_applicable": {
+  "B7-18": "D-report checker (Bezout c(theta*) != 0) is outside B0; not built",
+  "B7-19": "D-report checker (E^2 = cE) is outside B0; not built"
+ },
+ "pre_registered_caught": "8/8",
+ "rows": [
+  {
+   "detected_at": "tag",
+   "evidence": [
+    "G5-B42-NEG-O3-tau=11/100",
+    "G5-B42-NEG-SE-tau=11/100"
+   ],
+   "expected": "tag",
+   "mutant": "B7-01",
+   "note": "skip L w = 0; by F-8 detectable only at tag level at pi' = 1/2",
+   "pre_registered": true,
+   "status": "CAUGHT"
+  },
+  {
+   "detected_at": "verdict",
+   "evidence": [
+    "G5-B42-NEG-O2-tau=11/100"
+   ],
+   "expected": "verdict",
+   "mutant": "B7-02",
+   "note": "accept v = 0 (part 1 of 2: skip the per-entry test)",
+   "pre_registered": true,
+   "status": "CAUGHT"
+  },
+  {
+   "detected_at": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100",
+    "G5-B45-structure-piprime-1_3-tau=11/100",
+    "G5-B45-structure-piprime-1_2-tau=11/100",
+    "G5-B45-structure-piprime-1-tau=11/100",
+    "G5-B42-explicit-chain-tau=9/100",
+    "G5-B45-structure-piprime-0-tau=9/100",
+    "G5-B45-structure-piprime-1_3-tau=9/100"
+   ],
+   "expected": "verdict",
+   "mutant": "B7-03",
+   "note": "skip the reduction modulo p in the first chain equation",
+   "pre_registered": true,
+   "status": "CAUGHT"
+  },
+  {
+   "detected_at": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100",
+    "G5-B45-structure-piprime-1_3-tau=11/100",
+    "G5-B45-structure-piprime-1_2-tau=11/100",
+    "G5-B45-structure-piprime-1-tau=11/100",
+    "G5-B42-explicit-chain-tau=9/100",
+    "G5-B45-structure-piprime-0-tau=9/100",
+    "G5-B45-structure-piprime-1_3-tau=9/100"
+   ],
+   "expected": "verdict",
+   "mutant": "B7-04",
+   "note": "compare (P - r) w with 0 instead of v",
+   "pre_registered": true,
+   "status": "CAUGHT"
+  },
+  {
+   "detected_at": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100",
+    "G5-B45-structure-piprime-1_3-tau=11/100",
+    "G5-B45-structure-piprime-1_2-tau=11/100",
+    "G5-B45-structure-piprime-1-tau=11/100",
+    "G5-B42-explicit-chain-tau=9/100",
+    "G5-B45-structure-piprime-0-tau=9/100",
+    "G5-B45-structure-piprime-1_3-tau=9/100"
+   ],
+   "expected": "verdict",
+   "mutant": "B7-05",
+   "note": "drop d0 on the right-hand side",
+   "pre_registered": true,
+   "status": "CAUGHT"
+  },
+  {
+   "detected_at": "verdict",
+   "evidence": [
+    "G5-B42-NEG-O6-tau=11/100"
+   ],
+   "expected": "verdict",
+   "mutant": "B7-06",
+   "note": "accept a non-isolating interval",
+   "pre_registered": true,
+   "status": "CAUGHT"
+  },
+  {
+   "detected_at": "verdict",
+   "evidence": [
+    "G5-B42-NEG-O7-tau=11/100",
+    "G5-B42-NEG-SS-9-tau=11/100"
+   ],
+   "expected": "verdict",
+   "mutant": "B7-07",
+   "note": "skip xi = E(y0)^T k",
+   "pre_registered": true,
+   "status": "CAUGHT"
+  },
+  {
+   "detected_at": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100",
+    "G5-B45-structure-piprime-1_3-tau=11/100",
+    "G5-B45-structure-piprime-1_2-tau=11/100",
+    "G5-B45-structure-piprime-1-tau=11/100",
+    "G5-B42-explicit-chain-tau=9/100",
+    "G5-B43-structure-tau=9/100"
+   ],
+   "expected": "verdict",
+   "mutant": "B7-08",
+   "note": "use b2 instead of 1/b2",
+   "pre_registered": true,
+   "status": "CAUGHT"
+  },
+  {
+   "detected_at": "survived",
+   "evidence": [],
+   "expected": "equivalent",
+   "mutant": "B7-09",
+   "note": "skip the sign-change test; the cofactor-root test covers the same case",
+   "pre_registered": false,
+   "status": "SURVIVED (equivalent, explained)"
+  },
+  {
+   "detected_at": "verdict",
+   "evidence": [
+    "G5-B42-NEG-SS-1-tau=11/100"
+   ],
+   "expected": "verdict",
+   "mutant": "B7-10",
+   "note": "skip divisibility",
+   "pre_registered": false,
+   "status": "CAUGHT"
+  },
+  {
+   "detected_at": "unit",
+   "evidence": [
+    "gen43_trackb_b0.tests.test_synthetic_b0.TFactor.test_T_IRRED_reducible_candidate_rejected_at_irred"
+   ],
+   "expected": "unit",
+   "mutant": "B7-11",
+   "note": "skip irreducibility (T-IRRED)",
+   "pre_registered": false,
+   "status": "CAUGHT"
+  },
+  {
+   "detected_at": "unit",
+   "evidence": [
+    "gen43_trackb_b0.tests.test_synthetic_b0.TStatic.test_no_ring_inversion"
+   ],
+   "expected": "unit",
+   "mutant": "B7-12",
+   "note": "use of a ring-inversion routine (T-STATIC)",
+   "pre_registered": false,
+   "status": "CAUGHT"
+  },
+  {
+   "detected_at": "unit",
+   "evidence": [
+    "gen43_trackb_b0.tests.test_synthetic_b0.TIntervals.test_T_REFINE"
+   ],
+   "expected": "unit",
+   "mutant": "B7-13",
+   "note": "no interval refinement (T-REFINE)",
+   "pre_registered": false,
+   "status": "CAUGHT"
+  },
+  {
+   "detected_at": "verdict",
+   "evidence": [
+    "G5-B43-structure-tau=11/100",
+    "G5-B43-structure-tau=9/100",
+    "G5-B43-structure-tau=1/20",
+    "G5-B43-structure-tau=1/10"
+   ],
+   "expected": "verdict",
+   "mutant": "B7-14",
+   "note": "off-by-one kernel dimension",
+   "pre_registered": false,
+   "status": "CAUGHT"
+  },
+  {
+   "detected_at": "verdict",
+   "evidence": [
+    "G5-B43-structure-tau=11/100",
+    "G5-B43-structure-tau=9/100",
+    "G5-B43-structure-tau=1/20",
+    "G5-B43-structure-tau=1/10"
+   ],
+   "expected": "verdict",
+   "mutant": "B7-15",
+   "note": "sign flip in C1 (checked through L Bnum = d0 C1 L)",
+   "pre_registered": false,
+   "status": "CAUGHT"
+  },
+  {
+   "detected_at": "survived",
+   "evidence": [],
+   "expected": "equivalent",
+   "mutant": "B7-16",
+   "note": "reduce by f_theta instead of p; every registered p is irreducible, so f_theta = p",
+   "pre_registered": false,
+   "status": "SURVIVED (equivalent, explained)"
+  },
+  {
+   "detected_at": "verdict",
+   "evidence": [
+    "G5-B42-NEG-SS-8-tau=11/100"
+   ],
+   "expected": "verdict",
+   "mutant": "B7-17",
+   "note": "accept NEIGHBORHOOD",
+   "pre_registered": false,
+   "status": "CAUGHT"
+  },
+  {
+   "detected_at": "verdict",
+   "evidence": [
+    "G5-B42-explicit-chain-tau=11/100",
+    "G5-B43-structure-tau=11/100",
+    "G5-B45-structure-piprime-0-tau=11/100",
+    "G5-B45-structure-piprime-1_3-tau=11/100",
+    "G5-B45-structure-piprime-1_2-tau=11/100",
+    "G5-B45-structure-piprime-1-tau=11/100",
+    "G5-B42-explicit-chain-tau=9/100",
+    "G5-B43-structure-tau=9/100"
+   ],
+   "expected": "verdict",
+   "mutant": "B7-20",
+   "note": "Mmat_frozen in place of M_paper",
+   "pre_registered": false,
+   "status": "CAUGHT"
+  },
+  {
+   "detected_at": "survived",
+   "evidence": [],
+   "expected": "equivalent",
+   "mutant": "B7-21",
+   "note": "skip Minv M = I; M Minv = I already implies it for square matrices",
+   "pre_registered": false,
+   "status": "SURVIVED (equivalent, explained)"
+  }
+ ],
+ "seconds": 69,
+ "unexplained_survivors": []
+}

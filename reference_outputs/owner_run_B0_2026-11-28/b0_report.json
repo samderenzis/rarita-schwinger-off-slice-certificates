@@ -1,0 +1,392 @@
+{
+ "b0_checker_version": "gen43-mv-b0/0.8.0",
+ "batch_structure_status": "PASS",
+ "control_notes": {
+  "O5": "NOT CONSTRUCTIBLE at any registered point: on every sub-interval of the registered isolating interval that contains theta*, the enclosure of Re d0 already excludes 0 (U-4). Nothing substituted. Replaced in the pre-registered set by O5R (Addendum 2)."
+ },
+ "controls": [
+  {
+   "claim_id": "G5-B42-NEG-O1-tau=11/100",
+   "control_id": "O1",
+   "expected": [
+    "REFUTED",
+    "[CHAIN-c]"
+   ],
+   "got": [
+    "REFUTED",
+    "[CHAIN-c] Bnum w - r d0 w != d0 v modulo p"
+   ],
+   "pass": true,
+   "pre_registered": true
+  },
+  {
+   "claim_id": "G5-B42-NEG-O2-tau=11/100",
+   "control_id": "O2",
+   "expected": [
+    "REFUTED",
+    "[NONZERO-v]"
+   ],
+   "got": [
+    "REFUTED",
+    "[NONZERO-v] v == 0 at theta* (every entry is 0 modulo f_theta)"
+   ],
+   "pass": true,
+   "pre_registered": true
+  },
+  {
+   "claim_id": "G5-B42-NEG-O3-tau=11/100",
+   "control_id": "O3",
+   "expected": [
+    "REFUTED",
+    "[CHAIN-b]"
+   ],
+   "got": [
+    "REFUTED",
+    "[CHAIN-b] L w != 0 modulo p (entry 1)"
+   ],
+   "pass": true,
+   "pre_registered": true
+  },
+  {
+   "claim_id": "G5-B42-NEG-O4-tau=11/100",
+   "control_id": "O4",
+   "expected": [
+    "REFUTED",
+    "[R]"
+   ],
+   "got": [
+    "REFUTED",
+    "[R] r != 1 + tau^2"
+   ],
+   "pass": true,
+   "pre_registered": true
+  },
+  {
+   "claim_id": "G5-B42-NEG-O5R-tau=11/100",
+   "control_id": "O5R",
+   "expected": [
+    "INCONCLUSIVE",
+    "[NONZERO-d0]"
+   ],
+   "got": [
+    "INCONCLUSIVE",
+    "[NONZERO-d0] nonzero_proofs.d0 interval does not bracket the root"
+   ],
+   "pass": true,
+   "pre_registered": true
+  },
+  {
+   "claim_id": "G5-B42-NEG-O6-tau=11/100",
+   "control_id": "O6",
+   "expected": [
+    "INCONCLUSIVE",
+    "[ISOLATION]"
+   ],
+   "got": [
+    "INCONCLUSIVE",
+    "[ISOLATION] interval contains 2 roots of p, not exactly 1"
+   ],
+   "pass": true,
+   "pre_registered": true
+  },
+  {
+   "claim_id": "G5-B42-NEG-O7-tau=11/100",
+   "control_id": "O7",
+   "expected": [
+    "REFUTED",
+    "[CONVENTION]"
+   ],
+   "got": [
+    "REFUTED",
+    "[CONVENTION] (i) xi != E(y0)^T k"
+   ],
+   "pass": true,
+   "pre_registered": true
+  },
+  {
+   "claim_id": "G5-B42-NEG-O8-tau=11/100",
+   "control_id": "O8",
+   "expected": [
+    "REFUTED",
+    "[CONVENTION]"
+   ],
+   "got": [
+    "REFUTED",
+    "[CONVENTION] (ii) xi != xi'(tau) = (2 tau, 0, 1 - tau^2, 0)"
+   ],
+   "pass": true,
+   "pre_registered": true
+  },
+  {
+   "claim_id": "G5-B42-NEG-O9-tau=11/100",
+   "control_id": "O9",
+   "expected": [
+    "REFUTED",
+    "[CONVENTION]"
+   ],
+   "got": [
+    "REFUTED",
+    "[CONVENTION] (i) xi != E(y0)^T k"
+   ],
+   "pass": true,
+   "pre_registered": true
+  },
+  {
+   "claim_id": "G5-B42-NEG-SS-1-tau=11/100",
+   "control_id": "SS-1",
+   "expected": [
+    "REFUTED",
+    "[FACTOR-DIV]"
+   ],
+   "got": [
+    "REFUTED",
+    "[FACTOR-DIV] claimed f_theta does not divide p"
+   ],
+   "pass": true,
+   "pre_registered": false
+  },
+  {
+   "claim_id": "G5-B42-NEG-SS-4-tau=11/100",
+   "control_id": "SS-4",
+   "expected": [
+    "REFUTED",
+    "[CONVENTION]"
+   ],
+   "got": [
+    "REFUTED",
+    "[CONVENTION] (iii) reference covector differs from k* = (20/99,0,3,0), xi* = (20/99,0,1,0)"
+   ],
+   "pass": true,
+   "pre_registered": false
+  },
+  {
+   "claim_id": "G5-B43-NEG-SS-5-tau=11/100",
+   "control_id": "SS-5",
+   "expected": [
+    "REFUTED",
+    "[STRUCTURE]"
+   ],
+   "got": [
+    "REFUTED",
+    "[STRUCTURE] kernel dimensions [4, 5, 5] differ from the claimed [5, 5, 5]"
+   ],
+   "pass": true,
+   "pre_registered": false
+  },
+  {
+   "claim_id": "G5-B42-NEG-SS-8-tau=11/100",
+   "control_id": "SS-8",
+   "expected": [
+    "INCONCLUSIVE",
+    "[SCOPE]"
+   ],
+   "got": [
+    "INCONCLUSIVE",
+    "[SCOPE] B0 certifies POINTWISE claims only"
+   ],
+   "pass": true,
+   "pre_registered": false
+  },
+  {
+   "claim_id": "G5-B42-NEG-SS-9-tau=11/100",
+   "control_id": "SS-9",
+   "expected": [
+    "REFUTED",
+    "[CONVENTION]"
+   ],
+   "got": [
+    "REFUTED",
+    "[CONVENTION] (i) xi != E(y0)^T k"
+   ],
+   "pass": true,
+   "pre_registered": false
+  },
+  {
+   "claim_id": "G5-B42-NEG-SA-tau=11/100",
+   "control_id": "SA",
+   "expected": [
+    "INCONCLUSIVE",
+    "[BINDING]"
+   ],
+   "got": [
+    "INCONCLUSIVE",
+    "[BINDING] p or the isolating interval differs from the bound B36 certificate"
+   ],
+   "pass": true,
+   "pre_registered": false
+  },
+  {
+   "claim_id": "G5-B42-NEG-SB-tau=11/100",
+   "control_id": "SB",
+   "expected": [
+    "INCONCLUSIVE",
+    "[BINDING]"
+   ],
+   "got": [
+    "INCONCLUSIVE",
+    "[BINDING] p or the isolating interval differs from the bound B36 certificate"
+   ],
+   "pass": true,
+   "pre_registered": false
+  },
+  {
+   "claim_id": "G5-B42-NEG-SC-tau=11/100",
+   "control_id": "SC",
+   "expected": [
+    "ERROR",
+    "input hash mismatch"
+   ],
+   "got": [
+    "ERROR",
+    "input hash mismatch for 'rarita-schwinger-off-slice/scripts/rs_model.py' (certificate vs M0 record)"
+   ],
+   "pass": true,
+   "pre_registered": false
+  },
+  {
+   "claim_id": "G5-B42-NEG-SD-tau=11/100",
+   "control_id": "SD",
+   "expected": [
+    "INCONCLUSIVE",
+    "[BINDING]"
+   ],
+   "got": [
+    "INCONCLUSIVE",
+    "[BINDING] dependency hash mismatch for G5-B03-reduction-LP-C1L"
+   ],
+   "pass": true,
+   "pre_registered": false
+  },
+  {
+   "claim_id": "G5-B42-NEG-SE-tau=11/100",
+   "control_id": "SE",
+   "expected": [
+    "REFUTED",
+    "[CHAIN-b]"
+   ],
+   "got": [
+    "REFUTED",
+    "[CHAIN-b] L w != 0 modulo p (entry 3)"
+   ],
+   "pass": true,
+   "pre_registered": false
+  },
+  {
+   "claim_id": "G5-B42-NEG-SF-tau=11/100",
+   "control_id": "SF",
+   "expected": [
+    "REFUTED",
+    "[CHAIN-c]"
+   ],
+   "got": [
+    "REFUTED",
+    "[CHAIN-c] Bnum w - r d0 w != d0 v modulo p"
+   ],
+   "pass": true,
+   "pre_registered": false
+  },
+  {
+   "claim_id": "G5-B45-structure-piprime-1_3-NEG-SG-tau=11/100",
+   "control_id": "SG",
+   "expected": [
+    "INCONCLUSIVE",
+    "[BINDING]"
+   ],
+   "got": [
+    "INCONCLUSIVE",
+    "[BINDING] pi' in the claim_id differs from objects.point.pip"
+   ],
+   "pass": true,
+   "pre_registered": false
+  },
+  {
+   "claim_id": "G5-B43-NEG-SH-tau=11/100",
+   "control_id": "SH",
+   "expected": [
+    "INCONCLUSIVE",
+    "[STRUCTURE]"
+   ],
+   "got": [
+    "INCONCLUSIVE",
+    "[STRUCTURE] rank certificates for B, B^2, B^3 are required (stabilisation)"
+   ],
+   "pass": true,
+   "pre_registered": false
+  }
+ ],
+ "controls_pre_registered_all_as_expected": true,
+ "controls_supplementary_all_as_expected": true,
+ "m0_status": "PASS",
+ "owner_zip_digest": "5d92969c8755c3d799910d561379c193b53b114c5a069790ac4f2c265ba362d4",
+ "package_version": "0.8.0-stageB-B0",
+ "positives": {
+  "G5-B42-explicit-chain-tau=1/10": "CERTIFIED",
+  "G5-B42-explicit-chain-tau=1/20": "CERTIFIED",
+  "G5-B42-explicit-chain-tau=11/100": "CERTIFIED",
+  "G5-B42-explicit-chain-tau=9/100": "CERTIFIED",
+  "G5-B43-structure-tau=1/10": "CERTIFIED",
+  "G5-B43-structure-tau=1/20": "CERTIFIED",
+  "G5-B43-structure-tau=11/100": "CERTIFIED",
+  "G5-B43-structure-tau=9/100": "CERTIFIED",
+  "G5-B44-detS0-point-tau=1/10": "CERTIFIED",
+  "G5-B44-detS0-point-tau=1/20": "CERTIFIED",
+  "G5-B44-detS0-point-tau=11/100": "CERTIFIED",
+  "G5-B44-detS0-point-tau=9/100": "CERTIFIED",
+  "G5-B45-structure-piprime-0-tau=1/10": "CERTIFIED",
+  "G5-B45-structure-piprime-0-tau=1/20": "CERTIFIED",
+  "G5-B45-structure-piprime-0-tau=11/100": "CERTIFIED",
+  "G5-B45-structure-piprime-0-tau=9/100": "CERTIFIED",
+  "G5-B45-structure-piprime-1-tau=1/10": "CERTIFIED",
+  "G5-B45-structure-piprime-1-tau=1/20": "CERTIFIED",
+  "G5-B45-structure-piprime-1-tau=11/100": "CERTIFIED",
+  "G5-B45-structure-piprime-1-tau=9/100": "CERTIFIED",
+  "G5-B45-structure-piprime-1_2-tau=1/10": "CERTIFIED",
+  "G5-B45-structure-piprime-1_2-tau=1/20": "CERTIFIED",
+  "G5-B45-structure-piprime-1_2-tau=11/100": "CERTIFIED",
+  "G5-B45-structure-piprime-1_2-tau=9/100": "CERTIFIED",
+  "G5-B45-structure-piprime-1_3-tau=1/10": "CERTIFIED",
+  "G5-B45-structure-piprime-1_3-tau=1/20": "CERTIFIED",
+  "G5-B45-structure-piprime-1_3-tau=11/100": "CERTIFIED",
+  "G5-B45-structure-piprime-1_3-tau=9/100": "CERTIFIED"
+ },
+ "positives_all_certified": true,
+ "pre_registered_controls_not_built": [],
+ "registered_claim_types": [
+  "g5_detS0_point",
+  "g5_explicit_chain",
+  "g5_structure_b0",
+  "g5_structure_piprime"
+ ],
+ "regression_existing_certificate_hashes_match_reference": true,
+ "regression_existing_verdicts_match_reference": true,
+ "scope_note": "POINTWISE claims at the four registered points only. CERTIFIED means the B0 checker and the frozen verifier checked the stated exact identities; it is not human verification.",
+ "stage": "B0",
+ "summary": {
+  "CERTIFIED": 356,
+  "ERROR": 1,
+  "INCONCLUSIVE": 8,
+  "REFUTED": 13
+ },
+ "t_o1link": {
+  "A1 parent present once": true,
+  "A2 O1 present once": true,
+  "A3 same batch": true,
+  "B1 parent CERTIFIED": true,
+  "B2 parent input-bound": true,
+  "B3 parent claim type": true,
+  "C1 copied fields equal": true,
+  "C2 parent claim_id recorded": true,
+  "C3 parent hash recorded": true,
+  "C4 same P and L rebuilt": true,
+  "D1 v identical": true,
+  "E1 w_O1 = w_pos + n": true,
+  "E2 n nonzero": true,
+  "F1 L n = 0": true,
+  "F2 (P - r) n != 0 (M-form)": true,
+  "G1 stage trace": true,
+  "G2 O1 REFUTED": true,
+  "G3 reason starts [CHAIN-c]": true
+ },
+ "t_o1link_pass": true,
+ "verifier_version": "gen43-mv/0.7.3-B6.6"
+}
