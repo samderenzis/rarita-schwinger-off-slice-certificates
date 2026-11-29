@@ -1,7 +1,7 @@
 # rarita-schwinger-off-slice-certificates
 
 ![Status](https://img.shields.io/badge/status-AI--reviewed_·_not_human--verified-yellow?style=flat-square)
-![Release](https://img.shields.io/badge/release-B6.6.1-blue?style=flat-square)
+![Release](https://img.shields.io/badge/release-B0-blue?style=flat-square)
 
 > **This is AI-collaborative work. It was built by Claude (Anthropic) under the owner's direction, and reviewed by two other AI systems (ChatGPT and Perplexity). No human expert has verified it.** Passing the checks below shows that the stated exact claims are certified by the included verifier. It does not establish anything beyond those claims.
 
@@ -31,8 +31,8 @@ Status labels:
 | The same J2 ⊕ 3J1 pattern at 38 off-slice crossings sampled along the crossing curve (μ = μ_w, τ ∈ [1/50, 7/10]); J2 ⊕ J2 ⊕ 2J1 where two crossings merge on the Pauli slice (τ = 1/10, ε = 0). | NUM |
 | τ = 0 double roots (B37) and zero-speed points (B41) are semisimple **at the 3 + 3 certified points** (not over whole surfaces). | EXACT at points |
 | det S⁰ = ∏ over σ₀, σ₁₂ = ±1 of [s + i(σ₀g + σ₁₂c₁₂ + σ₀σ₁₂c₃₄)], independent of τ; all 35 B6 strip bounds lie inside C₀. Confirmed by a blind derivation from a second AI model family and by an independent re-implementation (see the review record). | EXACT |
-| **Stage B0:** at the same 4 off-slice crossings, det S⁰ ≠ 0 (H3) and an explicit Jordan chain v → w with (P − r)v = 0, (P − r)w = v, v ≠ 0 (H12); dims ker Bʲ = (4, 5, 5), multiplicity 5; the same chain at π′ ∈ {0, 1/3, 1/2, 1} | EXACT at 4 points (B42–B45) |
-| The paper's Theorem 4.4 extends off the slice | **HYP** (not shown; B0 covers two of its hypotheses at 4 points only) |
+| **Stage B0:** at the same 4 off-slice crossings, det S⁰ ≠ 0 (H3) and an explicit Jordan chain v → w with (P − r)v = 0, (P − r)w = v, v ≠ 0 (H12); dims ker Bʲ = (4, 5, 5) and multiplicity 5 at π′ = 1/2, the same J₂ ⊕ 3J₁ type that B36 found on ker L; the same chain at π′ ∈ {0, 1/3, 1/2, 1} | EXACT at 4 points (B42–B45) |
+| The paper's Theorem 4.4 extends off the slice | **HYP** (not shown). At the 4 points every point-specific and machine-checkable hypothesis is now covered (H2, H4, H11 with q free; H3, H12 by B0); the analytic hypotheses, notably H8, and the theorem's proof are not machine-checked. See [`GEN43_THM44_HYPOTHESIS_STATUS_2026-11-29_0100.md`](GEN43_THM44_HYPOTHESIS_STATUS_2026-11-29_0100.md) |
 
 The γ-matrix identity det[γ^μ(a_μ + γ⁵b_μ)] = (a+b)²(a−b)² used in the det S⁰ argument is due to Deser and Waldron (hep-th/0112182, §2.1). It is also used in arXiv:2606.17139, eqs. 14–16.
 
@@ -67,11 +67,13 @@ New here, relative to the off-slice repository:
 
 ## Stage B0: pointwise hypotheses of Theorem 4.4
 
-Stage B0 certifies, at the four B36 crossings (τ ∈ {11/100, 9/100, 1/20, 1/10}), two hypotheses of the paper's Theorem 4.4: **H3** (det S⁰ ≠ 0) and **H12** (an explicit Jordan chain), plus the kernel structure and π′-invariance. It was pre-registered before any code was written; the planning documents, the owner's decisions and the approved addenda are in [`b0_docs/`](b0_docs/).
+Stage B0 certifies, at the four B36 crossings (τ ∈ {11/100, 9/100, 1/20, 1/10}), two hypotheses of the paper's Theorem 4.4: **H3** (det S⁰ ≠ 0) and **H12** (an explicit Jordan chain), plus the kernel structure and π′-invariance. The labels H1–H16 are those of the hypothesis table [`GEN43_THM44_HYPOTHESIS_TABLE_2026-11-27_0315.md`](GEN43_THM44_HYPOTHESIS_TABLE_2026-11-27_0315.md) (kept unedited); their current status is in [`GEN43_THM44_HYPOTHESIS_STATUS_2026-11-29_0100.md`](GEN43_THM44_HYPOTHESIS_STATUS_2026-11-29_0100.md). It was pre-registered before any code was written; the planning documents, the owner's decisions and the approved addenda are in [`b0_docs/`](b0_docs/).
 
 - **Code:** `gen43_trackb_b0/` (checker, generator, controls, batch driver, tests) and `tools_b0/` (planted bugs, mutation scan, det S⁰ map, run recorder). The checker registers four new claim types with the unchanged B6.6.1 verifier and uses exact arithmetic in Q(i)[θ]/(p), with no inversion of ring elements.
 - **Owner run (S10, 2026-11-28/29, Windows, Python 3.14):** `B0 CHECKS ALL PASS` (28/28 certificates CERTIFIED; all 22 negative controls gave their pre-registered verdict; the 328 B6.6.1 verdicts unchanged); unit tests 226 + 27 OK; planted bugs 147/147, and 8/8 pre-registered B0 planted bugs caught; mutation scan of the new code 316/440 killed (survivors classified in the results record). Outputs, with personal paths redacted, are in [`reference_outputs/owner_run_B0_2026-11-28/`](reference_outputs/owner_run_B0_2026-11-28/). Record: [`b0_docs/GEN43_STAGE_B0_RESULTS_RECORD_2026-11-29_0030.md`](b0_docs/GEN43_STAGE_B0_RESULTS_RECORD_2026-11-29_0030.md).
-- **Deviations, approved by the owner (Addendum 2):** pre-registered control O5 could not be built on the registered data and was replaced by O5R; the generator uses the standard library instead of SymPy and shares `g5.py` with the checker; a new B0 mutation-scan tool replaces the planned command.
+- **Cross-checks:** the full-space kernel dimensions (4, 5, 5) agree with B36's J₂ ⊕ 3J₁ on ker L; at π′ = 1 the multiplicity changes (report-only (6, 7, 7)) because the quotient eigenvalue π′r equals r, while the chain still holds. The det S⁰ map puts the τ = 1/10 point between the zeros of det S⁰ (det S⁰ < 0), consistent with it lying outside C₀; H3 and H12 hold there too.
+- **Principal symbol (H11), exploratory:** the paper's CHECK 5 with q free and a fully symbolic covector passes (Claude-run, SymPy cancel test), which covers all four B0 covectors; see [`B0_audit_h11_symbolic/`](B0_audit_h11_symbolic/). The earlier audit had checked τ = 11/100 only.
+- **Deviations, approved by the owner (Addendum 2, approved 2026-11-28; filed under its proposal name):** pre-registered control O5 could not be built on the registered data and was replaced by O5R; the generator uses the standard library instead of SymPy and shares `g5.py` with the checker; a new B0 mutation-scan tool replaces the planned command.
 - **Limits:** pointwise at four points only; generator and checker share the model code; the independent checker exists only as a specification ([`b0_docs/GEN43_B0_C4_INDEPENDENT_CHECKER_SPECIFICATION_2026-11-28_2125.md`](b0_docs/GEN43_B0_C4_INDEPENDENT_CHECKER_SPECIFICATION_2026-11-28_2125.md)); AI review only.
 
 **Run B0** (same frozen zip and digest as below):
@@ -139,6 +141,7 @@ python tools\mutation_scan.py --workers 10
 - the Velo–Zwanziger flat-space benchmark, including the Porrati–Rahman √(3/2) normalization question;
 - an independent B0 checker written from the C4 specification;
 - B0 mutation-scan test gaps (malformed-input guards, reducible-quartic branches; see the B0 results record);
+- the analytic hypotheses of Theorem 4.4 off the slice (H6–H10, notably H8 coercivity), which are not machine-checked;
 - whether the paper's Theorem 4.4 extends off the slice (B0 certifies H3 and H12 at 4 points only).
 
 **Review status:** AI review only (ChatGPT, Perplexity). No human expert review has been done or is planned, and every result is labelled accordingly.
@@ -158,8 +161,11 @@ python tools\mutation_scan.py --workers 10
 | Stage B0 add-on: checker, generator, controls, tests | `gen43_trackb_b0/` |
 | Stage B0 tools (planted bugs B7, mutation scan, det S⁰ map, run recorder) | `tools_b0/` |
 | Stage B0 planning, decisions, addenda, release and results records | `b0_docs/` |
+| Notes on the published B0 run outputs (redaction, omitted files) | `reference_outputs/owner_run_B0_2026-11-28/README.md` |
 | AI review record and replies | `review/` |
 | Reports, addenda and errata (unedited history) | `GEN43_STAGE_B_*.md`, `KNOWN_ISSUES_B6.md`, `GEN43_THM44_HYPOTHESIS_TABLE_2026-11-27_0315.md` |
+| Current status of the Theorem 4.4 hypotheses | `GEN43_THM44_HYPOTHESIS_STATUS_2026-11-29_0100.md` |
+| q-free audits of the paper's checks (H2, H4, H11; exploratory) | `B6_audit_q_free/`, `B0_audit_h11_symbolic/` |
 | Stage-specific READMEs | `README_STAGE_B.md`, `README_STAGE_A.md` |
 
 ## Ground rules

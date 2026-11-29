@@ -1,5 +1,13 @@
 # Changelog
 
+## Release B0 (package 0.8.0-stageB-B0), 2026-11-29: documentation and one exploratory audit
+No certificate, verifier, B0 code, test or reference output changed.
+- New: `GEN43_THM44_HYPOTHESIS_STATUS_2026-11-29_0100.md`, the current status of the Theorem 4.4 hypotheses at the four B36 points. It updates, without editing, the table of 2026-11-27. Status of the extension: still HYP; every point-specific and machine-checkable hypothesis is now covered (H2, H4, H11 with q free; H3, H12 by Stage B0); the analytic hypotheses (notably H8) and the theorem's proof are not machine-checked.
+- New: `B0_audit_h11_symbolic/` (exploratory, Claude-run): the paper's CHECK 5 with q free and a fully symbolic covector, and at τ = 9/100, 1/20, 1/10. All pass (cancel test). The 2026-11-27 audit had checked τ = 11/100 only.
+- New: `reference_outputs/owner_run_B0_2026-11-28/README.md`: which published files are unchanged, which manifests were redacted (their hashes therefore differ from the results record), what was omitted, and the approval of Addendum 2.
+- README: release badge B0; the Theorem 4.4 row now states what is covered; the B0 row states that the multiplicity is at π′ = 1/2; B0 cross-checks; links to the hypothesis table and status note; open items and layout updated.
+- CITATION.cff: version, date and abstract.
+
 ## Stage B0 (package 0.8.0-stageB-B0), 2026-11-29: new files only
 No B6.6.1 file, certificate, test or reference output changed. The files listed in `SHA256SUMS` are unchanged.
 - New: `gen43_trackb_b0/` and `tools_b0/`, from the Stage B0 code release `GEN43_TRACKB_STAGE_B0_2026-11-28_2150.zip` (SHA-256 `3067b8a6c7e18cc9c92f9d0851d15192f487baaa2f8b6f20738d935d149a5b60`).

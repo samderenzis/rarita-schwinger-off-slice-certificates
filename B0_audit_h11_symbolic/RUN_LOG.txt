@@ -1,0 +1,38 @@
+# Claude workspace run, 2026-11-29; Python 3.13.18, SymPy 1.14.0, Linux
+=== check_5q_symxi.py
+no Float atoms: True
+symbolic covector xi = [x1, x2, x3, x4]
+degree in Lam <= 1: True
+expand-only zero test: False
+cancel zero test (GEN43 B6 audit, q free): True
+  substituted q = -9/7 : True
+  substituted q = -3 : True
+  substituted q = 9/7 : True
+  substituted q = sqrt(2450894)/35736 : True
+=== check_5q_tau_9100.py
+no Float atoms: True
+degree in Lam <= 1: True
+expand-only zero test: False
+cancel zero test (GEN43 B6 audit, q free): True
+  substituted q = -9/7 : True
+  substituted q = -3 : True
+  substituted q = 9/7 : True
+  substituted q = sqrt(2450894)/35736 : True
+=== check_5q_tau_120.py
+no Float atoms: True
+degree in Lam <= 1: True
+expand-only zero test: False
+cancel zero test (GEN43 B6 audit, q free): True
+  substituted q = -9/7 : True
+  substituted q = -3 : True
+  substituted q = 9/7 : True
+  substituted q = sqrt(2450894)/35736 : True
+=== check_5q_tau_110.py
+no Float atoms: True
+degree in Lam <= 1: True
+expand-only zero test: False
+cancel zero test (GEN43 B6 audit, q free): True
+  substituted q = -9/7 : True
+  substituted q = -3 : True
+  substituted q = 9/7 : True
+  substituted q = sqrt(2450894)/35736 : True

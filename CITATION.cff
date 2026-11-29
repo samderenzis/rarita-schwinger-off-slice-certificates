@@ -8,8 +8,8 @@ authors:
 type: software
 repository-code: "https://github.com/samderenzis/rarita-schwinger-off-slice-certificates"
 license: MIT
-version: "0.7.8-stageB-B6.6.1"
-date-released: "2026-11-27"
+version: "0.8.0-stageB-B0"
+date-released: "2026-11-29"
 keywords:
   - mathematical physics
   - Rarita-Schwinger
@@ -18,7 +18,7 @@ keywords:
   - Jordan block
   - exact arithmetic
   - certificates
-abstract: "Exact-arithmetic certificates, an independent standard-library verifier, and verifier self-tests (planted bugs, mutation scan) for the principal symbol of the charged, Pauli-coupled massive Rarita-Schwinger G-5 model off the Pauli slice. Certified: all characteristic roots real on boxes covering about 97.5% of the region C0 for mu in [0.10, 0.17]; Jordan type J2 + 3J1 (not diagonalizable) at 4 off-slice light-cone crossings; a closed form for det S0. Whether the paper's Theorem 4.4 extends off the slice is a hypothesis, not shown. AI-collaborative: built with Claude (Anthropic) under the owner's direction, reviewed by ChatGPT and Perplexity; not human-verified."
+abstract: "Exact-arithmetic certificates, an independent standard-library verifier, and verifier self-tests (planted bugs, mutation scan) for the principal symbol of the charged, Pauli-coupled massive Rarita-Schwinger G-5 model off the Pauli slice. Certified: all characteristic roots real on boxes covering about 97.5% of the region C0 for mu in [0.10, 0.17]; Jordan type J2 + 3J1 (not diagonalizable) at 4 off-slice light-cone crossings; a closed form for det S0; and (Stage B0) at the same 4 points det S0 != 0 and an explicit Jordan chain, two hypotheses of the paper's Theorem 4.4. Whether Theorem 4.4 extends off the slice is a hypothesis, not shown: its analytic hypotheses are not machine-checked. AI-collaborative: built with Claude (Anthropic) under the owner's direction, reviewed by ChatGPT and Perplexity; not human-verified."
 references:
   - type: software
     title: "rarita-schwinger-well-posedness"
