@@ -1,0 +1,73 @@
+CHARGED SPIN-3/2: LITERATURE CHECK (as of 29 Nov 2026)
+
+1. PRIOR WORK ON JORDAN BLOCKS / LOSS OF WELL-POSEDNESS (Q1, Q2)
+Result: NONE FOUND for a Jordan block (non-diagonalizable principal symbol)
+on the constraint surface of a charged massive spin-3/2 field, or for a proof
+of L2 ill-posedness, at a point or on an open parameter set.
+Confidence: medium (limited search).
+
+Closest results (different failures):
+- Velo-Zwanziger (1969): minimal coupling gives superluminal characteristics
+  in arbitrarily weak fields; hyperbolicity is lost at |eB| = (3/2) m^2
+  (as quoted in arXiv:2611.30225). Porrati-Rahman (arXiv:0906.1432) list
+  "loss of hyperbolicity" among the pathologies. No Jordan-block statement
+  found.
+- Porrati-Rahman (0906.1432): non-minimal Lagrangian enforcing gamma.psi = 0
+  exactly; four degrees of freedom propagate inside the light cone in
+  constant backgrounds. Fails only as field invariants approach m^4/e^2.
+- Siahaan (2611.30225): Jordan-type object (exceptional point) in the Landau
+  spectrum, NOT in the principal symbol.
+- General constrained hyperbolic systems on open sets: not searched; no
+  citation.
+
+2. arXiv:2611.30225
+Title: "Charged spin-3/2 in a chiral Feshbach-Villars model: hyperbolic
+  propagation, Landau-level instability, and exceptional points"
+Author: Haryanto M. Siahaan (Universitas Katolik Parahyangan), 23 Nov 2026.
+Model: 4D, Pauli-coupled second-order wave equation on (3/2,0)+(0,3/2) with
+  free g, [D^2 + m^2 + (gq/2) S^{mu nu} F_{mu nu}] Xi = 0 (eq. 2). NOT the
+  Rarita-Schwinger equation; no claim about physical quantization.
+Exceptional point: in the 16-component Feshbach-Villars Hamiltonian (eq. 4)
+  in a uniform magnetic field (pseudo-Hermitian), per Landau channel
+  E^2 = m^2 + p_z^2 + |qB|(2l+1) - g qB m_s (eqs. 18-19). Minimum:
+  E^2 = m^2 + |qB|(1 - |g| j) (eq. 20); real iff |g| <= 1/j. At g = 2,
+  j = 3/2: critical |qB| = m^2/2, second-order exceptional point in each
+  chiral block.
+Separation of failures: principal symbol is k^2 * identity, independent of g,
+  so normally hyperbolic with null characteristics for any smooth field.
+  Spectral instability sits in the lower-order Landau Hamiltonian.
+Principal-symbol Jordan blocks: none discussed (symbol is scalar).
+Cauchy problem: local well-posedness "understood with the usual
+  assumptions"; FV system well-posed exactly when the second-order equation is.
+Take-away: a lower-order Jordan block does not break hyperbolicity. It
+  neither supports nor contradicts a principal-symbol Jordan claim.
+
+3. VERIFICATION OF QUOTED STATEMENTS
+(a) Abalos arXiv:1707.05011: NOT VERIFIED. Both fetches failed. Do not cite
+    until read.
+(b) arXiv:1207.4063 (de Paoli, Castro, Menezes, Barros):
+    eq. (21): E = sqrt(p_z^2 + m^2 + 2n|q|B).
+    Final discussion: energy "may assume complex values for n >= 1 if
+    B > m^2/2n|q|".
+    PROBLEM: eq. (21) as written is real for all B > 0, so the stated
+    threshold does not follow from it. The paper also argues its Dirac-type
+    solutions avoid noncausality. Do not rely on it for a critical field.
+(c) Porrati-Rahman 0906.1432: the sqrt(3) m^2/e figure is NOT the minimal
+    model. They give |B| = sqrt(3) m^2/e for "minimal supergravity"
+    (footnote 7, citing Deser-Pascalutsa-Waldron), and sqrt(3/2) m^2/e
+    for the minimal model. Other sources give |eB| = (3/2) m^2
+    (2611.30225; 2606.17139 eq. 42: B^2 > (3m^2/2q)^2).
+    1.5 vs sqrt(3/2) = 1.22: UNRESOLVED, possibly conventions.
+    Your witness qB/m^2 of about 7.6 and 2.5 exceeds all candidate
+    thresholds (~1.22, 1.5, sqrt(3)), if flat-space 4D values transfer to
+    R x S^2 x S^2 (not checked).
+
+4. g = 2/3 (MINIMAL COUPLING, 4D)
+Stated in 2611.30225: Belinfante's g = 1/j gives g = 2/3 for the minimally
+  coupled RS equation (also cites a spin-3/2 construction with g = 2/3,
+  its ref. [24]).
+Caveat: the minimally gauged Napsuciale-Kirchbach-Rodriguez projector
+  equation gives g = 1/3 and is acausal (only g = 0 and g = 2 causal there).
+Primary sources NOT retrieved: Belinfante's original papers; Ferrara-Porrati-
+  Telegdi, Phys. Rev. D 46, 3529 (1992), cited by Porrati-Rahman.
+Confidence: medium on the value, low on the citation chain.

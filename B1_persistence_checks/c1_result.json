@@ -1,0 +1,144 @@
+{
+ "check": "C1 chart validity and nonzero 8x8 minor",
+ "status": "EXPLORATORY (Claude-run)",
+ "points": [
+  {
+   "point": "G5-B36-offslice-crossing-tau=11_100-eps-approx-0.3447.json",
+   "tau": "11/100",
+   "w": "823/47648",
+   "delta_nonzero": true,
+   "d0_nonzero": true,
+   "dA_entries_polynomial": true,
+   "minor_rows": [
+    0,
+    1,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "minor_cols": [
+    0,
+    1,
+    4,
+    5,
+    8,
+    9,
+    10,
+    11
+   ],
+   "N_real_part_nonzero": true,
+   "N_imag_part_nonzero": false,
+   "N_nonzero": true,
+   "control_9x9_minors_zero": true,
+   "theta_approx": 0.04530334711820724,
+   "pass": true
+  },
+  {
+   "point": "G5-B36-offslice-crossing-tau=1_10-eps-approx-9.9579.json",
+   "tau": "1/10",
+   "w": "823/47648",
+   "delta_nonzero": true,
+   "d0_nonzero": true,
+   "dA_entries_polynomial": true,
+   "minor_rows": [
+    0,
+    1,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "minor_cols": [
+    0,
+    1,
+    4,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "N_real_part_nonzero": false,
+   "N_imag_part_nonzero": true,
+   "N_nonzero": true,
+   "control_9x9_minors_zero": true,
+   "theta_approx": 1.3087118331356942,
+   "pass": true
+  },
+  {
+   "point": "G5-B36-offslice-crossing-tau=1_20-eps-approx-1.7454.json",
+   "tau": "1/20",
+   "w": "823/47648",
+   "delta_nonzero": true,
+   "d0_nonzero": true,
+   "dA_entries_polynomial": true,
+   "minor_rows": [
+    0,
+    1,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "minor_cols": [
+    0,
+    1,
+    3,
+    4,
+    5,
+    8,
+    9,
+    10
+   ],
+   "N_real_part_nonzero": true,
+   "N_imag_part_nonzero": false,
+   "N_nonzero": true,
+   "control_9x9_minors_zero": true,
+   "theta_approx": 0.22938439682521253,
+   "pass": true
+  },
+  {
+   "point": "G5-B36-offslice-crossing-tau=9_100-eps-approx-0.3533.json",
+   "tau": "9/100",
+   "w": "823/47648",
+   "delta_nonzero": true,
+   "d0_nonzero": true,
+   "dA_entries_polynomial": true,
+   "minor_rows": [
+    0,
+    1,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "minor_cols": [
+    0,
+    1,
+    4,
+    5,
+    8,
+    9,
+    10,
+    11
+   ],
+   "N_real_part_nonzero": true,
+   "N_imag_part_nonzero": false,
+   "N_nonzero": true,
+   "control_9x9_minors_zero": true,
+   "theta_approx": 0.04643823636776493,
+   "pass": true
+  }
+ ],
+ "all_pass": true,
+ "seconds": 2.4
+}

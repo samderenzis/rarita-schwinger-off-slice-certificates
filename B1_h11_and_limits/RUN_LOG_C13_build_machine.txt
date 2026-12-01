@@ -1,0 +1,8 @@
+# Claude workspace run 2026-11-29 ~19:30 CT; Python 3.13.18, SymPy 1.14.0, Linux
+rank L 4  rank [L; L M^-1 E] 4
+closure solvable: True
+C = Matrix([[0, 0, 0, 0], [0, 0, 0, 0], [0, 0, 0, 0], [0, 0, 0, 0]])
+1.2536191940307617
+L7(omega) generic: nonzero 3x3 minors: 0 ; some nonzero 2x2 minor: True
+=> dim ker L7(omega) >= 2 for EVERY omega
+4.126761436462402

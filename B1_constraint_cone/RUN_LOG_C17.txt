@@ -1,0 +1,23 @@
+# Claude workspace run 2026-11-29 ~21:05 CT; Python 3.13, SymPy 1.14, Linux
+coefficient of Gamma_A Fslash in X_A: -1/3 (the paper's value)
+GEN43 Pauli operator P^{rho sigma} = sum_i l_i b_i^{rho sigma} (5D lift of the DPW basis), in units of lambda*c1:
+  l1 = 8
+  l2 = -2
+  l3 = -4
+  l4 = 2
+  l5 = 0
+  free parameters (structures linearly dependent in 5D): []
+  one representative: {'l1': 8, 'l2': -2, 'l3': -4, 'l4': 2, 'l5': 0}
+  DPW condition l2 + l4 = 0: True    l3 + 2 l4 = 0: True
+
+=== --control
+coefficient of Gamma_A Fslash in X_A: -1/2 (CONTROL: deliberately wrong)
+GEN43 Pauli operator P^{rho sigma} = sum_i l_i b_i^{rho sigma} (5D lift of the DPW basis), in units of lambda*c1:
+  l1 = 8
+  l2 = -5/2
+  l3 = -5
+  l4 = 5/2
+  l5 = -I
+  free parameters (structures linearly dependent in 5D): []
+  one representative: {'l1': 8, 'l2': -5/2, 'l3': -5, 'l4': 5/2, 'l5': -I}
+  DPW condition l2 + l4 = 0: True    l3 + 2 l4 = 0: True

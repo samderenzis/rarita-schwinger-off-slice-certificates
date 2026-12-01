@@ -1,0 +1,110 @@
+{
+ "check": "C7 singular-value pencil test (Abalos)",
+ "status": "NUMERICAL, Claude-run",
+ "points": [
+  {
+   "point": "G5-B36-offslice-crossing-tau=11_100-eps-approx-0.3447.json",
+   "exponents_5_smallest": [
+    [
+     2.0,
+     2.0
+    ],
+    [
+     1.003,
+     1.0
+    ],
+    [
+     1.0,
+     1.0
+    ],
+    [
+     1.0,
+     1.0
+    ],
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "pass_J2_3J1_pattern": true
+  },
+  {
+   "point": "G5-B36-offslice-crossing-tau=1_10-eps-approx-9.9579.json",
+   "exponents_5_smallest": [
+    [
+     2.0,
+     2.0
+    ],
+    [
+     1.0,
+     1.0
+    ],
+    [
+     1.0,
+     1.0
+    ],
+    [
+     1.0,
+     1.0
+    ],
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "pass_J2_3J1_pattern": true
+  },
+  {
+   "point": "G5-B36-offslice-crossing-tau=1_20-eps-approx-1.7454.json",
+   "exponents_5_smallest": [
+    [
+     2.0,
+     2.0
+    ],
+    [
+     0.999,
+     1.0
+    ],
+    [
+     1.0,
+     1.0
+    ],
+    [
+     1.0,
+     1.0
+    ],
+    [
+     -0.0,
+     -0.0
+    ]
+   ],
+   "pass_J2_3J1_pattern": true
+  },
+  {
+   "point": "G5-B36-offslice-crossing-tau=9_100-eps-approx-0.3533.json",
+   "exponents_5_smallest": [
+    [
+     2.0,
+     2.0
+    ],
+    [
+     0.996,
+     1.0
+    ],
+    [
+     1.0,
+     1.0
+    ],
+    [
+     1.0,
+     1.0
+    ],
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "pass_J2_3J1_pattern": true
+  }
+ ]
+}

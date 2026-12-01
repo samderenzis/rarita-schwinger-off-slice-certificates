@@ -1,0 +1,7 @@
+# Claude workspace run 2026-11-29 21:52 CT; Python 3.13.18, SymPy 1.14.0, Linux
+0. 4-D Clifford for Gamma^0..3: True
+1. flat 4-D divergence identity (D + Y)_A R^A = S^rho psi_rho for arbitrary psi, symbolic m, q, F: True  1 s
+2. det S(n) computed (376 terms)  1 s
+3. det S(n) = (1/16) [9 m^4 (n^2 + (2q/(3m^2))^2 (F~ n)^2)]^2  exactly, for general constant F: True   (F~^{mu nu} = (1/2) eps^{mu nu a b} F_ab, eps^{0123} = +1, squares taken with eta)
+4. pure magnetic B = F_12, n = dt: det S^0 = (2*B*q - 3*m**2)**2*(2*B*q + 3*m**2)**2/16 ; zero at B = [3*m**2/(2*q)] = 3m^2/(2q): True
+C24 PASS  (1 s)  EXACT (SymPy, one engine)

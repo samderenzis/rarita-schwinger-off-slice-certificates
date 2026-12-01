@@ -1,0 +1,45 @@
+{
+ "check": "C2 sign of dg/dtau at the four points",
+ "status": "EXPLORATORY (Claude-run)",
+ "g_equals_B20": true,
+ "points": [
+  {
+   "point": "G5-B36-offslice-crossing-tau=11_100-eps-approx-0.3447.json",
+   "tau": "11/100",
+   "g_zero": true,
+   "simple_root_of_Qhat": true,
+   "sign_dg_dtau": "+",
+   "sign_dg_deps": "-",
+   "pass": true
+  },
+  {
+   "point": "G5-B36-offslice-crossing-tau=1_10-eps-approx-9.9579.json",
+   "tau": "1/10",
+   "g_zero": true,
+   "simple_root_of_Qhat": true,
+   "sign_dg_dtau": "-",
+   "sign_dg_deps": "+",
+   "pass": true
+  },
+  {
+   "point": "G5-B36-offslice-crossing-tau=1_20-eps-approx-1.7454.json",
+   "tau": "1/20",
+   "g_zero": true,
+   "simple_root_of_Qhat": true,
+   "sign_dg_dtau": "-",
+   "sign_dg_deps": "-",
+   "pass": true
+  },
+  {
+   "point": "G5-B36-offslice-crossing-tau=9_100-eps-approx-0.3533.json",
+   "tau": "9/100",
+   "g_zero": true,
+   "simple_root_of_Qhat": true,
+   "sign_dg_dtau": "-",
+   "sign_dg_deps": "-",
+   "pass": true
+  }
+ ],
+ "all_pass": true,
+ "seconds": 1.2
+}

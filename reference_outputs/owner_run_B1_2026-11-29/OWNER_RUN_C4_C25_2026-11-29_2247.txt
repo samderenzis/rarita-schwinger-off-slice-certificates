@@ -1,0 +1,230 @@
+# Owner run 2026-11-29_2247; Python 3.14.7, SymPy 1.14.0, mpmath 1.3.0, NumPy 2.5.5, Windows 11
+
+SUMMARY
+C4           exit 0     50 s   MATCHES Claude's log
+C4-all       exit 0    501 s   MATCHES Claude's log
+C8           exit 0      1 s   MATCHES Claude's log
+H11-LINK     exit 0    147 s   MATCHES Claude's log
+C12          exit 0    342 s   MATCHES Claude's log
+C13          exit 0      4 s   MATCHES Claude's log
+C14          exit 0      8 s   MATCHES Claude's log
+C15          exit 0      5 s   MATCHES Claude's log
+C16          exit 0      0 s   MATCHES Claude's log
+C17          exit 0      9 s   MATCHES Claude's log
+C17-control  exit 0      9 s   MATCHES Claude's log
+C18          exit 0      1 s   MATCHES Claude's log
+C19          exit 0     14 s   MATCHES Claude's log
+C20          exit 0     38 s   MATCHES Claude's log
+C21          exit 0      2 s   MATCHES Claude's log
+C22          exit 0     19 s   DIFFERS from Claude's log in 2 of 11 lines (first: '6. NUM off-slice (eps = -1/2, 1/3, 2, 5, 9, 12): max distance from roots of det S(n0, xi) ')
+C23          exit 0     19 s   MATCHES Claude's log
+C24          exit 0      2 s   MATCHES Claude's log
+C25          exit 0      1 s   MATCHES Claude's log
+
+===== C4  (exit 0, 50 s) =====
+mode: lambda, q, covector symbolic; m, b1, b2, pip at witness
+no Float atoms: True
+symbolic covector xi = [x1, x2, x3, x4]
+degree in Lam <= 1: True
+expand-only zero test: False
+cancel zero test (C4: lambda, q, covector symbolic): True
+  substituted {'lam': '2/17', 'q': '-6/13'} : True
+  substituted {'lam': '3/17', 'q': '-10/13'} : True
+  substituted {'lam': '11/17', 'q': '-36/13'} : True
+negative control (symbol with q+1 must NOT match): True
+
+
+===== C4-all  (exit 0, 501 s) =====
+mode: m, lambda, q, b1, b2, pip, covector ALL symbolic
+no Float atoms: True
+symbolic covector xi = [x1, x2, x3, x4]
+degree in Lam <= 1: True
+expand-only zero test: False
+cancel zero test (C4: lambda, q, covector symbolic): True
+  substituted {'lam': '2/17', 'q': '-6/13'} : True
+  substituted {'lam': '3/17', 'q': '-10/13'} : True
+  substituted {'lam': '11/17', 'q': '-36/13'} : True
+negative control (symbol with q+1 must NOT match): True
+
+
+===== C8  (exit 0, 1 s) =====
+(1) 5-D model, lambda = 0: S^rho - 1/2 G Gamma - (iq/2) Gamma F = c m^2 Gamma^rho for every rho: True  c = {-4/3}
+(2) D = 4, same conventions: mass part = c4 m^2 Gamma^rho with c4 = {-3/2}  (literature: 3/2 with its signs)
+    |c5| = 4/3: True   |c4| = 3/2: True
+(3) control: S^rho changes when lambda != 0 (Pauli terms present): True ; and vanishes at lambda = 0: True
+
+
+===== H11-LINK  (exit 0, 147 s) =====
+(a) det S0 identical in both engines: True
+(b) d0 * M * Psym == Bnum, all 256 entries: True 
+(c) Lsym == L, all 64 entries: True
+control (charge q+1 in the SymPy model must NOT match): True
+H11-LINK PASS  (146 s)
+
+
+===== C12  (exit 0, 342 s) =====
+PASS  E, M, L have entries in Q(i)
+PASS  det M != 0 (B = [M; 0] has no right kernel)
+PASS  rank T(r) = 12 (expected 12): dim ker T(r) = 4, left kernel dim = 8
+PASS  Abalos L7 = U^H B W is 8 x 4 with rank 2: dim ker L7 = 2 (expected 2)
+PASS  chain 1: T(r) v = B w is solvable exactly (w != 0: True)
+PASS  chain 1: residual T(r)v - Bw = 0, L v = 0, L w = 0 (exact)
+PASS  chain 2: T(r) v = B w is solvable exactly (w != 0: True)
+PASS  chain 2: residual T(r)v - Bw = 0, L v = 0, L w = 0 (exact)
+PASS  control: for a kernel vector outside W ker L7, T(r) v = B w has NO solution
+PASS  paper pi'=0: rank (A_h - r)^j = [12, 10, 10] -> dim ker = [4, 6, 6] (paper: 4, 6, 6)
+PASS  random h #1: rank (A_h - r)^j = [12, 10, 10] -> dim ker = [4, 6, 6] (paper: 4, 6, 6)
+PASS  random h #2: rank (A_h - r)^j = [12, 10, 10] -> dim ker = [4, 6, 6] (paper: 4, 6, 6)
+PASS  random h #3: rank (A_h - r)^j = [12, 10, 10] -> dim ker = [4, 6, 6] (paper: 4, 6, 6)
+C12 PASS  (341 s)  EXACT in Q(i), paper witness only
+
+
+===== C13  (exit 0, 4 s) =====
+rank L 4  rank [L; L M^-1 E] 4
+closure solvable: True
+C = Matrix([[0, 0, 0, 0], [0, 0, 0, 0], [0, 0, 0, 0], [0, 0, 0, 0]])
+0.9993116855621338
+L7(omega) generic: nonzero 3x3 minors: 0 ; some nonzero 2x2 minor: True
+=> dim ker L7(omega) >= 2 for EVERY omega
+3.3087427616119385
+
+
+===== C14  (exit 0, 8 s) =====
+G5-B36-offslice-crossing-tau=11_100-eps- |L M^-1 E| = 2.76e-62  tilted-omega exponents (6 random tilts): [[2.0, 1.0, 1.0, 1.0], [2.0, 1.0, 1.0, 1.0], [2.0, 1.0, 1.0, 1.0], [2.0, 1.0, 1.0, 1.0], [2.0, 1.0, 1.0, 1.0], [2.0, 1.0, 1.0, 1.0]]
+    admissibility: smallest singular value of N(omega') per tilt: [0.6166, 0.7028, 0.5158, 0.6311, 0.6964, 0.5084]  (all > 0: True)
+G5-B36-offslice-crossing-tau=1_10-eps-ap |L M^-1 E| = 1.67e-61  tilted-omega exponents (6 random tilts): [[2.0, 1.0, 1.0, 1.0], [2.0, 1.0, 1.0, 1.0], [2.0, 1.0, 1.0, 1.0], [2.0, 1.0, 1.0, 1.0], [2.0, 1.0, 1.0, 1.0], [2.0, 1.0, 1.0, 1.0]]
+    admissibility: smallest singular value of N(omega') per tilt: [0.2168, 0.2784, 0.1658, 0.2256, 0.292, 0.1594]  (all > 0: True)
+G5-B36-offslice-crossing-tau=1_20-eps-ap |L M^-1 E| = 1.99e-62  tilted-omega exponents (6 random tilts): [[2.0, 1.0, 1.0, 1.0], [2.0, 1.0, 1.0, 1.0], [2.0, 1.0, 1.0, 1.0], [2.0, 1.0, 1.0, 1.0], [2.0, 1.0, 1.0, 1.0], [2.0, 1.0, 1.0, 1.0]]
+    admissibility: smallest singular value of N(omega') per tilt: [0.6082, 0.6945, 0.5054, 0.6225, 0.6914, 0.4997]  (all > 0: True)
+G5-B36-offslice-crossing-tau=9_100-eps-a |L M^-1 E| = 1.75e-62  tilted-omega exponents (6 random tilts): [[2.0, 1.0, 1.0, 1.0], [2.0, 1.0, 1.0, 1.0], [2.0, 1.0, 1.0, 1.0], [2.0, 1.0, 1.0, 1.0], [2.0, 1.0, 1.0, 1.0], [2.0, 1.0, 1.0, 1.0]]
+    admissibility: smallest singular value of N(omega') per tilt: [0.6166, 0.7028, 0.5157, 0.631, 0.6963, 0.5084]  (all > 0: True)
+paper witness                            |L M^-1 E| = 5.07e-62  tilted-omega exponents (6 random tilts): [[2.0, 2.0, 1.0, 1.0], [2.0, 2.0, 1.0, 1.0], [2.0, 2.0, 1.0, 1.0], [2.0, 2.0, 1.0, 1.0], [2.0, 2.0, 1.0, 1.0], [2.0, 2.0, 1.0, 1.0]]
+    admissibility: smallest singular value of N(omega') per tilt: [0.6189, 0.705, 0.5186, 0.6334, 0.6977, 0.5108]  (all > 0: True)
+
+
+===== C15  (exit 0, 5 s) =====
+PASS  eps=0, tau=1/10: L1^2 = delta I_4
+PASS  L K = 0 (range K = ker L)
+PASS  rank K = 12, d0 = 3063716808343140625/132101812606622109696 != 0
+PASS  K Ahat = delta * (d0 P_red K)  (the B07 identity, SymPy side)
+PASS  P_red K = K A exactly, A = Ahat/(delta d0)
+PASS  eps=1/2, tau=1/3: L1^2 = delta I_4
+PASS  L K = 0 (range K = ker L)
+PASS  rank K = 12, d0 = 3046419929699421595/132101812606622109696 != 0
+PASS  K Ahat = delta * (d0 P_red K)  (the B07 identity, SymPy side)
+PASS  P_red K = K A exactly, A = Ahat/(delta d0)
+C15 PASS (4 s)  EXACT in Q(i) at two points; the general identity is B07 + H11-LINK(b)
+
+
+===== C16  (exit 0, 0 s) =====
+C10 curve samples: 24 listed, 18 distinct
+all test points (C10 curves, witness, C11 four points + witness): 23 distinct
+all controls (C9, C10, C11): 34 listed, 23 distinct
+wrote c16_ledger.csv
+
+
+===== C17  (exit 0, 9 s) =====
+coefficient of Gamma_A Fslash in X_A: -1/3 (the paper's value)
+GEN43 Pauli operator P^{rho sigma} = sum_i l_i b_i^{rho sigma} (5D lift of the DPW basis), in units of lambda*c1:
+  l1 = 8
+  l2 = -2
+  l3 = -4
+  l4 = 2
+  l5 = 0
+  free parameters (structures linearly dependent in 5D): []
+  one representative: {'l1': 8, 'l2': -2, 'l3': -4, 'l4': 2, 'l5': 0}
+  DPW condition l2 + l4 = 0: True    l3 + 2 l4 = 0: True
+
+
+===== C17-control  (exit 0, 9 s) =====
+coefficient of Gamma_A Fslash in X_A: -1/2 (CONTROL: deliberately wrong)
+GEN43 Pauli operator P^{rho sigma} = sum_i l_i b_i^{rho sigma} (5D lift of the DPW basis), in units of lambda*c1:
+  l1 = 8
+  l2 = -5/2
+  l3 = -5
+  l4 = 5/2
+  l5 = -I
+  free parameters (structures linearly dependent in 5D): []
+  one representative: {'l1': 8, 'l2': -5/2, 'l3': -5, 'l4': 5/2, 'l5': -I}
+  DPW condition l2 + l4 = 0: True    l3 + 2 l4 = 0: True
+
+
+===== C18  (exit 0, 1 s) =====
+1. L depends on eps: False   free symbols: ['x1', 'x2', 'x3', 'x4']
+2. on the axis xi = (x1,0,0,0): rank L at x1 = 1: 4 ; a nonzero 4x4 minor there: x1**4
+C18 PASS
+
+
+===== C19  (exit 0, 14 s) =====
+(2) Gamma^{rho nu sigma} Gamma_nu = -(D-2) Gamma^{rho sigma} with D = 5, all rho, sigma: True
+    GEN43 mass term: Gamma^{rho nu sigma}(-(m/3)Gamma_nu) = +m Gamma^{rho sigma};  DPW (4D): -M gamma^{mu rho}  ->  M = -m
+    l_DPW = ( -3/(16*epsilon + 16) ) * l_GEN43   [naive matching, M = -m]
+(1) symbolic c:  (l1..l5) = [8, 3*c - 1, 2*(3*c - 1), 1 - 3*c, 2*I*(3*c + 1)]
+    l2 + l4 = 0 ;  l3 + 2 l4 = 0   (identically zero in c?)
+    l5 = 0  <=>  c = [-1/3]
+    at c = -1/3: [8, -2, -4, 2, 0]
+
+
+===== C20  (exit 0, 38 s) =====
+1. det S^0 = (9803576*epsilon**2 - 763140625)*(39214304*epsilon**2 - 4014616321)/132101812606622109696
+   real zeros in eps: [-10.118119, -8.8228730, 8.8228730, 10.118119]
+2. eps = 0, timelike covectors n = (1, n1..n4) [n0 = 1, not unit-normalised], a = n1^2+n2^2, b = n3^2+n4^2:  det S(n) = (349353481*a + 1807525225*b - 1750347625)**2/132101812606622109696
+   on the null cone a + b = 1: (10201*a - 400)**2/6465124836   (double zero at a = 400/10201 = (20/101)^2, the paper's witness direction)
+3. IDENTITY  det S(k(tau)) / g(mu, eps, tau)  = 1   (symbolic lambda, eps, tau)
+4. control (time component 2r, not characteristic): ratio = (12710561040783376*epsilon**4*lambda**4*tau**8 + 98512854947470400*epsilon**4*lambda**4*tau**6 + 196208774024644704*epsilon**4*lambda**4*tau**4 + 98512854947470400*epsilon**4*lambda**4*tau**2 + 12710561040783376*epsilon**4*lambda**4 - 4085618731387657728*epsilon**2*lambda**6*tau**8 - 22886142107180709888*epsilon**2*lambda**6*tau**6 - 37601046751586104320*epsilon**2*lambda**6*tau**4 - 22886142107180709888*epsilon**2*lambda**6*tau**2 - 4085618731387657728*epsilon**2*lambda**6 + 6780312441946272768*epsilon**2*lambda**4*tau**8 + 39173493042633762816*epsilon**2*lambda**4*tau**6 + 68445957364794255360*epsilon**2*lambda**4*tau**4 + 39173493042633762816*epsilon**2*lambda**4*tau**2 + 6780312441946272768*epsilon**2*lambda**4 - 3557130541578353304*epsilon**2*lambda**2*tau**8 - 22221050736912387936*epsilon**2*lambda**2*tau**6 - 40987436554087344528*epsilon**2*lambda**2*tau**4 - 22221050736912387936*epsilon**2*lambda**2*tau**2 - 3557130541578353304*epsilon**2*lambda**2 + 4530240487195545600*lambda**8*tau**8 + 18120961948782182400*lambda**8*tau**6 + 27181442923173273600*lambda**8*tau**4 + 18120961948782182400*lambda**8*tau**2 + 4530240487195545600*lambda**8 + 50198350467653959680*lambda**6*tau**8 + 250451409349333647360*lambda**6*tau**6 + 400506117763359375360*lambda**6*tau**4 + 250451409349333647360*lambda**6*tau**2 + 50198350467653959680*lambda**6 + 89584616449436593536*lambda**4*tau**8 + 583803828699438528000*lambda**4*tau**6 + 1124519373940003967232*lambda**4*tau**4 + 583803828699438528000*lambda**4*tau**2 + 89584616449436593536*lambda**4 - 274103441260192567296*lambda**2*tau**8 - 1642690083859429298688*lambda**2*tau**6 - 3009335184078473659392*lambda**2*tau**4 - 1642690083859429298688*lambda**2*tau**2 - 274103441260192567296*lambda**2 + 135073869173681494329*tau**8 + 811448425132975044324*tau**6 + 1488830061358587198294*tau**4 + 811448425132975044324*tau**2 + 135073869173681494329)/(35473936*(677329*epsilon**4*lambda**4*tau**8 + 46058372*epsilon**4*lambda**4*tau**6 + 784346982*epsilon**4*lambda**4*tau**4 + 46058372*epsilon**4*lambda**4*tau**2 + 677329*epsilon**4*lambda**4 - 1323482760*epsilon**2*lambda**6*tau**8 - 47645379360*epsilon**2*lambda**6*tau**6 - 92643793200*epsilon**2*lambda**6*tau**4 - 47645379360*epsilon**2*lambda**6*tau**2 - 1323482760*epsilon**2*lambda**6 + 1335995652*epsilon**2*lambda**4*tau**8 + 51319685904*epsilon**2*lambda**4*tau**6 + 203130338328*epsilon**2*lambda**4*tau**4 + 51319685904*epsilon**2*lambda**4*tau**2 + 1335995652*epsilon**2*lambda**4 - 365441628*epsilon**2*lambda**2*tau**8 - 16379741040*epsilon**2*lambda**2*tau**6 - 135191556648*epsilon**2*lambda**2*tau**4 - 16379741040*epsilon**2*lambda**2*tau**2 - 365441628*epsilon**2*lambda**2 + 25860499344*lambda**8*tau**8 + 103441997376*lambda**8*tau**6 + 155162996064*lambda**8*tau**4 + 103441997376*lambda**8*tau**2 + 25860499344*lambda**8 + 54165984336*lambda**6*tau**8 + 846594130752*lambda**6*tau**6 + 1584856292832*lambda**6*tau**4 + 846594130752*lambda**6*tau**2 + 54165984336*lambda**6 - 8562376044*lambda**4*tau**8 - 4471071408*lambda**4*tau**6 + 3844265231736*lambda**4*tau**4 - 4471071408*lambda**4*tau**2 - 8562376044*lambda**4 - 38671222680*lambda**2*tau**8 - 1264125411936*lambda**2*tau**6 - 10123073623440*lambda**2*tau**4 - 1264125411936*lambda**2*tau**2 - 38671222680*lambda**2 + 13181336100*tau**8 + 502457239440*tau**6 + 4814634429144*tau**4 + 502457239440*tau**2 + 13181336100))
+   d/dtau of the control ratio identically zero? False
+5. verifier S^rho variables: ['eps', 'lt', 'm']
+   det S_verifier(k(tau)) / g = 1
+C20 PASS  (37 s)  EXACT (SymPy, one engine)
+
+
+===== C21  (exit 0, 2 s) =====
+1. Gamma^A identical in both codes: True   Clifford (verifier): True
+2. G_AA  = [b1**2 + b2**2, -b2**2, -b2**2, -b1**2, -b1**2]
+   G^A_A = [-b1**2 - b2**2, -b2**2, -b2**2, -b1**2, -b1**2]
+   bhmap_defs Ein == verifier Ein == G^A_A (mixed): True   (G_00 has the opposite sign, so Ein is not G_AB)
+3. (nabla_C X)_B with full frame + spin connection: nonzero matrices = 0 of 25
+4. S^rho changes when X_0 commutator terms are dropped, for rho in [1, 2, 3, 4]
+5. S^rho entries differing between bhmap_defs and verifier S_base: 0 of 80  (symbolic m, lambda, eps)
+C21 PASS  (2 s)  EXACT (SymPy, one engine)
+
+
+===== C22  (exit 0, 19 s) =====
+1. charpoly_P(x,0,y,0) = (r^2-|xi|^2)^4 (4r^2-|xi|^2)^2 Q^2/(16 A^2) : True
+   det S(n0,x,0,y,0) = Q(n0,x,y)^2/132101812606622109696           : True   [factored: (-1750347625*n0**2 + 349353481*x**2 + 1807525225*y**2)**2/132101812606622109696 ]
+2. Q(r; a, b)^2 divides charpoly_P at 6 generic rational xi: True
+3. v^2(f) = 72301009/70013905 - 1458171744*f/1750347625 ; v = 1 at f = 400/10201 = (20/101)^2: True ; v_max = 1.016201961
+4. rational covector with a root outside the light cone: xi = (-1277429955, 0, 77369888376, 0), r = 78625503507, r/|xi| = 1.016090246 (> 1: True)
+   dim ker(P - r) = 2  semisimple (rank(P-r) = rank(P-r)^2): True  ker(P-r) in ker L: True
+5. witness xi* = (20,0,99,0): multiplicity of r = 101: 6 ; rank(P-101) = 12 , rank(P-101)^2 = 10 (Jordan): True
+6. NUM off-slice (eps = -1/2, 1/3, 2, 5, 9, 12): max distance from roots of det S(n0, xi) to eigenvalues of P(xi): 4.2e-14
+   eps values (of the 6) at which some root n0 of det S(n0, xi) is non-real at one of the 3 covectors: ['9', '12']
+7. NUM pi' in {0, 3/10, 1, 2}: max distance from +-sqrt((B a + C b)/A) to eigenvalues of P: 2.0e-14
+C22 PASS  (18 s)  EXACT (SymPy, one engine); item 6 NUM
+
+
+===== C23  (exit 0, 19 s) =====
+1. A(n) n = 0: True ; n.A(n) = 0: True ; det A^{ak}(n) = 81 n0^8 (n0^2-|xi|^2)^4: True
+2. (sum xi_i G^0 G^i)^2 = |xi|^2 I and det(I - t X) = (1 - t^2|xi|^2)^2: True
+3. theorem for 3 random S^rho in M_4(Q(i)), random pi', generic xi (symbolic r): True
+4. theorem for GEN43's S^rho at (m, lambda) = (1/10, sqrt6/4), eps in {0,-1/2,1/3,2,9,40}, pi' in {1/2,1,3/10}, 2 covectors (36 cases, 18 s): True
+5. theorem on the slice, symbolic xi = (x, 0, y, 0), pi' = 1/2: True
+C23 PASS  (19 s)  EXACT (SymPy, one engine); the theorem itself rests on the proof in the docstring
+
+
+===== C24  (exit 0, 2 s) =====
+0. 4-D Clifford for Gamma^0..3: True
+1. flat 4-D divergence identity (D + Y)_A R^A = S^rho psi_rho for arbitrary psi, symbolic m, q, F: True  1 s
+2. det S(n) computed (376 terms)  1 s
+3. det S(n) = (1/16) [9 m^4 (n^2 + (2q/(3m^2))^2 (F~ n)^2)]^2  exactly, for general constant F: True   (F~^{mu nu} = (1/2) eps^{mu nu a b} F_ab, eps^{0123} = +1, squares taken with eta)
+4. pure magnetic B = F_12, n = dt: det S^0 = (2*B*q - 3*m**2)**2*(2*B*q + 3*m**2)**2/16 ; zero at B = [3*m**2/(2*q)] = 3m^2/(2q): True
+C24 PASS  (2 s)  EXACT (SymPy, one engine)
+
+
+===== C25  (exit 0, 1 s) =====
+1. lambda = 0: det S^0 = (-3*b1**2 + 6*b1*q - 3*b2**2 - 6*b2*q - 8*m**2)*(-3*b1**2 + 6*b1*q - 3*b2**2 + 6*b2*q - 8*m**2)*(3*b1**2 + 6*b1*q + 3*b2**2 - 6*b2*q + 8*m**2)*(3*b1**2 + 6*b1*q + 3*b2**2 + 6*b2*q + 8*m**2)/1296
+2. without the Einstein-tensor term: det S^0 = (3*b1*q - 3*b2*q - 4*m**2)*(3*b1*q - 3*b2*q + 4*m**2)*(3*b1*q + 3*b2*q - 4*m**2)*(3*b1*q + 3*b2*q + 4*m**2)/81
+3. without G: det S^0 = (9q^2(b1+b2)^2 - 16m^4)(9q^2(b1-b2)^2 - 16m^4)/81, zeros q|b1 +- b2| = (4/3)m^2: True
+   with G: the same with m^2 -> m^2 + (3/8)(b1^2+b2^2): True
+C25 PASS  (0 s)  EXACT (SymPy, one engine)
+

@@ -1,0 +1,6 @@
+# Claude workspace run 2026-11-29 ~09:55 CT; Python 3.13, SymPy 1.14.0, Linux
+(a) det S0 identical in both engines: True
+(b) d0 * M * Psym == Bnum, all 256 entries: True 
+(c) Lsym == L, all 64 entries: True
+control (charge q+1 in the SymPy model must NOT match): True
+H11-LINK PASS  (197 s)

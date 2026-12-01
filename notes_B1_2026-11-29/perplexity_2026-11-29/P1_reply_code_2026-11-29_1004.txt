@@ -1,0 +1,86 @@
+"""
+Handoff: charged spin-3/2 Jordan-block audit.  Status tags: LIT / USER / HYP.
+Sources actually read this session: Benakli 2603.24670 (JHEP06(2026)117),
+Krawczyk-Meissner-Nicolai-Sikorski 2606.17139, snippet of 2611.30225.
+NOT verified: Abalos 1707.05011, 1207.4063 eq.21, Porrati-Rahman sqrt(3) m^2/e.
+"""
+import numpy as np, pandas as pd, sympy as sp
+from itertools import product
+
+# ---------- constants ----------
+M2 = 823/142944;  M = np.sqrt(M2)                     # USER
+B = (1.0, 1/3)                                        # USER  (b1, b2)
+LAM = np.sqrt(0.5)                                    # USER
+Q_SLICE = lambda lam, m=M: lam*np.sqrt(2/3)*m         # USER  (Pauli slice)
+G_L = 1.0                                             # USER (flat 5D, numerical)
+G_R = lambda lam, q, m=M: np.sqrt(6)*lam*m/q          # USER
+G_BELINFANTE_4D = 2/3                                 # HYP-from-memory (g=1/s); cite FPT 1992 only after checking
+CRIT_VZ   = 3/2     # |qB|/m^2 : minimal-coupling VZ threshold, 2606.17139 eq.(42), 4D  (LIT)
+CRIT_EXC  = 1/2     # |qB|/m^2 : Landau exceptional point, g=2, 2611.30225 snippet     (LIT, snippet only)
+
+# ---------- constraint-chain coefficients ----------
+def div_mass_coeff_4d():          # 2606.17139 eq.(12): 3 m^2 (before /2) -> 3/2 after /2   (LIT)
+    return sp.Rational(3, 1), sp.Rational(3, 2)
+def div_mass_coeff_D(D):          # (D-1)/(D-2): conjecture, NOT stated in any source found  (HYP)
+    return sp.Rational(D-1, D-2)  # D=4 -> 3/2 (matches LIT), D=5 -> 4/3
+assert div_mass_coeff_D(4) == sp.Rational(3, 2)       # only consistency check available
+
+# ---------- supergravity-side relations (none match the slice) ----------
+def deser_waldron_ok(m, q, kappa, Lam=0.0):           # eq.(2) 2606.17139 (LIT): m^2 > 2q^2/(3k^2) - Lam/3
+    return m**2 > 2*q**2/(3*kappa**2) - Lam/3
+def benakli_tuned_mass2(beta, e, kappa):              # eq.(47) 2603.24670 (LIT): M^2 = 2 beta e^2 / k^2
+    return 2*beta*e**2/kappa**2
+
+# ---------- witness diagnostics ----------
+def witness_table(lam=LAM):
+    q = Q_SLICE(lam)
+    rows = [dict(plane=i+1, b=b, qB_over_m2=q*b/M2,
+                 over_VZ=q*b/M2 > CRIT_VZ, over_EP=q*b/M2 > CRIT_EXC)
+            for i, b in enumerate(B)]
+    return pd.DataFrame(rows).assign(q=q, g_L=G_L, g_R=G_R(lam, q))
+print(witness_table())          # expect g_R=3; qB/m^2 ~7.6, ~2.5; both exceed 3/2 and 1/2
+# Caveat: thresholds are flat-space 4D; transfer to R x S2(1) x S2(3) is an inference.
+
+# ---------- scan dataset ----------
+def scan(lams=np.linspace(.05, 2, 40), qs=np.linspace(.02, 1, 50)):
+    rows = []
+    for lam, q in product(lams, qs):
+        r = dict(lam=lam, q=q, g_R=G_R(lam, q), slice_dist=abs(q-Q_SLICE(lam)))
+        for i, b in enumerate(B, 1):
+            x = q*b/M2
+            r.update({f"x{i}": x, f"over_VZ{i}": x > CRIT_VZ, f"over_EP{i}": x > CRIT_EXC})
+        rows.append(r)
+    return pd.DataFrame(rows)
+scan().to_csv("scan_lambda_q.csv", index=False)
+
+# ---------- exact Jordan machinery (the proof route) ----------
+def jordan_type_exact(A, r):
+    n = A.shape[0]; N = A - r*sp.eye(n); nul, P = [0], sp.eye(n)
+    for _ in range(n):
+        P = P*N; nul.append(n - P.rank())
+        if nul[-1] == nul[-2]: break
+    ge = [nul[k]-nul[k-1] for k in range(1, len(nul))]
+    out = []
+    for k in range(len(ge)):
+        out += [k+1]*(ge[k] - (ge[k+1] if k+1 < len(ge) else 0))
+    return sorted(out, reverse=True)
+
+def sv_signature(A_num, r, d=1e-4):                   # sanity check only, not proof
+    return np.sort(np.linalg.svd(A_num-(r+d)*np.eye(len(A_num)), compute_uv=False))
+
+def persistence_scan(build_A, eig, grid):             # build_A: sympy over QQ(I), restricted to constraint kernel
+    return pd.DataFrame([dict(lam=l, q=q, jordan=tuple(jordan_type_exact(build_A(l, q), eig(l, q))))
+                         for l, q in grid])
+
+# ---------- Q8 math ----------
+def line_restriction_irreducible(g, vs, a, b):        # Q8(a): correct; gives irreducibility over Q only
+    t = sp.symbols('t')
+    G = sp.Poly(g.subs({v: ai+t*bi for v, ai, bi in zip(vs, a, b)}), t)
+    return G.degree() == sp.Poly(g, *vs).total_degree() and G.is_irreducible
+# Q8(b): need point on V(g), dim V<=1 for the real-dimension claim (HYP: intersect with extra conditions first).
+# Open-set claim: needs locally constant rank + analytic eigenvalue branch; grid agreement is not proof.
+
+# ---------- TODO for the human ----------
+# 1. Supply build_A(lam,q), eig(lam,q) from the paper's symbol (exact, restricted to constraint kernel).
+# 2. Check Benakli Sec.8 for the 'open direction' wording; Abalos 1707.05011 statement; 1207.4063 eq.21.
+# 3. Re-derive 4/3 in D=5 independently before citing it.

@@ -1,0 +1,9 @@
+# Claude workspace run 2026-11-29 ~21:20 CT; Python 3.13, SymPy 1.14, Linux
+1. Gamma^A identical in both codes: True   Clifford (verifier): True
+2. G_AA  = [b1**2 + b2**2, -b2**2, -b2**2, -b1**2, -b1**2]
+   G^A_A = [-b1**2 - b2**2, -b2**2, -b2**2, -b1**2, -b1**2]
+   bhmap_defs Ein == verifier Ein == G^A_A (mixed): True   (G_00 has the opposite sign, so Ein is not G_AB)
+3. (nabla_C X)_B with full frame + spin connection: nonzero matrices = 0 of 25
+4. S^rho changes when X_0 commutator terms are dropped, for rho in [1, 2, 3, 4]
+5. S^rho entries differing between bhmap_defs and verifier S_base: 0 of 80  (symbolic m, lambda, eps)
+C21 PASS  (2 s)  EXACT (SymPy, one engine)

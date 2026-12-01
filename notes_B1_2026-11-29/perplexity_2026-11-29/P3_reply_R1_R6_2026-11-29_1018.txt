@@ -1,0 +1,106 @@
+HANDOFF: R1-R6 ANSWERS (as of 29 Nov 2026)
+Evidence status: I read Siahaan 2611.30225 only through Section 4.1 (the fetch was
+truncated). I did not retrieve its reference list. Several named papers in R1 were
+never retrieved.
+
+R1. ANALOGUES IN OTHER CONSTRAINED SYSTEMS  (confidence: low-medium)
+- ADM GR: a review snippet says ADM is "weakly, but not strongly hyperbolic
+  (the principal symbol has real eigenvalues)". Open-set status not stated.
+- Papallo-Reall, arXiv:1705.04370 (Lovelock/Horndeski):
+  * strong hyperbolicity is a necessary condition for local well-posedness
+  * always weakly hyperbolic for weak fields in harmonic gauge
+  * in a generic weak-field background NOT strongly hyperbolic (open set)
+  * says this "raises the possibility" of ill-posedness; no proof
+  -> closest analogue to the open-set claim, but not an L2/H^s ill-posedness proof.
+- Kovacs-Reall, PRD 101, 124003: modified harmonic gauge restores strong
+  hyperbolicity at weak coupling. Weak hyperbolicity can be a formulation artefact.
+- NOT RETRIEVED / NOT VERIFIED: Kreiss-Ortiz, Gundlach-Martin-Garcia (title only,
+  gr-qc/0402079), Sarbach-Tiglio, Hilditch-Richter, Abalos-Reula,
+  Kozuszek-Wiseman, Ripley-Pretorius. No theorem quoted from any of them.
+- Caution: these are formulation-level weak hyperbolicity. A Jordan block inside
+  the constraint kernel of a physical system is a stronger claim. No analogue found.
+
+R2. SIAHAAN, arXiv:2611.30225 (read through Sec. 4.1)  (confidence: high for what was read)
+- Model: Pauli-coupled 2nd-order equation on (3/2,0)+(0,3/2), eq. (2)
+  [D^2 + m^2 + (gq/2) S^{mu nu} F_{mu nu}] Xi = 0. FV Hamiltonian eq. (4),
+  pseudo-Hermiticity eq. (6), Landau spectrum eqs. (18)-(19), stability
+  boundary eq. (20): |qB|_c = m^2/(|g|j - 1); g=2 critical field eq. (21):
+  m^2/(2j-1) = m^2/2 for j = 3/2.
+- Separation: abstract says "These results separate spectral instability from
+  loss of hyperbolicity; they do not establish a physical fermionic
+  quantization". Sec. 3: principal symbol is k^2 * identity, independent of g,
+  so normally hyperbolic with null characteristics. FV system is well-posed
+  exactly when the 2nd-order equation is.
+- RS: the model is "a time-linearized chiral second-order model, rather than
+  an established rewriting of the interacting RS theory". In the RS
+  formulation, minimal coupling gives superluminal characteristics in
+  arbitrarily weak fields and hyperbolicity is lost at |eB| = (3/2) m^2
+  (cites VZ and Hortacsu, refs. [4,5]).
+- Cited refs (identities from text only): [3] quantized theory loses
+  Lorentz covariance; [6] Landau energies complex at the same field;
+  [7] generic non-minimal couplings do not fix this; [8] consistent
+  constant-background constructions; [9,10] string theory with g=2;
+  [11] Napsuciale-Kirchbach-Rodriguez; [24] pure spin-3/2 construction
+  with g=2/3; [28] Kato; [29] Guertin-Wilson.
+  Authors for [3],[6],[7],[8],[10] NOT identified. Reference list not retrieved.
+- Jordan structure: second-order exceptional point per chiral block at
+  |qB| = m^2/2, in the Landau Hamiltonian, NOT the principal symbol. Nothing
+  on principal-symbol Jordan blocks or an L2 theorem. Secs 4.2-6 not read.
+
+R3. THRESHOLD CONVENTIONS  (confidence: low; UNRESOLVED)
+- Porrati-Rahman 0906.1432: mostly-plus metric, [D_mu,D_nu] = i e F_{mu nu}.
+  Minimal model: |B| = sqrt(3/2) m^2/e (frame with |E| = sqrt(3/2) m^2/e - eps).
+  Footnote 7: minimal supergravity: |B| = sqrt(3) m^2/e (cites
+  Deser-Pascalutsa-Waldron, hep-th/0003011).
+- Siahaan: (+,-,-,-), [D_mu,D_nu] = i q F_{mu nu}, F_ij = -eps_ijk B_k;
+  |eB| = (3/2) m^2.
+- Same covariant-derivative convention, same B, and signature does not change
+  |B|. Ratio (3/2)/sqrt(3/2) = sqrt(3/2) is NOT a factor-of-2 normalisation.
+  Cannot call them one statement. Possible causes: different quantity
+  (invariant-based threshold), or a typo in one source. Not established.
+- Krawczyk et al. 2606.17139: eq. (42) B^2 > (3m^2/2q)^2 noted earlier;
+  definitions NOT re-read this session.
+- Witness qB/m^2 about 7.6 and 2.5 exceeds sqrt(3/2), 3/2 and sqrt(3) in both planes.
+
+R4. HIGHER DIMENSIONS  (confidence: low)
+NOT FOUND, and not searched this round. Earlier searches found only 4D results
+(Benakli, Porrati-Rahman, Siahaan). Nothing on D=5, KK gravitini on spheres with
+flux, or two independent g-factors for the SO(4) little group.
+
+R5. RESEARCHERS  (confidence: low; no dedicated search; affiliations unverified
+except where stated)
+- Haryanto Siahaan (Universitas Katolik Parahyangan): 2611.30225.
+- Massimo Porrati (NYU), Rakibur Rahman: 0906.1432; also 0812.4254.
+- Giuseppe Papallo, Harvey Reall: 1705.04370.
+- Aron Kovacs, Harvey Reall: PRD 101, 124003.
+- Karim Benakli: 2603.24670, JHEP 06 (2026) 117.
+- Krawczyk, Meissner, Nicolai, Sikorski: 2606.17139.
+- Deser, Pascalutsa, Waldron: hep-th/0003011 (earlier work; no 2020-2026 paper found).
+
+R6. PUBLISHING  (confidence: medium for arXiv, low for journals)
+- arXiv endorsement (policy of 21 Jan 2026, blog.arxiv.org/2026/01/21/...):
+  new submitters need either (institutional academic/research email + prior
+  authored accepted paper in that endorsement domain) or a personal endorsement
+  from an established arXiv author in the domain.
+- Mathematics (math.AP), policy of 10 Dec 2025 (blog.arxiv.org/2025/12/10/...):
+  a new submitter who is not a co-author on an earlier arXiv math paper must be
+  personally endorsed, with or without an institutional email.
+- math-ph follows the Physics rules; hep-th is its own endorsement domain
+  (info.arxiv.org/help/endorsement.html).
+- AI: permitted as a tool if disclosed and the work meets arXiv standards
+  (blog.arxiv.org/2026/10/01/updated-rate-limit-policy/). Since 1 Oct 2026:
+  two new submissions per calendar month, three active at once.
+- News report (Inside Higher Ed, 22 May 2026): one-year ban for incontrovertible
+  LLM-generated errors such as bad references, then a peer-reviewed-acceptance
+  requirement. arXiv's own policy page for this rule NOT retrieved.
+- Journal AI-disclosure policies: NOT SEARCHED, not verified.
+- Because the follow-up is AI-built and unverified, check every reference and
+  equation by hand before submitting.
+
+OPEN ITEMS
+1. Read Siahaan Secs 4.2-6 and its reference list.
+2. Re-read the definitions in 2606.17139 and settle sqrt(3/2) vs 3/2.
+3. Retrieve the Abalos, Kreiss-Ortiz, Sarbach-Tiglio, Hilditch-Richter and
+   Ripley-Pretorius papers.
+4. Search for D=5 / SO(4) spin-3/2 literature.
+5. Retrieve journal AI policies.

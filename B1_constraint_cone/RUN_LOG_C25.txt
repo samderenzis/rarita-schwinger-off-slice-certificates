@@ -1,0 +1,6 @@
+# Claude workspace run 2026-11-29 21:53 CT; Python 3.13.18, SymPy 1.14.0, Linux
+1. lambda = 0: det S^0 = (-3*b1**2 + 6*b1*q - 3*b2**2 - 6*b2*q - 8*m**2)*(-3*b1**2 + 6*b1*q - 3*b2**2 + 6*b2*q - 8*m**2)*(3*b1**2 + 6*b1*q + 3*b2**2 - 6*b2*q + 8*m**2)*(3*b1**2 + 6*b1*q + 3*b2**2 + 6*b2*q + 8*m**2)/1296
+2. without the Einstein-tensor term: det S^0 = (3*b1*q - 3*b2*q - 4*m**2)*(3*b1*q - 3*b2*q + 4*m**2)*(3*b1*q + 3*b2*q - 4*m**2)*(3*b1*q + 3*b2*q + 4*m**2)/81
+3. without G: det S^0 = (9q^2(b1+b2)^2 - 16m^4)(9q^2(b1-b2)^2 - 16m^4)/81, zeros q|b1 +- b2| = (4/3)m^2: True
+   with G: the same with m^2 -> m^2 + (3/8)(b1^2+b2^2): True
+C25 PASS  (0 s)  EXACT (SymPy, one engine)

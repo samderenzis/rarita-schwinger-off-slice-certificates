@@ -1,0 +1,39 @@
+# Claude workspace run 2026-11-29 ~15:20 CT; Python 3.13.18, SymPy 1.14.0, mpmath 1.3.0, Linux
+PART A: along the crossing curves (6 interior points each, inside the C5 eps-range)
+  G5-B36-offslice-crossing-tau=11_100-eps- eps=  0.12582 tau=+0.103616  exps=[2.0, 1.0, 1.0, 1.0, 0.0, 0.0]  2,1,1,1
+  G5-B36-offslice-crossing-tau=11_100-eps- eps=  1.33374 tau=+0.141062  exps=[2.0, 1.0, 1.0, 1.0, 0.0, 0.0]  2,1,1,1
+  G5-B36-offslice-crossing-tau=11_100-eps- eps=  2.54165 tau=+0.187542  exps=[2.0, 1.0, 1.0, 1.0, 0.0, 0.0]  2,1,1,1
+  G5-B36-offslice-crossing-tau=11_100-eps- eps=  3.74956 tau=+0.253000  exps=[2.0, 1.0, 1.0, 1.0, 0.0, 0.0]  2,1,1,1
+  G5-B36-offslice-crossing-tau=11_100-eps- eps=  4.95747 tau=+0.365408  exps=[2.0, 1.0, 1.0, 1.0, 0.0, 0.0]  2,1,1,1
+  G5-B36-offslice-crossing-tau=11_100-eps- eps=  6.16539 tau=+0.727909  exps=[2.0, 1.0, 1.0, 1.0, 0.0, 0.0]  2,1,1,1
+  G5-B36-offslice-crossing-tau=1_10-eps-ap eps=  8.84878 tau=+0.020704  exps=[2.0, 1.0, 1.0, 1.0, -0.0, 0.0]  2,1,1,1
+  G5-B36-offslice-crossing-tau=1_10-eps-ap eps=  9.09747 tau=+0.040667  exps=[2.0, 1.0, 1.0, 1.0, 0.0, 0.0]  2,1,1,1
+  G5-B36-offslice-crossing-tau=1_10-eps-ap eps=  9.34615 tau=+0.056822  exps=[2.0, 1.0, 1.0, 1.0, 0.0, 0.0]  2,1,1,1
+  G5-B36-offslice-crossing-tau=1_10-eps-ap eps=  9.59484 tau=+0.072916  exps=[2.0, 1.0, 1.0, 1.0, 0.0, 0.0]  2,1,1,1
+  G5-B36-offslice-crossing-tau=1_10-eps-ap eps=  9.84353 tau=+0.090695  exps=[2.0, 1.0, 1.0, 1.0, 0.0, 0.0]  2,1,1,1
+  G5-B36-offslice-crossing-tau=1_10-eps-ap eps= 10.09221 tau=+0.112451  exps=[2.0, 1.0, 1.0, 1.0, 0.0, 0.0]  2,1,1,1
+  G5-B36-offslice-crossing-tau=1_20-eps-ap eps=  0.05335 tau=+0.098477  exps=[2.0, 1.0, 1.0, 1.0, 0.0, 0.0]  2,1,1,1
+  G5-B36-offslice-crossing-tau=1_20-eps-ap eps=  0.56550 tau=+0.084065  exps=[2.0, 1.0, 1.0, 1.0, 0.0, 0.0]  2,1,1,1
+  G5-B36-offslice-crossing-tau=1_20-eps-ap eps=  1.07765 tau=+0.069720  exps=[2.0, 1.0, 1.0, 1.0, -0.0, 0.0]  2,1,1,1
+  G5-B36-offslice-crossing-tau=1_20-eps-ap eps=  1.58980 tau=+0.054809  exps=[2.0, 1.0, 1.0, 1.0, -0.0, -0.0]  2,1,1,1
+  G5-B36-offslice-crossing-tau=1_20-eps-ap eps=  2.10195 tau=+0.037938  exps=[2.0, 1.0, 1.0, 1.0, -0.0, -0.0]  2,1,1,1
+  G5-B36-offslice-crossing-tau=1_20-eps-ap eps=  2.61410 tau=+0.011137  exps=[2.0, 1.0, 1.0, 1.0, -0.0, -0.0]  2,1,1,1
+  G5-B36-offslice-crossing-tau=9_100-eps-a eps=  0.05335 tau=+0.098477  exps=[2.0, 1.0, 1.0, 1.0, 0.0, 0.0]  2,1,1,1
+  G5-B36-offslice-crossing-tau=9_100-eps-a eps=  0.56550 tau=+0.084065  exps=[2.0, 1.0, 1.0, 1.0, 0.0, 0.0]  2,1,1,1
+  G5-B36-offslice-crossing-tau=9_100-eps-a eps=  1.07765 tau=+0.069720  exps=[2.0, 1.0, 1.0, 1.0, -0.0, 0.0]  2,1,1,1
+  G5-B36-offslice-crossing-tau=9_100-eps-a eps=  1.58980 tau=+0.054809  exps=[2.0, 1.0, 1.0, 1.0, -0.0, -0.0]  2,1,1,1
+  G5-B36-offslice-crossing-tau=9_100-eps-a eps=  2.10195 tau=+0.037938  exps=[2.0, 1.0, 1.0, 1.0, -0.0, -0.0]  2,1,1,1
+  G5-B36-offslice-crossing-tau=9_100-eps-a eps=  2.61410 tau=+0.011137  exps=[2.0, 1.0, 1.0, 1.0, -0.0, -0.0]  2,1,1,1
+PART A: 24/24 curve points show the 2,1,1,1 pattern
+PART B: the paper's own witness (eps = 0, tau = 1/10)
+  exponents (delta 1e-6/1e-8):   [2.0, 2.0, 1.0, 1.0, 0.0, 0.0]
+  exponents (delta 1e-10/1e-12): [2.0, 2.0, 1.0, 1.0, 0.0, 0.0]
+PART C: robustness at the four points, 100 digits, delta = 1e-8, 1e-10, 1e-12
+  G5-B36-offslice-crossing-tau=11_100-eps- exps=[2.0, 1.0, 1.0, 1.0, 0.0, 0.0]
+  G5-B36-offslice-crossing-tau=1_10-eps-ap exps=[2.0, 1.0, 1.0, 1.0, 0.0, 0.0]
+  G5-B36-offslice-crossing-tau=1_20-eps-ap exps=[2.0, 1.0, 1.0, 1.0, -0.0, -0.0]
+  G5-B36-offslice-crossing-tau=9_100-eps-a exps=[2.0, 1.0, 1.0, 1.0, 0.0, 0.0]
+PART D: controls off the crossing (no exponent 2 expected)
+  24 curve controls + paper-witness control; largest leading exponent 1.025; controls with an exponent 2: 0
+  paper-witness control exps=[1.001, 1.001, 1.0, 1.0, 0.0, 0.0]
+C10 DONE in 41.2 s (numerical)

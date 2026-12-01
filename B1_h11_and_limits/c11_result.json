@@ -1,0 +1,237 @@
+{
+ "check": "C11 Abalos Theorem 7 test and explicit chain",
+ "status": "NUMERICAL, Claude-run",
+ "points": [
+  {
+   "eps": 0.344709069679261,
+   "tau": 0.11,
+   "dim_ker_T": 4,
+   "dim_left_ker_T": 8,
+   "L7_singular_values": [
+    "2.3244e-56",
+    "0.050792",
+    "0.98911",
+    "0.99023"
+   ],
+   "dim_ker_L7": 1,
+   "chain_residual": 2.6854320917415282e-49,
+   "paper_pi0": {
+    "rank(A-r)": 12,
+    "rank((A-r)^2)": 11
+   },
+   "random_h": {
+    "rank(A-r)": 12,
+    "rank((A-r)^2)": 11
+   },
+   "point": "G5-B36-offslice-crossing-tau=11_100-eps-approx-0.3447.json"
+  },
+  {
+   "eps": 9.95786994063271,
+   "tau": 0.1,
+   "dim_ker_T": 4,
+   "dim_left_ker_T": 8,
+   "L7_singular_values": [
+    "3.581e-56",
+    "0.30897",
+    "0.93674",
+    "0.99359"
+   ],
+   "dim_ker_L7": 1,
+   "chain_residual": 5.316738984042571e-50,
+   "paper_pi0": {
+    "rank(A-r)": 12,
+    "rank((A-r)^2)": 11
+   },
+   "random_h": {
+    "rank(A-r)": 12,
+    "rank((A-r)^2)": 11
+   },
+   "point": "G5-B36-offslice-crossing-tau=1_10-eps-approx-9.9579.json"
+  },
+  {
+   "eps": 1.745365123293046,
+   "tau": 0.05,
+   "dim_ker_T": 4,
+   "dim_left_ker_T": 8,
+   "L7_singular_values": [
+    "1.1926e-56",
+    "0.3053",
+    "0.98751",
+    "0.9975"
+   ],
+   "dim_ker_L7": 1,
+   "chain_residual": 3.003522341273002e-48,
+   "paper_pi0": {
+    "rank(A-r)": 12,
+    "rank((A-r)^2)": 11
+   },
+   "random_h": {
+    "rank(A-r)": 12,
+    "rank((A-r)^2)": 11
+   },
+   "point": "G5-B36-offslice-crossing-tau=1_20-eps-approx-1.7454.json"
+  },
+  {
+   "eps": 0.35334433930698356,
+   "tau": 0.09,
+   "dim_ker_T": 4,
+   "dim_left_ker_T": 8,
+   "L7_singular_values": [
+    "9.533e-57",
+    "0.046951",
+    "0.99101",
+    "0.99227"
+   ],
+   "dim_ker_L7": 1,
+   "chain_residual": 3.477184271665074e-49,
+   "paper_pi0": {
+    "rank(A-r)": 12,
+    "rank((A-r)^2)": 11
+   },
+   "random_h": {
+    "rank(A-r)": 12,
+    "rank((A-r)^2)": 11
+   },
+   "point": "G5-B36-offslice-crossing-tau=9_100-eps-approx-0.3533.json"
+  },
+  {
+   "eps": 0.0,
+   "tau": 0.1,
+   "dim_ker_T": 4,
+   "dim_left_ker_T": 8,
+   "L7_singular_values": [
+    "1.6087e-60",
+    "3.2584e-60",
+    "0.99068",
+    "0.99068"
+   ],
+   "dim_ker_L7": 2,
+   "chain_residual": 2.8781839288880248e-49,
+   "paper_pi0": {
+    "rank(A-r)": 12,
+    "rank((A-r)^2)": 10
+   },
+   "random_h": {
+    "rank(A-r)": 12,
+    "rank((A-r)^2)": 10
+   },
+   "point": "paper witness (eps = 0, tau = 1/10)"
+  },
+  {
+   "eps": 0.345709069679261,
+   "tau": 0.11,
+   "dim_ker_T": 4,
+   "dim_left_ker_T": 8,
+   "L7_singular_values": [
+    "6.8543e-5",
+    "0.050875",
+    "0.98911",
+    "0.99023"
+   ],
+   "dim_ker_L7": 0,
+   "chain_residual": null,
+   "paper_pi0": {
+    "rank(A-r)": 12,
+    "rank((A-r)^2)": 12
+   },
+   "random_h": {
+    "rank(A-r)": 12,
+    "rank((A-r)^2)": 12
+   },
+   "point": "G5-B36-offslice-crossing-tau=11_100-eps-approx-0.3447.json CONTROL eps+0.001"
+  },
+  {
+   "eps": 9.958869940632711,
+   "tau": 0.1,
+   "dim_ker_T": 4,
+   "dim_left_ker_T": 8,
+   "L7_singular_values": [
+    "0.0001587",
+    "0.30898",
+    "0.93672",
+    "0.99359"
+   ],
+   "dim_ker_L7": 0,
+   "chain_residual": null,
+   "paper_pi0": {
+    "rank(A-r)": 12,
+    "rank((A-r)^2)": 12
+   },
+   "random_h": {
+    "rank(A-r)": 12,
+    "rank((A-r)^2)": 12
+   },
+   "point": "G5-B36-offslice-crossing-tau=1_10-eps-approx-9.9579.json CONTROL eps+0.001"
+  },
+  {
+   "eps": 1.7463651232930462,
+   "tau": 0.05,
+   "dim_ker_T": 4,
+   "dim_left_ker_T": 8,
+   "L7_singular_values": [
+    "8.958e-5",
+    "0.30561",
+    "0.9875",
+    "0.9975"
+   ],
+   "dim_ker_L7": 0,
+   "chain_residual": null,
+   "paper_pi0": {
+    "rank(A-r)": 12,
+    "rank((A-r)^2)": 12
+   },
+   "random_h": {
+    "rank(A-r)": 12,
+    "rank((A-r)^2)": 12
+   },
+   "point": "G5-B36-offslice-crossing-tau=1_20-eps-approx-1.7454.json CONTROL eps+0.001"
+  },
+  {
+   "eps": 0.35434433930698356,
+   "tau": 0.09,
+   "dim_ker_T": 4,
+   "dim_left_ker_T": 8,
+   "L7_singular_values": [
+    "7.0769e-5",
+    "0.047018",
+    "0.99101",
+    "0.99227"
+   ],
+   "dim_ker_L7": 0,
+   "chain_residual": null,
+   "paper_pi0": {
+    "rank(A-r)": 12,
+    "rank((A-r)^2)": 12
+   },
+   "random_h": {
+    "rank(A-r)": 12,
+    "rank((A-r)^2)": 12
+   },
+   "point": "G5-B36-offslice-crossing-tau=9_100-eps-approx-0.3533.json CONTROL eps+0.001"
+  },
+  {
+   "eps": 0.0,
+   "tau": 0.101,
+   "dim_ker_T": 4,
+   "dim_left_ker_T": 8,
+   "L7_singular_values": [
+    "0.0024241",
+    "0.0024241",
+    "0.99058",
+    "0.99058"
+   ],
+   "dim_ker_L7": 0,
+   "chain_residual": null,
+   "paper_pi0": {
+    "rank(A-r)": 12,
+    "rank((A-r)^2)": 12
+   },
+   "random_h": {
+    "rank(A-r)": 12,
+    "rank((A-r)^2)": 12
+   },
+   "point": "paper witness CONTROL tau = 1/10 + 1/1000"
+  }
+ ],
+ "seconds": 15.0
+}

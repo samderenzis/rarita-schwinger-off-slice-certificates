@@ -1,0 +1,21 @@
+Python 3.13.18 on Linux
+==== c1_chart_and_minor.py
+G5-B36-offslice-crossing-tau=11_100-eps-approx-0.3447.json: tau=11/100 delta!=0 True  d0!=0 True  minor rows [0, 1, 4, 5, 6, 7, 8, 9] cols [0, 1, 4, 5, 8, 9, 10, 11]  Re N!=0 True  Im N!=0 False  9x9 control zero True  -> PASS
+G5-B36-offslice-crossing-tau=1_10-eps-approx-9.9579.json: tau=1/10 delta!=0 True  d0!=0 True  minor rows [0, 1, 4, 5, 6, 7, 8, 9] cols [0, 1, 4, 7, 8, 9, 10, 11]  Re N!=0 False  Im N!=0 True  9x9 control zero True  -> PASS
+G5-B36-offslice-crossing-tau=1_20-eps-approx-1.7454.json: tau=1/20 delta!=0 True  d0!=0 True  minor rows [0, 1, 4, 5, 6, 7, 8, 9] cols [0, 1, 3, 4, 5, 8, 9, 10]  Re N!=0 True  Im N!=0 False  9x9 control zero True  -> PASS
+G5-B36-offslice-crossing-tau=9_100-eps-approx-0.3533.json: tau=9/100 delta!=0 True  d0!=0 True  minor rows [0, 1, 4, 5, 6, 7, 8, 9] cols [0, 1, 4, 5, 8, 9, 10, 11]  Re N!=0 True  Im N!=0 False  9x9 control zero True  -> PASS
+C1 ALL PASS
+==== c2_dg_dtau.py
+G5-B36-offslice-crossing-tau=11_100-eps-approx-0.3447.json: g=0 True  simple root True  sign dg/dtau +  sign dg/deps -  -> PASS
+G5-B36-offslice-crossing-tau=1_10-eps-approx-9.9579.json: g=0 True  simple root True  sign dg/dtau -  sign dg/deps +  -> PASS
+G5-B36-offslice-crossing-tau=1_20-eps-approx-1.7454.json: g=0 True  simple root True  sign dg/dtau -  sign dg/deps -  -> PASS
+G5-B36-offslice-crossing-tau=9_100-eps-approx-0.3533.json: g=0 True  simple root True  sign dg/dtau -  sign dg/deps -  -> PASS
+g rebuilt from Qhat equals the certified B20 g: True
+C2 ALL PASS
+==== c6_irreducible_g.py
+g: 45 terms, total degree 16
+line mu,eps,tau = a + t b with a = [-7, -1, 3], b = [-3, -5, 6]: deg G = 16
+modular certificate primes [5, 7, 19]: CERTIFIED irreducible over Q
+negative control g*(tau+2) with the same line and primes: INCONCLUSIVE (must not be CERTIFIED)
+C6 PASS: g is irreducible over Q
+PERSISTENCE CHECKS C1 C2 C6 ALL PASS

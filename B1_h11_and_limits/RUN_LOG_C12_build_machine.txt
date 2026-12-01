@@ -1,0 +1,15 @@
+# Claude workspace run 2026-11-29 ~18:35 CT; Python 3.13.18, SymPy 1.14.0, Linux
+PASS  E, M, L have entries in Q(i)
+PASS  det M != 0 (B = [M; 0] has no right kernel)
+PASS  rank T(r) = 12 (expected 12): dim ker T(r) = 4, left kernel dim = 8
+PASS  Abalos L7 = U^H B W is 8 x 4 with rank 2: dim ker L7 = 2 (expected 2)
+PASS  chain 1: T(r) v = B w is solvable exactly (w != 0: True)
+PASS  chain 1: residual T(r)v - Bw = 0, L v = 0, L w = 0 (exact)
+PASS  chain 2: T(r) v = B w is solvable exactly (w != 0: True)
+PASS  chain 2: residual T(r)v - Bw = 0, L v = 0, L w = 0 (exact)
+PASS  control: for a kernel vector outside W ker L7, T(r) v = B w has NO solution
+PASS  paper pi'=0: rank (A_h - r)^j = [12, 10, 10] -> dim ker = [4, 6, 6] (paper: 4, 6, 6)
+PASS  random h #1: rank (A_h - r)^j = [12, 10, 10] -> dim ker = [4, 6, 6] (paper: 4, 6, 6)
+PASS  random h #2: rank (A_h - r)^j = [12, 10, 10] -> dim ker = [4, 6, 6] (paper: 4, 6, 6)
+PASS  random h #3: rank (A_h - r)^j = [12, 10, 10] -> dim ker = [4, 6, 6] (paper: 4, 6, 6)
+C12 PASS  (573 s)  EXACT in Q(i), paper witness only

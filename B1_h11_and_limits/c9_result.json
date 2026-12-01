@@ -1,0 +1,50 @@
+{
+ "check": "C9 Abalos pencil test, 20x16 constrained symbol",
+ "status": "NUMERICAL, Claude-run",
+ "points": [
+  {
+   "point": "G5-B36-offslice-crossing-tau=11_100-eps-approx-0.3447.json",
+   "exponents_6_smallest": [
+    2.0,
+    1.0,
+    1.0,
+    1.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "point": "G5-B36-offslice-crossing-tau=1_10-eps-approx-9.9579.json",
+   "exponents_6_smallest": [
+    2.0,
+    1.0,
+    1.0,
+    1.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "point": "G5-B36-offslice-crossing-tau=1_20-eps-approx-1.7454.json",
+   "exponents_6_smallest": [
+    2.0,
+    1.0,
+    1.0,
+    1.0,
+    -0.0,
+    -0.0
+   ]
+  },
+  {
+   "point": "G5-B36-offslice-crossing-tau=9_100-eps-approx-0.3533.json",
+   "exponents_6_smallest": [
+    2.0,
+    1.0,
+    1.0,
+    1.0,
+    0.0,
+    0.0
+   ]
+  }
+ ]
+}

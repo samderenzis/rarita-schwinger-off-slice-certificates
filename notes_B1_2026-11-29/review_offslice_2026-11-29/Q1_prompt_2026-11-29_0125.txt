@@ -1,0 +1,41 @@
+You are an adversarial reviewer. Your job is to find errors, gaps or hidden assumptions, not to agree.
+Report "no issue found" for an item only after you have actually tried to break it. Be specific: quote the line,
+equation or step you object to.
+
+Context. The attached paper proves (Main Theorem) that, for a charged Pauli-coupled massive Rarita-Schwinger field on a
+fixed curved background at ONE parameter point on the "Pauli slice" (charge q = lambda*sqrt(2/3)*m), existence,
+uniqueness and a loss-free L2 bound cannot all hold. The proof combines exact algebra (a Jordan chain of P in ker L at a
+real eigenvalue) with an analytic part: small-ball coercivity (Prop. "Small-ball coercivity", section 4) and the
+"Necessity lemma" (Theorem 4.4 in the hypothesis table's numbering).
+
+A follow-up project wants to apply the same theorem OFF the slice (q varied independently, epsilon != 0, same m, lambda,
+background and base point y0, different covectors). The attached hypothesis table lists every hypothesis H1-H16; the
+status note says which are now machine-checked (H2, H3, H4, H11, H12) and which are only "read" (H6-H10, especially H8).
+The persistence draft argues that H3 and H12 hold along the whole crossing set, not just at four points.
+
+Task A - analytic core (the part no computer has checked).
+A1. Prop. "Small-ball coercivity": does any constant (sigma, ell_1, m_0, r_0) depend on the charge q in a way that
+    could make r_0 <= 0 or the estimate fail for q off the slice? Check where q enters L_0, M_0 and the operator R^0.
+A2. Prop. "Estimate on constrained test functions" (H_X) and the transfer/equivalence lemmas: is anything specific to
+    q = lambda*sqrt(2/3)*m used, explicitly or implicitly (for example a cancellation, a sign, or invertibility of S^0
+    beyond det S^0 != 0)?
+A3. The necessity lemma and the proof of the Main Theorem: is anything used beyond "a Jordan chain v -> w in ker L at a
+    real eigenvalue, at a nonzero covector, at the base point y0"? In particular, does the proof need the covector to be
+    the paper's xi*, or the eigenvalue to have a particular multiplicity?
+A4. Is the hypothesis table missing any hypothesis that is actually used?
+
+Task B - the persistence draft.
+B1. Proposition A: check each step. Is lower semicontinuity of rank applied correctly? Does F1 really give algebraic
+    multiplicity >= 5 on g = 0? Is the chart (kernel basis of L) guaranteed to be valid and continuous near the points?
+B2. Proposition B: is the Galois argument correct (components of a Q-irreducible variety are conjugate; a rational
+    polynomial vanishing on one component vanishes on all)? Real versus complex points: does the conclusion hold at
+    the REAL points of the crossing set?
+B3. Corollary C: is the implicit-function step correct, and is "an open set of charges" the right conclusion?
+B4. Does anything in A1-A4 break the application of the theorem at the new points produced by B1-B3?
+
+Output format.
+- A numbered list of findings. For each: item (A1 ... B4), severity (ERROR / GAP / UNCLEAR / NO ISSUE FOUND),
+  the exact place, and why.
+- Then one line: your overall verdict on whether "all machine-checkable hypotheses of the necessity lemma hold on open
+  intervals of charges around the four certified points, conditional on H6-H10" is justified.
+- Do not rewrite the paper. Do not soften findings.

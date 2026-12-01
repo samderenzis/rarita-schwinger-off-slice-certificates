@@ -1,0 +1,20 @@
+# B1: H11 link, H11 with all parameters symbolic, and the λ = 0 literature check (exploratory; Claude-written 2026-11-29)
+
+| Script | Check | Label | Time |
+|---|---|---|---|
+| `check_5q_symlam.py` | CHECK 5 of the paper (H11: P is the principal symbol of K′) with λ, q and the covector symbolic; `--all`: m, b₁, b₂, π′ symbolic too. Negative control: a model with charge q + 1 must fail | EXACT-GEN (SymPy) | ~1 min; `--all` ~12 min |
+| `h11_link.py` | Cross-engine identity: det S⁰, d₀·M·Psym = Bnum and Lsym = L, identically in (m, lt, ε, π′, ξ), between the SymPy code (B6_audit_q_free) and the verifier (gen43_trackb/mv). Negative control | EXACT (two engines) | ~3–4 min |
+| `c9_pencil_hyperbolizer.py` (`--control`) | Abalos's singular-value test on the full 20 × 16 constrained symbol [E − zM; L] at the 4 points: one singular value of order δ² (others δ, δ, δ), so by Abalos's criterion no hyperbolizer (no reduction) is strongly hyperbolic there; control off the crossing has none | NUM | ~1 min each |
+| `c10_pencil_along_curves.py` | The C9 test at 24 points along the crossing curves (inside the C5 ranges), at the paper's own witness (ε = 0, τ = 1/10), and at the four points with 100 digits and δ down to 1e-12; 25 controls off the crossing. Curves: 24/24 show the pattern 2,1,1,1. Paper witness: 2,2,1,1 (two δ² values, matching its two J₂ blocks). Controls: no exponent 2 | NUM | ~1 min |
+| `c11_abalos_theorem7.py` | Abalos's Theorem 7 matrix L₇ = Uᴴ B W (left and right kernels of T(r) = K − rB) at the same points: dim ker L₇ = 1 at the four points, 2 at the paper's witness, 0 at all 5 controls; builds the chain T(r)v₁ = Bw (residual < 1e-47) and checks that both the paper's reduction and a random reduction show rank(A − r), rank((A − r)²) = 12, 11 (four points) and 12, 10 (witness) | NUM | ~20 s |
+| `c12_exact_unreduced_chain_witness.py` | At the paper's witness, exactly in Q(i): rank T(r) = 12, Abalos's L₇ has kernel dimension 2, both chains T(r)v = Bw solved with zero residual (control: no solution off W ker L₇), and the paper's reduction plus three random reductions all give dim ker (A − r)ʲ = 4, 6, 6 | EXACT (one point) | ~10 min |
+| `c13_kronecker_and_time_covector_witness.py` | At the paper's witness, exactly in Q(i): L M⁻¹E = 0 (constraint closure C = 0), so the 20 × 16 pencil has left minimal indices (1,1,1,1), no right indices, no infinite eigenvalues, and a 12 × 12 regular part; and for a symbolic time covector ω every 3 × 3 minor of Abalos's L₇(ω) vanishes, so dim ker L₇(ω) ≥ 2 for every ω (within the system after the ψ₀ elimination) | EXACT (one point) | ~5 s |
+| `c14_time_covector_tilts.py` | At the four points and the witness: \|L M⁻¹E\| ≈ 1e-61 and, for 6 random tilted time covectors (each checked admissible: smallest singular value of N(ω′) between 0.16 and 0.70), the leading singular-value exponent of N(k* + δω′) stays 2 (2, 2 at the witness) | NUM | ~1 min |
+| `c15_b07_intertwining_exact.py` | B07 with P_num and P_red kept apart: at the witness and at (ε, τ) = (1/2, 1/3), exactly in Q(i) from the SymPy model alone, L₁² = δI, LK = 0, rank K = 12, K Â = δ d₀ P_red K and P_red K = K A with A = Â/(δd₀). The general identity is B07 + H11-LINK (b) | EXACT (two points) | ~5 s |
+| `c16_point_and_control_ledger.py` | Mechanical ledger of every test point and control in C9–C11 (`c16_ledger.csv`): 18 distinct C10 curve points, 23 distinct test points, 23 distinct controls | bookkeeping | <1 s |
+| `c8_divergence_identity_limit.py` | At λ = 0 the constraint coefficients have the standard minimally coupled form; mass coefficient \|c\| = (D − 1)/(D − 2): 4/3 in D = 5, 3/2 in D = 4 (Krawczyk et al. 2026, eq. 12) | EXACT (SymPy) | seconds |
+
+These use `../B6_audit_q_free/bhmap_defs.py` (unchanged) and, for `h11_link.py`, `../gen43_trackb`. Run them from
+this folder with SymPy 1.14; do not use `python -I`. Claude's output: `RUN_LOG_C4_C8_build_machine.txt` (C4, C4-all, C8);
+H11-LINK: PASS (197 s). The owner has not run these yet. The H11 dossier is
+`notes_B1_2026-11-29/GEN43_H11_CERTIFICATE_DOSSIER_DRAFT_2026-11-29_1000.md`.

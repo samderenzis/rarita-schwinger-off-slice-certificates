@@ -1,0 +1,13 @@
+# Claude workspace run 2026-11-29; Python 3.13, numpy 2.5.3, scipy 1.18.1
+=== g_slice.py
+validation, 4-D Dirac g = [np.float64(2.0)]
+validation, 4-D minimal RS g = [np.float64(0.666), np.float64(0.667)] (textbook 2/3)
+lam*m/q = 0.000000: gL = 0.9999, gR = -0.0001 (sqrt(6)*lam*m/q = 0.0000); fit residual 1.3e-04, 7 clean states
+lam*m/q = 0.500000: gL = 0.9999, gR = 1.2247 (sqrt(6)*lam*m/q = 1.2247); fit residual 7.7e-05, 6 clean states
+lam*m/q = 1.000000: gL = 0.9999, gR = 2.4495 (sqrt(6)*lam*m/q = 2.4495); fit residual 4.3e-05, 6 clean states
+lam*m/q = 0.816497: gL = 0.9999, gR = 2.0000 (sqrt(6)*lam*m/q = 2.0000); fit residual 5.2e-05, 7 clean states
+lam*m/q = 1.224745: gL = 0.9999, gR = 3.0001 (sqrt(6)*lam*m/q = 3.0000); fit residual 7.9e-05, 8 clean states  <- Pauli slice (q = lam sqrt(2/3) m)
+lam*m/q = 1.500000: gL = 0.9999, gR = 3.6743 (sqrt(6)*lam*m/q = 3.6742); fit residual 1.3e-04, 8 clean states
+=== dirac5.py
+5-D Dirac, mass sign -1 : (v, n, jL, jR): [(np.float64(0.0), np.float64(0.0), np.float64(0.5), np.float64(0.0)), (np.float64(2.0), np.float64(0.0), np.float64(-0.5), np.float64(0.0)), (np.float64(2.0), np.float64(1.0), np.float64(0.5), np.float64(-0.0))]
+5-D Dirac, mass sign 1 : (v, n, jL, jR): [(np.float64(0.0), np.float64(0.0), np.float64(0.0), np.float64(0.5)), (np.float64(2.0), np.float64(0.0), np.float64(0.0), np.float64(-0.5)), (np.float64(2.0), np.float64(1.0), np.float64(-0.0), np.float64(0.5))]

@@ -1,0 +1,4 @@
+# Claude workspace run 2026-11-29 ~21:10 CT; Python 3.13, SymPy 1.14, Linux
+1. L depends on eps: False   free symbols: ['x1', 'x2', 'x3', 'x4']
+2. on the axis xi = (x1,0,0,0): rank L at x1 = 1: 4 ; a nonzero 4x4 minor there: x1**4
+C18 PASS

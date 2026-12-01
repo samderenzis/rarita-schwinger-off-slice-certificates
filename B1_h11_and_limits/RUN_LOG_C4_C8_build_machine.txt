@@ -1,0 +1,32 @@
+# Claude workspace run, 2026-11-29; Python 3.13.18, SymPy 1.14.0, Linux
+=== check_5q_symlam.py
+mode: lambda, q, covector symbolic; m, b1, b2, pip at witness
+no Float atoms: True
+symbolic covector xi = [x1, x2, x3, x4]
+degree in Lam <= 1: True
+expand-only zero test: False
+cancel zero test (C4: lambda, q, covector symbolic): True
+  substituted {'lam': '2/17', 'q': '-6/13'} : True
+  substituted {'lam': '3/17', 'q': '-10/13'} : True
+  substituted {'lam': '11/17', 'q': '-36/13'} : True
+negative control (symbol with q+1 must NOT match): True
+=== c8_divergence_identity_limit.py
+(1) 5-D model, lambda = 0: S^rho - 1/2 G Gamma - (iq/2) Gamma F = c m^2 Gamma^rho for every rho: True  c = {-4/3}
+(2) D = 4, same conventions: mass part = c4 m^2 Gamma^rho with c4 = {-3/2}  (literature: 3/2 with its signs)
+    |c5| = 4/3: True   |c4| = 3/2: True
+(3) control: S^rho changes when lambda != 0 (Pauli terms present): True ; and vanishes at lambda = 0: True
+=== check_5q_symlam.py --all
+mode: m, lambda, q, b1, b2, pip, covector ALL symbolic
+no Float atoms: True
+symbolic covector xi = [x1, x2, x3, x4]
+degree in Lam <= 1: True
+expand-only zero test: False
+cancel zero test (C4: lambda, q, covector symbolic): True
+  substituted {'lam': '2/17', 'q': '-6/13'} : True
+  substituted {'lam': '3/17', 'q': '-10/13'} : True
+  substituted {'lam': '11/17', 'q': '-36/13'} : True
+negative control (symbol with q+1 must NOT match): True
+
+real	11m55.521s
+user	11m51.889s
+sys	0m0.464s

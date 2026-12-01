@@ -1,5 +1,17 @@
 # Changelog
 
+## Release B1 (package 0.9.0-B1), 2026-11-30: exploratory checks and notes, new files only
+No certificate, verifier, B0 code, test or reference output changed; every pre-B1 hash in `SHA256SUMS.txt` is unchanged.
+- New: `B1_persistence_checks/` (C1, C2, C3, C5, C6, C7), `B1_h11_and_limits/` (C4, H11-LINK, C8–C16) and
+  `B1_constraint_cone/` (C17–C25, C23b, C23c), all exploratory (Claude-written; SymPy or standard library).
+- New: `notes_B1_2026-11-29/`: correction note on the hypothesis status, persistence drafts, reduction-independence lemma
+  draft, the ChatGPT review rounds and Claude's responses (rounds 5–16), the constraint-cone and factorisation-theorem
+  reports, the line-by-line proof of C23, source excerpts, literature notes, the timestamp erratum and the
+  constraint-cone tangency erratum.
+- New: `reference_outputs/owner_run_B1_2026-11-29/`: the owner's runs of C1–C3, C5–C7, C9–C11 and C4–C25 (user name redacted).
+- README: B1 section, release badge, open items, layout. CITATION.cff: version, date, abstract, rxiVerse reference.
+- `SHA256SUMS.txt` regenerated.
+
 ## After release B0 (2026-11-29): DOI added (documentation only)
 - Zenodo archived release B0: version DOI 10.5281/zenodo.24645484; concept DOI (all versions) 10.5281/zenodo.24645483. README: DOI badge, a Citation section, and the frozen bundle is now also attached to release B0. CITATION.cff: both DOIs. Release B6.6.1 predates the Zenodo archive and has no DOI.
 

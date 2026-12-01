@@ -1,0 +1,5 @@
+# Claude workspace run 2026-11-29 ~19:55 CT; Python 3.13, standard library
+C10 curve samples: 24 listed, 18 distinct
+all test points (C10 curves, witness, C11 four points + witness): 23 distinct
+all controls (C9, C10, C11): 34 listed, 23 distinct
+wrote c16_ledger.csv

@@ -1,0 +1,85 @@
+HANDOFF: FACT-CHECK STATE FOR THE DERENZIS FOLLOW-UP NOTE (29 Nov 2026)
+
+DISCLOSURE
+In the last session, full-text fetches of 2611.30225, 2606.17139, 2603.24670
+and 0906.1432 returned only tables of contents or opening lines. No equations
+were visible. Earlier equation-level statements (KMNS eq. 12 and eq. 42,
+Benakli eqs. 79-80, Siahaan eqs. 18-21, Porrati-Rahman footnote 7) are
+therefore NOT VERIFIED. Do not reuse them.
+
+PART A. REFERENCES
+A1 Papallo & Reall, "On the local well-posedness of Lovelock and Horndeski
+   theories", Phys. Rev. D 96, 044019 (2017), arXiv:1705.04370: CONFIRMED
+   (abstract seen: strong hyperbolicity is necessary; weak-field restriction).
+A2 Kovacs & Reall, "Well-posed formulation of Lovelock and Horndeski theories",
+   Phys. Rev. D 101, 124003 (2020): title/authors/venue confirmed via INSPIRE.
+   arXiv number NOT SEEN.
+A3 Abalos arXiv:1707.05011: arXiv title is "A necessary condition for strong
+   hyperbolicity of general first order systems". Journal version cited in
+   Abalos-Reula (arXiv:1811.05558, CQG 37, 185005) as "A necessary condition
+   ensuring the strong hyperbolicity of first-order systems", J. Hyperbolic
+   Differ. Equ. 16(01), 193-221 (2019). TITLE MISMATCH between arXiv and journal.
+   Author seen as "Fernando Abalos"; "J. F." NOT VERIFIED.
+   The l-Jordan-block / O(eps^l) singular-value statement and its
+   hypotheses: NOT VERIFIED (text not opened).
+A4 Siahaan arXiv:2611.30225: title matches. Author name not re-verified.
+A5 KMNS arXiv:2606.17139: title, PRD 114 045013, doi, and "3 m^2 gamma.psi"
+   in eq. 12: NOT VERIFIED.
+A6 Benakli arXiv:2603.24670, JHEP 06 (2026) 117: title and venue confirmed;
+   abstract confirms chiral-symmetric (supergravity) vs chiral-asymmetric
+   (flat space) Pauli couplings. "Open direction" wording and section:
+   NOT VERIFIED.
+
+PART B. VZ THRESHOLD
+UNSETTLED. sqrt(3/2) vs 3/2 are different numbers. Definitions of B, e/q, F in
+each paper NOT QUOTED. Do not call them the same condition until checked.
+
+PART C. CLAIMS IN THE NOTE
+C1 overstated: add "to our knowledge, after a limited search". Open-set claim
+   belongs to the unverified AI-built follow-up. The rxiVerse abstract is
+   local, makes no global or physical claim, and does not say which of
+   existence / uniqueness / loss-free L2 bound fails. "Version 2" unverified:
+   listing shows 2611.0051 submitted 2026-11-21; author page shows an earlier
+   entry 2605.0001 (2026-05-01).
+C2 overstated: say "causality and loss of hyperbolicity". Jordan block = failure
+   of strong hyperbolicity only for the right object (Abalos-Reula: depends
+   on the reduction when constraints are present).
+C3 needs care: "principal symbol proportional to identity" not re-verified;
+   his model is not Rarita-Schwinger.
+C4 correct as stated (medium). Massive RS has no gauge freedom, but
+   formulation choices remain. Expected referee questions (my reasoning,
+   not sourced): does the Jordan chain survive every reduction? Do
+   lower-order terms (Levi-type conditions) restore well-posedness? Does a
+   Jordan block mean derivative loss or full ill-posedness?
+C5 both correct, with conditions. 4 blocks with sizes summing to 5 force J2+3J1.
+   Rank is lower semicontinuous, so rank>=8 at a point and <=8 everywhere gives
+   =8 locally (needs continuity in parameters). Real obstacle: constant rank
+   gives constant GEOMETRIC multiplicity; persistence also needs the eigenvalue
+   r(lam,q) to stay a 5-fold root of the characteristic polynomial. That is a
+   much stronger condition.
+
+PART D. CITATIONS TO THE WORK
+No 2025-2026 paper citing rxiVerse:2611.0051 found. Only the rxiVerse entries and
+GitHub repo samderenzis/rarita-schwinger-well-posedness. No results on charged
+spin-3/2 well-posedness on products of spheres. Small search; low confidence.
+
+WHAT A DOWNSTREAM ASSISTANT SHOULD TRY TO VERIFY
+Needs a source it can open in full (PDF or HTML with equations):
+ 1. KMNS eq. 12 (3 m^2 gamma.psi) and eq. 42, plus definitions of B, q, F.
+ 2. Porrati-Rahman 0906.1432: the sqrt(3/2) and sqrt(3) statements and footnote 7.
+ 3. Siahaan 2611.30225: Sec. 3 principal symbol, eqs. 18-21, reference list.
+ 4. Benakli 2603.24670: any "open direction" wording on characteristic analysis.
+ 5. Abalos 1707.05011: the exact l-Jordan / O(eps^l) statement and hypotheses.
+ 6. Papallo-Reall: where they state failure of strong hyperbolicity on an open
+    set of weak-field backgrounds (quote the theorem/paragraph).
+Needs code execution (no web access needed):
+ 7. Re-run the exact-rank Jordan test on the actual symbol matrix over Q(i).
+ 8. Check that the eigenvalue is a 5-fold root of the characteristic polynomial
+    on the claimed parameter set, not just that the rank is constant.
+ 9. Check that the Jordan chain survives alternative reductions of the system.
+Cannot be verified by an assistant:
+ 10. Whether a human expert accepts the necessity lemma and the open-set claim.
+ 11. Journal AI-disclosure policies (not searched) and the exact text of
+     arXiv's AI-error ban policy (only a news report seen).
+Rule: anything marked NOT VERIFIED stays out of the note until a source is
+opened and quoted.

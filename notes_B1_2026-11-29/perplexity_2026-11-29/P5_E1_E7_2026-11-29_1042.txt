@@ -1,0 +1,83 @@
+HANDOFF: E1-E7 ANSWERS (29 Nov 2026)
+Rule: anything marked NOT VERIFIED stays out of the note until a source is
+opened and quoted.
+
+E1. ABALOS arXiv:1707.05011  (confidence: medium on citation, low on theorem)
+- Journal version CONFIRMED: F. Abalos, "A necessary condition ensuring the
+  strong hyperbolicity of first-order systems", J. Hyperbolic Differ. Equ.
+  16(01), 193-221 (2019). Venue/volume/pages confirmed via Google Scholar.
+- DOI 10.1142/S0219891619500073: seen only on Semantic Scholar, not on the
+  publisher page.
+- arXiv title differs: "A necessary condition for strong hyperbolicity of
+  general first order systems". Use the correct title for each version.
+- Author initials: records show "F. Abalos" / "Fernando Abalos"; Scholar
+  profile shows "J. Fernando Abalos". "J. F." NOT VERIFIED; use "F. Abalos".
+- Abstract: systems with differential constraints (more equations than
+  unknowns), where Kreiss's standard condition does not apply. CONICET
+  summary: algebraic necessary condition, also sufficient without constraints.
+- The l-Jordan block / O(eps^l) singular-value statement and its hypotheses:
+  NOT VERIFIED (text not opened). Do not cite until read.
+
+E2. KOVACS & REALL  (confidence: high)
+- arXiv:2003.08398 [gr-qc], hep-th cross-list; v1 18 Mar 2020, v2 28 May 2020.
+- Phys. Rev. D 101, 124003 (2020).
+- arXiv-issued DOI 10.48550/arXiv.2003.08398.
+- Journal DOI 10.1103/PhysRevD.101.124003 (from the APS link seen in search).
+- Abstract: equations can be written in a form strongly hyperbolic at weak
+  coupling via "modified harmonic" gauges.
+
+E3. LOWER-ORDER TERMS  (confidence: low; NOT VERIFIED)
+- Not searched. Kreiss (1962), Strang (1966/67), Ivrii-Petkov (1974),
+  Nishitani (Proc. Japan Acad. 61A, 1985), Matsumoto-Yamahara (1989) and the
+  textbooks (Benzoni-Gavage & Serre; Metivier; Kreiss-Lorenz;
+  Gustafsson-Kreiss-Oliger): none opened; no theorems quoted.
+- Possible starting point: Abalos-Reula, arXiv:1811.05558, Class. Quantum
+  Grav. 37, 185005 (2020), doi:10.1088/1361-6382/ab954c.
+- Unsourced hypotheses to check (from memory): for constant coefficients,
+  lower-order terms do not restore L2 well-posedness without loss when the
+  principal symbol has a Jordan block; C-infinity well-posedness with loss
+  may survive under Levi-type conditions.
+
+E4. SIAHAAN arXiv:2611.30225  (confidence: low)
+- Not retried this round. Earlier fetches returned only the table of contents
+  and abstract. Sec. 3, eqs. (18)-(21) and the reference list remain
+  unquoted. Try the PDF version.
+
+E5. rxiVERSE  (confidence: medium)
+- Replacement allowed: use the replacement form, same email as the original;
+  up to 4 replacements, not within 4 days of a previous one; earlier versions
+  normally kept. Your author page shows entries marked "replaced"
+  (for example 2604.0064 on 2026-04-23).
+- Licence: no specific licence required; copyright stays with authors;
+  non-exclusive rights; authors may specify a CC licence consistent with the
+  conditions. Zenodo CC-BY plus GitHub MIT appears compatible with
+  rxiVerse's stated terms (my reading, not legal advice).
+- Fee: submission fee required; amount NOT SEEN. ROAR lists it as
+  "pay-to-submit", operated by Scientific God Inc.
+- Launched July 2025; says it accepts AI-assisted articles.
+- DOIs: no statement that rxiVerse assigns DOIs. NOT VERIFIED.
+- Entry 2605.0001: "Relational Weight Theory of Consciousness (RWTC): A Formal
+  Dynamical Framework for Post-Emergent Conscious Organization", Sam DeRenzis,
+  category Mind Science, submitted 2026-05-01. It is NOT an earlier version of
+  the Jordan-block paper. Earlier suggestion that it was a v1 was wrong.
+  Check the replacement history on the 2611.0051 page before writing
+  "version 2" in the note.
+
+E6. JOURNALS  (confidence: low)
+- NOT FOUND, not searched. Candidate journals named by you (J. Math. Phys.,
+  Lett. Math. Phys., Class. Quantum Grav., J. Hyperbolic Differ. Equ.,
+  Phys. Rev. D): AI-disclosure, authorship and fee policies NOT VERIFIED; no
+  policy pages to cite.
+
+E7. SPIN-3/2 ON S^2 x S^2  (confidence: low)
+- NONE FOUND. Not searched this round; earlier rounds found nothing on
+  Rarita-Schwinger or gravitino fields on S^2 x S^2 or R x S^2 x S^2 with flux.
+
+OPEN ITEMS
+1. Read Abalos 1707.05011 / the journal version: exact l-Jordan statement and
+   hypotheses.
+2. Open Siahaan Secs 3-6 and references (try the PDF).
+3. Check the rxiVerse 2611.0051 page for its version history and fee amount.
+4. Retrieve journal AI/fee policy pages.
+5. Search for E3 theorems (Kreiss, Strang, Ivrii-Petkov, Nishitani,
+   Matsumoto-Yamahara) and for spin-3/2 on sphere products.

@@ -1,0 +1,8 @@
+# Claude workspace run 2026-11-29 ~21:30 CT; Python 3.13, SymPy 1.14, Linux
+(2) Gamma^{rho nu sigma} Gamma_nu = -(D-2) Gamma^{rho sigma} with D = 5, all rho, sigma: True
+    GEN43 mass term: Gamma^{rho nu sigma}(-(m/3)Gamma_nu) = +m Gamma^{rho sigma};  DPW (4D): -M gamma^{mu rho}  ->  M = -m
+    l_DPW = ( -3/(16*epsilon + 16) ) * l_GEN43   [naive matching, M = -m]
+(1) symbolic c:  (l1..l5) = [8, 3*c - 1, 2*(3*c - 1), 1 - 3*c, 2*I*(3*c + 1)]
+    l2 + l4 = 0 ;  l3 + 2 l4 = 0   (identically zero in c?)
+    l5 = 0  <=>  c = [-1/3]
+    at c = -1/3: [8, -2, -4, 2, 0]

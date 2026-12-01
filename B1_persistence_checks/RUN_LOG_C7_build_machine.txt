@@ -1,0 +1,10 @@
+G5-B36-offslice-crossing-tau=11_100-eps-approx-0.3447.json: scaling exponents of the 5 smallest singular values [2.0, 1.0, 1.0, 1.0, 0.0]  -> J2+3J1 pattern
+G5-B36-offslice-crossing-tau=1_10-eps-approx-9.9579.json: scaling exponents of the 5 smallest singular values [2.0, 1.0, 1.0, 1.0, 0.0]  -> J2+3J1 pattern
+G5-B36-offslice-crossing-tau=1_20-eps-approx-1.7454.json: scaling exponents of the 5 smallest singular values [2.0, 1.0, 1.0, 1.0, -0.0]  -> J2+3J1 pattern
+G5-B36-offslice-crossing-tau=9_100-eps-approx-0.3533.json: scaling exponents of the 5 smallest singular values [2.0, 1.0, 1.0, 1.0, 0.0]  -> J2+3J1 pattern
+C7 DONE (numerical; expected exponents 1, 1, 1, 2 and then 0)
+G5-B36-offslice-crossing-tau=11_100-eps-approx-0.3447.json: scaling exponents of the 5 smallest singular values [0.977, 1.0, 1.0, 1.0, 0.0]  -> control as expected (no J2 off the crossing)
+G5-B36-offslice-crossing-tau=1_10-eps-approx-9.9579.json: scaling exponents of the 5 smallest singular values [0.997, 1.0, 1.0, 1.0, 0.0]  -> control as expected (no J2 off the crossing)
+G5-B36-offslice-crossing-tau=1_20-eps-approx-1.7454.json: scaling exponents of the 5 smallest singular values [1.025, 1.0, 1.0, 1.0, -0.0]  -> control as expected (no J2 off the crossing)
+G5-B36-offslice-crossing-tau=9_100-eps-approx-0.3533.json: scaling exponents of the 5 smallest singular values [1.023, 1.0, 1.0, 1.0, 0.0]  -> control as expected (no J2 off the crossing)
+C7 CONTROL DONE

@@ -1,0 +1,58 @@
+# Owner run 2026-11-29 ~03:39 CT, Windows, Python 3.14 (pasted output; paths redacted)
+> python c5_interval_sizes.py
+G5-B36-offslice-crossing-tau=11_100-eps-approx-0.3447.json: eps_i = 0.344709  graph continues for eps in (0, 6.29121]  (endpoints approximate)
+   lower end: reaches the Pauli slice eps = 0 (C3: node, the two crossings merge there) (tau = 0.10260);  upper end: |tau| reached 0.999 (tau = 0.99892);  max s9/s1 on the path 6.2e-41
+G5-B36-offslice-crossing-tau=1_10-eps-approx-9.9579.json: eps_i = 9.957870  graph continues for eps in [8.82287, 10.11812]  (endpoints approximate)
+   lower end: d0 changes sign (tau = 0.01780);  upper end: d0 changes sign (tau = 0.11511);  max s9/s1 on the path 1.6e-39
+G5-B36-offslice-crossing-tau=1_20-eps-approx-1.7454.json: eps_i = 1.745365  graph continues for eps in (0, 2.66745]  (endpoints approximate)
+   lower end: reaches the Pauli slice eps = 0 (C3: node, the two crossings merge there) (tau = 0.09315);  upper end: Newton failed or curve turns (near fold) (tau = 0.00001);  max s9/s1 on the path 4.7e-41
+G5-B36-offslice-crossing-tau=9_100-eps-approx-0.3533.json: eps_i = 0.353344  graph continues for eps in (0, 2.66745]  (endpoints approximate)
+   lower end: reaches the Pauli slice eps = 0 (C3: node, the two crossings merge there) (tau = 0.09717);  upper end: Newton failed or curve turns (near fold) (tau = 0.00001);  max s9/s1 on the path 3.5e-41
+C5 DONE (numerical report; certifies nothing)
+> python c3_exceptional_set.py
+minor from G5-B36-offslice-crossing-tau=11_100-eps-approx-0.3447.json: N degrees (theta, tau) = [32, 16], 22.3 s
+minor from G5-B36-offslice-crossing-tau=1_10-eps-approx-9.9579.json: N degrees (theta, tau) = [32, 16], 80.2 s
+minor from G5-B36-offslice-crossing-tau=1_20-eps-approx-1.7454.json: N degrees (theta, tau) = [32, 15], 94.2 s
+rank condition: gcd of 3 resultants has degree 260, 10 real roots, 16 real curve candidates with |tau| < 1, of which 12 have numerical rank of d0(A - r) below 8:
+     eps = -10.11812, tau = -0.79942, d0 = +4.2e-53  (d0 = 0: already excluded, H3 fails)
+     eps = -10.11812, tau = -0.11511, d0 = +4.2e-53  (d0 = 0: already excluded, H3 fails)
+     eps = -10.11812, tau = +0.11511, d0 = +4.2e-53  (d0 = 0: already excluded, H3 fails)
+     eps = -10.11812, tau = +0.79942, d0 = +4.2e-53  (d0 = 0: already excluded, H3 fails)
+     eps = -8.82287, tau = -0.01780, d0 = -4.2e-53  (d0 = 0: already excluded, H3 fails)
+     eps = -8.82287, tau = +0.01780, d0 = -4.2e-53  (d0 = 0: already excluded, H3 fails)
+     eps = +8.82287, tau = -0.01780, d0 = -4.2e-53  (d0 = 0: already excluded, H3 fails)
+     eps = +8.82287, tau = +0.01780, d0 = -4.2e-53  (d0 = 0: already excluded, H3 fails)
+     eps = +10.11812, tau = -0.79942, d0 = +4.2e-53  (d0 = 0: already excluded, H3 fails)
+     eps = +10.11812, tau = -0.11511, d0 = +4.2e-53  (d0 = 0: already excluded, H3 fails)
+     eps = +10.11812, tau = +0.11511, d0 = +4.2e-53  (d0 = 0: already excluded, H3 fails)
+     eps = +10.11812, tau = +0.79942, d0 = +4.2e-53  (d0 = 0: already excluded, H3 fails)
+simple-root condition fails (dQhat/dx(r) = 0): 10 real curve points with |tau| < 1 (spurious candidates removed: 12)
+     eps = -10.39692, tau = -0.40389
+     eps = -10.39692, tau = +0.40389
+     eps = -10.13298, tau = -0.74850
+     eps = -10.13298, tau = +0.74850
+     eps = +0.00000, tau = +0.10000
+     eps = +0.00000, tau = -0.10000
+     eps = +10.13298, tau = -0.74850
+     eps = +10.13298, tau = +0.74850
+     eps = +10.39692, tau = -0.40389
+     eps = +10.39692, tau = +0.40389
+d0 = 0 (H3 fails; boundary of the crossing set): 12 real curve points with |tau| < 1 (spurious candidates removed: 0)
+     eps = -10.11812, tau = -0.79942
+     eps = -10.11812, tau = -0.11511
+     eps = -10.11812, tau = +0.11511
+     eps = -10.11812, tau = +0.79942
+     eps = -8.82287, tau = -0.01780
+     eps = -8.82287, tau = +0.01780
+     eps = +8.82287, tau = -0.01780
+     eps = +8.82287, tau = +0.01780
+     eps = +10.11812, tau = -0.79942
+     eps = +10.11812, tau = -0.11511
+     eps = +10.11812, tau = +0.11511
+     eps = +10.11812, tau = +0.79942
+folds or singular points (dg/dtau = 0; tau = 0 is automatic, g is even in tau): 4 real curve points with |tau| < 1 (spurious candidates removed: 20)
+     eps = -2.66745, tau = +0.00000
+     eps = +0.00000, tau = +0.10000
+     eps = +0.00000, tau = -0.10000
+     eps = +2.66745, tau = +0.00000
+C3 DONE

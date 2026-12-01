@@ -1,0 +1,248 @@
+Worked for 9m 22s
+
+I’ve opened the bundle and confirmed it contains the requested source material, frozen paper, proof, scripts, logs, and original round archives. I’m reviewing the three rounds in order, and I’ll distinguish what the supplied calculations establish from what the proof establishes and what still needs independent mathematical scrutiny.
+
+One important update already: C23 is presented as a general algebraic theorem for arbitrary constant matrices , not as a GEN43-specific numerical observation. Its proof is mostly linear algebra, with one substantial determinant identity checked symbolically. I’m checking that derivation directly rather than treating the PASS log as proof.
+
+### GEN43 review — Rounds 12, 13, and 14
+
+I verified the uploaded archive's SHA-256 against the supplied value. All 415 files listed in `SHA256SUMS_BUNDLE.txt` match. I also reran C20, C21, C22, C23, C24, and C25 individually from the extracted bundle. Each exited 0 and reported PASS.
+
+The combined `run_all_checks.py` run was interrupted by this environment's 60-second execution limit, so I am not claiming a completed combined run. The six individual runs did complete.
+
+### Round 12 — C21 and the construction of
+
+### Finding 12.1 — NO ISSUE FOUND: Einstein tensor index placement
+
+* Files: `round12/c21_S_entrywise_and_nablaX.py`; `round12/SOURCE_EXCERPTS_S_RHO_2026-11-29_2125.md`; `paper/scripts/bhmap_defs.py`.
+
+* Claim: The `Ein` entries used in both implementations are the mixed diagonal components , not the covariant components .
+
+* Evidence: C21 reconstructs the Ricci tensor and scalar curvature, forms , raises the index, and compares the result against both implementations.
+
+* Assessment: Correct. With , the time component changes sign on raising the index. The code's `Ein` agrees with .
+
+* Correction/status: No mathematical correction needed. Continue labelling it explicitly as the mixed tensor.
+
+### Finding 12.2 — NO ISSUE FOUND: and the commutator terms
+
+* Files: `round12/c21_S_entrywise_and_nablaX.py`; source excerpts for `g5.py` and `bhmap_defs.py`.
+
+* Claim: The covariant derivative of the endomorphism-valued one-form vanishes, and the commutator sum includes all five frame directions.
+
+* Evidence: The check uses \\\[ (\\nabla_C X)_B =e_C(X_B)-\\omega^A{}_B(e_C)X_A+\[\\Omega_C,X_B\]. \\\] It reports zero nonzero matrices among all 25 components, symbolically in the parameters. The U(1) connection drops out of the commutator because it acts as a scalar. Both implementations sum over ; removing terms involving changes for .
+
+* Assessment: The covector-index connection term and spinor-index connection term are both present with the appropriate signs. The supplied source excerpts agree with the included source files.
+
+* Correction/status: No correction needed. The earlier concern about omitting the contributions is resolved.
+
+### Finding 12.3 — GAP: entrywise agreement is not an independent derivation
+
+* Files: C21 script and source excerpts; `deps/repo/gen43_trackb/mv/g5.py`; `paper/scripts/bhmap_defs.py`.
+
+* Claim: The two constructions of agree entry by entry.
+
+* Evidence: All 80 entries agree symbolically after the stated parameter substitution.
+
+* Assessment: This is useful implementation corroboration: one path uses the verifier's Fraction/Gaussian-rational representation and the other uses SymPy. But they share the gamma matrices, model definitions, and underlying field-equation formula. This is not an independent derivation of .
+
+* Correction/status: Keep the wording “two implementations agree entry by entry,” not “independently derived.” The independent reconstruction of the B20 polynomial also remains open. C20's two -matrix paths still compare against the same B20 .
+
+Round 12 verdict: The Einstein-tensor, connection, commutator, and entrywise-comparison corrections are satisfactory. The remaining independence limitation is correctly disclosed.
+
+### Round 13 — C22 and the constraint cone
+
+### Finding 13.1 — NO ISSUE FOUND: exact slice factorization
+
+* Files: `round13/c22_vz_cone.py`; `round13/RUN_LOG_C22.txt`.
+
+* Claim: On , the characteristic polynomial and secondary-constraint determinant have the reported factorization.
+
+* ### Evidence: The exact symbolic identities are \\\[ \\det(rI-P)
+
+    \\frac{(r^2-x^2-y^2)^4(4r^2-x^2-y^2)^2Q(r,x,y)^2} {16A^2}, \\\] and \\\[ \\det S(r,x,0,y,0) =\\frac{Q(r,x,y)^2}{132101812606622109696}, \\\] where \\\[ Q=1750347625r^2-349353481x^2-1807525225y^2. \\\]
+
+* Assessment: The exact symbolic identities are reproduced. The six additional rational-covector divisibility checks are also exact, but were finite checks at the time C22 was written.
+
+* Correction/status: No correction to the algebra. C23 later provides the general characteristic-polynomial identity, so the finite C22 checks are no longer the main support for the all-covector characteristic-root statement.
+
+### Finding 13.2 — ERROR: “tangent to the light cone” is not supported
+
+* Files: `round13/GEN43_CONSTRAINT_CONE_AND_LITERATURE_2026-11-29_2119.md`; C22 script, item 3; the corresponding interpretation carried into the Round 14 note proposal.
+
+* Claim: The double constraint cone is tangent to the light cone at , the witness direction.
+
+* Evidence: C22 gives \\\[ v^2(f)=\\frac{349353481f+1807525225(1-f)}{1750347625}. \\\] Its derivative is \\\[ \\frac{d v^2}{df} =-\\frac{1458171744}{1750347625}\\ne0. \\\] Thus crosses zero with a nonzero derivative at . It does not merely touch zero.
+
+* Further geometric check: The underlying quadratic forms are \\\[ F=r^2-x_1^2-x_2^2-x_3^2-x_4^2 \\\] and \\\[ Q=Ar^2-B(x_1^2+x_2^2)-C(x_3^2+x_4^2). \\\] At the reported intersection, both spatial-plane components are nonzero. Their gradients are not proportional there, since are distinct. The two cone zero sets therefore intersect transversely, not tangentially.
+
+* Reasoning: The double zero of on the null-cone parameterization comes from . The underlying cone has a simple intersection with the light cone. A double zero of the determinant is not, by itself, geometric tangency of the two cones.
+
+* Correction/status: Replace “tangent” and “touches” with “intersects” or “crosses.” You may retain “double zero of on the null-cone parameterization.” Do not describe the Jordan chain as resulting from geometric tangency.
+
+This is the main correction from Round 13.
+
+### Finding 13.3 — NO ISSUE FOUND: exact pointwise eigenvalue and Jordan calculations
+
+* Files: C22 script, items 4–5; frozen `paper/main.tex`.
+
+* Claim: At the rational outside-cone point, the root is semisimple and its eigenspace lies in ; at the witness, the coincident root is defective.
+
+* Evidence: At the outside-cone point, C22 reports rank 14 for both and , with the eigenspace in . At the witness, the algebraic multiplicity is six, with ranks 12 and 10.
+
+* Assessment: These are exact pointwise calculations. The frozen paper additionally gives the dimensions of the first three generalized kernels at the witness as , establishing two Jordan blocks of size two and two of size one for that eigenvalue.
+
+* Correction/status: No correction needed. Do not generalize the pointwise Jordan result to every cone intersection.
+
+### Finding 13.4 — GAP: C22's off-slice numerical results remain limited
+
+* Files: C22 script, items 6–7.
+
+* Claim: Off-slice root matching and -independence were checked numerically at selected points.
+
+* Evidence: The code uses six -values and three covectors for item 6, and four -values and two covectors for item 7.
+
+* Assessment: These are numerical checks, not exact all-covector results. C23 subsequently supplies an exact characteristic-polynomial identity that upgrades the root-factorization and -independence claims. It does not by itself establish the off-slice Jordan structure.
+
+* Correction/status: Preserve the NUM labels in the C22 record. Cite C23 for the stronger all-covector characteristic-polynomial result.
+
+Round 13 verdict: The algebraic cone calculation is sound. The geometric tangency interpretation is wrong and must be corrected. The pointwise semisimple and Jordan results remain valid within their stated scope.
+
+### Round 14 — C23, C24, and C25
+
+### Finding 14.1 — NO ISSUE FOUND: C23's determinant proof
+
+* Files: `PROOF_C23_LINE_BY_LINE.md`; `round14/c23_characteristic_factorization.py`; frozen `paper/main.tex`.
+
+* ### Claim: For constant matrices with , the paper's reduced symbol satisfies \\\[ \\boxed{ \\det(rI-P(\\xi))
+
+    (r^2-\\pi'^2|\\xi|^2)^2 (r^2-|\\xi|^2)^4 \\frac{\\det S(r,\\xi)}{\\det S^0}. } \\\]
+
+* Assessment of the proof:
+
+    * (a) The two annihilation identities follow from antisymmetry of .
+
+    * (b) The determinant of the spatial block is the one substantial computation: \\\[ \\det A^{ak}(n)=81n_0^8(n_0^2-\\textstyle\\sum_j\\xi_j^2)^4. \\\] The code checks this as an exact symbolic polynomial identity.
+
+    * (c) The change of variables has Jacobian . The four gauge-direction columns vanish in the -rows and become in the -rows. The column permutation has sign , since it exchanges blocks of sizes 4 and 16.
+
+    * (d) The Schur complement has the stated sign and uses only .
+
+    * (e) The reduction of the term to a rank-four determinant is consistent. The Clifford identity gives , and the determinant factor is .
+
+    * (f) The leading-coefficient normalization is correct. The two sides are polynomials in and agree for , so the identity extends to .
+
+* Assessment: I found no sign, dimension, permutation, Schur-complement, or normalization error in the line-by-line proof. I also reran C23; its exact symbolic checks passed.
+
+* Correction/status: The theorem is supported as a computer-assisted exact algebraic theorem, conditional on the paper's stated formula for . It is not a hand derivation of step (b), and that distinction should remain explicit.
+
+### Finding 14.2 — GAP: tighten the theorem's notation and spectral corollaries
+
+* Files: `PROOF_C23_LINE_BY_LINE.md`; Round 14 report and proposed note paragraph.
+
+* Claim: The theorem is stated for complex and arbitrary , while some consequences are described without all their needed qualifications.
+
+* Assessment: The polynomial identity is valid with the quadratic polynomial . But conventionally denotes a positive norm for real , not the algebraic quadratic form used when is complex. Also, the “real spectrum iff all roots of are real” consequence requires real and real , since the explicit -factor must itself have real roots.
+
+* Correction/status:
+
+    * In the complex-polynomial statement, write .
+
+    * In real-spectrum statements, explicitly assume real spatial and real .
+
+    * Say the four roots contributed by are -independent, but may coincide with the explicit light-cone or -dependent factors. They are not always four distinct additional eigenvalues.
+
+### Finding 14.3 — IMPORTANT MISSED COROLLARY: the constraint-cone roots occur on
+
+* Files: `paper/main.tex`, Proposition “Structure of the symbol,” especially ; the constraint-symbol identity ; C23 theorem.
+
+* Claim in the Round 14 report: Whether constraint-cone modes lie in everywhere remains open, with only pointwise checks from C22.
+
+* ### Assessment: That limitation is too cautious. The frozen paper already proves \\\[ L(\\xi)P_{\\pi'}(\\xi)=C_1(\\xi)L(\\xi), \\qquad C_1(\\xi)=\\pi'\\sum_j\\xi_j\\Gamma^0\\Gamma^j. \\\] Thus is invariant under . For real nonzero , gives , so the quotient has dimension four. Its induced operator is , with characteristic polynomial \\\[ \\det(rI_4-C_1)=(r^2-\\pi'^2|\\xi|^2)^2. \\\] Since the characteristic polynomial of an operator with an invariant subspace is the product of the restricted and quotient characteristic polynomials, dividing C23 by this quotient factor gives the exact corollary \\\[ \\boxed{ \\det!\\left(rI-P_{\\pi'}(\\xi)\\big|_{\\ker L(\\xi)}\\right)
+
+    (r^2-|\\xi|^2)^4 \\frac{\\det S(r,\\xi)}{\\det S^0}. } \\\]
+
+* Reasoning: Every root of is therefore an eigenvalue of the restricted operator on , for real nonzero under the stated hypotheses. This is stronger than checking the membership of selected eigenvectors numerically. At special parameter values, a root can also coincide with a quotient eigenvalue, so do not claim every vector in the full eigenspace must lie in .
+
+* Correction/status: Add this corollary to the Round 14 discussion and note 0.6. It makes the constrained-subspace analysis substantially sharper.
+
+### Finding 14.4 — NO ISSUE FOUND, with an acknowledged independence gap: C20 crossing interpretation
+
+* Files: `round11_reference_c20/c20_secondary_constraint_matrix.py`; B20 certificate; C23.
+
+* Claim: The B20 crossing polynomial equals on the null ray.
+
+* Evidence: I reran C20. It reports the exact symbolic ratio , including symbolic .
+
+* Assessment: Together with C23, this supports interpreting the B20 condition as the intersection of the constraint-cone zero set with the light cone. The exact identity is sound within the supplied construction.
+
+* Correction/status: Keep the disclosed limitation: still has one construction, namely the B20 certificate. The two -matrix paths do not amount to an independent reconstruction of .
+
+### Finding 14.5 — NO ISSUE FOUND: C24's flat 4-D benchmark
+
+* File: `round14/c24_4d_vz_benchmark.py`.
+
+* ### Claim: The flat 4-D minimally coupled construction gives \\\[ \\det S(n)
+
+    \\frac1{16} \\left\[ 9m^4\\left( n^2+\\left(\\frac{2q}{3m^2}\\right)^2(\\widetilde F n)^2 \\right) \\right\]^2 \\\] for general constant , and the pure magnetic threshold is .
+
+* Assessment: The script checks the 4-D Clifford relation, the divergence identity for arbitrary component functions, and the determinant identity exactly. I reran it successfully. The positive-, positive- script convention gives ; the absolute-value form is clearer when discussing signed charge or field.
+
+* Correction/status: No mathematical correction needed. Keep this explicitly as a flat 4-D minimal-coupling benchmark, not as a derivation for the curved 5-D GEN43 background.
+
+### Finding 14.6 — NO ISSUE FOUND: C25's minimal 5-D threshold
+
+* File: `round14/c25_minimal_5d_cone.py`.
+
+* ### Claim: At , the Einstein-tensor term shifts the threshold to \\\[ q|b_1\\pm b_2|
+
+    \\frac43\\left(m^2+\\frac38(b_1^2+b_2^2)\\right). \\\]
+
+* Assessment: The symbolic determinant factors support the stated thresholds. Removing the Einstein-tensor term gives . Restoring it produces the stated shift. I reran C25 successfully.
+
+* Correction/status: No correction needed. The report appropriately labels the comparison with KMNS as qualitative only, and the proposed general- coefficient pattern as a hypothesis based on two cases.
+
+### C26 — is it correctly formulated?
+
+Correct in substance; sharpen the implementation
+
+Yes. The frozen paper already proves that is invariant under , so a restriction to that subspace is mathematically well-defined. C23 plus the paper's quotient identity gives the exact restricted characteristic polynomial above.
+
+I recommend that C26 make these refinements:
+
+1\. Use the restricted operator explicitly. Define \\\[ T=(P(\\xi)-rI)\\big|_{\\ker L(\\xi)}. \\\] Construct an exact basis matrix for , and verify the induced matrix. Do not leave “rank on ” implicit.
+
+2\. Use exact, nonzero covectors and exact crossing data. For each B20 crossing, record the exact , , parameter values, , and the exact certificate establishing . Do not use rounded crossing coordinates.
+
+3\. Check the full rank sequence. Comparing with distinguishes semisimple from non-semisimple behaviour at that eigenvalue. To determine the actual Jordan block sizes, calculate until the sequence stabilizes, and compare with the algebraic multiplicity from the restricted characteristic polynomial.
+
+4\. Use the restricted characteristic polynomial as a consistency check. At a null crossing, the relevant eigenvalue is already known to occur in the constrained restriction. Its algebraic multiplicity there is the light-cone multiplicity four plus the multiplicity of the corresponding root of . Do not assume that the latter multiplicity is always two; establish it at each point.
+
+5\. Keep the conclusion narrow. C26 can establish whether the particular merger is defective or semisimple on the constrained subspace. It does not establish signal speeds, causality, or strong hyperbolicity globally.
+
+At the paper witness, the frozen paper already gives generalized-kernel dimensions , corresponding to two size-two blocks and two size-one blocks at the positive witness eigenvalue. C26's value is to determine whether the same pattern persists, changes, or becomes semisimple at other exact B20 crossing points.
+
+### Overall status
+
+Rounds 12–14 reviewed
+
+| Area                                       | Status                                                                          |
+| ------------------------------------------ | ------------------------------------------------------------------------------- |
+| R12: , Einstein tensor,                    | Corrections supported; one independence limitation remains                      |
+| R13: constraint-cone factorization         | Exact algebra supported; geometric tangency language must be corrected          |
+| R14: C23 characteristic-polynomial theorem | Proof checks out; one exact computer-checked determinant identity               |
+| R14: 4-D benchmark C24                     | Exact in-house result under stated conventions                                  |
+| R14: 5-D minimal threshold C25             | Exact in-house result; qualitative literature comparison only                   |
+| C26                                        | Correct question; restricted-operator and rank-sequence formulation recommended |
+
+Reproducibility: The archive hash matches, all 415 manifest entries verify, and I reran C20–C25 individually with all six passing. Your 19/19 owner-run update for C4–C25 is useful cross-environment reproducibility, but I have not inspected that separate Windows run kit. It remains reproducibility of the same code, not independent mathematical replication.
+
+Most important changes before note 0.6 is finalized:
+
+* Remove the claim that the constraint cone is geometrically tangent to the light cone. The supplied formula shows a transverse intersection; the determinant has a double zero because it contains .
+
+* Add the exact restricted-characteristic-polynomial corollary from C23 and the paper's identity.
+
+* Qualify the real-spectrum statement by requiring real and real , and clarify that the factor roots can coincide.
+
+Release status: The new work materially strengthens the mathematical account, especially C23. But this remains AI-reviewed work only. No qualified human mathematical review has occurred, so I would still not label the project preprint-ready. The corrections above are specific and manageable; they do not invalidate C21, C23, C24, or C25.

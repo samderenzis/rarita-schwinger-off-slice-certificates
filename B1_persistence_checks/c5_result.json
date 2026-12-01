@@ -1,0 +1,116 @@
+{
+ "check": "C5 numerical size of the charge intervals (report only, NUM)",
+ "status": "NUMERICAL, Claude-run",
+ "mp_dps": 40,
+ "points": [
+  {
+   "point": "G5-B36-offslice-crossing-tau=11_100-eps-approx-0.3447.json",
+   "eps_i": 0.344709069679261,
+   "tau_i": 0.11,
+   "eps_range_NUM": [
+    0.0,
+    6.291210137794495
+   ],
+   "q_over_q_slice_range_NUM": [
+    1.0,
+    7.291210137794495
+   ],
+   "lower_end": {
+    "eps": 0.0,
+    "tau": 0.10260333141357203,
+    "reason": "reaches the Pauli slice eps = 0 (C3: node, the two crossings merge there)",
+    "steps": 7,
+    "max_s9_over_s1": 2.914214425424556e-41
+   },
+   "upper_end": {
+    "eps": 6.291210137794495,
+    "tau": 0.9989156207681295,
+    "reason": "|tau| reached 0.999",
+    "steps": 54,
+    "max_s9_over_s1": 6.23776186631966e-41
+   }
+  },
+  {
+   "point": "G5-B36-offslice-crossing-tau=1_10-eps-approx-9.9579.json",
+   "eps_i": 9.95786994063271,
+   "tau_i": 0.1,
+   "eps_range_NUM": [
+    8.822872998112569,
+    10.118118628376852
+   ],
+   "q_over_q_slice_range_NUM": [
+    9.822872998112569,
+    11.118118628376852
+   ],
+   "lower_end": {
+    "eps": 8.822872998112569,
+    "tau": 0.017800525388625057,
+    "reason": "d0 changes sign",
+    "steps": 28,
+    "max_s9_over_s1": 1.0792610100070132e-39
+   },
+   "upper_end": {
+    "eps": 10.118118628376852,
+    "tau": 0.11510868114808016,
+    "reason": "d0 changes sign",
+    "steps": 22,
+    "max_s9_over_s1": 1.6034566494627627e-39
+   }
+  },
+  {
+   "point": "G5-B36-offslice-crossing-tau=1_20-eps-approx-1.7454.json",
+   "eps_i": 1.745365123293046,
+   "tau_i": 0.05,
+   "eps_range_NUM": [
+    0.0,
+    2.6674489698621073
+   ],
+   "q_over_q_slice_range_NUM": [
+    1.0,
+    3.6674489698621073
+   ],
+   "lower_end": {
+    "eps": 0.0,
+    "tau": 0.09314913654657986,
+    "reason": "reaches the Pauli slice eps = 0 (C3: node, the two crossings merge there)",
+    "steps": 12,
+    "max_s9_over_s1": 4.669378858341617e-41
+   },
+   "upper_end": {
+    "eps": 2.6674489698621073,
+    "tau": 1.0328675933054823e-05,
+    "reason": "Newton failed or curve turns (near fold)",
+    "steps": 21,
+    "max_s9_over_s1": 3.6446918703685695e-41
+   }
+  },
+  {
+   "point": "G5-B36-offslice-crossing-tau=9_100-eps-approx-0.3533.json",
+   "eps_i": 0.35334433930698356,
+   "tau_i": 0.09,
+   "eps_range_NUM": [
+    0.0,
+    2.6674489776450727
+   ],
+   "q_over_q_slice_range_NUM": [
+    1.0,
+    3.6674489776450727
+   ],
+   "lower_end": {
+    "eps": 0.0,
+    "tau": 0.0971680608652167,
+    "reason": "reaches the Pauli slice eps = 0 (C3: node, the two crossings merge there)",
+    "steps": 7,
+    "max_s9_over_s1": 3.5220077933021907e-41
+   },
+   "upper_end": {
+    "eps": 2.6674489776450727,
+    "tau": 9.421068477868016e-06,
+    "reason": "Newton failed or curve turns (near fold)",
+    "steps": 25,
+    "max_s9_over_s1": 3.287295482602439e-41
+   }
+  }
+ ],
+ "seconds": 10.5
+}

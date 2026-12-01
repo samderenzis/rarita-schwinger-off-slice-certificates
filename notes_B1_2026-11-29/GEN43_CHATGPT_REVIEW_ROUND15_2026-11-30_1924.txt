@@ -1,0 +1,195 @@
+### Round 15 review — erratum and note 0.7
+
+I inspected the Round 15 response, the erratum, the C23b script and run log, and the complete source and rendered PDF of note 0.7.
+
+Overall: Claude has incorporated the Round 12–14 corrections well. The erratum is substantively correct, and the new constrained-subspace corollary is mathematically sound under its inherited hypotheses. I found one important overstatement in the abstract and a few smaller points where the note should be more explicit.
+
+### A. Erratum — constraint-cone tangency
+
+NO ISSUE FOUND — correction accepted
+
+The erratum's central correction is right:
+
+* and intersect transversally at the stated witness direction.
+
+* The derivative of the speed function is nonzero there.
+
+* The gradients of the two defining quadratic forms are not proportional.
+
+* The double zero of on the null cone arises from , not from geometric tangency.
+
+* The Jordan chain at the witness remains an exact pointwise result.
+
+The sentence explaining the distinction between a double determinant zero and geometric tangency is especially useful.
+
+Minor wording suggestion: “Along the direction of ” is understandable, but it could be read as saying the two cone surfaces share a curve. I'd make the geometry more precise:
+
+> At the covector direction represented by , the two cone hypersurfaces intersect transversally. Along the corresponding null ray, the double constraint-cone root crosses the light-cone root; at the witness covector the symbol has the previously established Jordan chain.
+
+The erratum also correctly says the old round reports and script docstring remain unchanged and that the erratum supersedes their wording. That is a reasonable archival practice. Just make sure the current README and current note do not repeat the old description.
+
+### B. Corollary in note 0.7 §8 — restriction to
+
+NO ISSUE FOUND — DERIVED
+
+The stated corollary is:
+
+\\det\\!\\left(rI-P(\\xi)|_{\\ker L(\\xi)}\\right)
+=
+(r^2-\\xi\\cdot\\xi)^4
+\\frac{\\det S(r,\\xi)}{\\det S^0}.
+
+The proof's structure is correct:
+
+* From , is invariant under .
+
+* Since , the quotient has dimension four.
+
+* The induced quotient operator is .
+
+* Its characteristic polynomial is \\\[ \\det(rI-C_1)=(r^2-\\pi'^2\\xi\\cdot\\xi)^2. \\\]
+
+* The characteristic polynomial of is the product of the characteristic polynomials on the invariant subspace and quotient.
+
+* Dividing the C23 identity by the quotient factor gives the claimed restriction formula.
+
+This is a genuine derived result, not merely an extrapolation from C23b's six tests.
+
+### Finding B1 — GAP: state all inherited hypotheses in the corollary
+
+The theorem immediately above the corollary supplies , but the corollary itself only says “For real .”
+
+I'd make the statement self-contained:
+
+> Let and satisfy the hypotheses and definitions of Theorem 9.1, in particular . For real , ...
+
+That makes it harder for someone to quote the corollary without its necessary invertibility assumption.
+
+### Finding B2 — GAP: clarify the scope of
+
+The proof calls an identity proved in the original paper. C23b additionally tested it with two randomly generated families, at selected points.
+
+Those random tests are useful corroboration, but they are not a proof that the identity holds for every arbitrary constant .
+
+The note should distinguish the two statements:
+
+* The corollary is established for the GEN43/model matrices using the identity proved in the paper.
+
+* C23b found that the identity also holds for the two random examples tested; that is an observation, not a universal theorem about arbitrary .
+
+If Claude wants the corollary to apply to every allowed by Theorem 9.1, it should include an algebraic derivation of from the general formula for , with no GEN43-specific assumptions.
+
+This is a scope clarification, not a demonstrated error in the GEN43 corollary.
+
+### Finding B3 — NO ISSUE FOUND: C23b's evidence is described honestly
+
+The run log reports exact symbolic checks at six points:
+
+* Two random examples.
+
+* Two covectors for the witness-parameter GEN43 model.
+
+* Two further GEN43 parameter examples.
+
+It checks the exact kernel basis, the induced matrix, and the restricted characteristic polynomial. The code also verifies , which is important: it confirms the proposed induced matrix really represents the restriction.
+
+The note correctly labels this as exact checking at six points, not a universal proof. It also does not misrepresent Claude's run as an owner-run reproduction.
+
+One implementation note: the script constructs a left inverse using . This worked for its tested bases, but the transpose-Gram matrix is not guaranteed invertible for every complex basis. A pivoted full-rank minor or exact left inverse would make the script more robust if reused for arbitrary inputs.
+
+### C. Note 0.7 — remaining overstatements
+
+### Finding C1 — ERROR: abstract's “non-light-cone characteristic roots” claim
+
+ERROR — revise before circulation
+
+The abstract currently says:
+
+> “We also show that the non-light-cone characteristic roots of the reduced system, including on the constrained subspace, are exactly the zeros of the determinant of the secondary-constraint matrix.”
+
+That is too broad.
+
+C23 gives three factors:
+
+\\det(rI-P)=
+\\underbrace{(r^2-\\pi'^2|\\xi|^2)^2}_{\\text{quotient factor}}
+\\underbrace{(r^2-|\\xi|^2)^4}_{\\text{light-cone factor}}
+\\underbrace{\\frac{\\det S(r,\\xi)}{\\det S^0}}_{\\text{constraint factor}}.
+
+For real , the quotient factor contributes roots . These are generally not light-cone roots and are not required to be zeros of .
+
+Also, roots of can coincide with the light-cone or quotient roots. So “non-light-cone roots are exactly” is not correct in either direction.
+
+Suggested replacement:
+
+> The characteristic polynomial factors into a light-cone factor, a -dependent quotient factor, and the determinant of the secondary-constraint matrix. Every root contributed by the latter is an eigenvalue of the restriction to the constraint kernel.
+
+That preserves the new result without conflating the three spectral contributions.
+
+### Finding C2 — GAP: narrow the “every algebraic reduction” wording
+
+The introduction says the Jordan block “survives every algebraic reduction of the constrained system.”
+
+Section 8 does define the relevant class: reductions independent of the spectral parameter , with invertible. The lemma establishes persistence of the chain for that class.
+
+The section later explicitly excludes reductions that differentiate constraints, change unknowns, or retain independently. That qualification is important enough to put in the introduction too.
+
+Suggested replacement:
+
+> The block survives every algebraic reduction in the class defined in Section 8; this does not cover reductions that differentiate the constraints, change the unknowns, or retain as an independent unknown.
+
+### Finding C3 — GAP: make the real-spectrum statement's assumptions visible at its point of use
+
+The note correctly introduces the consequence with “for real and real .” Keep that phrase attached to the equivalence:
+
+P(\\xi)\\text{ has real spectrum}
+\\quad\\Longleftrightarrow\\quad
+\\det S(\\cdot,\\xi)\\text{ has only real roots}.
+
+It is correct under those assumptions because the other two factors have real roots. It should not be quoted as an unconditional statement for complex or complex .
+
+### Finding C4 — NO ISSUE FOUND: the corrected witness discussion
+
+The note now says the cones intersect transversally, the determinant's double zero comes from the square , and C26 remains open.
+
+It also correctly separates:
+
+* The exact Jordan-chain result at the witness.
+
+* The exact semisimple result at one rational outside-cone point.
+
+* The unresolved Jordan structure at other cone mergers.
+
+No further mathematical correction is needed in that paragraph.
+
+### Finding C5 — NO ISSUE FOUND: release status and AI-review disclosure
+
+The note says:
+
+* The full off-slice Main Theorem remains a hypothesis.
+
+* The analytic hypotheses H6–H10 and the necessity-lemma proof have only been AI-reviewed.
+
+* C23b has not been owner-run.
+
+* There has been no human expert review.
+
+* The note is not ready to post as a preprint.
+
+Those are appropriate limitations. Removing the old “pending review” box is acceptable because the relevant AI review has now occurred, provided that it is not confused with human review or independent mathematical validation.
+
+### Overall status
+
+| Item                                | Assessment                                                         |
+| ----------------------------------- | ------------------------------------------------------------------ |
+| Erratum                             | Correct; minor wording refinement suggested                        |
+| Corollary on                        | Correct for the GEN43/model setting under the theorem's hypotheses |
+| C23b                                | Useful exact point checks; Claude-run only                         |
+| Abstract spectral claim             | Must correct                                                       |
+| “Every algebraic reduction” wording | Narrow to the defined class                                        |
+| Real-spectrum corollary             | Correct with stated real-variable assumptions                      |
+| Release status                      | Properly cautious; no human review                                 |
+
+My recommendation: Make the three textual changes above—especially the abstract correction—then freeze draft 0.7 as a reviewed AI draft. I would not ask Claude to redo C23 or C23b just to address these wording issues. The next substantive mathematical task remains C26, using the explicit restricted operator and full rank sequence already agreed.
+
+The main new result survives this review: the determinant factorization gives a general characteristic-polynomial identity, and together with the paper's invariant-kernel identity it yields the constrained-subspace characteristic polynomial. That is a real strengthening of the note, while still not settling Jordan structure at arbitrary mergers or establishing causality or signal-speed conclusions.

@@ -1,0 +1,711 @@
+{
+ "check": "C10 pencil test along the curves, at the paper's witness, and robustness",
+ "status": "NUMERICAL, Claude-run",
+ "A_curves": [
+  {
+   "from_point": "G5-B36-offslice-crossing-tau=11_100-eps-approx-0.3447.json",
+   "eps": 0.1258242027558899,
+   "tau": 0.10361608462930075,
+   "exponents_6_smallest": [
+    2.0,
+    1.0,
+    1.0,
+    1.0,
+    0.0,
+    0.0
+   ],
+   "pattern_2_1_1_1": true
+  },
+  {
+   "from_point": "G5-B36-offslice-crossing-tau=11_100-eps-approx-0.3447.json",
+   "eps": 1.3337365492124331,
+   "tau": 0.141061971012902,
+   "exponents_6_smallest": [
+    2.0,
+    1.0,
+    1.0,
+    1.0,
+    0.0,
+    0.0
+   ],
+   "pattern_2_1_1_1": true
+  },
+  {
+   "from_point": "G5-B36-offslice-crossing-tau=11_100-eps-approx-0.3447.json",
+   "eps": 2.5416488956689762,
+   "tau": 0.18754212703862397,
+   "exponents_6_smallest": [
+    2.0,
+    1.0,
+    1.0,
+    1.0,
+    0.0,
+    0.0
+   ],
+   "pattern_2_1_1_1": true
+  },
+  {
+   "from_point": "G5-B36-offslice-crossing-tau=11_100-eps-approx-0.3447.json",
+   "eps": 3.749561242125519,
+   "tau": 0.25300008715608596,
+   "exponents_6_smallest": [
+    2.0,
+    1.0,
+    1.0,
+    1.0,
+    0.0,
+    0.0
+   ],
+   "pattern_2_1_1_1": true
+  },
+  {
+   "from_point": "G5-B36-offslice-crossing-tau=11_100-eps-approx-0.3447.json",
+   "eps": 4.957473588582062,
+   "tau": 0.3654082593922383,
+   "exponents_6_smallest": [
+    2.0,
+    1.0,
+    1.0,
+    1.0,
+    0.0,
+    0.0
+   ],
+   "pattern_2_1_1_1": true
+  },
+  {
+   "from_point": "G5-B36-offslice-crossing-tau=11_100-eps-approx-0.3447.json",
+   "eps": 6.165385935038605,
+   "tau": 0.7279087518979788,
+   "exponents_6_smallest": [
+    2.0,
+    1.0,
+    1.0,
+    1.0,
+    0.0,
+    0.0
+   ],
+   "pattern_2_1_1_1": true
+  },
+  {
+   "from_point": "G5-B36-offslice-crossing-tau=1_10-eps-approx-9.9579.json",
+   "eps": 8.848777910717855,
+   "tau": 0.020703832487502846,
+   "exponents_6_smallest": [
+    2.0,
+    1.0,
+    1.0,
+    1.0,
+    -0.0,
+    0.0
+   ],
+   "pattern_2_1_1_1": true
+  },
+  {
+   "from_point": "G5-B36-offslice-crossing-tau=1_10-eps-approx-9.9579.json",
+   "eps": 9.097465071728596,
+   "tau": 0.04066705965573298,
+   "exponents_6_smallest": [
+    2.0,
+    1.0,
+    1.0,
+    1.0,
+    0.0,
+    0.0
+   ],
+   "pattern_2_1_1_1": true
+  },
+  {
+   "from_point": "G5-B36-offslice-crossing-tau=1_10-eps-approx-9.9579.json",
+   "eps": 9.346152232739339,
+   "tau": 0.056821528393974204,
+   "exponents_6_smallest": [
+    2.0,
+    1.0,
+    1.0,
+    1.0,
+    0.0,
+    0.0
+   ],
+   "pattern_2_1_1_1": true
+  },
+  {
+   "from_point": "G5-B36-offslice-crossing-tau=1_10-eps-approx-9.9579.json",
+   "eps": 9.594839393750082,
+   "tau": 0.0729155212633592,
+   "exponents_6_smallest": [
+    2.0,
+    1.0,
+    1.0,
+    1.0,
+    0.0,
+    0.0
+   ],
+   "pattern_2_1_1_1": true
+  },
+  {
+   "from_point": "G5-B36-offslice-crossing-tau=1_10-eps-approx-9.9579.json",
+   "eps": 9.843526554760825,
+   "tau": 0.09069543505786996,
+   "exponents_6_smallest": [
+    2.0,
+    1.0,
+    1.0,
+    1.0,
+    0.0,
+    0.0
+   ],
+   "pattern_2_1_1_1": true
+  },
+  {
+   "from_point": "G5-B36-offslice-crossing-tau=1_10-eps-approx-9.9579.json",
+   "eps": 10.092213715771566,
+   "tau": 0.11245078242859899,
+   "exponents_6_smallest": [
+    2.0,
+    1.0,
+    1.0,
+    1.0,
+    0.0,
+    0.0
+   ],
+   "pattern_2_1_1_1": true
+  },
+  {
+   "from_point": "G5-B36-offslice-crossing-tau=1_20-eps-approx-1.7454.json",
+   "eps": 0.05334897939724215,
+   "tau": 0.09847688390552636,
+   "exponents_6_smallest": [
+    2.0,
+    1.0,
+    1.0,
+    1.0,
+    0.0,
+    0.0
+   ],
+   "pattern_2_1_1_1": true
+  },
+  {
+   "from_point": "G5-B36-offslice-crossing-tau=1_20-eps-approx-1.7454.json",
+   "eps": 0.5654991816107667,
+   "tau": 0.0840648227387192,
+   "exponents_6_smallest": [
+    2.0,
+    1.0,
+    1.0,
+    1.0,
+    0.0,
+    0.0
+   ],
+   "pattern_2_1_1_1": true
+  },
+  {
+   "from_point": "G5-B36-offslice-crossing-tau=1_20-eps-approx-1.7454.json",
+   "eps": 1.0776493838242913,
+   "tau": 0.0697202789924466,
+   "exponents_6_smallest": [
+    2.0,
+    1.0,
+    1.0,
+    1.0,
+    -0.0,
+    0.0
+   ],
+   "pattern_2_1_1_1": true
+  },
+  {
+   "from_point": "G5-B36-offslice-crossing-tau=1_20-eps-approx-1.7454.json",
+   "eps": 1.589799586037816,
+   "tau": 0.0548085464407257,
+   "exponents_6_smallest": [
+    2.0,
+    1.0,
+    1.0,
+    1.0,
+    -0.0,
+    -0.0
+   ],
+   "pattern_2_1_1_1": true
+  },
+  {
+   "from_point": "G5-B36-offslice-crossing-tau=1_20-eps-approx-1.7454.json",
+   "eps": 2.1019497882513405,
+   "tau": 0.03793775299786402,
+   "exponents_6_smallest": [
+    2.0,
+    1.0,
+    1.0,
+    1.0,
+    -0.0,
+    -0.0
+   ],
+   "pattern_2_1_1_1": true
+  },
+  {
+   "from_point": "G5-B36-offslice-crossing-tau=1_20-eps-approx-1.7454.json",
+   "eps": 2.614099990464865,
+   "tau": 0.01113705798279235,
+   "exponents_6_smallest": [
+    2.0,
+    1.0,
+    1.0,
+    1.0,
+    -0.0,
+    -0.0
+   ],
+   "pattern_2_1_1_1": true
+  },
+  {
+   "from_point": "G5-B36-offslice-crossing-tau=9_100-eps-approx-0.3533.json",
+   "eps": 0.05334897955290145,
+   "tau": 0.09847688390109036,
+   "exponents_6_smallest": [
+    2.0,
+    1.0,
+    1.0,
+    1.0,
+    0.0,
+    0.0
+   ],
+   "pattern_2_1_1_1": true
+  },
+  {
+   "from_point": "G5-B36-offslice-crossing-tau=9_100-eps-approx-0.3533.json",
+   "eps": 0.5654991832607554,
+   "tau": 0.08406482269265668,
+   "exponents_6_smallest": [
+    2.0,
+    1.0,
+    1.0,
+    1.0,
+    0.0,
+    0.0
+   ],
+   "pattern_2_1_1_1": true
+  },
+  {
+   "from_point": "G5-B36-offslice-crossing-tau=9_100-eps-approx-0.3533.json",
+   "eps": 1.0776493869686095,
+   "tau": 0.06972027890348095,
+   "exponents_6_smallest": [
+    2.0,
+    1.0,
+    1.0,
+    1.0,
+    -0.0,
+    0.0
+   ],
+   "pattern_2_1_1_1": true
+  },
+  {
+   "from_point": "G5-B36-offslice-crossing-tau=9_100-eps-approx-0.3533.json",
+   "eps": 1.5897995906764633,
+   "tau": 0.05480854630004221,
+   "exponents_6_smallest": [
+    2.0,
+    1.0,
+    1.0,
+    1.0,
+    -0.0,
+    -0.0
+   ],
+   "pattern_2_1_1_1": true
+  },
+  {
+   "from_point": "G5-B36-offslice-crossing-tau=9_100-eps-approx-0.3533.json",
+   "eps": 2.1019497943843173,
+   "tau": 0.03793775277157254,
+   "exponents_6_smallest": [
+    2.0,
+    1.0,
+    1.0,
+    1.0,
+    -0.0,
+    -0.0
+   ],
+   "pattern_2_1_1_1": true
+  },
+  {
+   "from_point": "G5-B36-offslice-crossing-tau=9_100-eps-approx-0.3533.json",
+   "eps": 2.614099998092171,
+   "tau": 0.011137057179146925,
+   "exponents_6_smallest": [
+    2.0,
+    1.0,
+    1.0,
+    1.0,
+    -0.0,
+    -0.0
+   ],
+   "pattern_2_1_1_1": true
+  }
+ ],
+ "B_paper_witness": {
+  "eps": 0,
+  "tau": "1/10",
+  "exponents_delta_1e-6_1e-8": [
+   2.0,
+   2.0,
+   1.0,
+   1.0,
+   0.0,
+   0.0
+  ],
+  "exponents_delta_1e-10_1e-12": [
+   2.0,
+   2.0,
+   1.0,
+   1.0,
+   0.0,
+   0.0
+  ]
+ },
+ "C_robustness": [
+  {
+   "point": "G5-B36-offslice-crossing-tau=11_100-eps-approx-0.3447.json",
+   "exponents_6_smallest": [
+    2.0,
+    1.0,
+    1.0,
+    1.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "point": "G5-B36-offslice-crossing-tau=1_10-eps-approx-9.9579.json",
+   "exponents_6_smallest": [
+    2.0,
+    1.0,
+    1.0,
+    1.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "point": "G5-B36-offslice-crossing-tau=1_20-eps-approx-1.7454.json",
+   "exponents_6_smallest": [
+    2.0,
+    1.0,
+    1.0,
+    1.0,
+    -0.0,
+    -0.0
+   ]
+  },
+  {
+   "point": "G5-B36-offslice-crossing-tau=9_100-eps-approx-0.3533.json",
+   "exponents_6_smallest": [
+    2.0,
+    1.0,
+    1.0,
+    1.0,
+    0.0,
+    0.0
+   ]
+  }
+ ],
+ "D_controls": [
+  {
+   "eps": 0.1268242027558899,
+   "tau": 0.10361608462930075,
+   "exponents_6_smallest": [
+    0.976,
+    1.0,
+    1.0,
+    1.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "eps": 1.334736549212433,
+   "tau": 0.141061971012902,
+   "exponents_6_smallest": [
+    0.981,
+    1.0,
+    1.0,
+    1.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "eps": 2.542648895668976,
+   "tau": 0.18754212703862397,
+   "exponents_6_smallest": [
+    0.987,
+    1.0,
+    1.0,
+    1.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "eps": 3.750561242125519,
+   "tau": 0.25300008715608596,
+   "exponents_6_smallest": [
+    0.992,
+    1.0,
+    1.0,
+    1.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "eps": 4.958473588582063,
+   "tau": 0.3654082593922383,
+   "exponents_6_smallest": [
+    0.997,
+    1.0,
+    1.0,
+    1.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "eps": 6.166385935038606,
+   "tau": 0.7279087518979788,
+   "exponents_6_smallest": [
+    0.999,
+    1.0,
+    1.0,
+    1.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "eps": 8.849777910717854,
+   "tau": 0.020703832487502846,
+   "exponents_6_smallest": [
+    0.999,
+    1.0,
+    1.0,
+    1.0,
+    -0.0,
+    0.0
+   ]
+  },
+  {
+   "eps": 9.098465071728596,
+   "tau": 0.04066705965573298,
+   "exponents_6_smallest": [
+    0.998,
+    1.0,
+    1.0,
+    1.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "eps": 9.347152232739338,
+   "tau": 0.056821528393974204,
+   "exponents_6_smallest": [
+    0.997,
+    1.0,
+    1.0,
+    1.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "eps": 9.595839393750081,
+   "tau": 0.0729155212633592,
+   "exponents_6_smallest": [
+    0.997,
+    1.0,
+    1.0,
+    1.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "eps": 9.844526554760824,
+   "tau": 0.09069543505786996,
+   "exponents_6_smallest": [
+    0.997,
+    1.0,
+    1.0,
+    1.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "eps": 10.093213715771565,
+   "tau": 0.11245078242859899,
+   "exponents_6_smallest": [
+    0.997,
+    1.0,
+    1.0,
+    1.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "eps": 0.05434897939724215,
+   "tau": 0.09847688390552636,
+   "exponents_6_smallest": [
+    1.022,
+    1.0,
+    1.0,
+    1.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "eps": 0.5664991816107667,
+   "tau": 0.0840648227387192,
+   "exponents_6_smallest": [
+    1.023,
+    1.0,
+    1.0,
+    1.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "eps": 1.0786493838242912,
+   "tau": 0.0697202789924466,
+   "exponents_6_smallest": [
+    1.024,
+    1.0,
+    1.0,
+    1.0,
+    -0.0,
+    0.0
+   ]
+  },
+  {
+   "eps": 1.590799586037816,
+   "tau": 0.0548085464407257,
+   "exponents_6_smallest": [
+    1.025,
+    1.0,
+    1.0,
+    1.0,
+    -0.0,
+    -0.0
+   ]
+  },
+  {
+   "eps": 2.1029497882513404,
+   "tau": 0.03793775299786402,
+   "exponents_6_smallest": [
+    1.025,
+    1.0,
+    1.0,
+    1.0,
+    -0.0,
+    -0.0
+   ]
+  },
+  {
+   "eps": 2.615099990464865,
+   "tau": 0.01113705798279235,
+   "exponents_6_smallest": [
+    1.025,
+    1.0,
+    1.0,
+    1.0,
+    -0.0,
+    -0.0
+   ]
+  },
+  {
+   "eps": 0.05434897955290145,
+   "tau": 0.09847688390109036,
+   "exponents_6_smallest": [
+    1.022,
+    1.0,
+    1.0,
+    1.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "eps": 0.5664991832607554,
+   "tau": 0.08406482269265668,
+   "exponents_6_smallest": [
+    1.023,
+    1.0,
+    1.0,
+    1.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "eps": 1.0786493869686093,
+   "tau": 0.06972027890348095,
+   "exponents_6_smallest": [
+    1.024,
+    1.0,
+    1.0,
+    1.0,
+    -0.0,
+    0.0
+   ]
+  },
+  {
+   "eps": 1.5907995906764631,
+   "tau": 0.05480854630004221,
+   "exponents_6_smallest": [
+    1.025,
+    1.0,
+    1.0,
+    1.0,
+    -0.0,
+    -0.0
+   ]
+  },
+  {
+   "eps": 2.102949794384317,
+   "tau": 0.03793775277157254,
+   "exponents_6_smallest": [
+    1.025,
+    1.0,
+    1.0,
+    1.0,
+    -0.0,
+    -0.0
+   ]
+  },
+  {
+   "eps": 2.615099998092171,
+   "tau": 0.011137057179146925,
+   "exponents_6_smallest": [
+    1.025,
+    1.0,
+    1.0,
+    1.0,
+    -0.0,
+    -0.0
+   ]
+  },
+  {
+   "eps": 0,
+   "tau": "1/10 + 1/1000",
+   "exponents_6_smallest": [
+    1.001,
+    1.001,
+    1.0,
+    1.0,
+    0.0,
+    0.0
+   ]
+  }
+ ],
+ "seconds": 41.2
+}

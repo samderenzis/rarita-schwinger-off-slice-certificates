@@ -1,0 +1,7 @@
+# Claude workspace run 2026-11-29 21:35 CT; Python 3.13.18, SymPy 1.14.0, Linux
+1. A(n) n = 0: True ; n.A(n) = 0: True ; det A^{ak}(n) = 81 n0^8 (n0^2-|xi|^2)^4: True
+2. (sum xi_i G^0 G^i)^2 = |xi|^2 I and det(I - t X) = (1 - t^2|xi|^2)^2: True
+3. theorem for 3 random S^rho in M_4(Q(i)), random pi', generic xi (symbolic r): True
+4. theorem for GEN43's S^rho at (m, lambda) = (1/10, sqrt6/4), eps in {0,-1/2,1/3,2,9,40}, pi' in {1/2,1,3/10}, 2 covectors (36 cases, 16 s): True
+5. theorem on the slice, symbolic xi = (x, 0, y, 0), pi' = 1/2: True
+C23 PASS  (16 s)  EXACT (SymPy, one engine); the theorem itself rests on the proof in the docstring

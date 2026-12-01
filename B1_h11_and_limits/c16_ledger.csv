@@ -1,0 +1,65 @@
+source,kind,note,eps,tau,distinct_id
+C10-A curve sample,test,G5-B36-offslice-crossing-tau=11_10,0.125824202756,0.103616084629,1
+C10-A curve sample,test,G5-B36-offslice-crossing-tau=11_10,1.333736549212,0.141061971013,2
+C10-A curve sample,test,G5-B36-offslice-crossing-tau=11_10,2.541648895669,0.187542127039,3
+C10-A curve sample,test,G5-B36-offslice-crossing-tau=11_10,3.749561242126,0.253000087156,4
+C10-A curve sample,test,G5-B36-offslice-crossing-tau=11_10,4.957473588582,0.365408259392,5
+C10-A curve sample,test,G5-B36-offslice-crossing-tau=11_10,6.165385935039,0.727908751898,6
+C10-A curve sample,test,G5-B36-offslice-crossing-tau=1_10-,8.848777910718,0.020703832488,7
+C10-A curve sample,test,G5-B36-offslice-crossing-tau=1_10-,9.097465071729,0.040667059656,8
+C10-A curve sample,test,G5-B36-offslice-crossing-tau=1_10-,9.346152232739,0.056821528394,9
+C10-A curve sample,test,G5-B36-offslice-crossing-tau=1_10-,9.594839393750,0.072915521263,10
+C10-A curve sample,test,G5-B36-offslice-crossing-tau=1_10-,9.843526554761,0.090695435058,11
+C10-A curve sample,test,G5-B36-offslice-crossing-tau=1_10-,10.092213715772,0.112450782429,12
+C10-A curve sample,test,G5-B36-offslice-crossing-tau=1_20-,0.053348979397,0.098476883906,13
+C10-A curve sample,test,G5-B36-offslice-crossing-tau=1_20-,0.565499181611,0.084064822739,14
+C10-A curve sample,test,G5-B36-offslice-crossing-tau=1_20-,1.077649383824,0.069720278992,15
+C10-A curve sample,test,G5-B36-offslice-crossing-tau=1_20-,1.589799586038,0.054808546441,16
+C10-A curve sample,test,G5-B36-offslice-crossing-tau=1_20-,2.101949788251,0.037937752998,17
+C10-A curve sample,test,G5-B36-offslice-crossing-tau=1_20-,2.614099990465,0.011137057983,18
+C10-A curve sample,test,G5-B36-offslice-crossing-tau=9_100,0.053348979553,0.098476883901,13
+C10-A curve sample,test,G5-B36-offslice-crossing-tau=9_100,0.565499183261,0.084064822693,14
+C10-A curve sample,test,G5-B36-offslice-crossing-tau=9_100,1.077649386969,0.069720278903,15
+C10-A curve sample,test,G5-B36-offslice-crossing-tau=9_100,1.589799590676,0.054808546300,16
+C10-A curve sample,test,G5-B36-offslice-crossing-tau=9_100,2.101949794384,0.037937752772,17
+C10-A curve sample,test,G5-B36-offslice-crossing-tau=9_100,2.614099998092,0.011137057179,18
+C10-B paper witness,test,witness,0.000000000000,0.100000000000,19
+C10-D control,control,,0.126824202756,0.103616084629,20
+C10-D control,control,,1.334736549212,0.141061971013,21
+C10-D control,control,,2.542648895669,0.187542127039,22
+C10-D control,control,,3.750561242126,0.253000087156,23
+C10-D control,control,,4.958473588582,0.365408259392,24
+C10-D control,control,,6.166385935039,0.727908751898,25
+C10-D control,control,,8.849777910718,0.020703832488,26
+C10-D control,control,,9.098465071729,0.040667059656,27
+C10-D control,control,,9.347152232739,0.056821528394,28
+C10-D control,control,,9.595839393750,0.072915521263,29
+C10-D control,control,,9.844526554761,0.090695435058,30
+C10-D control,control,,10.093213715772,0.112450782429,31
+C10-D control,control,,0.054348979397,0.098476883906,32
+C10-D control,control,,0.566499181611,0.084064822739,33
+C10-D control,control,,1.078649383824,0.069720278992,34
+C10-D control,control,,1.590799586038,0.054808546441,35
+C10-D control,control,,2.102949788251,0.037937752998,36
+C10-D control,control,,2.615099990465,0.011137057983,37
+C10-D control,control,,0.054348979553,0.098476883901,32
+C10-D control,control,,0.566499183261,0.084064822693,33
+C10-D control,control,,1.078649386969,0.069720278903,34
+C10-D control,control,,1.590799590676,0.054808546300,35
+C10-D control,control,,2.102949794384,0.037937752772,36
+C10-D control,control,,2.615099998092,0.011137057179,37
+C10-D control,control,,0.000000000000,0.101000000000,38
+C11,test,G5-B36-offslice-crossing-tau=11_10,0.344709069679,0.110000000000,39
+C11,test,G5-B36-offslice-crossing-tau=1_10-,9.957869940633,0.100000000000,40
+C11,test,G5-B36-offslice-crossing-tau=1_20-,1.745365123293,0.050000000000,41
+C11,test,G5-B36-offslice-crossing-tau=9_100,0.353344339307,0.090000000000,42
+C11,test,"paper witness (eps = 0, tau = 1/10",0.000000000000,0.100000000000,19
+C11,control,G5-B36-offslice-crossing-tau=11_10,0.345709069679,0.110000000000,43
+C11,control,G5-B36-offslice-crossing-tau=1_10-,9.958869940633,0.100000000000,44
+C11,control,G5-B36-offslice-crossing-tau=1_20-,1.746365123293,0.050000000000,45
+C11,control,G5-B36-offslice-crossing-tau=9_100,0.354344339307,0.090000000000,46
+C11,control,paper witness CONTROL tau = 1/10 +,0.000000000000,0.101000000000,38
+C9 --control,control,G5-B36-offslice-crossing-tau=11_10,0.345709069679,0.110000000000,43
+C9 --control,control,G5-B36-offslice-crossing-tau=1_10-,9.958869940633,0.100000000000,44
+C9 --control,control,G5-B36-offslice-crossing-tau=1_20-,1.746365123293,0.050000000000,45
+C9 --control,control,G5-B36-offslice-crossing-tau=9_100,0.354344339307,0.090000000000,46

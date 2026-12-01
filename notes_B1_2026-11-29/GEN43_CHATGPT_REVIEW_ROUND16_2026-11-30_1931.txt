@@ -1,0 +1,190 @@
+Worked for 2m 9s
+
+### GEN43 Round 16 review — final B1 push check
+
+My recommendation: proceed with the B1 push as an exploratory, AI-reviewed release, with one small documentation improvement suggested below. C23c's algebraic argument is sound, subject to the stated formula for the reduced symbol. The README now communicates the result's scope and limitations appropriately.
+
+I reviewed note 0.8's LaTeX source and change log, C23c's source and run log, the repository README, the B1 constraint-cone README, and the push instructions. I also checked the supplied package checksums: all 127 entries in the GitHub update package manifest match, and all four entries in the note 0.8 manifest match.
+
+### A. C23c — does the general argument work?
+
+NO ISSUE FOUND — conditional algebraic derivation
+
+The key decomposition is
+
+P=M^{-1}\\left\[
+B_0-A_0(S^0)^{-1}\[S^1\\ S^2\\ S^3\\ S^4\]
++\\pi'E
+\\right\].
+
+Here the dependence occurs in only one term. Multiplying by on the left gives
+
+LP=LM^{-1}B_0
+-\\underbrace{LM^{-1}A_0}_{0}
+(S^0)^{-1}\[S^1\\ S^2\\ S^3\\ S^4\]
++\\pi'LM^{-1}E.
+
+C23c checks the two necessary -free identities:
+
+LM^{-1}A_0=0,
+
+and
+
+LM^{-1}(B_0+\\pi'E)=C_1L.
+
+The script reports both as exact symbolic identities in and . Given the displayed decomposition, the conclusion follows for every constant choice of with . This is not an extrapolation from the two random examples in C23b.
+
+The dimensions are consistent:
+
+* :
+
+* :
+
+* :
+
+* :
+
+* and :
+
+The run log reports PASS for both symbolic identities and for a comparison of the decomposition with `Model.Psym` at one randomly generated and one rational covector.
+
+### Finding 16.1 — GAP: distinguish the universal derivation from the one-point implementation sanity check
+
+The general conclusion is supported by the algebraic argument, but the script's final `same` test compares the proposed decomposition with `Model.Psym` at only one randomly generated and one covector.
+
+That comparison is a useful sanity check, not a universal verification of the decomposition against the implementation.
+
+Correction: No change to the theorem is required. I recommend one sentence in the C23c documentation:
+
+> The decomposition of is obtained from the cited reduced-symbol formula; its implementation is sanity-checked against `Model.Psym` at one generic exact sample. The two -free identities are then checked symbolically, which establishes the claimed -independence conditional on that formula.
+
+This is a transparency improvement, not a mathematical blocker.
+
+### Finding 16.2 — NO ISSUE FOUND: the corollary now has the needed generality
+
+With , the kernel is invariant. Since the exact rank result gives for real , the quotient has dimension four and its induced operator is . Consequently,
+
+\\boxed{
+\\det\\!\\left(rI-P|_{\\ker L}\\right)
+=(r^2-\\xi\\cdot\\xi)^4
+\\frac{\\det S(r,\\xi)}{\\det S^0}.
+}
+
+This is now a derived result for arbitrary constant satisfying the invertibility hypothesis, not just a result checked at six examples.
+
+C23b remains useful as a direct pointwise check, but it is not the proof of the universal statement. The note and README correctly make that distinction.
+
+Execution qualification: I inspected C23c's complete script and Claude's run log, but could not rerun it in this environment because the incremental B1 package does not include its pre-existing `B6_audit_q_free` dependency. I am not representing Claude's run as my own execution.
+
+### B. B1 repository README — any claims beyond the evidence?
+
+NO ISSUE FOUND — with one optional clarification
+
+The README's B1 table is now appropriately explicit about the status of each result.
+
+| README claim                                         | Assessment                                                   |
+| ---------------------------------------------------- | ------------------------------------------------------------ |
+| C17–C19 exact DPW coefficient mapping                | Correctly labelled EXACT-GEN                                 |
+| C20–C21 determinant identity and two implementations | Correctly discloses the single construction of               |
+| C22 transverse intersection and witness Jordan chain | Corrected and properly scoped                                |
+| C23 general characteristic-polynomial factorization  | Correctly labelled DERIVED plus one EXACT-GEN step           |
+| C23c general identity                                | Correct, conditional on the displayed reduced-symbol formula |
+| C23b six exact restricted-characteristic checks      | Correctly separated from the universal derivation            |
+| C24–C25 benchmarks                                   | Properly limited to their stated backgrounds                 |
+| Off-slice Main Theorem                               | Correctly remains HYP                                        |
+
+The README also preserves the critical distinction between reproducibility and independent replication. It says C23b and C23c are Claude-run only, and that the owner reproduced the other scripts. That is accurate.
+
+### One optional wording improvement
+
+In the B1 table, the phrase
+
+> “the B20 crossings are where that cone meets the light cone”
+
+is acceptable in context, but I would specify the ray and parameter domain:
+
+> “On the B20 null ray, the crossing condition is equivalent to , so these B20 crossings are intersections of the constraint-cone zero set with the light cone.”
+
+That avoids accidentally implying that the entire crossing set has been classified globally.
+
+The README's warning that characteristic speeds are not signal speeds and that no causality claim is made is important and should remain.
+
+### C. Note 0.8 — final wording check
+
+The changes from 0.7 address my Round 15 findings:
+
+* The abstract now separates the three characteristic factors.
+
+* The reduction claim is restricted to the class actually covered by the lemma.
+
+* The real-spectrum equivalence has real-variable assumptions attached.
+
+* Corollary 8.2 explicitly inherits .
+
+* The constrained-subspace result now has the general argument.
+
+* The witness cone discussion uses transverse intersection rather than tangency.
+
+* The note distinguishes algebraic multiplicity from Jordan structure.
+
+* The release status explicitly says no human expert has reviewed the work.
+
+I found no new mathematical overstatement that blocks the draft.
+
+One point worth preserving in future edits: C23 establishes the characteristic polynomial, not Jordan structure. C23c establishes invariance of , not semisimplicity or defectiveness at arbitrary mergers. The note correctly leaves that work to C26.
+
+### D. Does anything block the B1 push?
+
+No mathematical blocker found for the release as described. There are still limitations, but the release materials disclose them rather than concealing them.
+
+Before pushing, follow the supplied `HOW_TO_PUSH.txt` exactly:
+
+* Clone the existing repository with `core.autocrlf=false`.
+
+* Overlay the supplied `repo_files` onto the clone.
+
+* Run `verify_b1_clone.py` from inside the clone.
+
+* Require the expected 1361 entries checked / ALL MATCH result.
+
+* Inspect `git status` and the four intended modified files before committing.
+
+The 1361-entry checksum manifest refers to the complete existing repository after overlay, not just the incremental ZIP. The incremental package itself has its own matching manifest. Do not treat the 1361-entry check as passed until it has been run against the actual fresh clone.
+
+Release description should retain: “exploratory,” “AI-reviewed,” and “not human-verified.” Do not call it independently replicated, certified, or preprint-ready.
+
+### Final verdict
+
+B1 push
+
+GO, subject to clone verification
+
+C23c: General algebraic argument is valid, conditional on the stated reduced-symbol decomposition.
+
+C23b: Exact pointwise corroboration, not the universal proof.
+
+README: Accurate and appropriately qualified.
+
+Note 0.8: No blocking overstatement found.
+
+Human review: Still absent.
+
+### Next task — C26
+
+Proceed with the agreed formulation:
+
+* Construct an exact basis for .
+
+* Form the explicit restricted operator , verifying .
+
+* Use exact B20 crossing data and exact parameter values.
+
+* Compute the complete sequence \\\[ \\operatorname{rank}(T-rI)^j \\\] through stabilization.
+
+* Check the restricted characteristic-polynomial multiplicity against the light-cone factor plus the multiplicity of the root.
+
+* Report the Jordan block sizes only at the points actually checked.
+
+The goal is to determine whether the merger is defective or semisimple on the constrained subspace—not to infer global hyperbolicity, signal speeds, or causality.
+
+Bottom line: Round 16 resolves the remaining Round 15 concerns. I would allow the B1 push after the fresh-clone checksum verification, while keeping the release explicitly exploratory and AI-reviewed.

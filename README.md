@@ -1,7 +1,7 @@
 # rarita-schwinger-off-slice-certificates
 
 ![Status](https://img.shields.io/badge/status-AI--reviewed_·_not_human--verified-yellow?style=flat-square)
-![Release](https://img.shields.io/badge/release-B0-blue?style=flat-square)
+![Release](https://img.shields.io/badge/release-B1-blue?style=flat-square)
 [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24645483-blue?style=flat-square)](https://doi.org/10.5281/zenodo.24645483)
 
 > **This is AI-collaborative work. It was built by Claude (Anthropic) under the owner's direction, and reviewed by two other AI systems (ChatGPT and Perplexity). No human expert has verified it.** Passing the checks below shows that the stated exact claims are certified by the included verifier. It does not establish anything beyond those claims.
@@ -12,10 +12,10 @@ This repository holds exact-arithmetic **certificates**, an **independent verifi
 
 It continues two earlier repositories:
 
-- [rarita-schwinger-well-posedness](https://github.com/samderenzis/rarita-schwinger-well-posedness): the paper (release v1.0.11, paper version 2), with the obstruction proved at one exact point **on** the Pauli slice. Unchanged by this work.
+- [rarita-schwinger-well-posedness](https://github.com/samderenzis/rarita-schwinger-well-posedness): the paper (release v1.0.11, paper version 2; also on rxiVerse: [2611.0051](https://rxiverse.org/abs/2611.0051)), with the obstruction proved at one exact point **on** the Pauli slice. Unchanged by this work.
 - [rarita-schwinger-off-slice](https://github.com/samderenzis/rarita-schwinger-off-slice): the exploratory off-slice continuation (snapshot of 2026-11-25). This repository checks its inputs against that snapshot by hash and does not modify it.
 
-Internally this is the GEN43 project, Track B, Stage B, revision **B6.6.1** (package `0.7.8-stageB-B6.6.1`, verifier `gen43-mv/0.7.3-B6.6`), plus the **Stage B0** add-on (package `0.8.0-stageB-B0`, checker `gen43-mv-b0/0.8.0`; see [Stage B0](#stage-b0-pointwise-hypotheses-of-theorem-44)). B0 adds new files only; no B6.6.1 file was changed.
+Internally this is the GEN43 project, Track B, Stage B, revision **B6.6.1** (package `0.7.8-stageB-B6.6.1`, verifier `gen43-mv/0.7.3-B6.6`), plus the **Stage B0** add-on (package `0.8.0-stageB-B0`, checker `gen43-mv-b0/0.8.0`; see [Stage B0](#stage-b0-pointwise-hypotheses-of-theorem-44)) and the exploratory **B1** checks (package `0.9.0-B1`; see [B1](#b1-persistence-and-the-secondary-constraint-exploratory)). B0 and B1 add new files only; no B6.6.1 or B0 file was changed.
 
 ## What it shows
 
@@ -88,6 +88,34 @@ python tools_b0\mutation_scan_b0.py --zip PATH\TO\rarita-schwinger-off-slice_git
 
 Expected: `B0 CHECKS ALL PASS` with deterministic SHA256SUMS sha256 `663576d5565d3b99392dad4be86b978b19ea72badbcd1367352584191dc33507` (identical on Windows and Linux); B0 unit tests OK (7 pipeline tests are skipped unless `GEN43_B0_ZIP` and `GEN43_B0_DIGEST` are set); `RUN_PLANTED_B0: COMPLETE_PASS`; mutation scan `killed 316/440`.
 
+## B1: persistence and the secondary constraint (exploratory)
+
+**B1 is exploratory: none of it is part of the pre-registered, certified pipeline, and it has AI review only.** Claude
+wrote the scripts and notes (2026-11-29/30); ChatGPT reviewed them adversarially over sixteen rounds (final verdict: go, subject to clone verification); the owner re-ran
+every script except C23b and C23c on his own PC (Windows 11, Python 3.14.7) with output identical to the build machine apart from
+numerical residuals at the 10⁻¹⁴ level in C22. That is reproducibility of the same code, not independent replication.
+Labels: **EXACT** (exact computation at stated points), **EXACT-GEN** (exact symbolic, SymPy), **EXACT-X** (exact,
+exploratory standard-library script), **DERIVED**, **NUM**, **HYP**.
+
+| Result | Status |
+|---|---|
+| Near each of the 4 B36 points, every point of the crossing set has det S⁰ ≠ 0 and type exactly J₂ ⊕ 3J₁ (Proposition A); the crossing polynomial g is irreducible over ℚ | DERIVED from EXACT + EXACT-X (C1, C2, C6) |
+| H3 and H12 hold for every charge in open intervals around the 4 certified charges, and on an open set of (λ, q) around each point (Corollaries C, D) | DERIVED; interval sizes NUM (C5), matching ε_L, ε_U |
+| On the whole witness crossing curve (\|τ\| < 1) the rank drops only where det S⁰ = 0 or at the known exceptional points | NUM (candidates generated exactly; not an exact rank certificate) (C3) |
+| H11 at the 4 points: the CHECK 5 code and the verifier objects agree exactly, with every parameter symbolic | EXACT (two engines, shared model definition; not CERTIFIED) |
+| Kronecker structure of the constrained pencil at the witness: left minimal indices (1,1,1,1), no right indices or infinite eigenvalues, regular part 2J₂ ⊕ 2J₁; every candidate time covector fails Abalos's necessary condition (eliminated system only) | EXACT (C13); off-slice Jordan types NUM (C14) |
+| GEN43's Pauli operator is exactly the 5-D lift of a Deser–Pascalutsa–Waldron coupling, λc₁(8, −2, −4, 2, 0); within the one-parameter family, l₅ = 0 iff c = −1/3 (structural analogy only) | EXACT-GEN (C17–C19) |
+| On the B20 null ray, det S(k(τ)) = g, where S(n) = n_ρS^ρ is the secondary-constraint matrix (two implementations of S, one construction of g) | EXACT-GEN (C20, C21) |
+| For any constant S^ρ with det S⁰ ≠ 0: det(r − P(ξ)) = (r² − π′²ξ·ξ)²(r² − ξ·ξ)⁴ det S(r, ξ)/det S⁰; on ker L (real ξ ≠ 0) the quotient factor (r² − π′²ξ·ξ)² drops out. So the characteristic polynomial factors into a light-cone factor, a π′-dependent quotient factor and det S; every root of det S is an eigenvalue on ker L. On the B20 null ray the crossing condition is equivalent to det S(k) = 0, so these B20 crossings are intersections of the constraint-cone zero set with the light cone (not a global classification of the crossing set). Characteristic polynomial only, not Jordan structure | DERIVED + one EXACT-GEN step (C23); the ker L corollary for any constant S^ρ (C23c, EXACT-GEN), checked at 6 points (C23b) |
+| At the covector direction of ξ* the constraint cone and the light cone intersect transversally; along the corresponding null ray the double constraint-cone root crosses the light-cone root, where the paper's Jordan chain sits | EXACT-GEN (C22); see the erratum in `B1_constraint_cone/README.md` |
+| Flat 4-D benchmark: the Velo–Zwanziger factor n² + (2q/3m²)²(F̃n)² and the critical field q\|B\| = 3m²/2; on this background at λ = 0 the threshold shifts by the Einstein-tensor term | EXACT-GEN (C24, C25) |
+| The paper's Theorem 4.4 extends off the slice | **HYP**. The analytic hypotheses H6–H10 and the theorem's proof have AI review only |
+
+Files: `B1_persistence_checks/` (C1–C3, C5–C7), `B1_h11_and_limits/` (C4, H11-LINK, C8–C16), `B1_constraint_cone/`
+(C17–C25, C23b, C23c; with its own README), `notes_B1_2026-11-29/` (correction note, persistence drafts, review record and
+replies, round responses, the C23 proof, errata) and `reference_outputs/owner_run_B1_2026-11-29/` (owner logs). The paper
+is also on rxiVerse: [2611.0051](https://rxiverse.org/abs/2611.0051) (version 2, the same PDF as on Zenodo).
+
 ## Verdict meanings
 
 - **CERTIFIED:** every check stated by the certificate was proven.
@@ -138,8 +166,7 @@ python tools\mutation_scan.py --workers 10
 - μ < 0.10;
 - zero-speed rank on whole surfaces;
 - 3 unresolved Miller–Rabin mutants in the mutation scan;
-- the DPW secondary constraint (not tested);
-- the Velo–Zwanziger flat-space benchmark, including the Porrati–Rahman √(3/2) normalization question;
+- B1: the Jordan structure where the constraint cone meets the light cone, at points other than the witness (C26, open); an independent construction of the B20 polynomial g; the Porrati–Rahman √(3/2) normalization question (the DPW map and the flat-space Velo–Zwanziger benchmark are now in B1);
 - an independent B0 checker written from the C4 specification;
 - B0 mutation-scan test gaps (malformed-input guards, reducible-quartic branches; see the B0 results record);
 - the analytic hypotheses of Theorem 4.4 off the slice (H6–H10, notably H8 coercivity), which are not machine-checked;
@@ -167,6 +194,8 @@ python tools\mutation_scan.py --workers 10
 | Reports, addenda and errata (unedited history) | `GEN43_STAGE_B_*.md`, `KNOWN_ISSUES_B6.md`, `GEN43_THM44_HYPOTHESIS_TABLE_2026-11-27_0315.md` |
 | Current status of the Theorem 4.4 hypotheses | `GEN43_THM44_HYPOTHESIS_STATUS_2026-11-29_0100.md` |
 | q-free audits of the paper's checks (H2, H4, H11; exploratory) | `B6_audit_q_free/`, `B0_audit_h11_symbolic/` |
+| B1 exploratory checks (persistence, H11 link, Kronecker structure, secondary-constraint matrix) | `B1_persistence_checks/`, `B1_h11_and_limits/`, `B1_constraint_cone/` |
+| B1 notes, review rounds, proofs, errata; owner logs | `notes_B1_2026-11-29/`, `reference_outputs/owner_run_B1_2026-11-29/` |
 | Stage-specific READMEs | `README_STAGE_B.md`, `README_STAGE_A.md` |
 
 ## Ground rules
@@ -182,7 +211,7 @@ The code is under the [MIT License](LICENSE). Written material (reports, notes, 
 
 ## Citation
 
-Archived on Zenodo. Concept DOI (all versions; resolves to the latest): [10.5281/zenodo.24645483](https://doi.org/10.5281/zenodo.24645483). Release B0: [10.5281/zenodo.24645484](https://doi.org/10.5281/zenodo.24645484). Release B6.6.1 was published before the Zenodo archive was enabled and has no DOI. See also [`CITATION.cff`](CITATION.cff).
+Archived on Zenodo. Concept DOI (all versions; resolves to the latest): [10.5281/zenodo.24645483](https://doi.org/10.5281/zenodo.24645483). Release B0: [10.5281/zenodo.24645484](https://doi.org/10.5281/zenodo.24645484). Release B1: DOI to be added once Zenodo mints it. Release B6.6.1 was published before the Zenodo archive was enabled and has no DOI. See also [`CITATION.cff`](CITATION.cff).
 
 ## Contact
 

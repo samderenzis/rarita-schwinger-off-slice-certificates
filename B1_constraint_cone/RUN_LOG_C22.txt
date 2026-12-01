@@ -1,0 +1,12 @@
+# Claude workspace run 2026-11-29 21:18 CT; Python 3.13.18, SymPy 1.14.0, Linux
+1. charpoly_P(x,0,y,0) = (r^2-|xi|^2)^4 (4r^2-|xi|^2)^2 Q^2/(16 A^2) : True
+   det S(n0,x,0,y,0) = Q(n0,x,y)^2/132101812606622109696           : True   [factored: (-1750347625*n0**2 + 349353481*x**2 + 1807525225*y**2)**2/132101812606622109696 ]
+2. Q(r; a, b)^2 divides charpoly_P at 6 generic rational xi: True
+3. v^2(f) = 72301009/70013905 - 1458171744*f/1750347625 ; v = 1 at f = 400/10201 = (20/101)^2: True ; v_max = 1.016201961
+4. rational covector with a root outside the light cone: xi = (-1277429955, 0, 77369888376, 0), r = 78625503507, r/|xi| = 1.016090246 (> 1: True)
+   dim ker(P - r) = 2  semisimple (rank(P-r) = rank(P-r)^2): True  ker(P-r) in ker L: True
+5. witness xi* = (20,0,99,0): multiplicity of r = 101: 6 ; rank(P-101) = 12 , rank(P-101)^2 = 10 (Jordan): True
+6. NUM off-slice (eps = -1/2, 1/3, 2, 5, 9, 12): max distance from roots of det S(n0, xi) to eigenvalues of P(xi): 8.2e-14
+   eps values (of the 6) at which some root n0 of det S(n0, xi) is non-real at one of the 3 covectors: ['9', '12']
+7. NUM pi' in {0, 3/10, 1, 2}: max distance from +-sqrt((B a + C b)/A) to eigenvalues of P: 9.9e-15
+C22 PASS  (20 s)  EXACT (SymPy, one engine); item 6 NUM
