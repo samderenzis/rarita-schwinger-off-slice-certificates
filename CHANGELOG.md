@@ -1,5 +1,8 @@
 # Changelog
 
+## After release B1 (2026-11-30): DOI added (documentation only)
+- Zenodo archived release B1: version DOI 10.5281/zenodo.24703483; the concept DOI 10.5281/zenodo.24645483 is unchanged and now resolves to B1. README: the Citation section gives the B1 DOI. CITATION.cff: the B1 DOI added to identifiers. No other file changed.
+
 ## Release B1 (package 0.9.0-B1), 2026-11-30: exploratory checks and notes, new files only
 No certificate, verifier, B0 code, test or reference output changed; every pre-B1 hash in `SHA256SUMS.txt` is unchanged.
 - New: `B1_persistence_checks/` (C1, C2, C3, C5, C6, C7), `B1_h11_and_limits/` (C4, H11-LINK, C8–C16) and
