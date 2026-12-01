@@ -1,0 +1,173 @@
+\begin{thebibliography}{23}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[DeRenzis(2026{\natexlab{a}})]{DeRenzisPaper}
+Sam DeRenzis.
+\newblock {A Jordan-block obstruction to $L^2$ well-posedness for charged
+  spin-3/2 fields}, 2026{\natexlab{a}}.
+\newblock Version 2, rxiVerse:2611.0051,
+  \url{https://rxiverse.org/abs/2611.0051}; code and data
+  \href{https://doi.org/10.5281/zenodo.24413647}{doi:10.5281/zenodo.24413647}.
+
+\bibitem[Velo and Zwanziger(1969)]{VeloZwanziger1969}
+Giorgio Velo and Daniel Zwanziger.
+\newblock {Propagation and Quantization of Rarita-Schwinger Waves in an
+  External Electromagnetic Potential}.
+\newblock \emph{Physical Review}, 186:\penalty0 1337--1341, 1969.
+\newblock \doi{10.1103/physrev.186.1337}.
+
+\bibitem[Porrati and Rahman(2009)]{PorratiRahman2009}
+Massimo Porrati and Rakibur Rahman.
+\newblock {Causal propagation of a charged spin {3/2} field in an external
+  electromagnetic background}.
+\newblock \emph{Physical Review D}, 80:\penalty0 025009, 2009.
+\newblock \doi{10.1103/physrevd.80.025009}.
+
+\bibitem[Deser and Waldron(2002)]{DeserWaldron2002}
+S.~Deser and A.~Waldron.
+\newblock {Inconsistencies of massive charged gravitating higher spins}.
+\newblock \emph{Nuclear Physics B}, 631:\penalty0 369--387, 2002.
+\newblock \doi{10.1016/s0550-3213(02)00199-2}.
+
+\bibitem[Deser et~al.(2000)Deser, Waldron, and
+  Pascalutsa]{DeserPascalutsaWaldron2000}
+S.~Deser, A.~Waldron, and V.~Pascalutsa.
+\newblock {Massive spin 3/2 electrodynamics}.
+\newblock \emph{Physical Review D}, 62:\penalty0 105031, 2000.
+\newblock \doi{10.1103/physrevd.62.105031}.
+
+\bibitem[Seetharaman et~al.(1975)Seetharaman, Prabhakaran, and
+  Mathews]{SeetharamanPrabhakaranMathews1975}
+M.~Seetharaman, J.~Prabhakaran, and P.~M. Mathews.
+\newblock {{R}arita--{S}chwinger particles in homogeneous magnetic fields, and
+  inconsistencies of spin-{3/2} theories}.
+\newblock \emph{Physical Review D}, 12:\penalty0 458--466, 1975.
+\newblock \doi{10.1103/physrevd.12.458}.
+
+\bibitem[Krawczyk et~al.(2026)Krawczyk, Meissner, Nicolai, and
+  Sikorski]{KrawczykEtAl2026}
+Artur Krawczyk, Krzysztof~A. Meissner, Hermann Nicolai, and Bart{\l}omiej
+  Sikorski.
+\newblock {Planck mass gravitinos in Einstein-Maxwell backgrounds}.
+\newblock \emph{Physical Review D}, 114:\penalty0 045013, 2026.
+\newblock \doi{10.1103/qpnl-91n5}.
+
+\bibitem[Benakli(2026)]{Benakli2026}
+Karim Benakli.
+\newblock {The two lives of a massive charged spin-$\frac{3}{2}$ particle: from
+  superstrings {EFT} to supergravity}.
+\newblock \emph{Journal of High Energy Physics}, 2026:\penalty0 117, 2026.
+\newblock \doi{10.1007/jhep06(2026)117}.
+
+\bibitem[Abalos and Reula(2020)]{AbalosReula2020}
+Fernando Abalos and Oscar Reula.
+\newblock {On necessary and sufficient conditions for strong hyperbolicity in
+  systems with constraints}.
+\newblock \emph{Classical and Quantum Gravity}, 37:\penalty0 185012, 2020.
+\newblock \doi{10.1088/1361-6382/ab954c}.
+
+\bibitem[Abalos et~al.(2024)Abalos, Reula, and
+  Hilditch]{AbalosReulaHilditch2024}
+Fernando Abalos, Oscar Reula, and David Hilditch.
+\newblock {Hyperbolic extensions of constrained PDEs}.
+\newblock \emph{Frontiers in Physics}, 12:\penalty0 1517192, 2024.
+\newblock \doi{10.3389/fphy.2024.1517192}.
+
+\bibitem[Siahaan(2026)]{Siahaan2026}
+Haryanto~M. Siahaan.
+\newblock {Charged spin-3/2 in a chiral Feshbach--Villars model: hyperbolic
+  propagation, Landau-level instability, and exceptional points}, 2026.
+\newblock arXiv:2611.30225.
+
+\bibitem[Papallo and Reall(2017)]{PapalloReall2017}
+Giuseppe Papallo and Harvey~S. Reall.
+\newblock {On the local well-posedness of Lovelock and Horndeski theories}.
+\newblock \emph{Physical Review D}, 96:\penalty0 044019, 2017.
+\newblock arXiv:1705.04370.
+
+\bibitem[Kov{\'a}cs and Reall(2020)]{KovacsReall2020}
+{\'A}ron~D. Kov{\'a}cs and Harvey~S. Reall.
+\newblock {Well-posed formulation of Lovelock and Horndeski theories}.
+\newblock \emph{Physical Review D}, 101:\penalty0 124003, 2020.
+\newblock \doi{10.1103/PhysRevD.101.124003}.
+\newblock arXiv:2003.08398.
+
+\bibitem[Abalos(2022)]{Abalos2022}
+J.~Fernando Abalos.
+\newblock {On constraint preservation and strong hyperbolicity}.
+\newblock \emph{Classical and Quantum Gravity}, 39:\penalty0 215004, 2022.
+\newblock \doi{10.1088/1361-6382/ac88af}.
+
+\bibitem[Abalos(2019)]{Abalos2017}
+Fernando Abalos.
+\newblock {A necessary condition ensuring the strong hyperbolicity of
+  first-order systems}.
+\newblock \emph{Journal of Hyperbolic Differential Equations}, 16\penalty0
+  (1):\penalty0 193--221, 2019.
+\newblock \doi{10.1142/S0219891619500073}.
+\newblock arXiv:1707.05011v1, titled ``A necessary condition for strong
+  hyperbolicity of general first order systems''; theorem numbers refer to
+  arXiv v1.
+
+\bibitem[DeRenzis(2026{\natexlab{b}})]{DeRenzisCerts}
+Sam DeRenzis.
+\newblock {rarita-schwinger-off-slice-certificates: exact certificates and
+  verifier for the off-slice principal symbol (release B1)}.
+\newblock Zenodo, 2026{\natexlab{b}}.
+\newblock Concept DOI 10.5281/zenodo.24645483;
+  \url{https://github.com/samderenzis/rarita-schwinger-off-slice-certificates}.
+
+\bibitem[DeRenzis(2026{\natexlab{c}})]{DeRenzisOffSlice}
+Sam DeRenzis.
+\newblock {rarita-schwinger-off-slice: exploratory off-slice continuation},
+  2026{\natexlab{c}}.
+\newblock Frozen snapshot, tag \texttt{frozen-2026-11-25};
+  \url{https://github.com/samderenzis/rarita-schwinger-off-slice}.
+
+\bibitem[Berger and Trenn(2012)]{BergerTrenn2012}
+Thomas Berger and Stephan Trenn.
+\newblock {The quasi-Kronecker form for matrix pencils}.
+\newblock \emph{SIAM Journal on Matrix Analysis and Applications}, 33\penalty0
+  (2):\penalty0 336--368, 2012.
+\newblock \doi{10.1137/110826278}.
+
+\bibitem[Van~Dooren(1979)]{VanDooren1979}
+Paul Van~Dooren.
+\newblock {The computation of Kronecker's canonical form of a singular pencil}.
+\newblock \emph{Linear Algebra and its Applications}, 27:\penalty0 103--140,
+  1979.
+\newblock \doi{10.1016/0024-3795(79)90035-1}.
+
+\bibitem[K{\aa}gstr{\"o}m(1986)]{Kagstrom1986}
+Bo~K{\aa}gstr{\"o}m.
+\newblock {RGSVD---an algorithm for computing the Kronecker structure and
+  reducing subspaces of singular $A-\lambda B$ pencils}.
+\newblock \emph{SIAM Journal on Scientific and Statistical Computing}, 1986.
+\newblock \doi{10.1137/0907014}.
+
+\bibitem[Christou et~al.(2025)Christou, Mitrouli, and
+  Triantafyllou]{ChristouEtAl2025}
+D.~Christou, M.~Mitrouli, and D.~Triantafyllou.
+\newblock {A rank-updating technique for the Kronecker canonical form of
+  singular pencils}.
+\newblock \emph{Applied Numerical Mathematics}, 208, 2025.
+\newblock \doi{10.1016/j.apnum.2024.01.015}.
+
+\bibitem[Abalos and Hilditch(2026)]{AbalosHilditch2026}
+Fernando Abalos and David Hilditch.
+\newblock {Strong hyperbolicity of second-order PDEs via matrix pencils}.
+\newblock \emph{Classical and Quantum Gravity}, 43:\penalty0 105016, 2026.
+\newblock \doi{10.1088/1361-6382/ae6964}.
+
+\bibitem[Ivrii and Petkov(1974)]{IvriiPetkov1974}
+V.~Ya. Ivrii and V.~M. Petkov.
+\newblock {Necessary conditions for the {C}auchy problem for non-strictly
+  hyperbolic equations to be well-posed}.
+\newblock \emph{Russian Mathematical Surveys}, 29:\penalty0 1--70, 1974.
+\newblock \doi{10.1070/rm1974v029n05abeh001295}.
+
+\end{thebibliography}

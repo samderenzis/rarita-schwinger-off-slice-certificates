@@ -1,0 +1,287 @@
+\documentclass[11pt]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[a4paper,margin=2.6cm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{booktabs,array,longtable}
+\newcolumntype{P}[1]{>{\raggedright\arraybackslash}p{#1}}
+\usepackage{slashed}
+\usepackage{enumitem}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage[colorlinks=true,linkcolor=blue!50!black,citecolor=blue!50!black,urlcolor=blue!50!black]{hyperref}
+\usepackage{xcolor}
+\usepackage[nameinlink,capitalise]{cleveref}
+
+\theoremstyle{plain}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{lemma}[theorem]{Lemma}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\C}{\mathbb{C}}
+\newcommand{\Q}{\mathbb{Q}}
+\newcommand{\Ccal}{\mathcal{C}}
+\newcommand{\rank}{\operatorname{rank}}
+\newcommand{\lab}[1]{\textsf{\small[#1]}}
+\newcommand{\pending}[2]{\par\noindent\fbox{\parbox{\dimexpr\linewidth-2\fboxsep-2\fboxrule}{\small\textbf{#1} #2}}\par}
+
+\title{The charged spin-$3/2$ Jordan-block obstruction off the Pauli slice:\\ exact points, whole curves and an open parameter set}
+\pdftrailerid{}
+\hypersetup{pdftitle={The charged spin-3/2 Jordan-block obstruction off the Pauli slice},pdfauthor={Sam DeRenzis}}
+\author{Sam DeRenzis\\[2pt]
+  \small \href{mailto:waitandhope123@gmail.com}{waitandhope123@gmail.com}\\
+  \small Certificates and code: \href{https://doi.org/10.5281/zenodo.24703483}{doi:10.5281/zenodo.24703483} (release B1)}
+\date{\small Version 1.0, 30 November 2026\\ AI-collaborative work; reviewed by AI systems only, not by a human expert}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+A previous paper \citep{DeRenzisPaper} proved that the Cauchy problem for a massive, charged, Pauli-coupled Rarita--Schwinger field on $\R_t\times S^2(1)\times S^2(3)$ cannot have existence, uniqueness and a loss-free $L^2$ bound together, at one exact parameter point on the ``Pauli slice'' $q=\lambda\sqrt{2/3}\,m$. The mechanism is a Jordan chain of the principal symbol inside the kernel of the constraint symbol, at a real eigenvalue. That paper left open whether such a chain survives off the slice. We show that it does. At four exact off-slice points the algebraic hypotheses of the paper's necessity lemma are certified by a separate exact verifier, using its own arithmetic and the shared model definition, and the principal symbol has type $J_2\oplus3J_1$ there. These hypotheses then persist, with the same type, on neighbourhoods of these points in the crossing set, on open intervals of charge, and on an open set of the (coupling, charge) plane. Numerically, along the whole crossing curve at the witness coupling, they fail only where $\det S^0=0$. The off-slice blocks arise from the splitting of the double block at the paper's witness. We also show that the characteristic polynomial of the reduced system factors into a light-cone factor, a $\pi'$-dependent quotient factor, and the determinant of the secondary-constraint matrix; every root contributed by the latter is an eigenvalue of the restriction to the constraint kernel. Every claim carries a label: certified, exact, numerical or hypothesis. The analytic part of the necessity lemma is used as in \citep{DeRenzisPaper}; the paper's Main Theorem is \emph{not} established off the slice here (it remains a hypothesis). This work was built with AI systems and checked by machine where stated; no human expert has reviewed it.
+\end{abstract}
+
+% =====================================================================
+\section{Introduction}\label{sec:intro}
+
+\paragraph{The question.} In \citep{DeRenzisPaper} the obstruction to $L^2$ well-posedness rests on one exact point: a parameter choice on the Pauli slice $q=\lambda\sqrt{2/3}\,m$, a base point $y_0$ and a covector $\xi^*$. There the principal symbol $P(\xi^*)$, restricted to the kernel of the constraint symbol $L(\xi^*)$, has a Jordan chain $v\to w$ at a real eigenvalue. The paper lists as an open problem whether such a chain survives away from the slice (\citep{DeRenzisPaper}, Appendix~A, open problem~2). A single-point result invites the question whether it is an accident of that point. This note answers that it is not, at the level of the algebraic hypotheses.
+
+\paragraph{What is shown.} The new statements are about the \emph{algebraic} hypotheses of the paper's necessity lemma (Theorem~4.4 of \citep{DeRenzisPaper}): $\det S^0\neq0$ (H3), a Jordan chain on $\ker L$ at a real eigenvalue (H12), and the identification of $P$ as the principal symbol of the reduced operator (H11).
+\begin{enumerate}[label=(\roman*)]
+  \item At four exact off-slice points, H3 and H12 are certified, with Jordan type $J_2\oplus3J_1$ (\cref{sec:points}) \lab{CERTIFIED}.
+  \item Near each of them, along the crossing set, H3 and H12 persist with exactly the same type (\cref{sec:persistence}) \lab{DERIVED from EXACT inputs}.
+  \item They hold on open intervals of charge, and on an open set of the (coupling, charge) plane (\cref{sec:persistence}) \lab{DERIVED}.
+  \item Along the whole crossing curve at the witness coupling, they fail only where $\det S^0=0$ (\cref{sec:curve}) \lab{NUM}, with candidate exceptions generated exactly \lab{EXACT-GEN}.
+  \item At the four points, H11 is linked exactly to the matrices in which the chains are certified (\cref{sec:h11}) \lab{EXACT, two engines; not CERTIFIED}.
+  \item For any constant $S^\rho$ with $\det S^0\neq0$, the characteristic polynomial of the reduced principal symbol factors through $\det S(n)$, $S(n)=n_\rho S^\rho$ (\cref{sec:cone}) \lab{DERIVED, one EXACT-GEN step}.
+\end{enumerate}
+
+\paragraph{What is not shown.} The analytic hypotheses of the necessity lemma (coercivity and the estimate on constrained test functions, H6--H10) and the lemma's proof are taken from \citep{DeRenzisPaper}. They have been reviewed by AI systems only (\cref{sec:scope}). So the extension of the paper's Main Theorem off the slice is stated here as a \emph{hypothesis} \lab{HYP}, conditional on those analytic inputs at the new points. A real Jordan block rules out strong hyperbolicity for the reductions considered; it is not by itself the failure of existence, uniqueness and a loss-free $L^2$ bound, which needs the analytic hypotheses.
+
+\paragraph{Labels.} \lab{CERTIFIED}: accepted by the project's separate exact verifier (its own arithmetic, the shared model definition), in a pre-registered, owner-run stage. \lab{EXACT}: exact arithmetic in a script that is not part of that pipeline. \lab{EXACT-GEN}: exact computer algebra (SymPy). \lab{NUM}: high-precision numerics, not proof. \lab{DERIVED}: an argument from labelled inputs. \lab{HYP}: not shown. Every review has been by AI systems; ``owner-run'' means reproduced on the author's machine, which is cross-environment reproducibility of the same code, not independent replication.
+
+\paragraph{Relation to earlier work.} Velo and Zwanziger \citep{VeloZwanziger1969} found superluminal characteristics for the minimally coupled charged spin-$3/2$ field; non-minimal couplings and supergravity improve causality in constant fields \citep{PorratiRahman2009,DeserWaldron2002,DeserPascalutsaWaldron2000}; in a homogeneous magnetic field the minimally coupled field also has complex energies above a critical field \citep{SeetharamanPrabhakaranMathews1975}; and recent work revisits consistency in Einstein--Maxwell backgrounds \citep{KrawczykEtAl2026,Benakli2026}. These concern causality and the loss of hyperbolicity at strong fields. The obstruction here is of a different kind: a Jordan block of the principal symbol of the reduced system on the constraint kernel, i.e.\ a failure of \emph{strong} hyperbolicity for this reduction; for systems with constraints that property can depend on the reduction \citep{AbalosReula2020}, and we show that the block survives every algebraic reduction in the class defined in \cref{sec:checks}; this does not cover reductions that differentiate the constraints, change the unknowns, or retain $\psi_0$ as an independent unknown. It does not, without an additional argument, give a no-go result for formulations that enlarge the system by evolving the constraints as additional variables \citep{AbalosReulaHilditch2024}. Porrati and Rahman's causal model is four-dimensional and flat; it may share a leading Pauli-term structure with the present one, but it requires a specific all-order non-minimal completion and is not equivalent to a finite linear Pauli term. The present Pauli operator is exactly the five-dimensional lift of a member of the Deser--Pascalutsa--Waldron family (\cref{sec:cone}); their acausality analysis is four-dimensional and flat, so it does not transfer. Siahaan \citep{Siahaan2026} finds second-order exceptional points in the Landau spectrum of a Pauli-coupled charged spin-$3/2$ model (not the Rarita--Schwinger system) in a uniform magnetic field; its principal symbol is $k^2\,\mathbf 1$, so the model is normally hyperbolic, and the exceptional point belongs to a channel Hamiltonian, not to the principal symbol. He separates that spectral instability from loss of hyperbolicity. In gravity, Papallo and Reall showed that Lovelock and Horndeski theories fail to be strongly hyperbolic in generic weak-field backgrounds \citep{PapalloReall2017}, and Kov\'acs and Reall restored strong hyperbolicity by a modified gauge \citep{KovacsReall2020}; there the failure can be a property of the formulation. Constrained strong hyperbolicity is analysed in \citep{AbalosReula2020,Abalos2022,Abalos2017}. To our knowledge, after a limited literature search, a Jordan block of the principal symbol inside the constraint kernel has not been exhibited before for this system, nor on an open set of its parameters.
+
+% =====================================================================
+\section{Setting}\label{sec:setting}
+
+We use the model, notation and reduction of \citep{DeRenzisPaper} without change: the frame field equations $R^\rho=\Gamma^{\rho\nu\sigma}(\mathcal D_\nu\psi)_\sigma=0$ with
+\[
+  X_A=-\tfrac{m}{3}\Gamma_A+\lambda c_1\bigl(\slashed F\Gamma_A-\tfrac13\Gamma_A\slashed F\bigr),\qquad c_1=i\sqrt{3/128},
+\]
+on $\R_t\times S^2(1)\times S^2(3)$ with frame field strengths $b_1=1$, $b_2=1/3$; the constraint symbol $L(\xi)$; the coefficient matrices $S^\rho$ of the divergence identity; and the principal symbol $P(\xi)$ of the reduced operator $K'$, which depends on an auxiliary constraint-addition parameter $\pi'$.
+
+\paragraph{Off-slice parametrisation.} Following \citep{DeRenzisCerts} we write
+\[
+  \mu=\sqrt6\,\lambda m,\qquad q=(1+\varepsilon)\,\lambda\sqrt{2/3}\,m,\qquad \xi'(\tau)=(2\tau,0,1-\tau^2,0),\qquad r=1+\tau^2,
+\]
+so $\varepsilon=0$ is the Pauli slice and $\tau=1/10$ is the direction of the paper's witness covector $\xi^*=(20/99,0,1,0)$. At the witness, $m^2=823/142944$, $\lambda^2=1/2$ and $\mu_w^2=823/47648$. By parity, every object below is a polynomial in $\theta=\mu\varepsilon$ and $\tau$ once $\mu^2$ is fixed.
+
+\paragraph{Objects from the certificates.} Let $A(\mu,\varepsilon,\tau)$ be the $12\times12$ matrix of $P(\xi'(\tau))$ on $\ker L$ in the exact kernel chart of \citep{DeRenzisCerts} (valid for $|\tau|\neq1$), and $d_0=\det S^0$. The verifier certifies, among others:
+\begin{itemize}[nosep]
+  \item (B09) $d_0\det(x-A)=(x^2-r^2)^4\,\widehat Q(x)$ identically;
+  \item (B08) $\rank(A-r)\le8$ where $d_0\neq0$;
+  \item (B20) the crossing polynomial $g:=\widehat Q(r)\in\Q[\mu,\varepsilon,\tau]$, with 45 terms and total degree 16.
+\end{itemize}
+The \emph{crossing set} is $\Ccal=\{g=0,\ d_0\neq0,\ |\tau|<1,\ \mu>0\}$.
+
+% =====================================================================
+\section{Four certified off-slice points}\label{sec:points}
+
+At $\mu=\mu_w$, $\pi'=1/2$ and $\tau\in\{11/100,\,9/100,\,1/20,\,1/10\}$ the crossing condition $g=0$ has exact algebraic solutions $\theta_i$, isolated by rational intervals; the corresponding charges are $\varepsilon_i\approx0.3447,\ 0.3533,\ 1.7454,\ 9.9579$ (all $\neq0$, so off the slice). Release B0 of \citep{DeRenzisCerts} certifies at these four points \lab{CERTIFIED}:
+\begin{itemize}[nosep]
+  \item $d_0\neq0$ (H3);
+  \item an explicit Jordan chain $v\to w$ in $\ker L$ with $(P-r)v=0$, $(P-r)w=v$, $v\neq0$, at the real eigenvalue $r=1+\tau^2$ (H12);
+  \item kernel dimensions of $(A-r)^j$ equal to $(4,5,5)$, so algebraic multiplicity $5$ and type $J_2\oplus3J_1$;
+  \item the same chain at $\pi'\in\{0,1/3,1/2,1\}$.
+\end{itemize}
+
+% =====================================================================
+\section{Persistence}\label{sec:persistence}
+
+\paragraph{Review status.} The statements and proofs in this section were reviewed adversarially by AI systems only, in five rounds, with no error found in the central argument; the fixed-minor notation below was added at the request of the fifth round.
+
+\paragraph{Exact inputs.} Beyond the certified facts above:
+\begin{itemize}[nosep]
+  \item \textbf{C1} \lab{EXACT}: $(1-\tau_i^2)^2\neq0$, $d_0\neq0$, and at each point $P_i$ an explicit $8\times8$ minor $N_i$ of $d_0(A-r)$ is nonzero; every tested $9\times9$ minor containing it vanishes. We write $N^*:=N_1$ for the fixed minor from $P_1$ used in \cref{prop:B}; it need not be nonzero at the other points. Each $N_i$ has Gaussian-rational coefficients; $\widetilde N^*:=N^{*2}_R+N^{*2}_I$ has rational coefficients and vanishes at a real point only if $N^*$ does.
+  \item \textbf{C2} \lab{EXACT}: at each point $g=0$, $\partial_x\widehat Q(r)\neq0$, and $\partial g/\partial\tau\neq0$, with signs $+,-,-,-$ at $\tau=11/100,\,1/10,\,1/20,\,9/100$.
+  \item \textbf{C6} \lab{EXACT}: $g$ is irreducible over $\Q$. Restricting $g$ to the line $(\mu,\varepsilon,\tau)=(-7,-1,3)+t(-3,-5,6)$ preserves the total degree $16$, and the restriction is irreducible over $\Q$, because its factor degrees modulo $5$, $7$ and $19$ are $\{1,2,5,8\}$, $\{1,5,10\}$ and $\{3,13\}$, whose subset sums meet only in $\{0,16\}$. A factorisation $g=hk$ would restrict to a factorisation of the same degrees.
+\end{itemize}
+
+\begin{proposition}[local persistence]\label{prop:A}
+For each $i$ there is a neighbourhood $U_i$ of $P_i$ such that at every point of $\Ccal\cap U_i$: $d_0\neq0$, and $P$ restricted to $\ker L$ has the real eigenvalue $r=1+\tau^2$ with Jordan type exactly $J_2\oplus3J_1$.
+\end{proposition}
+\begin{proof}
+$d_0$, $N_i$ and $\partial_x\widehat Q(r)$ are polynomials, nonzero at $P_i$ (C1, C2), so nonzero on a neighbourhood, where also $|\tau|<1$ and the chart is valid. There $\rank(A-r)\ge8$, hence $=8$ by B08: geometric multiplicity $4$. On $g=0$, $\widehat Q(r)=0$; since $r>0$, B09 gives algebraic multiplicity $4+\operatorname{mult}_r\widehat Q=5$, because $r$ is a simple root of $\widehat Q$. Multiplicities $(5,4)$ force exactly one block of size $2$. Mapping through the chart gives $v,w\in\ker L$ with the H12 relations.
+\end{proof}
+
+\begin{proposition}[all but a lower-dimensional set]\label{prop:B}
+Let $Z=\{\widetilde N^*=0\}\cup\{d_0=0\}\cup\{\partial_x\widehat Q(r)=0\}\cup\{\tau^2=1\}$. Then H3 and H12 hold, with type $J_2\oplus3J_1$, at every point of $\Ccal\setminus Z$; $Z\cap\{g=0\}$ has complex dimension at most one, so its real points have real dimension at most one.
+\end{proposition}
+\begin{proof}
+The first claim is the proof of \cref{prop:A} with $N^*$ in place of $N_i$. Each polynomial $h$ defining $Z$ has rational coefficients and $h(P_1)\neq0$; this, the irreducibility of $g$ over $\Q$, and $P_1\in\{g=0\}$ are the only hypotheses used. Since $g$ is irreducible over $\Q$ (C6), the Galois group of $\overline{\Q}/\Q$ permutes the absolutely irreducible components of $\{g=0\}$ transitively; if $h$ vanished on one component it would vanish on all, including the one through $P_1$. So $h$ cuts every component, which has complex dimension $2$, in complex dimension at most one.
+\end{proof}
+
+\begin{corollary}[intervals of charge]\label{cor:C}
+At the witness $m,\lambda$ and for each $i$ there is an open interval $J_i\ni\varepsilon_i$ and a real-analytic $\tau_i(\varepsilon)$ such that H3 and H12 hold, with type $J_2\oplus3J_1$, at the covector $\xi'(\tau_i(\varepsilon))$, for every charge $q=(1+\varepsilon)\lambda\sqrt{2/3}\,m$, $\varepsilon\in J_i$.
+\end{corollary}
+\begin{proof}
+$\partial g/\partial\tau(P_i)\neq0$ (C2); apply the implicit function theorem to $g(\mu_w,\varepsilon,\tau)=0$ and then \cref{prop:A}. The map $\varepsilon\mapsto q$ is affine and invertible.
+\end{proof}
+
+\begin{corollary}[an open set of couplings and charges]\label{cor:D}
+For each $i$ the same holds for every $(\lambda,q)$ in an open neighbourhood of the $i$-th certified point, at fixed $m$ and background.
+\end{corollary}
+\begin{proof}
+The implicit function theorem in $(\mu,\varepsilon)$ gives $\tau_i(\mu,\varepsilon)$ near $(\mu_w,\varepsilon_i)$; \cref{prop:A} applies there. At fixed $m>0$, $(\mu,\varepsilon)\mapsto(\lambda,q)$ is a local diffeomorphism.
+\end{proof}
+
+\begin{remark}
+The interval $J_i$ in \cref{cor:C} is local. Its numerical size is given in \cref{sec:curve}. The previous exploratory repository \citep{DeRenzisOffSlice} lists ``anything on an open set of parameters'' as not shown; \cref{cor:D} is the new statement of this note.
+\end{remark}
+
+% =====================================================================
+\section{The whole crossing curve at the witness coupling}\label{sec:curve}
+
+\paragraph{Exceptional set (C3)} \lab{NUM}, with exact candidate generation \lab{EXACT-GEN}. At $\mu=\mu_w$, every condition is a polynomial in $(\theta,\tau)$. A rank drop forces all $8\times8$ minors to vanish. We use the three distinct minors from C1, take resultants in $\tau$ with the curve polynomial, and form their gcd (degree $260$). Every real root, at every real $\tau$ on the curve with $|\tau|<1$, is then classified by singular values. The gcd only generates candidates; the classification is numerical, not an exact rank certificate, so real exceptions are not exactly excluded. Upgrading this needs exact real-root isolation and rank certification in the relevant number fields. The results:
+
+\begin{center}
+\small
+\begin{tabular}{P{4.2cm}P{4.6cm}P{5.2cm}}
+\toprule
+Condition & Fails on the real curve at ($\varepsilon\approx$) & Meaning \\
+\midrule
+$\rank(A-r)=8$ & only where $d_0=0$ & no rank exception in $\Ccal$ \\
+$d_0\neq0$ & $\pm8.82287$, $\pm10.11812$ & the zeros of $\det S^0$ \\
+$r$ simple root of $\widehat Q$ & $0$ ($\tau=\pm1/10$); $\pm10.13298$; $\pm10.39692$ & the slice node; the known triple crossings \\
+$\partial g/\partial\tau\neq0$ & $\pm2.66745$ ($\tau=0$); $0$ ($\tau=\pm1/10$) & the end of the lower crossing; the node \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+So, numerically, on the real witness curve inside $|\tau|<1$, H3 and H12 hold at every point with $d_0\neq0$, and the type is $J_2\oplus3J_1$ except at the slice node and the triple crossings.
+
+\paragraph{Interval sizes (C5)} \lab{NUM}. Following the graph $\tau(\varepsilon)$ from each point: $0<\varepsilon\le6.2912$ for $\tau=11/100$ (upper crossing; it ends at the chart edge $\tau\to1$); $0<\varepsilon<2.6674$ for $\tau=9/100$ and $1/20$ (lower crossing; it ends at a fold at $\tau=0$, a numerical endpoint estimate, excluded because the implicit-function argument fails there); $8.8229<\varepsilon<10.1181$ for $\tau=1/10$ (between the zeros of $\det S^0$); and the mirror ranges for $\varepsilon<0$. These endpoints coincide with the thresholds $\varepsilon_L\approx2.6674$ and $\varepsilon_U\approx6.2912$, and with the zeros of $\det S^0$, agreeing with \citep{DeRenzisOffSlice} (box certificates) and \citep{DeRenzisCerts} (B29, B10). At fixed $m,\lambda$ this is consistency evidence for those earlier results, not new ground.
+
+% =====================================================================
+\section{The mechanism: splitting at the paper's witness}\label{sec:mechanism}
+
+At $\varepsilon=0$ the crossing polynomial factors exactly \lab{EXACT-GEN}:
+\[
+  g(\mu_w,0,\tau)=\frac{4\,(\tau-10)^2(\tau+10)^2(10\tau-1)^2(10\tau+1)^2}{1616281209}.
+\]
+So $\tau=1/10$, the paper's witness direction, is a node of the crossing curve: the upper branch (through $\tau=11/100$) and the lower branch (through $9/100$ and $1/20$) meet there. At the node $r$ is a double root of $\widehat Q$, so its algebraic multiplicity is $6$, and the type on $\ker L$ is $J_2\oplus J_2\oplus2J_1$; both facts are certified at the witness in \citep{DeRenzisCerts} (B16, B22) and agree with \citep{DeRenzisPaper}. Off the slice the two blocks separate onto the two crossings, each carrying one $J_2$. The splitting picture was already sampled numerically in \citep{DeRenzisCerts}; the exact factorisation and the node are what C3 adds.
+
+% =====================================================================
+\section{H11 at the off-slice points}\label{sec:h11}
+
+H11 asks that the matrix in which the chain is certified be the principal symbol of the reduced operator $K'$ derived from the field equations. Three exact links connect the two:
+\begin{enumerate}[nosep]
+  \item \lab{EXACT-GEN} The paper's own check of this identity (its CHECK~5), rerun with \emph{every} parameter symbolic ($m,\lambda,q,b_1,b_2,\pi'$ and the covector): the principal part of $K'$ equals $P(\xi)$ identically. A model with charge $q+1$ fails, as it should.
+  \item \lab{EXACT, two engines} The SymPy objects of that check and the verifier's exact rational objects agree identically in $(m,\sqrt6\lambda,\varepsilon,\pi',\xi)$: $\det S^0=d_0$, $d_0\,\Gamma^{0ak}P=B_{\mathrm{num}}$ (all $256$ entries) and $L$ (all $64$ entries).
+  \item \lab{CERTIFIED} At the four points the chains are certified in those verifier objects (\cref{sec:points}).
+\end{enumerate}
+H11 is established by exact symbolic computation, including CHECK~5 with symbolic charge and covector and an exact two-engine link to the verifier's objects. This is \lab{EXACT}, not \lab{CERTIFIED}: the engines share the model definition. A second-engine derivation of step~1 would remove the one computer-algebra step.
+
+% =====================================================================
+\section{Cross-checks}\label{sec:checks}
+
+\paragraph{Jordan type from singular values (C7)} \lab{NUM}. A $k\times k$ Jordan block shifted by $\delta$ has a singular value of order $\delta^k$; compare \citep{Abalos2017}. At all four points the five smallest singular values of $A-(r+\delta)I$ scale as $\delta^2,\delta,\delta,\delta,1$ (type $J_2\oplus3J_1$). Moving $\varepsilon$ off the crossing gives $\delta,\delta,\delta,\delta,1$, as expected.
+
+\paragraph{Is the block an artefact of the reduction? (Lemma; C9--C11)} \lab{DERIVED}, with \lab{NUM} checks. After the algebraic elimination of $\psi_0$, the principal symbol of the first-order system for $\Phi$ (16 evolution and 4 constraint equations) is the $20\times16$ pencil $T(z)=K(\xi)-zB$, with $K=\bigl[E(\xi);\,L(\xi)\bigr]$, $B=\bigl[M;\,0\bigr]$, $E(\xi)=\sum_j\xi_j\bigl[\Gamma^{ijk}-\Gamma^{0ij}(S^0)^{-1}S^k\bigr]$ and $M=[\Gamma^{0ik}]$. Call a \emph{reduction} any $16\times20$ matrix $h$, independent of $z$, with $hB$ invertible, and its symbol $A_h=(hB)^{-1}hK$; the paper's $P_{\pi'}=M^{-1}(E+\pi'TL)$ is $h=M^{-1}[\mathbf 1,\ \pi'T]$. \emph{Lemma.} If $v,w\in\ker L(\xi)$ with $(P_{\pi'}-r)v=w\neq0$ and $(P_{\pi'}-r)w=0$ for one $\pi'$, then $(A_h-r)v=w$ and $(A_h-r)w=0$ for every reduction $h$. \emph{Proof.} On $\ker L$, $P_{\pi'}=M^{-1}E$, so $T(r)v=Bw$ and $T(r)w=0$; multiply by $(hB)^{-1}h$. $\square$ This is the elementary direction of Theorems~6--7 of \citep{Abalos2017}. Its hypothesis is certified at the paper's witness (the chain lies in $\ker L$) and at the four points (type $J_2\oplus3J_1$ on $\ker L$). So no reduction in this class is strongly hyperbolic there. Numerically (60--100 digits): the six smallest singular values of $T(r+\delta)$ scale as $\delta^2,\delta,\delta,\delta,1,1$ at the four points and at 18 further distinct points along the crossing curves, and as $\delta^2,\delta^2,\delta,\delta,1,1$ at the paper's witness (its two $J_2$ blocks); Abalos's matrix $L_7=U^{\mathsf H}BW$ has a kernel of dimension 1 at the four points and 2 at the witness; 23 distinct controls off the crossing show neither (coordinate ledger C16, deduplicated at tolerance $10^{-6}$). The Lemma concerns only the algebraic statement. It does not extend the Main Theorem, which needs the analytic hypotheses for the reduced system, to other reductions, and it does not cover reductions that differentiate the constraints, change the unknowns or keep $\psi_0$ as an independent unknown.
+
+\paragraph{Kronecker structure of the constrained pencil (C13; Round~7)}
+\begin{proposition}\label{prop:kron}
+At the paper's witness, the $20\times16$ pencil $T(z)=K(\xi^*)-zB$ obtained after the elimination of $\psi_0$ has left minimal indices $(1,1,1,1)$, no right minimal indices, no infinite elementary divisors, and a $12\times12$ regular part whose local Jordan structure at $z=r$ is $2J_2\oplus2J_1$ \lab{EXACT}. At the four off-slice points, 60-digit singular-value calculations are consistent with $J_2\oplus3J_1$ \lab{NUM}; these are not exact Jordan-structure certificates.
+\end{proposition}
+The exact statements come from exact Wong sequences \citep{BergerTrenn2012}, block-Toeplitz nullities and polynomial left-null vectors; standard references for the Kronecker structure of singular pencils are \citep{VanDooren1979,Kagstrom1986,ChristouEtAl2025}, and for its role in constrained hyperbolicity \citep{AbalosReula2020,AbalosHilditch2026}. At the fixed paper values of $\lambda$ and $m$, the identity $LM^{-1}E=0$ holds symbolically in the covector and charge-offset variables wherever $S^0$ is invertible; $L$ does not depend on $\varepsilon$, and $\rank L=4$ for every real covector with nonzero spatial part (C18, \lab{EXACT-GEN}). Together these give left minimal indices $(1,1,1,1)$ on that domain. A second reconstruction (Round~7) checked the pencil-level algebra through a verifier-based matrix construction, a strictly equivalent pencil, exact Wong sequences, exact Toeplitz nullities and exact left-null vectors, while retaining the same field equations, gamma-matrix conventions, couplings and $\psi_0$ elimination; it is not an independent derivation of the model. These Kronecker and Jordan results concern the system after $\psi_0$ elimination and do not establish the structure of a formulation retaining $\psi_0$. The float64 Toeplitz nullities agree at three tested tolerances, with and without the reported diagonal scaling; this supports numerical consistency under those tests, not general perturbation stability.
+
+\paragraph{Time covectors (C13, C14)} At the witness, for the eliminated system, C13 builds Abalos's matrix $L_7(\omega)$ for a general five-component covector and finds every $3\times3$ minor identically zero \lab{EXACT}. So, for every candidate $\omega$, either $N(\omega)$ has a right kernel ($\omega$ is not an admissible time covector) or $L_7(\omega)$ has a right kernel, violating the necessary condition of \citep{Abalos2017} (Theorem~7 of arXiv v1). This is universal over admissible time covectors of the eliminated system, not over all formulations. At the four off-slice points C14 samples six random tilts each, with an admissibility check \lab{NUM}.
+
+\paragraph{The constraint at $\lambda=0$ (C8)} \lab{EXACT-GEN}. With the Pauli term off, $S^\rho=\tfrac12G^\rho{}_\sigma\Gamma^\sigma+\tfrac{iq}2\Gamma^{AB\rho}F_{AB}+c\,m^2\Gamma^\rho$ with $|c|=4/3$. The same computation in four dimensions gives $|c|=3/2$, the coefficient of \citep{KrawczykEtAl2026}, eq.~(12); both equal $(D-1)/(D-2)$ for a mass term $-\tfrac{m}{D-2}\Gamma_A$. (This general-$D$ formula is our derivation; we found no source for it.)
+
+\paragraph{The Pauli term as a magnetic moment} \lab{context only: exact flat-space algebra, NUM evaluation}. In flat five-dimensional space with a weak uniform field, a Landau-level computation (validated on the four-dimensional Dirac field, $g=2$, and on the minimally coupled spin-$3/2$ field, $g=2/3$) shows that the Pauli term is chiral. For the particle multiplet $(1,\tfrac12)$ of $SU(2)_L\times SU(2)_R$, $g_L=1$ for all $\lambda$, while $g_R=\sqrt6\,\lambda m/q$; the Pauli slice is $g_R=3$. At the witness, $qB/m^2\approx7.6$ and $2.5$ in the two planes, beyond every flat-space Velo--Zwanziger threshold quoted in the literature. This is a heuristic comparison: the computation is flat and five-dimensional, the background here is curved, and no extrapolation to it is claimed.
+
+% =====================================================================
+\section{The secondary-constraint matrix and the characteristic cone}\label{sec:cone}
+
+\paragraph{Relation to DPW (C17, C19)} \lab{EXACT-GEN}. The Pauli operator is exactly the five-dimensional lift of the Deser--Pascalutsa--Waldron structure \citep{DeserPascalutsaWaldron2000} with coefficients $(l_1,\dots,l_5)=\lambda c_1(8,-2,-4,2,0)$. Within the one-parameter family of couplings $\Gamma_A\slashed F$ with coefficient $c$, DPW's two degree-of-freedom conditions hold identically, and $l_5=0$ exactly at the paper's value $c=-1/3$; this says nothing about arbitrary five-dimensional Pauli couplings. Formal coefficient matching gives DPW mass $M=-m$; no claim is made about field redefinitions. DPW's acausality analysis is four-dimensional, flat and single-plane, so it does not transfer to this background; the comparison is a structural analogy only.
+
+\paragraph{Secondary-constraint matrix on the null cone (C20, C21)} \lab{EXACT-GEN}. The divergence identity $(D+\hat Y)_AR^A[\psi]=S^\rho\psi_\rho$ of \citep{DeRenzisPaper} contains no derivative of $\psi$, so $S(n)=n_\rho S^\rho$ is the coefficient matrix of the secondary constraint in direction $n$. On the Pauli slice, $\det S(n)$, restricted to timelike covectors with $n_0=1$, is a perfect square. Its restriction to the null cone has a double zero in the scalar parameter $a=n_1^2+n_2^2$ at $a=(20/101)^2$, corresponding to the paper's witness direction. Along the null covector $k(\tau)=(1+\tau^2,2\tau,0,1-\tau^2,0)$ associated with the B20 ray, $\det S(k(\tau))$ equals the crossing polynomial $g$ obtained in B20, identically in $\lambda,\varepsilon,\tau$ at the paper's $m,b_1,b_2$ (two $S$-matrix construction paths, which agree entry by entry; one B20 polynomial construction). For null $k$ the decomposition $\psi=k\chi+\psi^\perp$ requires an auxiliary covector $l$ with $l\cdot k=1$; singularity of $S(k)$ means that the coefficient of $\chi$ has a nontrivial kernel, so the secondary constraint does not determine that component with the transverse part held fixed. This is structurally analogous to the constraint-coefficient degeneracy in the Velo--Zwanziger and DPW literature; we do not claim that the loci coincide, or that the DPW acausality conclusion transfers.
+
+
+\begin{theorem}[characteristic polynomial; C23]\label{thm:charpoly}
+Let $S^0,\dots,S^4$ be any constant complex $4\times4$ matrices with $\det S^0\neq0$, let $\pi'\in\C$, and let $P(\xi)$ be the reduced principal symbol built from them by the formula of \citep{DeRenzisPaper}. Then, as polynomials in $r$, with $\xi\cdot\xi:=\sum_j\xi_j^2$ (not a norm when $\xi$ is complex),
+\[
+  \det\bigl(r-P(\xi)\bigr)=\bigl(r^2-\pi'^2\,\xi\cdot\xi\bigr)^2\,\bigl(r^2-\xi\cdot\xi\bigr)^4\,\frac{\det S(r,\xi)}{\det S^0}.
+\]
+\end{theorem}
+\begin{proof}[Proof sketch]
+Let $A^{\rho\sigma}(n)=n_\nu\Gamma^{\rho\nu\sigma}$. It annihilates $\psi_\sigma=n_\sigma\chi$, and $n_\rho A^{\rho\sigma}=0$. The substitution $\psi_0=n_0\chi$, $\psi_k=n_k\chi+\psi'_k$ makes the $20\times20$ matrix with block rows $A^{a\sigma}(n)$ ($a=1,\dots,4$) and $S^\sigma$ block-triangular, so its determinant is $\det S(n)\det[A^{ak}(n)]/n_0^4$, with $\det[A^{ak}(n)]=81\,n_0^8(n_0^2-\xi\cdot\xi)^4$ (an exact symbolic identity, checked by computer, not derived by hand). A Schur complement on the $S$-row gives $\det S^0$ times the determinant of the symbol after $\psi_0=-(S^0)^{-1}S^k\psi_k$. The $\pi'$ term multiplies that symbol by $I-(\pi'/n_0)UV$ with $\det=(1-\pi'^2\,\xi\cdot\xi/n_0^2)^2$, since $(\sum_a\xi_a\Gamma^0\Gamma^a)^2=\xi\cdot\xi$. Both sides are polynomials in $r=n_0$ that agree for $r\neq0$.
+\end{proof}
+The theorem is a computer-assisted exact algebraic statement, conditional on the paper's formula for $P$; it uses nothing about $S^\rho$ beyond $\det S^0\neq0$, and is checked exactly for random $S^\rho\in M_4(\Q(i))$ and for the model's own $S^\rho$ (C23). It concerns eigenvalues with algebraic multiplicity only, not eigenvectors or Jordan structure.
+
+\begin{corollary}[constrained subspace]\label{cor:kerL}
+Let $S^\rho$, $\pi'$ and $P(\xi)$ be as in \cref{thm:charpoly}; in particular $\det S^0\neq0$. For real $\xi\neq0$, $\ker L(\xi)$ is invariant under $P(\xi)$ and
+\[
+  \det\bigl(r-P(\xi)|_{\ker L(\xi)}\bigr)=\bigl(r^2-\xi\cdot\xi\bigr)^4\,\frac{\det S(r,\xi)}{\det S^0}.
+\]
+\end{corollary}
+\begin{proof}
+The identity $L(\xi)P(\xi)=C_1(\xi)L(\xi)$, $C_1=\pi'\sum_j\xi_j\Gamma^0\Gamma^j$, is proved in \citep{DeRenzisPaper} for the model; it holds for every constant $S^\rho$, because $S$ enters $P$ only through $-M^{-1}A_0(S^0)^{-1}[S^k]$ with $A_0=[\sum_j\xi_j\Gamma^{0ij}]_i$, and $LM^{-1}A_0=0$ and $LM^{-1}(B_0+\pi'E)=C_1L$ are $S$-free identities, checked symbolically in $\xi$ and $\pi'$ (C23c). So $\ker L$ is invariant and the induced operator on the four-dimensional quotient (C18: $\rank L=4$) is $C_1$, with characteristic polynomial $(r^2-\pi'^2\xi\cdot\xi)^2$. The characteristic polynomial of $P$ is the product of those of the restriction and the quotient; divide \cref{thm:charpoly} by the quotient factor.
+\end{proof}
+C23b checks the corollary exactly at six points, with an exact basis of $\ker L$, including two random $S^\rho$. Consequences, for real $\xi$ and real $\pi'$: (a) the eigenvalues of $P(\xi)$ are $\pm|\xi|$, the quotient pair $\pm\pi'|\xi|$ \citep{DeRenzisPaper}, and the four $\pi'$-independent roots of $\det S(\cdot,\xi)$, which may coincide with the other factors; every root of $\det S(\cdot,\xi)$ is an eigenvalue of the restriction to $\ker L$; (b) for real $\xi$ and real $\pi'$, $P(\xi)$ has real spectrum if and only if $\det S(\cdot,\xi)$ has only real roots (the other two factors then have real roots); this is not a statement for complex $\xi$ or $\pi'$; (c) since $|\xi'(\tau)|=r$, combining with B09 identifies $\widehat Q$ with $\det S(\cdot,\xi')$ up to normalisation, so the B20 crossing condition $g=0$ is the condition that a constraint-cone root meets the light cone, consistent with C20 (whose $g$ has a single construction); (d) roots outside the light cone, found earlier in B26, are the real zeros of $\det S$ at timelike covectors. Under the frozen conventions, characteristic speeds are not signal speeds, and no causality claim is made.
+
+\paragraph{At the witness parameters (C22)} On the slice, for $\xi=(x,0,y,0)$, $\det S(r,x,0,y,0)$ is a constant multiple of $Q^2$ with $Q=1750347625\,r^2-349353481\,x^2-1807525225\,y^2$ \lab{EXACT-GEN}. The constraint-cone roots lie outside the light cone exactly for $(\xi_1^2+\xi_2^2)/|\xi|^2<(20/101)^2$. At the covector direction represented by $\xi^*$, the cone hypersurfaces $Q=0$ and $r^2=\xi\cdot\xi$ intersect transversally. Along the corresponding null ray the double constraint-cone root crosses the light-cone root; at the witness covector the symbol has the previously established Jordan chain. The double zero of $\det S$ on the null cone comes from the square $\det S\propto Q^2$, not from tangency (an earlier draft said ``tangent''; corrected after review). At a rational covector outside the light cone the eigenspace of the constraint-cone root lies in $\ker L$ and is semisimple \lab{EXACT, one point}. Whether a meeting of a constraint-cone root with a light-cone root is a Jordan block inside $\ker L$, as at $\xi^*$, or semisimple, is not settled by \cref{thm:charpoly}; it is the open question C26. By \cref{cor:kerL} the eigenvalue's algebraic multiplicity on $\ker L$ there is four plus the multiplicity of the $\det S$ root, which must be established at each point; the block sizes need the full rank sequence of the restricted operator.
+
+\paragraph{Benchmarks (C24, C25)} \lab{EXACT-GEN}. The same construction in flat four-dimensional space with minimal coupling and a general constant field gives $\det S(n)=\tfrac1{16}\bigl[9m^4\bigl(n^2+(2q/3m^2)^2(\tilde Fn)^2\bigr)\bigr]^2$, the factor of \citep{VeloZwanziger1969}, and $\det S^0=0$ for a pure magnetic field iff $q|B|=3m^2/2$, the threshold of \citep{DeserPascalutsaWaldron2000,KrawczykEtAl2026,SeetharamanPrabhakaranMathews1975}. These agree algebraically under the stated conventions; the comparison is a benchmark of the construction, not evidence about the present Pauli-coupled, curved, five-dimensional model. On the present background with $\lambda=0$, $\det S^0=0$ iff $q|b_1\pm b_2|=\tfrac43\bigl(m^2+\tfrac38(b_1^2+b_2^2)\bigr)$; without the Einstein-tensor term the right side is $\tfrac43m^2$. The curvature term shifts the threshold, qualitatively as in \citep{KrawczykEtAl2026}; no quantitative match is claimed.
+
+% =====================================================================
+\section{Scope and status}\label{sec:scope}
+
+\begin{center}
+\small
+\begin{tabular}{P{8.2cm}P{6.2cm}}
+\toprule
+Statement & Status \\
+\midrule
+Obstruction at the paper's witness (on the slice) & proved in \citep{DeRenzisPaper} (AI-reviewed) \\
+H3, H12, type $J_2\oplus3J_1$ at four off-slice points & CERTIFIED \\
+H11 at those points & EXACT (not CERTIFIED; shared model definition) \\
+H3, H12 near them; on intervals of charge; on an open set of $(\lambda,q)$ & DERIVED from EXACT inputs \\
+Whole witness curve: exceptions only at $d_0=0$ & NUM (candidates EXACT-GEN) \\
+Kronecker structure at the witness (\cref{prop:kron}) & EXACT; off-slice Jordan types NUM \\
+No admissible time covector at the witness (C13) & EXACT, eliminated system only \\
+DPW coefficient map (C17, C19) & EXACT-GEN \\
+$\det S(k(\tau))=g$ on the B20 ray (C20, C21) & EXACT-GEN \\
+Characteristic-polynomial factorisation (\cref{thm:charpoly}) & DERIVED + one EXACT-GEN step \\
+Restriction to $\ker L$ (\cref{cor:kerL}) & DERIVED, any constant $S^\rho$ (C23c EXACT-GEN); EXACT at 6 points (C23b) \\
+Constraint cone crosses the light cone along $\xi^*$ (C22); 4-D benchmark (C24, C25) & EXACT-GEN at stated points \\
+Jordan structure at cone mergers (C26) & open \\
+Interval sizes; singular-value checks (C7, C9--C11, C14); $g$-factor reading (context) & NUM \\
+Every algebraic reduction has the block at the witness and the four points (Lemma, \cref{sec:checks}) & DERIVED \\
+The Main Theorem for reductions other than the $\pi'$-family & not addressed \\
+Analytic hypotheses H6--H10 and the necessity lemma's proof at the new points & AI-reviewed only (no error found) \\
+The paper's Main Theorem off the slice & HYP \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Not addressed: which of existence, uniqueness or the bound fails; well-posedness with loss of derivatives, which a Jordan block does not exclude and which depends on the lower-order terms \citep{PapalloReall2017,IvriiPetkov1974}; other masses or backgrounds; formulations outside the algebraic reductions of \cref{sec:checks}, including those that keep $\psi_0$ or evolve the constraints, and the analytic Main Theorem for any reduction other than the $\pi'$-family; signal speeds and causality; any physical interpretation.
+
+\paragraph{Release status.} The results strengthen the exact pencil-level and constraint-level evidence, but the full off-slice Main Theorem, the physical interpretation and the analytic bridge remain unestablished. All review has been by AI systems; no human expert review is available to this project. All checks except C23b and C23c have been reproduced on the author's machine; the logs are archived with release B1 \citep{DeRenzisCerts}. Readers should assess each claim according to its label and stated verification method. The note has received AI review only; no human expert has reviewed it.
+
+\section*{Data and code availability}
+Certificates, the verifier and every check cited here (C1--C25, C23b, C23c and the H11 link), with Claude's run logs, are archived on Zenodo as release B1, \href{https://doi.org/10.5281/zenodo.24703483}{doi:10.5281/zenodo.24703483} \citep{DeRenzisCerts}; all releases: \href{https://doi.org/10.5281/zenodo.24645483}{doi:10.5281/zenodo.24645483}. The certificates of \cref{sec:points} are those of release B0, \href{https://doi.org/10.5281/zenodo.24645484}{doi:10.5281/zenodo.24645484}, unchanged in B1. The release also holds the author's reproduction logs for every check except C23b and C23c, which have been run by Claude only. Source: \url{https://github.com/samderenzis/rarita-schwinger-off-slice-certificates}.
+
+\section*{Acknowledgements}
+This work was carried out by the author with the AI systems Claude (Anthropic), as implementer, ChatGPT (OpenAI), as adversarial reviewer, and Perplexity, for literature checks. Every reviewer claim was checked against the source before any change; two claimed errors in \citep{DeRenzisPaper} were withdrawn by the reviewer after the rendered text was checked. No human expert has reviewed this work; any errors are the author's responsibility.
+
+\bibliographystyle{unsrtnat}
+\bibliography{refs}
+
+\end{document}

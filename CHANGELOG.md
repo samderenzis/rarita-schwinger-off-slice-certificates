@@ -1,5 +1,8 @@
 # Changelog
 
+## After release B1 (2026-11-30): second paper added (documentation only)
+- New folder `paper_persistence_note_v1_0/`: the second paper, version 1.0, as posted on rxiVerse 2612.0001 v1 (PDF byte-identical, SHA-256 87901eac...22dfec), its LaTeX source, the 0.8-to-1.0 edit record, Claude's check of the live B1 record, a README and SHA256SUMS. README: links to the paper (opening section, B1 section, Layout, Citation). CITATION.cff: the paper added under references. No code, certificate or check changed.
+
 ## After release B1 (2026-11-30): DOI added (documentation only)
 - Zenodo archived release B1: version DOI 10.5281/zenodo.24703483; the concept DOI 10.5281/zenodo.24645483 is unchanged and now resolves to B1. README: the Citation section gives the B1 DOI. CITATION.cff: the B1 DOI added to identifiers. No other file changed.
 

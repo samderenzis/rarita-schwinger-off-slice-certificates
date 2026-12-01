@@ -15,6 +15,8 @@ It continues two earlier repositories:
 - [rarita-schwinger-well-posedness](https://github.com/samderenzis/rarita-schwinger-well-posedness): the paper (release v1.0.11, paper version 2; also on rxiVerse: [2611.0051](https://rxiverse.org/abs/2611.0051)), with the obstruction proved at one exact point **on** the Pauli slice. Unchanged by this work.
 - [rarita-schwinger-off-slice](https://github.com/samderenzis/rarita-schwinger-off-slice): the exploratory off-slice continuation (snapshot of 2026-11-25). This repository checks its inputs against that snapshot by hash and does not modify it.
 
+The second paper, written up from release B1, is in [`paper_persistence_note_v1_0/`](paper_persistence_note_v1_0/) and on rxiVerse: [2612.0001](https://rxiverse.org/abs/2612.0001) (*The charged spin-3/2 Jordan-block obstruction off the Pauli slice: exact points, whole curves and an open parameter set*, version 1.0, AI review only).
+
 Internally this is the GEN43 project, Track B, Stage B, revision **B6.6.1** (package `0.7.8-stageB-B6.6.1`, verifier `gen43-mv/0.7.3-B6.6`), plus the **Stage B0** add-on (package `0.8.0-stageB-B0`, checker `gen43-mv-b0/0.8.0`; see [Stage B0](#stage-b0-pointwise-hypotheses-of-theorem-44)) and the exploratory **B1** checks (package `0.9.0-B1`; see [B1](#b1-persistence-and-the-secondary-constraint-exploratory)). B0 and B1 add new files only; no B6.6.1 or B0 file was changed.
 
 ## What it shows
@@ -114,7 +116,8 @@ exploratory standard-library script), **DERIVED**, **NUM**, **HYP**.
 Files: `B1_persistence_checks/` (C1–C3, C5–C7), `B1_h11_and_limits/` (C4, H11-LINK, C8–C16), `B1_constraint_cone/`
 (C17–C25, C23b, C23c; with its own README), `notes_B1_2026-11-29/` (correction note, persistence drafts, review record and
 replies, round responses, the C23 proof, errata) and `reference_outputs/owner_run_B1_2026-11-29/` (owner logs). The paper
-is also on rxiVerse: [2611.0051](https://rxiverse.org/abs/2611.0051) (version 2, the same PDF as on Zenodo).
+is also on rxiVerse: [2611.0051](https://rxiverse.org/abs/2611.0051) (version 2, the same PDF as on Zenodo). The B1 results are written up
+as the second paper, rxiVerse [2612.0001](https://rxiverse.org/abs/2612.0001); PDF and source in `paper_persistence_note_v1_0/`.
 
 ## Verdict meanings
 
@@ -196,6 +199,7 @@ python tools\mutation_scan.py --workers 10
 | q-free audits of the paper's checks (H2, H4, H11; exploratory) | `B6_audit_q_free/`, `B0_audit_h11_symbolic/` |
 | B1 exploratory checks (persistence, H11 link, Kronecker structure, secondary-constraint matrix) | `B1_persistence_checks/`, `B1_h11_and_limits/`, `B1_constraint_cone/` |
 | B1 notes, review rounds, proofs, errata; owner logs | `notes_B1_2026-11-29/`, `reference_outputs/owner_run_B1_2026-11-29/` |
+| Second paper (rxiVerse 2612.0001): PDF, LaTeX source, edit record | `paper_persistence_note_v1_0/` |
 | Stage-specific READMEs | `README_STAGE_B.md`, `README_STAGE_A.md` |
 
 ## Ground rules
@@ -212,6 +216,8 @@ The code is under the [MIT License](LICENSE). Written material (reports, notes, 
 ## Citation
 
 Archived on Zenodo. Concept DOI (all versions; resolves to the latest): [10.5281/zenodo.24645483](https://doi.org/10.5281/zenodo.24645483). Release B0: [10.5281/zenodo.24645484](https://doi.org/10.5281/zenodo.24645484). Release B1: [10.5281/zenodo.24703483](https://doi.org/10.5281/zenodo.24703483). Release B6.6.1 was published before the Zenodo archive was enabled and has no DOI. See also [`CITATION.cff`](CITATION.cff).
+
+Papers: S. DeRenzis, *A Jordan-block obstruction to L² well-posedness for charged spin-3/2 fields*, rxiVerse [2611.0051](https://rxiverse.org/abs/2611.0051) (2026); S. DeRenzis, *The charged spin-3/2 Jordan-block obstruction off the Pauli slice: exact points, whole curves and an open parameter set*, rxiVerse [2612.0001](https://rxiverse.org/abs/2612.0001) (2026). Both are AI-collaborative and have AI review only.
 
 ## Contact
 

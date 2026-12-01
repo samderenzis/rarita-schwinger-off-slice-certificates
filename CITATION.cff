@@ -53,3 +53,11 @@ references:
     year: 2026
     url: "https://rxiverse.org/abs/2611.0051"
     notes: "Paper version 2 on rxiVerse (2611.0051); same PDF as Zenodo doi:10.5281/zenodo.24413647"
+  - type: article
+    title: "The charged spin-3/2 Jordan-block obstruction off the Pauli slice: exact points, whole curves and an open parameter set"
+    authors:
+      - family-names: "DeRenzis"
+        given-names: "Sam"
+    year: 2026
+    url: "https://rxiverse.org/abs/2612.0001"
+    notes: "Version 1.0 on rxiVerse (2612.0001 v1); written up from release B1; PDF and source in paper_persistence_note_v1_0/. AI review only."
