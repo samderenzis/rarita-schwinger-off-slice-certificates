@@ -1,7 +1,7 @@
 # rarita-schwinger-off-slice-certificates
 
 ![Status](https://img.shields.io/badge/status-AI--reviewed_·_not_human--verified-yellow?style=flat-square)
-![Release](https://img.shields.io/badge/release-B1-blue?style=flat-square)
+![Release](https://img.shields.io/badge/release-P3--S1-blue?style=flat-square)
 [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24645483-blue?style=flat-square)](https://doi.org/10.5281/zenodo.24645483)
 
 > **This is AI-collaborative work. It was built by Claude (Anthropic) under the owner's direction, and reviewed by two other AI systems (ChatGPT and Perplexity). No human expert has verified it.** Passing the checks below shows that the stated exact claims are certified by the included verifier. It does not establish anything beyond those claims.

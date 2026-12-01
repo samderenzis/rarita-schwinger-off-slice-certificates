@@ -1,6 +1,8 @@
 # Changelog
 
-## Unreleased (2026-12-01): Paper 3, Phase 1 (new files only)
+## Release P3-S1 (package 0.10.0-P3S1), 2026-12-01: Paper 3, Phase 1 (new files only)
+Release preparation (documentation only): CITATION.cff version 0.10.0-P3S1, date and one abstract sentence; README release badge. The contents below were added in commit 1e0de81; nothing else changed.
+
 No certificate, verifier, B0 or B1 file, test or reference output changed; every earlier hash in `SHA256SUMS.txt` is unchanged except README.md, CHANGELOG.md and .gitignore.
 - New: `P3_phase1/` with two pre-registered computations, each with its pre-registration, results record, runner, reference outputs, the owner's console log (paths redacted) and every ChatGPT/Perplexity reply:
   - `C26/`: the Jordan structure on the whole crossing curve at the witness coupling (L3/L3b proofs, grid of 127 points, L5 exact elimination with an independent SymPy checker and an independent candidate generation). Runner 1.3.0.

@@ -19,8 +19,8 @@ identifiers:
     description: "Zenodo DOI of release B1"
 repository-code: "https://github.com/samderenzis/rarita-schwinger-off-slice-certificates"
 license: MIT
-version: "0.9.0-B1"
-date-released: "2026-11-30"
+version: "0.10.0-P3S1"
+date-released: "2026-12-01"
 keywords:
   - mathematical physics
   - Rarita-Schwinger
@@ -29,7 +29,7 @@ keywords:
   - Jordan block
   - exact arithmetic
   - certificates
-abstract: "Exact-arithmetic certificates, an independent standard-library verifier, and verifier self-tests (planted bugs, mutation scan) for the principal symbol of the charged, Pauli-coupled massive Rarita-Schwinger G-5 model off the Pauli slice. Certified: all characteristic roots real on boxes covering about 97.5% of the region C0 for mu in [0.10, 0.17]; Jordan type J2 + 3J1 (not diagonalizable) at 4 off-slice light-cone crossings; a closed form for det S0; and (Stage B0) at the same 4 points det S0 != 0 and an explicit Jordan chain, two hypotheses of the paper's Theorem 4.4. Release B1 adds exploratory, AI-reviewed checks: persistence of these hypotheses near the four points, the Kronecker structure of the constrained pencil, and a characteristic-polynomial factorisation through the secondary-constraint matrix. Whether Theorem 4.4 extends off the slice is a hypothesis, not shown: its analytic hypotheses are not machine-checked. AI-collaborative: built with Claude (Anthropic) under the owner's direction, reviewed by ChatGPT and Perplexity; not human-verified."
+abstract: "Exact-arithmetic certificates, an independent standard-library verifier, and verifier self-tests (planted bugs, mutation scan) for the principal symbol of the charged, Pauli-coupled massive Rarita-Schwinger G-5 model off the Pauli slice. Certified: all characteristic roots real on boxes covering about 97.5% of the region C0 for mu in [0.10, 0.17]; Jordan type J2 + 3J1 (not diagonalizable) at 4 off-slice light-cone crossings; a closed form for det S0; and (Stage B0) at the same 4 points det S0 != 0 and an explicit Jordan chain, two hypotheses of the paper's Theorem 4.4. Release B1 adds exploratory, AI-reviewed checks: persistence of these hypotheses near the four points, the Kronecker structure of the constrained pencil, and a characteristic-polynomial factorisation through the secondary-constraint matrix. Release P3-S1 adds Paper 3, Phase 1 (pre-registered, exact, AI-reviewed only): at the witness coupling, every simple crossing on the whole real crossing curve (d0 != 0, |tau| < 1) is J2 + 3J1 and the triple crossings are J3 + 3J1; at each of 37 sampled couplings every classified simple crossing is also J2 + 3J1; nothing is claimed between the sampled couplings. Whether Theorem 4.4 extends off the slice is a hypothesis, not shown: its analytic hypotheses are not machine-checked. AI-collaborative: built with Claude (Anthropic) under the owner's direction, reviewed by ChatGPT and Perplexity; not human-verified."
 references:
   - type: software
     title: "rarita-schwinger-well-posedness"
