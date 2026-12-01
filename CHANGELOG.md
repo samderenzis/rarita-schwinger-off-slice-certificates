@@ -1,5 +1,8 @@
 # Changelog
 
+## After release P3-S1 (2026-12-01): DOI added (documentation only)
+- Zenodo archived release P3-S1: version DOI 10.5281/zenodo.24732872; the concept DOI 10.5281/zenodo.24645483 is unchanged and now resolves to P3-S1. README: the Citation section gives the P3-S1 DOI. CITATION.cff: the P3-S1 DOI added to identifiers. No other file changed.
+
 ## Release P3-S1 (package 0.10.0-P3S1), 2026-12-01: Paper 3, Phase 1 (new files only)
 Release preparation (documentation only): CITATION.cff version 0.10.0-P3S1, date and one abstract sentence; README release badge. The contents below were added in commit 1e0de81; nothing else changed.
 
