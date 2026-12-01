@@ -20,3 +20,6 @@ venv/
 # OS files
 .DS_Store
 Thumbs.db
+# outputs of the Paper 3 runners when run from the repository root
+/out_c26/
+/out_sweep/

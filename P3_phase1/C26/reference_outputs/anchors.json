@@ -1,0 +1,1000 @@
+{
+ "anchors": [
+  {
+   "point": {
+    "kind": "CROSSING",
+    "set": "anchor",
+    "w": "823/47648",
+    "tau": "1/10",
+    "p": [
+     "0",
+     "1"
+    ],
+    "interval": [
+     "0",
+     "0"
+    ],
+    "name": "witness B22",
+    "id_hash": "1678a9a4e069fbcf7d4c291e377f057c98536a2f8ad21b62bacfe0db776b0ea1",
+    "certified_ranks": [
+     12,
+     8,
+     6,
+     6
+    ]
+   },
+   "validation": [
+    [
+     "C4/N4 identity hash",
+     true
+    ],
+    [
+     "B20 g equals Qhat(r) from the verifier's middle block",
+     true
+    ],
+    [
+     "B20 certificate hash pinned",
+     true
+    ],
+    [
+     "C1 p irreducible over Q",
+     true
+    ],
+    [
+     "C1 isolating interval (Sturm count 1)",
+     true
+    ],
+    [
+     "C2 g(w, theta, tau) = 0",
+     true
+    ],
+    [
+     "C3 d0 != 0",
+     true
+    ]
+   ],
+   "valid": true,
+   "m_Q": 2,
+   "E2": {
+    "ranks_plus_r": [
+     12,
+     8,
+     6,
+     6
+    ],
+    "ranks_minus_r": [
+     12,
+     8,
+     6,
+     6
+    ],
+    "shift_plus": "101/100",
+    "shift_minus": "-101/100",
+    "sign_check": true,
+    "l3": {
+     "block_pattern_ok": true,
+     "dimker_B00": 2,
+     "dimker_B22": 2,
+     "algmult_B00": 2,
+     "algmult_B22": 2,
+     "hyp_a": true,
+     "m_mid": 2,
+     "verify_left_null": true,
+     "verify_right_null": true,
+     "verify_outer_kernels": true,
+     "LambdaV_invertible": true,
+     "rank_K": 2,
+     "N_D_zero": true,
+     "case": "m=2",
+     "pred_type": [
+      2,
+      2,
+      1,
+      1
+     ],
+     "applicable": true
+    },
+    "type_plus_r": "2J2+2J1",
+    "alg_mult_plus_r": 6
+   },
+   "L2_ok": true,
+   "L3_pred_type": "2J2+2J1",
+   "L3_consistent": true,
+   "l3_m_mid_equals_m_Q": true,
+   "t_E2": 0.1,
+   "E1": {
+    "checks": [
+     [
+      "rank L = 4",
+      true
+     ],
+     [
+      "B is 16x12",
+      true
+     ],
+     [
+      "L B = 0 (exact)",
+      true
+     ],
+     [
+      "rank B = 12",
+      true
+     ],
+     [
+      "12 pivot rows found",
+      true
+     ],
+     [
+      "P B = B T exactly (16x12)",
+      true
+     ],
+     [
+      "T is 12x12",
+      true
+     ],
+     [
+      "d0 != 0 at the point",
+      true
+     ]
+    ],
+    "ranks_plus_r": [
+     12,
+     8,
+     6,
+     6
+    ],
+    "ranks_minus_r": [
+     12,
+     8,
+     6,
+     6
+    ]
+   },
+   "E1_agrees_E2": true,
+   "t_E1": 1.6,
+   "E3": {
+    "smallest6_at_delta": [
+     [
+      "5.3296e-20",
+      "5.3296e-20",
+      "9.8232e-11",
+      "9.8232e-11",
+      "0.16215",
+      "0.16215"
+     ],
+     [
+      "5.3296e-30",
+      "5.3296e-30",
+      "9.8232e-16",
+      "9.8232e-16",
+      "0.16215",
+      "0.16215"
+     ],
+     [
+      "5.3296e-40",
+      "5.3296e-40",
+      "9.8232e-21",
+      "9.8232e-21",
+      "0.16215",
+      "0.16215"
+     ]
+    ],
+    "slopes": [
+     2.0,
+     2.0,
+     1.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    "blocks_read": [
+     2,
+     2,
+     1,
+     1
+    ],
+    "label": "NUM"
+   },
+   "X1_ok": true
+  },
+  {
+   "point": {
+    "kind": "CROSSING",
+    "set": "anchor",
+    "w": "823/47648",
+    "tau": "11/100",
+    "p": [
+     "1959525708696360000/545374339788747847921",
+     "0",
+     "-163723825249/93413004644",
+     "0",
+     "1"
+    ],
+    "interval": [
+     "22651673559/500000000000",
+     "45303347119/1000000000000"
+    ],
+    "name": "G5-B36-offslice-crossing-tau=11_100-eps-approx-0.3447",
+    "id_hash": "f2f670efc7a1e926090f187fab084b9acda039f3e482e0c4d688aaa4ff494fdb",
+    "certified_ranks": [
+     12,
+     8,
+     7,
+     7
+    ]
+   },
+   "validation": [
+    [
+     "C4/N4 identity hash",
+     true
+    ],
+    [
+     "B20 g equals Qhat(r) from the verifier's middle block",
+     true
+    ],
+    [
+     "B20 certificate hash pinned",
+     true
+    ],
+    [
+     "C1 p irreducible over Q",
+     true
+    ],
+    [
+     "C1 isolating interval (Sturm count 1)",
+     true
+    ],
+    [
+     "C2 g(w, theta, tau) = 0",
+     true
+    ],
+    [
+     "C3 d0 != 0",
+     true
+    ]
+   ],
+   "valid": true,
+   "m_Q": 1,
+   "E2": {
+    "ranks_plus_r": [
+     12,
+     8,
+     7,
+     7
+    ],
+    "ranks_minus_r": [
+     12,
+     8,
+     7,
+     7
+    ],
+    "shift_plus": "10121/10000",
+    "shift_minus": "-10121/10000",
+    "sign_check": true,
+    "l3": {
+     "block_pattern_ok": true,
+     "dimker_B00": 2,
+     "dimker_B22": 2,
+     "algmult_B00": 2,
+     "algmult_B22": 2,
+     "hyp_a": true,
+     "m_mid": 1,
+     "verify_left_null": true,
+     "verify_right_null": true,
+     "verify_outer_kernels": true,
+     "LambdaV_invertible": true,
+     "rank_K": 1,
+     "c_zero": false,
+     "case": "m=1",
+     "pred_type": [
+      2,
+      1,
+      1,
+      1
+     ],
+     "applicable": true
+    },
+    "type_plus_r": "J2+3J1",
+    "alg_mult_plus_r": 5
+   },
+   "L2_ok": true,
+   "L3_pred_type": "J2+3J1",
+   "L3_consistent": true,
+   "l3_m_mid_equals_m_Q": true,
+   "t_E2": 1.1,
+   "E1": {
+    "checks": [
+     [
+      "rank L = 4",
+      true
+     ],
+     [
+      "B is 16x12",
+      true
+     ],
+     [
+      "L B = 0 (exact)",
+      true
+     ],
+     [
+      "rank B = 12",
+      true
+     ],
+     [
+      "12 pivot rows found",
+      true
+     ],
+     [
+      "P B = B T exactly (16x12)",
+      true
+     ],
+     [
+      "T is 12x12",
+      true
+     ],
+     [
+      "d0 != 0 at the point",
+      true
+     ]
+    ],
+    "ranks_plus_r": [
+     12,
+     8,
+     7,
+     7
+    ],
+    "ranks_minus_r": [
+     12,
+     8,
+     7,
+     7
+    ]
+   },
+   "E1_agrees_E2": true,
+   "t_E1": 1.8,
+   "E3": {
+    "smallest6_at_delta": [
+     [
+      "5.0629e-20",
+      "3.4722e-12",
+      "9.7995e-11",
+      "9.8211e-11",
+      "0.1592",
+      "0.18414"
+     ],
+     [
+      "5.0629e-30",
+      "3.4722e-17",
+      "9.7995e-16",
+      "9.8211e-16",
+      "0.1592",
+      "0.18414"
+     ],
+     [
+      "5.0629e-40",
+      "3.4722e-22",
+      "9.7995e-21",
+      "9.8211e-21",
+      "0.1592",
+      "0.18414"
+     ]
+    ],
+    "slopes": [
+     2.0,
+     1.0,
+     1.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    "blocks_read": [
+     2,
+     1,
+     1,
+     1
+    ],
+    "label": "NUM"
+   },
+   "X1_ok": true
+  },
+  {
+   "point": {
+    "kind": "CROSSING",
+    "set": "anchor",
+    "w": "823/47648",
+    "tau": "1/10",
+    "p": [
+     "-10201/5956",
+     "0",
+     "1"
+    ],
+    "interval": [
+     "261742366627/200000000000",
+     "81794489571/62500000000"
+    ],
+    "name": "G5-B36-offslice-crossing-tau=1_10-eps-approx-9.9579",
+    "id_hash": "13209bfc62399118e45fd3513578f03ae0d95eedb517049e60bc8062c3756ed5",
+    "certified_ranks": [
+     12,
+     8,
+     7,
+     7
+    ]
+   },
+   "validation": [
+    [
+     "C4/N4 identity hash",
+     true
+    ],
+    [
+     "B20 g equals Qhat(r) from the verifier's middle block",
+     true
+    ],
+    [
+     "B20 certificate hash pinned",
+     true
+    ],
+    [
+     "C1 p irreducible over Q",
+     true
+    ],
+    [
+     "C1 isolating interval (Sturm count 1)",
+     true
+    ],
+    [
+     "C2 g(w, theta, tau) = 0",
+     true
+    ],
+    [
+     "C3 d0 != 0",
+     true
+    ]
+   ],
+   "valid": true,
+   "m_Q": 1,
+   "E2": {
+    "ranks_plus_r": [
+     12,
+     8,
+     7,
+     7
+    ],
+    "ranks_minus_r": [
+     12,
+     8,
+     7,
+     7
+    ],
+    "shift_plus": "101/100",
+    "shift_minus": "-101/100",
+    "sign_check": true,
+    "l3": {
+     "block_pattern_ok": true,
+     "dimker_B00": 2,
+     "dimker_B22": 2,
+     "algmult_B00": 2,
+     "algmult_B22": 2,
+     "hyp_a": true,
+     "m_mid": 1,
+     "verify_left_null": true,
+     "verify_right_null": true,
+     "verify_outer_kernels": true,
+     "LambdaV_invertible": true,
+     "rank_K": 1,
+     "c_zero": false,
+     "case": "m=1",
+     "pred_type": [
+      2,
+      1,
+      1,
+      1
+     ],
+     "applicable": true
+    },
+    "type_plus_r": "J2+3J1",
+    "alg_mult_plus_r": 5
+   },
+   "L2_ok": true,
+   "L3_pred_type": "J2+3J1",
+   "L3_consistent": true,
+   "l3_m_mid_equals_m_Q": true,
+   "t_E2": 0.2,
+   "E1": {
+    "checks": [
+     [
+      "rank L = 4",
+      true
+     ],
+     [
+      "B is 16x12",
+      true
+     ],
+     [
+      "L B = 0 (exact)",
+      true
+     ],
+     [
+      "rank B = 12",
+      true
+     ],
+     [
+      "12 pivot rows found",
+      true
+     ],
+     [
+      "P B = B T exactly (16x12)",
+      true
+     ],
+     [
+      "T is 12x12",
+      true
+     ],
+     [
+      "d0 != 0 at the point",
+      true
+     ]
+    ],
+    "ranks_plus_r": [
+     12,
+     8,
+     7,
+     7
+    ],
+    "ranks_minus_r": [
+     12,
+     8,
+     7,
+     7
+    ]
+   },
+   "E1_agrees_E2": true,
+   "t_E1": 0.1,
+   "E3": {
+    "smallest6_at_delta": [
+     [
+      "1.8264e-20",
+      "2.6791e-11",
+      "9.4958e-11",
+      "9.8373e-11",
+      "0.30124",
+      "0.70292"
+     ],
+     [
+      "1.8264e-30",
+      "2.6791e-16",
+      "9.4958e-16",
+      "9.8373e-16",
+      "0.30124",
+      "0.70292"
+     ],
+     [
+      "1.8264e-40",
+      "2.6791e-21",
+      "9.4958e-21",
+      "9.8373e-21",
+      "0.30124",
+      "0.70292"
+     ]
+    ],
+    "slopes": [
+     2.0,
+     1.0,
+     1.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    "blocks_read": [
+     2,
+     1,
+     1,
+     1
+    ],
+    "label": "NUM"
+   },
+   "X1_ok": true
+  },
+  {
+   "point": {
+    "kind": "CROSSING",
+    "set": "anchor",
+    "w": "823/47648",
+    "tau": "1/20",
+    "p": [
+     "63996800040000/824914279985041",
+     "0",
+     "-175434289/114885284",
+     "0",
+     "1"
+    ],
+    "interval": [
+     "9175375873/40000000000",
+     "114692198413/500000000000"
+    ],
+    "name": "G5-B36-offslice-crossing-tau=1_20-eps-approx-1.7454",
+    "id_hash": "74f7195e5fbf5ed1fd099d929f8bded8853daa62c52e7f8917aac0922e68c0e9",
+    "certified_ranks": [
+     12,
+     8,
+     7,
+     7
+    ]
+   },
+   "validation": [
+    [
+     "C4/N4 identity hash",
+     true
+    ],
+    [
+     "B20 g equals Qhat(r) from the verifier's middle block",
+     true
+    ],
+    [
+     "B20 certificate hash pinned",
+     true
+    ],
+    [
+     "C1 p irreducible over Q",
+     true
+    ],
+    [
+     "C1 isolating interval (Sturm count 1)",
+     true
+    ],
+    [
+     "C2 g(w, theta, tau) = 0",
+     true
+    ],
+    [
+     "C3 d0 != 0",
+     true
+    ]
+   ],
+   "valid": true,
+   "m_Q": 1,
+   "E2": {
+    "ranks_plus_r": [
+     12,
+     8,
+     7,
+     7
+    ],
+    "ranks_minus_r": [
+     12,
+     8,
+     7,
+     7
+    ],
+    "shift_plus": "401/400",
+    "shift_minus": "-401/400",
+    "sign_check": true,
+    "l3": {
+     "block_pattern_ok": true,
+     "dimker_B00": 2,
+     "dimker_B22": 2,
+     "algmult_B00": 2,
+     "algmult_B22": 2,
+     "hyp_a": true,
+     "m_mid": 1,
+     "verify_left_null": true,
+     "verify_right_null": true,
+     "verify_outer_kernels": true,
+     "LambdaV_invertible": true,
+     "rank_K": 1,
+     "c_zero": false,
+     "case": "m=1",
+     "pred_type": [
+      2,
+      1,
+      1,
+      1
+     ],
+     "applicable": true
+    },
+    "type_plus_r": "J2+3J1",
+    "alg_mult_plus_r": 5
+   },
+   "L2_ok": true,
+   "L3_pred_type": "J2+3J1",
+   "L3_consistent": true,
+   "l3_m_mid_equals_m_Q": true,
+   "t_E2": 0.8,
+   "E1": {
+    "checks": [
+     [
+      "rank L = 4",
+      true
+     ],
+     [
+      "B is 16x12",
+      true
+     ],
+     [
+      "L B = 0 (exact)",
+      true
+     ],
+     [
+      "rank B = 12",
+      true
+     ],
+     [
+      "12 pivot rows found",
+      true
+     ],
+     [
+      "P B = B T exactly (16x12)",
+      true
+     ],
+     [
+      "T is 12x12",
+      true
+     ],
+     [
+      "d0 != 0 at the point",
+      true
+     ]
+    ],
+    "ranks_plus_r": [
+     12,
+     8,
+     7,
+     7
+    ],
+    "ranks_minus_r": [
+     12,
+     8,
+     7,
+     7
+    ]
+   },
+   "E1_agrees_E2": true,
+   "t_E1": 0.1,
+   "E3": {
+    "smallest6_at_delta": [
+     [
+      "7.587e-20",
+      "2.4531e-11",
+      "9.7978e-11",
+      "9.9446e-11",
+      "0.04863",
+      "0.17695"
+     ],
+     [
+      "7.587e-30",
+      "2.4531e-16",
+      "9.7978e-16",
+      "9.9446e-16",
+      "0.04863",
+      "0.17695"
+     ],
+     [
+      "7.587e-40",
+      "2.4531e-21",
+      "9.7978e-21",
+      "9.9446e-21",
+      "0.04863",
+      "0.17695"
+     ]
+    ],
+    "slopes": [
+     2.0,
+     1.0,
+     1.0,
+     1.0,
+     -0.0,
+     0.0
+    ],
+    "blocks_read": [
+     2,
+     1,
+     1,
+     1
+    ],
+    "label": "NUM"
+   },
+   "X1_ok": true
+  },
+  {
+   "point": {
+    "kind": "CROSSING",
+    "set": "anchor",
+    "w": "823/47648",
+    "tau": "9/100",
+    "p": [
+     "129938947332667560000/36068402062380514590241",
+     "0",
+     "-1270704931161/759667317316",
+     "0",
+     "1"
+    ],
+    "interval": [
+     "46438236367/1000000000000",
+     "2902389773/62500000000"
+    ],
+    "name": "G5-B36-offslice-crossing-tau=9_100-eps-approx-0.3533",
+    "id_hash": "989094023859a4db9343c027ae719d18a1e414e09a345643b604afbf3db3bf81",
+    "certified_ranks": [
+     12,
+     8,
+     7,
+     7
+    ]
+   },
+   "validation": [
+    [
+     "C4/N4 identity hash",
+     true
+    ],
+    [
+     "B20 g equals Qhat(r) from the verifier's middle block",
+     true
+    ],
+    [
+     "B20 certificate hash pinned",
+     true
+    ],
+    [
+     "C1 p irreducible over Q",
+     true
+    ],
+    [
+     "C1 isolating interval (Sturm count 1)",
+     true
+    ],
+    [
+     "C2 g(w, theta, tau) = 0",
+     true
+    ],
+    [
+     "C3 d0 != 0",
+     true
+    ]
+   ],
+   "valid": true,
+   "m_Q": 1,
+   "E2": {
+    "ranks_plus_r": [
+     12,
+     8,
+     7,
+     7
+    ],
+    "ranks_minus_r": [
+     12,
+     8,
+     7,
+     7
+    ],
+    "shift_plus": "10081/10000",
+    "shift_minus": "-10081/10000",
+    "sign_check": true,
+    "l3": {
+     "block_pattern_ok": true,
+     "dimker_B00": 2,
+     "dimker_B22": 2,
+     "algmult_B00": 2,
+     "algmult_B22": 2,
+     "hyp_a": true,
+     "m_mid": 1,
+     "verify_left_null": true,
+     "verify_right_null": true,
+     "verify_outer_kernels": true,
+     "LambdaV_invertible": true,
+     "rank_K": 1,
+     "c_zero": false,
+     "case": "m=1",
+     "pred_type": [
+      2,
+      1,
+      1,
+      1
+     ],
+     "applicable": true
+    },
+    "type_plus_r": "J2+3J1",
+    "alg_mult_plus_r": 5
+   },
+   "L2_ok": true,
+   "L3_pred_type": "J2+3J1",
+   "L3_consistent": true,
+   "l3_m_mid_equals_m_Q": true,
+   "t_E2": 1.0,
+   "E1": {
+    "checks": [
+     [
+      "rank L = 4",
+      true
+     ],
+     [
+      "B is 16x12",
+      true
+     ],
+     [
+      "L B = 0 (exact)",
+      true
+     ],
+     [
+      "rank B = 12",
+      true
+     ],
+     [
+      "12 pivot rows found",
+      true
+     ],
+     [
+      "P B = B T exactly (16x12)",
+      true
+     ],
+     [
+      "T is 12x12",
+      true
+     ],
+     [
+      "d0 != 0 at the point",
+      true
+     ]
+    ],
+    "ranks_plus_r": [
+     12,
+     8,
+     7,
+     7
+    ],
+    "ranks_minus_r": [
+     12,
+     8,
+     7,
+     7
+    ]
+   },
+   "E1_agrees_E2": true,
+   "t_E1": 1.7,
+   "E3": {
+    "smallest6_at_delta": [
+     [
+      "5.6285e-20",
+      "3.4662e-12",
+      "9.8269e-11",
+      "9.848e-11",
+      "0.13964",
+      "0.16526"
+     ],
+     [
+      "5.6285e-30",
+      "3.4662e-17",
+      "9.8269e-16",
+      "9.848e-16",
+      "0.13964",
+      "0.16526"
+     ],
+     [
+      "5.6285e-40",
+      "3.4662e-22",
+      "9.8269e-21",
+      "9.848e-21",
+      "0.13964",
+      "0.16526"
+     ]
+    ],
+    "slopes": [
+     2.0,
+     1.0,
+     1.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    "blocks_read": [
+     2,
+     1,
+     1,
+     1
+    ],
+    "label": "NUM"
+   },
+   "X1_ok": true
+  }
+ ],
+ "PASS": true
+}

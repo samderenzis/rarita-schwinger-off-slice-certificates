@@ -17,7 +17,9 @@ It continues two earlier repositories:
 
 The second paper, written up from release B1, is in [`paper_persistence_note_v1_0/`](paper_persistence_note_v1_0/) and on rxiVerse: [2612.0001](https://rxiverse.org/abs/2612.0001) (*The charged spin-3/2 Jordan-block obstruction off the Pauli slice: exact points, whole curves and an open parameter set*, version 1.0, AI review only).
 
-Internally this is the GEN43 project, Track B, Stage B, revision **B6.6.1** (package `0.7.8-stageB-B6.6.1`, verifier `gen43-mv/0.7.3-B6.6`), plus the **Stage B0** add-on (package `0.8.0-stageB-B0`, checker `gen43-mv-b0/0.8.0`; see [Stage B0](#stage-b0-pointwise-hypotheses-of-theorem-44)) and the exploratory **B1** checks (package `0.9.0-B1`; see [B1](#b1-persistence-and-the-secondary-constraint-exploratory)). B0 and B1 add new files only; no B6.6.1 or B0 file was changed.
+The pre-registered **Paper 3, Phase 1** work (C26: the Jordan structure on the whole crossing curve; S1: a sweep over 37 couplings) is in [`P3_phase1/`](P3_phase1/); see [Paper 3, Phase 1](#paper-3-phase-1-c26-and-the-s1-coupling-sweep).
+
+Internally this is the GEN43 project, Track B, Stage B, revision **B6.6.1** (package `0.7.8-stageB-B6.6.1`, verifier `gen43-mv/0.7.3-B6.6`), plus the **Stage B0** add-on (package `0.8.0-stageB-B0`, checker `gen43-mv-b0/0.8.0`; see [Stage B0](#stage-b0-pointwise-hypotheses-of-theorem-44)) and the exploratory **B1** checks (package `0.9.0-B1`; see [B1](#b1-persistence-and-the-secondary-constraint-exploratory)). B0 and B1 add new files only; no B6.6.1 or B0 file was changed. Paper 3, Phase 1 (C26 runner 1.3.0, gen43-sweep 1.0.0) also adds new files only.
 
 ## What it shows
 
@@ -35,6 +37,7 @@ Status labels:
 | τ = 0 double roots (B37) and zero-speed points (B41) are semisimple **at the 3 + 3 certified points** (not over whole surfaces). | EXACT at points |
 | det S⁰ = ∏ over σ₀, σ₁₂ = ±1 of [s + i(σ₀g + σ₁₂c₁₂ + σ₀σ₁₂c₃₄)], independent of τ; all 35 B6 strip bounds lie inside C₀. Confirmed by a blind derivation from a second AI model family and by an independent re-implementation (see the review record). | EXACT |
 | **Stage B0:** at the same 4 off-slice crossings, det S⁰ ≠ 0 (H3) and an explicit Jordan chain v → w with (P − r)v = 0, (P − r)w = v, v ≠ 0 (H12); dims ker Bʲ = (4, 5, 5) and multiplicity 5 at π′ = 1/2, the same J₂ ⊕ 3J₁ type that B36 found on ker L; the same chain at π′ ∈ {0, 1/3, 1/2, 1} | EXACT at 4 points (B42–B45) |
+| **Paper 3, Phase 1:** on the whole crossing curve (d₀ ≠ 0, \|τ\| < 1) at the witness coupling and at each of 37 sampled couplings μ ∈ [0.100, 0.170], no simple-root crossing is semisimple (all J₂ ⊕ 3J₁); every off-slice m_Q ≥ 2 point is J₃ ⊕ 3J₁; the slice node is J₂ ⊕ J₂ ⊕ 2J₁ where it exists. See [Paper 3, Phase 1](#paper-3-phase-1-c26-and-the-s1-coupling-sweep) | EXACT-GEN at the sampled couplings only (AI review only) |
 | The paper's Theorem 4.4 extends off the slice | **HYP** (not shown). At the 4 points every point-specific and machine-checkable hypothesis is now covered (H2, H4, H11 with q free; H3, H12 by B0); the analytic hypotheses, notably H8, and the theorem's proof are not machine-checked. See [`GEN43_THM44_HYPOTHESIS_STATUS_2026-11-29_0100.md`](GEN43_THM44_HYPOTHESIS_STATUS_2026-11-29_0100.md) |
 
 The γ-matrix identity det[γ^μ(a_μ + γ⁵b_μ)] = (a+b)²(a−b)² used in the det S⁰ argument is due to Deser and Waldron (hep-th/0112182, §2.1). It is also used in arXiv:2606.17139, eqs. 14–16.
@@ -55,7 +58,7 @@ All three repositories describe the same object. The paper's witness covector ξ
 | Thresholds ε_L ≈ 2.6674, ε_U ≈ 6.2912 | B29: ε_L = 2.667449016, ε_U = 6.291211595 | exact |
 | Theorem J: J₂ ⊕ 3J₁ at both split crossings for 0 < \|ε\| ≤ ε_L / ε_U | B36 at three points inside those ranges (ε ≈ 0.3447, 0.3533, 1.7454) | exact at those points |
 | No real crossing for ε_U < \|ε\| < ≈ 8.746 (exploratory there) | none of the 40 sampled crossings falls there | consistent (numerical) |
-| Triple crossings at ε ≈ 10.133, 10.397, type J₃ ⊕ 3J₁ (external GEN43 certificate) | located (B4 report, S5) | location agrees; the J₃ type is **not** re-checked here |
+| Triple crossings at ε ≈ 10.133, 10.397, type J₃ ⊕ 3J₁ (external GEN43 certificate) | located (B4 report, S5) | location agrees; the J₃ ⊕ 3J₁ type is now checked exactly on the whole crossing curve at the witness coupling (C26-L5) and at the 25 sampled couplings where these points exist (S1); see [Paper 3, Phase 1](#paper-3-phase-1-c26-and-the-s1-coupling-sweep) |
 
 New here, relative to the off-slice repository:
 - **Crossings between and beyond the det S⁰ zeros.** Of the 40 sampled crossings, 6 lie between the two zeros (8.823 < |ε| < 10.118) and 14 beyond 10.118 (up to |ε| ≈ 10.54). Its table in `audit/JORDAN_STRUCTURE_COMPLETE.md` does not cover these ranges. All 20 show J₂ ⊕ 3J₁ (NUM); the one at ε ≈ 9.958 (ε² = 81608/823, τ = 1/10) is EXACT (B36). All lie outside C₀.
@@ -119,6 +122,25 @@ replies, round responses, the C23 proof, errata) and `reference_outputs/owner_ru
 is also on rxiVerse: [2611.0051](https://rxiverse.org/abs/2611.0051) (version 2, the same PDF as on Zenodo). The B1 results are written up
 as the second paper, rxiVerse [2612.0001](https://rxiverse.org/abs/2612.0001); PDF and source in `paper_persistence_note_v1_0/`.
 
+## Paper 3, Phase 1: C26 and the S1 coupling sweep
+
+**Pre-registered; AI review only; owner re-runs identical.** Claude wrote the runners and records (2026-12-01); ChatGPT
+reviewed each pre-registration and each results record (each results review first ran on a calibration copy with
+three planted errors; Perplexity checked the C26 literature and claims). The owner re-ran both computations on his own
+PC (Windows 11, Python 3.14.7) with every digest identical. That is reproducibility of the same code, not independent
+replication.
+
+- **C26** answers the B1 open item at the witness coupling. A coupling-row criterion (L3, L3b; proofs included) decides
+  the type at each crossing. An exact elimination over the whole crossing curve (L5), with certificates re-checked by
+  an independent SymPy checker and a second, independent candidate generation (Addendum A), shows that no crossing
+  with d₀ ≠ 0, |τ| < 1 is semisimple. The 8 triple crossings are J₃ ⊕ 3J₁.
+- **S1** repeats L5 at 37 pre-fixed couplings (μ = 0.100 … 0.170, step 0.002, plus the witness). All 37 are COMPLETE,
+  with the same structure at each. The triple crossings are present from μ = 0.124 and the slice node for
+  0.128 ≤ μ ≤ 0.162; changes are bracketed between grid points (observed changes only). Nothing is claimed between
+  sampled couplings.
+
+Results table, digests, how to re-run, and layout: [`P3_phase1/README.md`](P3_phase1/README.md).
+
 ## Verdict meanings
 
 - **CERTIFIED:** every check stated by the certificate was proven.
@@ -169,7 +191,7 @@ python tools\mutation_scan.py --workers 10
 - μ < 0.10;
 - zero-speed rank on whole surfaces;
 - 3 unresolved Miller–Rabin mutants in the mutation scan;
-- B1: the Jordan structure where the constraint cone meets the light cone, at points other than the witness (C26, open); an independent construction of the B20 polynomial g; the Porrati–Rahman √(3/2) normalization question (the DPW map and the flat-space Velo–Zwanziger benchmark are now in B1);
+- B1: the Jordan structure where the constraint cone meets the light cone, at points other than the witness (C26: answered on the whole crossing curve at the witness coupling and at 37 sampled couplings, see `P3_phase1/`; between the sampled couplings it remains open); an independent construction of the B20 polynomial g; the Porrati–Rahman √(3/2) normalization question (the DPW map and the flat-space Velo–Zwanziger benchmark are now in B1);
 - an independent B0 checker written from the C4 specification;
 - B0 mutation-scan test gaps (malformed-input guards, reducible-quartic branches; see the B0 results record);
 - the analytic hypotheses of Theorem 4.4 off the slice (H6–H10, notably H8 coercivity), which are not machine-checked;
@@ -200,6 +222,7 @@ python tools\mutation_scan.py --workers 10
 | B1 exploratory checks (persistence, H11 link, Kronecker structure, secondary-constraint matrix) | `B1_persistence_checks/`, `B1_h11_and_limits/`, `B1_constraint_cone/` |
 | B1 notes, review rounds, proofs, errata; owner logs | `notes_B1_2026-11-29/`, `reference_outputs/owner_run_B1_2026-11-29/` |
 | Second paper (rxiVerse 2612.0001): PDF, LaTeX source, edit record | `paper_persistence_note_v1_0/` |
+| Paper 3, Phase 1: C26 and the S1 sweep (pre-registrations, results records, proofs, runners, reference outputs, owner logs, review replies) | `P3_phase1/` |
 | Stage-specific READMEs | `README_STAGE_B.md`, `README_STAGE_A.md` |
 
 ## Ground rules

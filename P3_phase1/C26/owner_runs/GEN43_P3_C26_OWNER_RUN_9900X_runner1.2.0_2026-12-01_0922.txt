@@ -1,0 +1,339 @@
+c26-runner 1.2.0 (2026-12-01)  stage=all  start 2026-12-01 09:22:29  python 3.14.7
+pinned inputs: OK (B20, B22, four B36 certificates match their SHA-256)
+E1 arithmetic backend: flint Q(i)[theta]/(p)
+== CALIB: synthetic Jordan tests (7 cases x 3 draws)
+  m=1, c=0                   draw 1: want 5J1      direct 5J1      L3 5J1      PASS
+  m=1, c=0                   draw 2: want 5J1      direct 5J1      L3 5J1      PASS
+  m=1, c=0                   draw 3: want 5J1      direct 5J1      L3 5J1      PASS
+  m=1, c!=0                  draw 1: want J2+3J1   direct J2+3J1   L3 J2+3J1   PASS
+  m=1, c!=0                  draw 2: want J2+3J1   direct J2+3J1   L3 J2+3J1   PASS
+  m=1, c!=0                  draw 3: want J2+3J1   direct J2+3J1   L3 J2+3J1   PASS
+  m=2, N_D=0, rank K=0       draw 1: want 6J1      direct 6J1      L3 6J1      PASS
+  m=2, N_D=0, rank K=0       draw 2: want 6J1      direct 6J1      L3 6J1      PASS
+  m=2, N_D=0, rank K=0       draw 3: want 6J1      direct 6J1      L3 6J1      PASS
+  m=2, N_D=0, rank K=1       draw 1: want J2+4J1   direct J2+4J1   L3 J2+4J1   PASS
+  m=2, N_D=0, rank K=1       draw 2: want J2+4J1   direct J2+4J1   L3 J2+4J1   PASS
+  m=2, N_D=0, rank K=1       draw 3: want J2+4J1   direct J2+4J1   L3 J2+4J1   PASS
+  m=2, N_D=0, rank K=2       draw 1: want 2J2+2J1  direct 2J2+2J1  L3 2J2+2J1  PASS
+  m=2, N_D=0, rank K=2       draw 2: want 2J2+2J1  direct 2J2+2J1  L3 2J2+2J1  PASS
+  m=2, N_D=0, rank K=2       draw 3: want 2J2+2J1  direct 2J2+2J1  L3 2J2+2J1  PASS
+  m=2, N_D!=0, N_D K=0       draw 1: want J2+4J1   direct J2+4J1   L3 J2+4J1   PASS
+  m=2, N_D!=0, N_D K=0       draw 2: want J2+4J1   direct J2+4J1   L3 J2+4J1   PASS
+  m=2, N_D!=0, N_D K=0       draw 3: want J2+4J1   direct J2+4J1   L3 J2+4J1   PASS
+  m=2, N_D!=0, N_D K!=0      draw 1: want J3+3J1   direct J3+3J1   L3 J3+3J1   PASS
+  m=2, N_D!=0, N_D K!=0      draw 2: want J3+3J1   direct J3+3J1   L3 J3+3J1   PASS
+  m=2, N_D!=0, N_D K!=0      draw 3: want J3+3J1   direct J3+3J1   L3 J3+3J1   PASS
+  synthetic: 21/21
+== CALIB: planted bugs M1-M13 (host: certified anchor B36 tau = 1/20)
+  host m_Q = 1; host ranks E2 [12, 8, 7, 7], E1 [12, 8, 7, 7] (certified [12, 8, 7, 7])
+  M1   E2  CAUGHT  (L2: 12 - stable rank != 4 + m_Q) ranks [12, 12]
+  M1   E1  CAUGHT  (L2: 12 - stable rank != 4 + m_Q) ranks [12, 12]
+  M2   C   CAUGHT  (path C check C2 (g = 0))
+  M3   E2  EQUIVALENT  (output identical to the unmutated run (ranks and rank K)) ranks [12, 8, 7, 7]
+  M3b  E2  CAUGHT  (E1/E2 disagreement AND certified-anchor mismatch (X1)) mutated ranks [12, 7, 7], L3 c_zero True
+  M4   E1  CAUGHT  (E1 check 'P B = B T exactly (16x12)') failed checks: ['P B = B T exactly (16x12)']
+  M5   E1  CAUGHT  (E1 check 'B is 16x12') failed checks: ['B is 16x12']
+  M6   E1  CAUGHT  (L2 multiplicity / E1-E2 disagreement) ranks [12, 12]
+  M7   E1  CAUGHT  (E1 check 'rank B = 12') failed checks: ['rank B = 12']
+  M8   E1  CAUGHT  (E1 check 'P B = B T exactly (16x12)') failed checks: ['P B = B T exactly (16x12)']
+  M9   L3  CAUGHT  (explicit verification l (A11 - r) = 0)
+  M10  C   CAUGHT  (C4 identity hash)
+  M11  L3  CAUGHT  (X4: float classification disagrees with exact ranks) exact J2+3J1, float 5J1, ranks [12, 8, 7, 7]
+  M12  E2  CAUGHT  (sign/root validation (shift used for X9 must be -r))
+  M13  N   CAUGHT  (path N (N1 / N2) or C4 hash) ['C4/N4 identity hash', 'N1 rational theta, p = x - theta']
+  M13  C   CAUGHT  (path C (C2) or C4 hash) ['C4/N4 identity hash', 'C2 g(w, theta, tau) = 0']
+  planted bugs: 13/14 (M1-M13 + M3b) caught on every applicable engine; equivalent: ['M3']; not applicable: []; MISSED: []
+CALIB PASS (equivalent mutants reported: ['M3'])
+   (calib: 4 s)
+== ANCHORS (X1): witness B22 + four B36 points; E2 + L3, E1, E3
+  witness B22                                  valid True m_Q 2 E2 [12, 8, 6, 6] E1 [12, 8, 6, 6] cert [12, 8, 6, 6] L3 2J2+2J1 E3 [2, 2, 1, 1] OK
+  G5-B36-offslice-crossing-tau=11_100-eps-appr valid True m_Q 1 E2 [12, 8, 7, 7] E1 [12, 8, 7, 7] cert [12, 8, 7, 7] L3 J2+3J1 E3 [2, 1, 1, 1] OK
+  G5-B36-offslice-crossing-tau=1_10-eps-approx valid True m_Q 1 E2 [12, 8, 7, 7] E1 [12, 8, 7, 7] cert [12, 8, 7, 7] L3 J2+3J1 E3 [2, 1, 1, 1] OK
+  G5-B36-offslice-crossing-tau=1_20-eps-approx valid True m_Q 1 E2 [12, 8, 7, 7] E1 [12, 8, 7, 7] cert [12, 8, 7, 7] L3 J2+3J1 E3 [2, 1, 1, 1] OK
+  G5-B36-offslice-crossing-tau=9_100-eps-appro valid True m_Q 1 E2 [12, 8, 7, 7] E1 [12, 8, 7, 7] cert [12, 8, 7, 7] L3 J2+3J1 E3 [2, 1, 1, 1] OK
+ANCHORS PASS
+   (anchors: 5 s)
+== CONTROLS: negative controls (path N, X2), one per grid cell
+  w 1/100        tau 1/20  OK           theta     -1679/1000 m_Q 0 ranks [12, 8, 8] OK
+  w 1/100        tau 1/10  OK           theta     -1637/1000 m_Q 0 ranks [12, 8, 8] OK
+  w 1/100        tau 1/5   OK           theta       -311/200 m_Q 0 ranks [12, 8, 8] OK
+  w 1/100        tau 3/10  OK           theta     -1503/1000 m_Q 0 ranks [12, 8, 8] OK
+  w 1/100        tau 1/2   OK           theta     -1457/1000 m_Q 0 ranks [12, 8, 8] OK
+  w 1/100        tau 7/10  OK           theta         -36/25 m_Q 0 ranks [12, 8, 8] OK
+  w 1/100        tau 9/10  OK           theta       -287/200 m_Q 0 ranks [12, 8, 8] OK
+  w 169/10000    tau 1/20  OK           theta       -619/500 m_Q 0 ranks [12, 8, 8] OK
+  w 169/10000    tau 1/10  OK           theta       -263/200 m_Q 0 ranks [12, 8, 8] OK
+  w 169/10000    tau 1/5   OK           theta     -1381/1000 m_Q 0 ranks [12, 8, 8] OK
+  w 169/10000    tau 3/10  OK           theta     -1379/1000 m_Q 0 ranks [12, 8, 8] OK
+  w 169/10000    tau 1/2   OK           theta         -27/20 m_Q 0 ranks [12, 8, 8] OK
+  w 169/10000    tau 7/10  OK           theta     -1333/1000 m_Q 0 ranks [12, 8, 8] OK
+  w 169/10000    tau 9/10  OK           theta     -1327/1000 m_Q 0 ranks [12, 8, 8] OK
+  w 823/47648    tau 1/20  OK           theta       -243/200 m_Q 0 ranks [12, 8, 8] OK
+  w 823/47648    tau 1/10  OK           theta     -1309/1000 m_Q 0 ranks [12, 8, 8] OK
+  w 823/47648    tau 1/5   OK           theta       -277/200 m_Q 0 ranks [12, 8, 8] OK
+  w 823/47648    tau 3/10  OK           theta       -173/125 m_Q 0 ranks [12, 8, 8] OK
+  w 823/47648    tau 1/2   OK           theta     -1353/1000 m_Q 0 ranks [12, 8, 8] OK
+  w 823/47648    tau 7/10  OK           theta       -267/200 m_Q 0 ranks [12, 8, 8] OK
+  w 823/47648    tau 9/10  OK           theta       -166/125 m_Q 0 ranks [12, 8, 8] OK
+  w 49/2500      tau 1/20  OK           theta           1/10 m_Q 0 ranks [12, 8, 8] OK
+  w 49/2500      tau 1/10  OK           theta       -593/500 m_Q 0 ranks [12, 8, 8] OK
+  w 49/2500      tau 1/5   OK           theta       -141/100 m_Q 0 ranks [12, 8, 8] OK
+  w 49/2500      tau 3/10  OK           theta       -707/500 m_Q 0 ranks [12, 8, 8] OK
+  w 49/2500      tau 1/2   OK           theta     -1369/1000 m_Q 0 ranks [12, 8, 8] OK
+  w 49/2500      tau 7/10  OK           theta       -671/500 m_Q 0 ranks [12, 8, 8] OK
+  w 49/2500      tau 9/10  OK           theta       -333/250 m_Q 0 ranks [12, 8, 8] OK
+  w 289/10000    tau 1/20  OK           theta           1/10 m_Q 0 ranks [12, 8, 8] OK
+  w 289/10000    tau 1/10  OK           theta           1/10 m_Q 0 ranks [12, 8, 8] OK
+  w 289/10000    tau 1/5   OK           theta           1/10 m_Q 0 ranks [12, 8, 8] OK
+  w 289/10000    tau 3/10  OK           theta       -767/500 m_Q 0 ranks [12, 8, 8] OK
+  w 289/10000    tau 1/2   OK           theta       -351/250 m_Q 0 ranks [12, 8, 8] OK
+  w 289/10000    tau 7/10  OK           theta     -1329/1000 m_Q 0 ranks [12, 8, 8] OK
+  w 289/10000    tau 9/10  OK           theta       -651/500 m_Q 0 ranks [12, 8, 8] OK
+== CONTROLS: rotation controls R1, R2 (X6), E1, B36 points tau = 1/20 and 11/100, t = 1/2
+  R1: similarity identity True, L-relation True, ranks [12, 8, 7, 7] vs [12, 8, 7, 7], traces equal True -> OK
+  R2: similarity identity True, L-relation True, ranks [12, 8, 7, 7] vs [12, 8, 7, 7], traces equal True -> OK
+CONTROLS PASS
+   (controls: 7 s)
+== GRID: every real crossing root with d0 != 0 in the 35 cells, plus the mirror points (tau = -1/5)
+  cells: 36; crossing points: 127; E1 fixed set: 11
+  cached: 0; to run: 127; workers: 20
+  w 1/100        tau 1/20  #0 new predicti m_Q 1 E2 [12, 8, 7, 7] L3 J2+3J1 cons True E1 - E3 [2, 1, 1, 1]
+  w 1/100        tau 1/20  #1 new predicti m_Q 1 E2 [12, 8, 7, 7] L3 J2+3J1 cons True E1 - E3 [2, 1, 1, 1]
+  w 1/100        tau 1/20  #2 new predicti m_Q 1 E2 [12, 8, 7, 7] L3 J2+3J1 cons True E1 - E3 [2, 1, 1, 1]
+  w 1/100        tau 1/20  #3 new predicti m_Q 1 E2 [12, 8, 7, 7] L3 J2+3J1 cons True E1 - E3 [2, 1, 1, 1]
+  w 1/100        tau 1/10  #0 new predicti m_Q 1 E2 [12, 8, 7, 7] L3 J2+3J1 cons True E1 - E3 [2, 1, 1, 1]
+  w 1/100        tau 1/10  #1 new predicti m_Q 1 E2 [12, 8, 7, 7] L3 J2+3J1 cons True E1 - E3 [2, 1, 1, 1]
+  w 1/100        tau 1/10  #2 new predicti m_Q 1 E2 [12, 8, 7, 7] L3 J2+3J1 cons True E1 - E3 [2, 1, 1, 1]
+  w 1/100        tau 1/10  #3 new predicti m_Q 1 E2 [12, 8, 7, 7] L3 J2+3J1 cons True E1 - E3 [2, 1, 1, 1]
+  w 1/100        tau 1/5   #0 new predicti m_Q 1 E2 [12, 8, 7, 7] L3 J2+3J1 cons True E1 - E3 [2, 1, 1, 1]
+  w 1/100        tau 1/5   #1 new predicti m_Q 1 E2 [12, 8, 7, 7] L3 J2+3J1 cons True E1 - E3 [2, 1, 1, 1]
+  w 1/100        tau 1/5   #2 new predicti m_Q 1 E2 [12, 8, 7, 7] L3 J2+3J1 cons True E1 - E3 [2, 1, 1, 1]
+  w 1/100        tau 1/5   #3 new predicti m_Q 1 E2 [12, 8, 7, 7] L3 J2+3J1 cons True E1 - E3 [2, 1, 1, 1]
+  w 1/100        tau 3/10  #0 new predicti m_Q 1 E2 [12, 8, 7, 7] L3 J2+3J1 cons True E1 - E3 [2, 1, 1, 1]
+  w 1/100        tau 3/10  #1 new predicti m_Q 1 E2 [12, 8, 7, 7] L3 J2+3J1 cons True E1 - E3 [2, 1, 1, 1]
+  w 1/100        tau 3/10  #2 new predicti m_Q 1 E2 [12, 8, 7, 7] L3 J2+3J1 cons True E1 - E3 [2, 1, 1, 1]
+  w 1/100        tau 3/10  #3 new predicti m_Q 1 E2 [12, 8, 7, 7] L3 J2+3J1 cons True E1 - E3 [2, 1, 1, 1]
+  w 1/100        tau 1/2   #0 new predicti m_Q 1 E2 [12, 8, 7, 7] L3 J2+3J1 cons True E1 - E3 [2, 1, 1, 1]
+  w 1/100        tau 1/2   #1 new predicti m_Q 1 E2 [12, 8, 7, 7] L3 J2+3J1 cons True E1 - E3 [2, 1, 1, 1]
+  w 1/100        tau 1/2   #2 new predicti m_Q 1 E2 [12, 8, 7, 7] L3 J2+3J1 cons True E1 - E3 [2, 1, 1, 1]
+  w 1/100        tau 1/2   #3 new predicti m_Q 1 E2 [12, 8, 7, 7] L3 J2+3J1 cons True E1 - E3 [2, 1, 1, 1]
+  w 1/100        tau 7/10  #0 new predicti m_Q 1 E2 [12, 8, 7, 7] L3 J2+3J1 cons True E1 - E3 [2, 1, 1, 1]
+  w 1/100        tau 7/10  #1 new predicti m_Q 1 E2 [12, 8, 7, 7] L3 J2+3J1 cons True E1 - E3 [2, 1, 1, 1]
+  w 1/100        tau 7/10  #2 new predicti m_Q 1 E2 [12, 8, 7, 7] L3 J2+3J1 cons True E1 - E3 [2, 1, 1, 1]
+  w 1/100        tau 7/10  #3 new predicti m_Q 1 E2 [12, 8, 7, 7] L3 J2+3J1 cons True E1 - E3 [2, 1, 1, 1]
+  w 1/100        tau 9/10  #0 new predicti m_Q 1 E2 [12, 8, 7, 7] L3 J2+3J1 cons True E1 - E3 [2, 1, 1, 1]
+  w 1/100        tau 9/10  #1 new predicti m_Q 1 E2 [12, 8, 7, 7] L3 J2+3J1 cons True E1 - E3 [2, 1, 1, 1]
+  w 1/100        tau 9/10  #2 new predicti m_Q 1 E2 [12, 8, 7, 7] L3 J2+3J1 cons True E1 - E3 [2, 1, 1, 1]
+  w 1/100        tau 9/10  #3 new predicti m_Q 1 E2 [12, 8, 7, 7] L3 J2+3J1 cons True E1 - E3 [2, 1, 1, 1]
+  w 169/10000    tau 1/20  #0 new predicti m_Q 1 E2 [12, 8, 7, 7] L3 J2+3J1 cons True E1 - E3 [2, 1, 1, 1]
+  w 169/10000    tau 1/20  #1 new predicti m_Q 1 E2 [12, 8, 7, 7] L3 J2+3J1 cons True E1 - E3 [2, 1, 1, 1]
+  w 169/10000    tau 1/20  #2 new predicti m_Q 1 E2 [12, 8, 7, 7] L3 J2+3J1 cons True E1 - E3 [2, 1, 1, 1]
+  w 169/10000    tau 1/20  #3 new predicti m_Q 1 E2 [12, 8, 7, 7] L3 J2+3J1 cons True E1 - E3 [2, 1, 1, 1]
+  w 169/10000    tau 1/10  #0 new predicti m_Q 1 E2 [12, 8, 7, 7] L3 J2+3J1 cons True E1 - E3 [2, 1, 1, 1]
+  w 169/10000    tau 1/10  #1 new predicti m_Q 1 E2 [12, 8, 7, 7] L3 J2+3J1 cons True E1 - E3 [2, 1, 1, 1]
+  w 169/10000    tau 1/10  #2 new predicti m_Q 1 E2 [12, 8, 7, 7] L3 J2+3J1 cons True E1 - E3 [2, 1, 1, 1]
+  w 169/10000    tau 1/10  #3 new predicti m_Q 1 E2 [12, 8, 7, 7] L3 J2+3J1 cons True E1 - E3 [2, 1, 1, 1]
+  w 169/10000    tau 1/5   #0 new predicti m_Q 1 E2 [12, 8, 7, 7] L3 J2+3J1 cons True E1 - E3 [2, 1, 1, 1]
+  w 169/10000    tau 1/5   #1 new predicti m_Q 1 E2 [12, 8, 7, 7] L3 J2+3J1 cons True E1 - E3 [2, 1, 1, 1]
+  w 169/10000    tau 1/5   #2 new predicti m_Q 1 E2 [12, 8, 7, 7] L3 J2+3J1 cons True E1 - E3 [2, 1, 1, 1]
+  w 169/10000    tau 1/5   #3 new predicti m_Q 1 E2 [12, 8, 7, 7] L3 J2+3J1 cons True E1 - E3 [2, 1, 1, 1]
+  w 169/10000    tau 3/10  #0 new predicti m_Q 1 E2 [12, 8, 7, 7] L3 J2+3J1 cons True E1 - E3 [2, 1, 1, 1]
+  w 169/10000    tau 3/10  #1 new predicti m_Q 1 E2 [12, 8, 7, 7] L3 J2+3J1 cons True E1 - E3 [2, 1, 1, 1]
+  w 169/10000    tau 3/10  #2 new predicti m_Q 1 E2 [12, 8, 7, 7] L3 J2+3J1 cons True E1 - E3 [2, 1, 1, 1]
+  w 169/10000    tau 3/10  #3 new predicti m_Q 1 E2 [12, 8, 7, 7] L3 J2+3J1 cons True E1 - E3 [2, 1, 1, 1]
+  w 169/10000    tau 1/2   #0 new predicti m_Q 1 E2 [12, 8, 7, 7] L3 J2+3J1 cons True E1 - E3 [2, 1, 1, 1]
+  w 169/10000    tau 1/2   #1 new predicti m_Q 1 E2 [12, 8, 7, 7] L3 J2+3J1 cons True E1 - E3 [2, 1, 1, 1]
+  w 169/10000    tau 1/2   #2 new predicti m_Q 1 E2 [12, 8, 7, 7] L3 J2+3J1 cons True E1 - E3 [2, 1, 1, 1]
+  w 169/10000    tau 1/2   #3 new predicti m_Q 1 E2 [12, 8, 7, 7] L3 J2+3J1 cons True E1 - E3 [2, 1, 1, 1]
+  w 169/10000    tau 7/10  #0 new predicti m_Q 1 E2 [12, 8, 7, 7] L3 J2+3J1 cons True E1 - E3 [2, 1, 1, 1]
+  w 169/10000    tau 7/10  #1 new predicti m_Q 1 E2 [12, 8, 7, 7] L3 J2+3J1 cons True E1 - E3 [2, 1, 1, 1]
+  w 169/10000    tau 7/10  #2 new predicti m_Q 1 E2 [12, 8, 7, 7] L3 J2+3J1 cons True E1 - E3 [2, 1, 1, 1]
+  w 169/10000    tau 7/10  #3 new predicti m_Q 1 E2 [12, 8, 7, 7] L3 J2+3J1 cons True E1 - E3 [2, 1, 1, 1]
+  w 169/10000    tau 9/10  #0 new predicti m_Q 1 E2 [12, 8, 7, 7] L3 J2+3J1 cons True E1 - E3 [2, 1, 1, 1]
+  w 169/10000    tau 9/10  #1 new predicti m_Q 1 E2 [12, 8, 7, 7] L3 J2+3J1 cons True E1 - E3 [2, 1, 1, 1]
+  w 169/10000    tau 9/10  #2 new predicti m_Q 1 E2 [12, 8, 7, 7] L3 J2+3J1 cons True E1 - E3 [2, 1, 1, 1]
+  w 169/10000    tau 9/10  #3 new predicti m_Q 1 E2 [12, 8, 7, 7] L3 J2+3J1 cons True E1 - E3 [2, 1, 1, 1]
+  w 823/47648    tau 1/20  #0 exact confir m_Q 1 E2 [12, 8, 7, 7] L3 J2+3J1 cons True E1 [12, 8, 7, 7] E3 [2, 1, 1, 1]
+  w 823/47648    tau 1/20  #1 exact confir m_Q 1 E2 [12, 8, 7, 7] L3 J2+3J1 cons True E1 - E3 [2, 1, 1, 1]
+  w 823/47648    tau 1/20  #2 reproduction m_Q 1 E2 [12, 8, 7, 7] L3 J2+3J1 cons True E1 - E3 [2, 1, 1, 1]
+  w 823/47648    tau 1/20  #3 exact confir m_Q 1 E2 [12, 8, 7, 7] L3 J2+3J1 cons True E1 - E3 [2, 1, 1, 1]
+  w 823/47648    tau 1/10  #0 exact confir m_Q 1 E2 [12, 8, 7, 7] L3 J2+3J1 cons True E1 [12, 8, 7, 7] E3 [2, 1, 1, 1]
+  w 823/47648    tau 1/10  #1 reproduction m_Q 2 E2 [12, 8, 6, 6] L3 2J2+2J1 cons True E1 - E3 [2, 2, 1, 1]
+  w 823/47648    tau 1/10  #2 reproduction m_Q 1 E2 [12, 8, 7, 7] L3 J2+3J1 cons True E1 - E3 [2, 1, 1, 1]
+  w 823/47648    tau 1/5   #0 exact confir m_Q 1 E2 [12, 8, 7, 7] L3 J2+3J1 cons True E1 [12, 8, 7, 7] E3 [2, 1, 1, 1]
+  w 823/47648    tau 1/5   #1 exact confir m_Q 1 E2 [12, 8, 7, 7] L3 J2+3J1 cons True E1 - E3 [2, 1, 1, 1]
+  w 823/47648    tau 1/5   #2 exact confir m_Q 1 E2 [12, 8, 7, 7] L3 J2+3J1 cons True E1 - E3 [2, 1, 1, 1]
+  w 823/47648    tau 1/5   #3 exact confir m_Q 1 E2 [12, 8, 7, 7] L3 J2+3J1 cons True E1 - E3 [2, 1, 1, 1]
+  w 823/47648    tau 3/10  #0 exact confir m_Q 1 E2 [12, 8, 7, 7] L3 J2+3J1 cons True E1 [12, 8, 7, 7] E3 [2, 1, 1, 1]
+  w 823/47648    tau 3/10  #1 exact confir m_Q 1 E2 [12, 8, 7, 7] L3 J2+3J1 cons True E1 - E3 [2, 1, 1, 1]
+  w 823/47648    tau 3/10  #2 exact confir m_Q 1 E2 [12, 8, 7, 7] L3 J2+3J1 cons True E1 - E3 [2, 1, 1, 1]
+  w 823/47648    tau 3/10  #3 exact confir m_Q 1 E2 [12, 8, 7, 7] L3 J2+3J1 cons True E1 - E3 [2, 1, 1, 1]
+  w 823/47648    tau 1/2   #0 exact confir m_Q 1 E2 [12, 8, 7, 7] L3 J2+3J1 cons True E1 [12, 8, 7, 7] E3 [2, 1, 1, 1]
+  w 823/47648    tau 1/2   #1 exact confir m_Q 1 E2 [12, 8, 7, 7] L3 J2+3J1 cons True E1 - E3 [2, 1, 1, 1]
+  w 823/47648    tau 1/2   #2 exact confir m_Q 1 E2 [12, 8, 7, 7] L3 J2+3J1 cons True E1 - E3 [2, 1, 1, 1]
+  w 823/47648    tau 1/2   #3 exact confir m_Q 1 E2 [12, 8, 7, 7] L3 J2+3J1 cons True E1 - E3 [2, 1, 1, 1]
+  w 823/47648    tau 7/10  #0 exact confir m_Q 1 E2 [12, 8, 7, 7] L3 J2+3J1 cons True E1 [12, 8, 7, 7] E3 [2, 1, 1, 1]
+  w 823/47648    tau 7/10  #1 exact confir m_Q 1 E2 [12, 8, 7, 7] L3 J2+3J1 cons True E1 - E3 [2, 1, 1, 1]
+  w 823/47648    tau 7/10  #2 exact confir m_Q 1 E2 [12, 8, 7, 7] L3 J2+3J1 cons True E1 - E3 [2, 1, 1, 1]
+  w 823/47648    tau 7/10  #3 exact confir m_Q 1 E2 [12, 8, 7, 7] L3 J2+3J1 cons True E1 - E3 [2, 1, 1, 1]
+  w 823/47648    tau 9/10  #0 exact confir m_Q 1 E2 [12, 8, 7, 7] L3 J2+3J1 cons True E1 [12, 8, 7, 7] E3 [2, 1, 1, 1]
+  w 823/47648    tau 9/10  #1 exact confir m_Q 1 E2 [12, 8, 7, 7] L3 J2+3J1 cons True E1 - E3 [2, 1, 1, 1]
+  w 823/47648    tau 9/10  #2 exact confir m_Q 1 E2 [12, 8, 7, 7] L3 J2+3J1 cons True E1 - E3 [2, 1, 1, 1]
+  w 823/47648    tau 9/10  #3 exact confir m_Q 1 E2 [12, 8, 7, 7] L3 J2+3J1 cons True E1 - E3 [2, 1, 1, 1]
+  w 49/2500      tau 1/10  #0 new predicti m_Q 1 E2 [12, 8, 7, 7] L3 J2+3J1 cons True E1 - E3 [2, 1, 1, 1]
+  w 49/2500      tau 1/10  #1 new predicti m_Q 1 E2 [12, 8, 7, 7] L3 J2+3J1 cons True E1 - E3 [2, 1, 1, 1]
+  w 49/2500      tau 1/10  #2 new predicti m_Q 1 E2 [12, 8, 7, 7] L3 J2+3J1 cons True E1 - E3 [2, 1, 1, 1]
+  w 49/2500      tau 1/10  #3 new predicti m_Q 1 E2 [12, 8, 7, 7] L3 J2+3J1 cons True E1 - E3 [2, 1, 1, 1]
+  w 49/2500      tau 1/5   #0 new predicti m_Q 1 E2 [12, 8, 7, 7] L3 J2+3J1 cons True E1 - E3 [2, 1, 1, 1]
+  w 49/2500      tau 1/5   #1 new predicti m_Q 1 E2 [12, 8, 7, 7] L3 J2+3J1 cons True E1 - E3 [2, 1, 1, 1]
+  w 49/2500      tau 1/5   #2 new predicti m_Q 1 E2 [12, 8, 7, 7] L3 J2+3J1 cons True E1 - E3 [2, 1, 1, 1]
+  w 49/2500      tau 1/5   #3 new predicti m_Q 1 E2 [12, 8, 7, 7] L3 J2+3J1 cons True E1 - E3 [2, 1, 1, 1]
+  w 49/2500      tau 3/10  #0 new predicti m_Q 1 E2 [12, 8, 7, 7] L3 J2+3J1 cons True E1 - E3 [2, 1, 1, 1]
+  w 49/2500      tau 3/10  #1 new predicti m_Q 1 E2 [12, 8, 7, 7] L3 J2+3J1 cons True E1 - E3 [2, 1, 1, 1]
+  w 49/2500      tau 3/10  #2 new predicti m_Q 1 E2 [12, 8, 7, 7] L3 J2+3J1 cons True E1 - E3 [2, 1, 1, 1]
+  w 49/2500      tau 3/10  #3 new predicti m_Q 1 E2 [12, 8, 7, 7] L3 J2+3J1 cons True E1 - E3 [2, 1, 1, 1]
+  w 49/2500      tau 1/2   #0 new predicti m_Q 1 E2 [12, 8, 7, 7] L3 J2+3J1 cons True E1 - E3 [2, 1, 1, 1]
+  w 49/2500      tau 1/2   #1 new predicti m_Q 1 E2 [12, 8, 7, 7] L3 J2+3J1 cons True E1 - E3 [2, 1, 1, 1]
+  w 49/2500      tau 1/2   #2 new predicti m_Q 1 E2 [12, 8, 7, 7] L3 J2+3J1 cons True E1 - E3 [2, 1, 1, 1]
+  w 49/2500      tau 1/2   #3 new predicti m_Q 1 E2 [12, 8, 7, 7] L3 J2+3J1 cons True E1 - E3 [2, 1, 1, 1]
+  w 49/2500      tau 7/10  #0 new predicti m_Q 1 E2 [12, 8, 7, 7] L3 J2+3J1 cons True E1 - E3 [2, 1, 1, 1]
+  w 49/2500      tau 7/10  #1 new predicti m_Q 1 E2 [12, 8, 7, 7] L3 J2+3J1 cons True E1 - E3 [2, 1, 1, 1]
+  w 49/2500      tau 7/10  #2 new predicti m_Q 1 E2 [12, 8, 7, 7] L3 J2+3J1 cons True E1 - E3 [2, 1, 1, 1]
+  w 49/2500      tau 7/10  #3 new predicti m_Q 1 E2 [12, 8, 7, 7] L3 J2+3J1 cons True E1 - E3 [2, 1, 1, 1]
+  w 49/2500      tau 9/10  #0 new predicti m_Q 1 E2 [12, 8, 7, 7] L3 J2+3J1 cons True E1 - E3 [2, 1, 1, 1]
+  w 49/2500      tau 9/10  #1 new predicti m_Q 1 E2 [12, 8, 7, 7] L3 J2+3J1 cons True E1 - E3 [2, 1, 1, 1]
+  w 49/2500      tau 9/10  #2 new predicti m_Q 1 E2 [12, 8, 7, 7] L3 J2+3J1 cons True E1 - E3 [2, 1, 1, 1]
+  w 49/2500      tau 9/10  #3 new predicti m_Q 1 E2 [12, 8, 7, 7] L3 J2+3J1 cons True E1 - E3 [2, 1, 1, 1]
+  w 289/10000    tau 3/10  #0 new predicti m_Q 1 E2 [12, 8, 7, 7] L3 J2+3J1 cons True E1 - E3 [2, 1, 1, 1]
+  w 289/10000    tau 3/10  #1 new predicti m_Q 1 E2 [12, 8, 7, 7] L3 J2+3J1 cons True E1 - E3 [2, 1, 1, 1]
+  w 289/10000    tau 3/10  #2 new predicti m_Q 1 E2 [12, 8, 7, 7] L3 J2+3J1 cons True E1 - E3 [2, 1, 1, 1]
+  w 289/10000    tau 3/10  #3 new predicti m_Q 1 E2 [12, 8, 7, 7] L3 J2+3J1 cons True E1 - E3 [2, 1, 1, 1]
+  w 289/10000    tau 1/2   #0 new predicti m_Q 1 E2 [12, 8, 7, 7] L3 J2+3J1 cons True E1 - E3 [2, 1, 1, 1]
+  w 289/10000    tau 1/2   #1 new predicti m_Q 1 E2 [12, 8, 7, 7] L3 J2+3J1 cons True E1 - E3 [2, 1, 1, 1]
+  w 289/10000    tau 1/2   #2 new predicti m_Q 1 E2 [12, 8, 7, 7] L3 J2+3J1 cons True E1 - E3 [2, 1, 1, 1]
+  w 289/10000    tau 1/2   #3 new predicti m_Q 1 E2 [12, 8, 7, 7] L3 J2+3J1 cons True E1 - E3 [2, 1, 1, 1]
+  w 289/10000    tau 7/10  #0 new predicti m_Q 1 E2 [12, 8, 7, 7] L3 J2+3J1 cons True E1 - E3 [2, 1, 1, 1]
+  w 289/10000    tau 7/10  #1 new predicti m_Q 1 E2 [12, 8, 7, 7] L3 J2+3J1 cons True E1 - E3 [2, 1, 1, 1]
+  w 289/10000    tau 7/10  #2 new predicti m_Q 1 E2 [12, 8, 7, 7] L3 J2+3J1 cons True E1 - E3 [2, 1, 1, 1]
+  w 289/10000    tau 7/10  #3 new predicti m_Q 1 E2 [12, 8, 7, 7] L3 J2+3J1 cons True E1 - E3 [2, 1, 1, 1]
+  w 289/10000    tau 9/10  #0 new predicti m_Q 1 E2 [12, 8, 7, 7] L3 J2+3J1 cons True E1 - E3 [2, 1, 1, 1]
+  w 289/10000    tau 9/10  #1 new predicti m_Q 1 E2 [12, 8, 7, 7] L3 J2+3J1 cons True E1 - E3 [2, 1, 1, 1]
+  w 289/10000    tau 9/10  #2 new predicti m_Q 1 E2 [12, 8, 7, 7] L3 J2+3J1 cons True E1 - E3 [2, 1, 1, 1]
+  w 289/10000    tau 9/10  #3 new predicti m_Q 1 E2 [12, 8, 7, 7] L3 J2+3J1 cons True E1 - E3 [2, 1, 1, 1]
+  w 823/47648    tau -1/5  #0 exact confir m_Q 1 E2 [12, 8, 7, 7] L3 J2+3J1 cons True E1 [12, 8, 7, 7] E3 [2, 1, 1, 1]
+  w 823/47648    tau -1/5  #1 exact confir m_Q 1 E2 [12, 8, 7, 7] L3 J2+3J1 cons True E1 [12, 8, 7, 7] E3 [2, 1, 1, 1]
+  w 823/47648    tau -1/5  #2 exact confir m_Q 1 E2 [12, 8, 7, 7] L3 J2+3J1 cons True E1 [12, 8, 7, 7] E3 [2, 1, 1, 1]
+  w 823/47648    tau -1/5  #3 exact confir m_Q 1 E2 [12, 8, 7, 7] L3 J2+3J1 cons True E1 [12, 8, 7, 7] E3 [2, 1, 1, 1]
+{
+ "points": 127,
+ "errors": [],
+ "engine_disagreements": [],
+ "L3_inconsistent": [],
+ "L2_fail": [],
+ "findings_mQ1_semisimple": [],
+ "hyp_a_fail": [],
+ "LambdaV_not_invertible": [],
+ "types_by_tier_and_mQ": {
+  "tier=new prediction; m_Q=1": {
+   "J2+3J1": 96
+  },
+  "tier=exact confirmation of earlier NUM; m_Q=1": {
+   "J2+3J1": 28
+  },
+  "tier=reproduction; m_Q=1": {
+   "J2+3J1": 2
+  },
+  "tier=reproduction; m_Q=2": {
+   "2J2+2J1": 1
+  }
+ }
+}
+RESULT DIGEST sha256 = c9631626bfe45fbd222e43636ba2b9917020f894ec79b4bd83444f2802c23b0a  (127 points; timings excluded)
+GRID DONE (findings, if any, are in the summary)
+   (grid: 11 s)
+== L5: whole crossing curve at w = 823/47648 (exact elimination; completeness rule of v3)
+  g: degrees [4, 8], irreducible True, g = Qhat(r): True; leading coefficient in theta has 0 real zeros
+  row 0: 48 necessary conditions, gcd of resultants degree 204
+  row 1: 48 necessary conditions, gcd of resultants degree 204
+  row 2: 48 necessary conditions, gcd of resultants degree 204
+  row 3: 48 necessary conditions, gcd of resultants degree 204
+  candidate factor deg 1: rational tau: classified exactly by the C26 pipeline (all real crossing roots)
+  candidate factor deg 8: eliminated: for some adjugate row no theta satisfies all necessary conditions, so no semis
+  candidate factor deg 1: rational tau: classified exactly by the C26 pipeline (all real crossing roots)
+  candidate factor deg 1: rational tau: classified exactly by the C26 pipeline (all real crossing roots)
+  candidate factor deg 8: excluded: every common theta has d0 = 0 (outside the claim)
+  candidate factor deg 8: excluded: every common theta has d0 = 0 (outside the claim)
+  candidate factor deg 8: eliminated: for some adjugate row no theta satisfies all necessary conditions, so no semis
+    tau = 0: theta root of ['600/1489', '3/2', '1'] in ['-2', '-1']: m_Q 1, ranks [12, 8, 7, 7] (J2+3J1), L3 J2+3J1
+    tau = 0: theta root of ['600/1489', '3/2', '1'] in ['-1/2', '0']: m_Q 1, ranks [12, 8, 7, 7] (J2+3J1), L3 J2+3J1
+    tau = 0: theta root of ['600/1489', '-3/2', '1'] in ['1/4', '1/2']: m_Q 1, ranks [12, 8, 7, 7] (J2+3J1), L3 J2+3J1
+    tau = 0: theta root of ['600/1489', '-3/2', '1'] in ['1', '3/2']: m_Q 1, ranks [12, 8, 7, 7] (J2+3J1), L3 J2+3J1
+    tau = 1/10: theta root of ['-10201/5956', '0', '1'] in ['-2', '-1']: m_Q 1, ranks [12, 8, 7, 7] (J2+3J1), L3 J2+3J1
+    tau = 1/10: theta root of ['0', '1'] in ['0', '0']: m_Q 2, ranks [12, 8, 6, 6] (2J2+2J1), L3 2J2+2J1
+    tau = 1/10: theta root of ['-10201/5956', '0', '1'] in ['1', '2']: m_Q 1, ranks [12, 8, 7, 7] (J2+3J1), L3 J2+3J1
+    tau = -1/10: theta root of ['-10201/5956', '0', '1'] in ['-2', '-1']: m_Q 1, ranks [12, 8, 7, 7] (J2+3J1), L3 J2+3J1
+    tau = -1/10: theta root of ['0', '1'] in ['0', '0']: m_Q 2, ranks [12, 8, 6, 6] (2J2+2J1), L3 2J2+2J1
+    tau = -1/10: theta root of ['-10201/5956', '0', '1'] in ['1', '2']: m_Q 1, ranks [12, 8, 7, 7] (J2+3J1), L3 J2+3J1
+  m_Q >= 2 over a degree-20 factor: 4 real tau*, real points 8, d0 != 0: True, ranks [12, 8, 7, 6, 6] (J3+3J1), L3b J3+3J1
+  L5 exact part: COMPLETE (10.2 s)
+  NUM (E1 model): tau* -0.748495783254897 eps*     10.1329838  slopes [3.0, 1.0, 1.0, 1.0, 0.0]  |PB-BT| 9.54e-89
+  NUM (E1 model): tau* -0.748495783254897 eps*    -10.1329838  slopes [3.0, 1.0, 1.0, 1.0, 0.0]  |PB-BT| 5.52e-89
+  NUM (E1 model): tau* -0.403886455317735 eps*    10.39691791  slopes [3.0, 1.0, 1.0, 1.0, 0.0]  |PB-BT| 7.23e-90
+  NUM (E1 model): tau* -0.403886455317735 eps*   -10.39691791  slopes [3.0, 1.0, 1.0, 1.0, 0.0]  |PB-BT| 9.52e-90
+  NUM (E1 model): tau*  0.403886455317735 eps*    10.39691791  slopes [3.0, 1.0, 1.0, 1.0, 0.0]  |PB-BT| 9.74e-90
+  NUM (E1 model): tau*  0.403886455317735 eps*   -10.39691791  slopes [3.0, 1.0, 1.0, 1.0, 0.0]  |PB-BT| 1.02e-89
+  NUM (E1 model): tau*  0.748495783254897 eps*     10.1329838  slopes [3.0, 1.0, 1.0, 1.0, 0.0]  |PB-BT| 6.71e-89
+  NUM (E1 model): tau*  0.748495783254897 eps*    -10.1329838  slopes [3.0, 1.0, 1.0, 1.0, 0.0]  |PB-BT| 9.45e-89
+L5 DIGEST sha256 = 2f40409e821e209e99cfa9899a88e0789a4de5b740246d89f7261520046ec201
+== L5 certificates (round-2 review item A): exact evidence + independent SymPy checker
+  evidence: factor deg 8: eliminated; gcd degrees [1, 1, 0, 0]
+  evidence: factor deg 8: excluded_d0; gcd degrees [2, 2, 2, 2]
+  evidence: factor deg 8: excluded_d0; gcd degrees [2, 2, 2, 2]
+  evidence: factor deg 8: eliminated; gcd degrees [0, 0, 1, 1]
+  evidence: m_Q>=2 factor deg 20: d degree 2, d | g and d | Fmq: True
+L5 EVIDENCE sha256 = 1cc5759475b02ddb2bda3a3cf4654bc093b08070da51df238ed724fdacb2b1b0
+  OK   (1) g (B20, rebuilt) equals evidence g
+  OK   (1) d0 (rebuilt) equals evidence d0, and d0 is real
+  OK   (1) Q'(r) factor (rebuilt) equals evidence
+  OK   (1) g = Qhat(r) identically (rebuilt)
+  OK   (2) row 0: 48 conditions rebuilt (evidence says 48)
+  OK   (2) row 1: 48 conditions rebuilt (evidence says 48)
+  OK   (2) row 2: 48 conditions rebuilt (evidence says 48)
+  OK   (2) row 3: 48 conditions rebuilt (evidence says 48)
+  OK   (6) leading coefficient of g in theta has no real zeros
+  OK   (3) row 0: content*prod(factors^mult) = G, factors irreducible, every real root in (-1,1) assigned
+  OK   (3) row 1: content*prod(factors^mult) = G, factors irreducible, every real root in (-1,1) assigned
+  OK   (3) row 2: content*prod(factors^mult) = G, factors irreducible, every real root in (-1,1) assigned
+  OK   (3) row 3: content*prod(factors^mult) = G, factors irreducible, every real root in (-1,1) assigned
+  OK   (4) factor deg 8 (312688345...), row 0: sum u_i P_i = d (gcd degree 1)
+  OK   (4) factor deg 8 (312688345...), row 1: sum u_i P_i = d (gcd degree 1)
+  OK   (4) factor deg 8 (312688345...), row 2: sum u_i P_i = d (gcd degree 0)
+  OK   (4) factor deg 8 (312688345...), row 3: sum u_i P_i = d (gcd degree 0)
+  OK   (4)   -> eliminated: some row has d = 1 (rows [2, 3])
+  OK   (4) factor deg 8 (3791904484...), row 0: sum u_i P_i = d (gcd degree 2)
+  OK   (4) factor deg 8 (3791904484...), row 1: sum u_i P_i = d (gcd degree 2)
+  OK   (4) factor deg 8 (3791904484...), row 2: sum u_i P_i = d (gcd degree 2)
+  OK   (4) factor deg 8 (3791904484...), row 3: sum u_i P_i = d (gcd degree 2)
+  OK   (4)   -> excluded: d0 = q d in Q[tau]/(f)[theta] (row 0)
+  OK   (4) factor deg 8 (9190794944...), row 0: sum u_i P_i = d (gcd degree 2)
+  OK   (4) factor deg 8 (9190794944...), row 1: sum u_i P_i = d (gcd degree 2)
+  OK   (4) factor deg 8 (9190794944...), row 2: sum u_i P_i = d (gcd degree 2)
+  OK   (4) factor deg 8 (9190794944...), row 3: sum u_i P_i = d (gcd degree 2)
+  OK   (4)   -> excluded: d0 = q d in Q[tau]/(f)[theta] (row 0)
+  OK   (4) factor deg 8 (1832004385...), row 0: sum u_i P_i = d (gcd degree 0)
+  OK   (4) factor deg 8 (1832004385...), row 1: sum u_i P_i = d (gcd degree 0)
+  OK   (4) factor deg 8 (1832004385...), row 2: sum u_i P_i = d (gcd degree 1)
+  OK   (4) factor deg 8 (1832004385...), row 3: sum u_i P_i = d (gcd degree 1)
+  OK   (4)   -> eliminated: some row has d = 1 (rows [0, 1])
+  OK   (5) m_Q>=2 factor deg 20: d = s g + t Fmq
+  OK   (5) m_Q>=2 factor deg 20: g = (g/d) d and Fmq = (Fmq/d) d
+  OK   (5) m_Q>=2 factor deg 20: 4 real roots in (-1,1); irreducible True
+  OK   (7) spot check row 0: gcd over Q is 1 at 3 rational tau0 off G_0 (not a proof)
+  OK   (7) spot check row 1: gcd over Q is 1 at 3 rational tau0 off G_1 (not a proof)
+  OK   (7) spot check row 2: gcd over Q is 1 at 3 rational tau0 off G_2 (not a proof)
+  OK   (7) spot check row 3: gcd over Q is 1 at 3 rational tau0 off G_3 (not a proof)
+L5 CHECK PASS
+L5 CHECK PASS (independent SymPy checker: every certificate and every root assignment re-verified)
+L5 COMPLETE
+   (l5: 24 s)
+end 2026-12-01 09:23:22

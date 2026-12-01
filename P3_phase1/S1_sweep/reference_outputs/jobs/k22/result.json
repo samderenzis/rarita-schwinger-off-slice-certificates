@@ -1,0 +1,436 @@
+{
+ "Y3_findings": [],
+ "candidates": [
+  {
+   "factor_degree": 1,
+   "n_real_roots": 1,
+   "settled_by": "rational tau: classified exactly by the C26 pipeline (all re"
+  },
+  {
+   "factor_degree": 8,
+   "n_real_roots": 2,
+   "settled_by": "eliminated: for some adjugate row no theta satisfies all nec"
+  },
+  {
+   "factor_degree": 4,
+   "n_real_roots": 2,
+   "settled_by": "excluded (E1): every common theta has d0 = 0 or m_Q >= 2; th"
+  },
+  {
+   "factor_degree": 8,
+   "n_real_roots": 4,
+   "settled_by": "excluded: every common theta has d0 = 0 (outside the claim)"
+  },
+  {
+   "factor_degree": 8,
+   "n_real_roots": 2,
+   "settled_by": "excluded: every common theta has d0 = 0 (outside the claim)"
+  },
+  {
+   "factor_degree": 8,
+   "n_real_roots": 4,
+   "settled_by": "eliminated: for some adjugate row no theta satisfies all nec"
+  }
+ ],
+ "curve": {
+  "g_degrees_theta_tau": [
+   4,
+   8
+  ],
+  "g_equals_Qhat_r": true,
+  "g_irreducible_over_Q": true,
+  "lc_real_roots_anywhere": 0
+ },
+ "evidence_digest": "2f9d5710458c693d2e9e259f234b69e75136f8157b7b6fc115a5bed5cc360963",
+ "gen_audit_digest": "829e5c487147359c2857020f58ab21de9fcd5276b748fd930edc7a48739c3974",
+ "generation_G_failures": [],
+ "generation_leftover_ok": true,
+ "generation_lines": [
+  "  row 0 combination 1: Res degree 238 (bound 240), extra-point check OK",
+  "  row 0 combination 2: Res degree 238 (bound 240), extra-point check OK",
+  "  row 0: H_j = gcd of the two resultants has degree 198; after removing the settled candidate factors, real roots left in (-1,1): 0 -> OK",
+  "  row 1 combination 1: Res degree 238 (bound 240), extra-point check OK",
+  "  row 1 combination 2: Res degree 238 (bound 240), extra-point check OK",
+  "  row 1: H_j = gcd of the two resultants has degree 198; after removing the settled candidate factors, real roots left in (-1,1): 0 -> OK",
+  "  row 2 combination 1: Res degree 238 (bound 240), extra-point check OK",
+  "  row 2 combination 2: Res degree 238 (bound 240), extra-point check OK",
+  "  row 2: H_j = gcd of the two resultants has degree 198; after removing the settled candidate factors, real roots left in (-1,1): 0 -> OK",
+  "  row 3 combination 1: Res degree 238 (bound 240), extra-point check OK",
+  "  row 3 combination 2: Res degree 238 (bound 240), extra-point check OK",
+  "  row 3: H_j = gcd of the two resultants has degree 198; after removing the settled candidate factors, real roots left in (-1,1): 0 -> OK"
+ ],
+ "generation_pass": true,
+ "key": "k22",
+ "l5_candidates_E1": [
+  {
+   "deg_common_theta_per_row": {
+    "0": 1,
+    "1": 1,
+    "2": 1,
+    "3": 1
+   },
+   "factor": [
+    "1218864351208204577",
+    "0",
+    "..."
+   ],
+   "factor_degree": 4,
+   "in_gcd_of_rows": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "real_roots_in_(-1,1)": [
+    [
+     "-1/2",
+     "0"
+    ],
+    [
+     "0",
+     "1/2"
+    ]
+   ],
+   "settled_by": "excluded (E1): every common theta has d0 = 0 or m_Q >= 2; the m_Q >= 2 points are classified in the m_Q >= 2 part"
+  }
+ ],
+ "l5_candidates_unsettled": [],
+ "l5_digest": "128152438153f353616cbb24854cba410f30ae3a0db2abd0c5d9e63d4c47d333",
+ "l5_status_engine": "INCONCLUSIVE",
+ "l5check_fails": [],
+ "l5check_pass": true,
+ "label": "EXACT-GEN",
+ "log": [
+  "  g: degrees [4, 8], irreducible True, g = Qhat(r): True; leading coefficient in theta has 0 real zeros",
+  "  row 0: 48 necessary conditions, gcd of resultants degree 204",
+  "  row 1: 48 necessary conditions, gcd of resultants degree 204",
+  "  row 2: 48 necessary conditions, gcd of resultants degree 204",
+  "  row 3: 48 necessary conditions, gcd of resultants degree 204",
+  "  candidate factor deg 1: rational tau: classified exactly by the C26 pipeline (all real crossing roots)",
+  "  candidate factor deg 8: eliminated: for some adjugate row no theta satisfies all necessary conditions, so no semis",
+  "  candidate factor deg 4: excluded (E1): every common theta has d0 = 0 or m_Q >= 2; the m_Q >= 2 points are classifi",
+  "  candidate factor deg 8: excluded: every common theta has d0 = 0 (outside the claim)",
+  "  candidate factor deg 8: excluded: every common theta has d0 = 0 (outside the claim)",
+  "  candidate factor deg 8: eliminated: for some adjugate row no theta satisfies all necessary conditions, so no semis",
+  "    tau = 0: no real crossing root with d0 != 0 (nothing to classify)",
+  "  m_Q >= 2 over a degree-20 factor: 4 real tau*, real points 8, d0 != 0: True, ranks [12, 8, 7, 6, 6] (J3+3J1), L3b J3+3J1",
+  "  m_Q>=2 factor deg 4: 2 real tau*, common-theta degree 2, SETTLED, real points 2, types [('2J2+2J1', '2J2+2J1', 'slice')]",
+  "  m_Q>=2 factor deg 20: 4 real tau*, common-theta degree 2, SETTLED, real points 8, types [('J3+3J1', 'J3+3J1', 'off')]",
+  "  evidence: factor deg 8: eliminated; gcd degrees [1, 1, 0, 0]",
+  "  evidence: factor deg 4: excluded_E1; gcd degrees [1, 1, 1, 1]",
+  "  evidence: factor deg 8: excluded_d0; gcd degrees [2, 2, 2, 2]",
+  "  evidence: factor deg 8: excluded_d0; gcd degrees [2, 2, 2, 2]",
+  "  evidence: factor deg 8: eliminated; gcd degrees [0, 0, 1, 1]",
+  "  evidence: m_Q>=2 factor deg 4: d degree 2, d | g and d | Fmq: True",
+  "  evidence: m_Q>=2 factor deg 20: d degree 2, d | g and d | Fmq: True"
+ ],
+ "mQ_ge2": [
+  {
+   "branches": [
+    {
+     "L3b": "2J2+2J1",
+     "N_D_K_zero": null,
+     "N_D_zero": true,
+     "d0_nonzero": true,
+     "rank_K": 2,
+     "ranks": [
+      12,
+      8,
+      6,
+      6
+     ],
+     "slice_theta_zero": true,
+     "theta": "repeated (-p1/2)",
+     "type": "2J2+2J1"
+    }
+   ],
+   "deg_common_theta": 2,
+   "factor": [
+    "1218864351208204577",
+    "0",
+    "..."
+   ],
+   "factor_degree": 4,
+   "factor_full": [
+    "1218864351208204577",
+    "0",
+    "-19140183294472090846",
+    "0",
+    "1218864351208204577"
+   ],
+   "real_points": 2,
+   "real_roots_in_(-1,1)": [
+    [
+     "-1/2",
+     "0"
+    ],
+    [
+     "0",
+     "1/2"
+    ]
+   ],
+   "status": "SETTLED"
+  },
+  {
+   "branches": [
+    {
+     "L3b": "J3+3J1",
+     "N_D_K_zero": false,
+     "N_D_zero": false,
+     "d0_nonzero": true,
+     "rank_K": 2,
+     "ranks": [
+      12,
+      8,
+      7,
+      6,
+      6
+     ],
+     "slice_theta_zero": false,
+     "theta": "quadratic",
+     "type": "J3+3J1"
+    }
+   ],
+   "deg_common_theta": 2,
+   "disc_signs": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "factor": [
+    "7853201878017497169987566335520641299267300625",
+    "0",
+    "..."
+   ],
+   "factor_degree": 20,
+   "factor_full": [
+    "7853201878017497169987566335520641299267300625",
+    "0",
+    "-3307354573196025036441297961215935085058755521238",
+    "0",
+    "382566433476155965810678107838906812033031610816509",
+    "0",
+    "-4201119202408121556020747009806645538405725139421704",
+    "0",
+    "7400211215374522442366053035784617159461069684321266",
+    "0",
+    "-3399384693002566855788100699481263608900385261237316",
+    "0",
+    "7400211215374522442366053035784617159461069684321266",
+    "0",
+    "-4201119202408121556020747009806645538405725139421704",
+    "0",
+    "382566433476155965810678107838906812033031610816509",
+    "0",
+    "-3307354573196025036441297961215935085058755521238",
+    "0",
+    "7853201878017497169987566335520641299267300625"
+   ],
+   "real_points": 8,
+   "real_roots_in_(-1,1)": [
+    [
+     "-3/4",
+     "-1/2"
+    ],
+    [
+     "-1/3",
+     "-1/4"
+    ],
+    [
+     "1/4",
+     "1/3"
+    ],
+    [
+     "1/2",
+     "3/4"
+    ]
+   ],
+   "status": "SETTLED"
+  }
+ ],
+ "mQ_ge2_NUM_other": [
+  {
+   "slopes": [
+    2.0,
+    2.0,
+    1.0,
+    1.0,
+    0.0
+   ],
+   "tau": "-0.252866114272827",
+   "theta": "0.0"
+  },
+  {
+   "slopes": [
+    2.0,
+    2.0,
+    1.0,
+    1.0,
+    0.0
+   ],
+   "tau": "0.252866114272827",
+   "theta": "0.0"
+  }
+ ],
+ "mQ_ge2_NUM_quadratic": [
+  {
+   "eps": "0.0",
+   "slopes": [
+    2.0,
+    2.0,
+    1.0,
+    1.0,
+    0.0
+   ],
+   "tau": "-0.252866114272827",
+   "theta": "0.0"
+  },
+  {
+   "eps": "0.0",
+   "slopes": [
+    2.0,
+    2.0,
+    1.0,
+    1.0,
+    0.0
+   ],
+   "tau": "-0.252866114272827",
+   "theta": "0.0"
+  },
+  {
+   "eps": "0.0",
+   "slopes": [
+    2.0,
+    2.0,
+    1.0,
+    1.0,
+    0.0
+   ],
+   "tau": "0.252866114272827",
+   "theta": "0.0"
+  },
+  {
+   "eps": "0.0",
+   "slopes": [
+    2.0,
+    2.0,
+    1.0,
+    1.0,
+    0.0
+   ],
+   "tau": "0.252866114272827",
+   "theta": "0.0"
+  },
+  {
+   "eps": "9.33498038",
+   "slopes": [
+    3.0,
+    1.0,
+    1.0,
+    1.0,
+    0.0
+   ],
+   "tau": "-0.698202515046841",
+   "theta": "1.34423717465477"
+  },
+  {
+   "eps": "-9.33498038",
+   "slopes": [
+    3.0,
+    1.0,
+    1.0,
+    1.0,
+    0.0
+   ],
+   "tau": "-0.698202515046841",
+   "theta": "-1.34423717465477"
+  },
+  {
+   "eps": "9.887303243",
+   "slopes": [
+    3.0,
+    1.0,
+    1.0,
+    1.0,
+    0.0
+   ],
+   "tau": "-0.317162580850727",
+   "theta": "1.42377166703522"
+  },
+  {
+   "eps": "-9.887303243",
+   "slopes": [
+    3.0,
+    1.0,
+    1.0,
+    1.0,
+    0.0
+   ],
+   "tau": "-0.317162580850727",
+   "theta": "-1.42377166703522"
+  },
+  {
+   "eps": "9.887303243",
+   "slopes": [
+    3.0,
+    1.0,
+    1.0,
+    1.0,
+    0.0
+   ],
+   "tau": "0.317162580850727",
+   "theta": "1.42377166703522"
+  },
+  {
+   "eps": "-9.887303243",
+   "slopes": [
+    3.0,
+    1.0,
+    1.0,
+    1.0,
+    0.0
+   ],
+   "tau": "0.317162580850727",
+   "theta": "-1.42377166703522"
+  },
+  {
+   "eps": "9.33498038",
+   "slopes": [
+    3.0,
+    1.0,
+    1.0,
+    1.0,
+    0.0
+   ],
+   "tau": "0.698202515046841",
+   "theta": "1.34423717465477"
+  },
+  {
+   "eps": "-9.33498038",
+   "slopes": [
+    3.0,
+    1.0,
+    1.0,
+    1.0,
+    0.0
+   ],
+   "tau": "0.698202515046841",
+   "theta": "-1.34423717465477"
+  }
+ ],
+ "mQ_ge2_settled": true,
+ "mu": "18/125",
+ "rational_candidate_points": [],
+ "readback_ok": true,
+ "seconds": 386.3,
+ "seed": 20262223,
+ "status": "COMPLETE",
+ "status_L5": "COMPLETE",
+ "status_generation": "PASS",
+ "status_mQ2": "COMPLETE",
+ "version": "gen43-sweep 1.0.0 (2026-12-01)",
+ "w_expected": "324/15625",
+ "w_readback": "324/15625",
+ "w_readback_note": "unique match via monomial theta^2 tau^0 (2 rational candidate(s))"
+}

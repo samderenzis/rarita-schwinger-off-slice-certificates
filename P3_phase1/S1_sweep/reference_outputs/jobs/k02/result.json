@@ -1,0 +1,104 @@
+{
+ "Y3_findings": [],
+ "candidates": [
+  {
+   "factor_degree": 1,
+   "n_real_roots": 1,
+   "settled_by": "rational tau: classified exactly by the C26 pipeline (all re"
+  }
+ ],
+ "curve": {
+  "g_degrees_theta_tau": [
+   4,
+   8
+  ],
+  "g_equals_Qhat_r": true,
+  "g_irreducible_over_Q": true,
+  "lc_real_roots_anywhere": 0
+ },
+ "evidence_digest": "131ab5ef774d66745af9260287a4920d7830532e798ee400e2b57eba1b6c6dcc",
+ "gen_audit_digest": "54fc05864106eeb34505cdda132a14f0fd79b39aa2281aa71b1704223d0f0a91",
+ "generation_G_failures": [],
+ "generation_leftover_ok": true,
+ "generation_lines": [
+  "  row 0 combination 1: Res degree 238 (bound 240), extra-point check OK",
+  "  row 0 combination 2: Res degree 238 (bound 240), extra-point check OK",
+  "  row 0: H_j = gcd of the two resultants has degree 198; after removing the settled candidate factors, real roots left in (-1,1): 0 -> OK",
+  "  row 1 combination 1: Res degree 238 (bound 240), extra-point check OK",
+  "  row 1 combination 2: Res degree 238 (bound 240), extra-point check OK",
+  "  row 1: H_j = gcd of the two resultants has degree 198; after removing the settled candidate factors, real roots left in (-1,1): 0 -> OK",
+  "  row 2 combination 1: Res degree 238 (bound 240), extra-point check OK",
+  "  row 2 combination 2: Res degree 238 (bound 240), extra-point check OK",
+  "  row 2: H_j = gcd of the two resultants has degree 198; after removing the settled candidate factors, real roots left in (-1,1): 0 -> OK",
+  "  row 3 combination 1: Res degree 238 (bound 240), extra-point check OK",
+  "  row 3 combination 2: Res degree 238 (bound 240), extra-point check OK",
+  "  row 3: H_j = gcd of the two resultants has degree 200; after removing the settled candidate factors, real roots left in (-1,1): 0 -> OK"
+ ],
+ "generation_pass": true,
+ "key": "k02",
+ "l5_candidates_E1": [],
+ "l5_candidates_unsettled": [],
+ "l5_digest": "5456b7cded4da348f564cf561bd5259279b93a9800cfb45bf1ae66d9f9e933af",
+ "l5_status_engine": "COMPLETE",
+ "l5check_fails": [],
+ "l5check_pass": true,
+ "label": "EXACT-GEN",
+ "log": [
+  "  g: degrees [4, 8], irreducible True, g = Qhat(r): True; leading coefficient in theta has 0 real zeros",
+  "  row 0: 48 necessary conditions, gcd of resultants degree 204",
+  "  row 1: 48 necessary conditions, gcd of resultants degree 204",
+  "  row 2: 48 necessary conditions, gcd of resultants degree 204",
+  "  row 3: 48 necessary conditions, gcd of resultants degree 204",
+  "  candidate factor deg 1: rational tau: classified exactly by the C26 pipeline (all real crossing roots)",
+  "    tau = 0: theta root of ['-3829423769370418509/1969810314453125000', '2341821/12859375', '1'] in ['-3/2', '-23/16']: m_Q 1, ranks [12, 8, 7, 7] (J2+3J1), L3 J2+3J1",
+  "    tau = 0: theta root of ['-3829423769370418509/1969810314453125000', '-2341821/12859375', '1'] in ['-21/16', '-5/4']: m_Q 1, ranks [12, 8, 7, 7] (J2+3J1), L3 J2+3J1",
+  "    tau = 0: theta root of ['-3829423769370418509/1969810314453125000', '2341821/12859375', '1'] in ['5/4', '21/16']: m_Q 1, ranks [12, 8, 7, 7] (J2+3J1), L3 J2+3J1",
+  "    tau = 0: theta root of ['-3829423769370418509/1969810314453125000', '-2341821/12859375', '1'] in ['23/16', '3/2']: m_Q 1, ranks [12, 8, 7, 7] (J2+3J1), L3 J2+3J1"
+ ],
+ "mQ_ge2": [],
+ "mQ_ge2_NUM_other": [],
+ "mQ_ge2_NUM_quadratic": [],
+ "mQ_ge2_settled": true,
+ "mu": "13/125",
+ "rational_candidate_points": [
+  {
+   "L3": "J2+3J1",
+   "m_Q": 1,
+   "tau": "0",
+   "type": "J2+3J1",
+   "valid": true
+  },
+  {
+   "L3": "J2+3J1",
+   "m_Q": 1,
+   "tau": "0",
+   "type": "J2+3J1",
+   "valid": true
+  },
+  {
+   "L3": "J2+3J1",
+   "m_Q": 1,
+   "tau": "0",
+   "type": "J2+3J1",
+   "valid": true
+  },
+  {
+   "L3": "J2+3J1",
+   "m_Q": 1,
+   "tau": "0",
+   "type": "J2+3J1",
+   "valid": true
+  }
+ ],
+ "readback_ok": true,
+ "seconds": 359.4,
+ "seed": 20262203,
+ "status": "COMPLETE",
+ "status_L5": "COMPLETE",
+ "status_generation": "PASS",
+ "status_mQ2": "COMPLETE",
+ "version": "gen43-sweep 1.0.0 (2026-12-01)",
+ "w_expected": "169/15625",
+ "w_readback": "169/15625",
+ "w_readback_note": "unique match via monomial theta^2 tau^0 (2 rational candidate(s))"
+}

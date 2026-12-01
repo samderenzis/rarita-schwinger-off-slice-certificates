@@ -1,5 +1,13 @@
 # Changelog
 
+## Unreleased (2026-12-01): Paper 3, Phase 1 (new files only)
+No certificate, verifier, B0 or B1 file, test or reference output changed; every earlier hash in `SHA256SUMS.txt` is unchanged except README.md, CHANGELOG.md and .gitignore.
+- New: `P3_phase1/` with two pre-registered computations, each with its pre-registration, results record, runner, reference outputs, the owner's console log (paths redacted) and every ChatGPT/Perplexity reply:
+  - `C26/`: the Jordan structure on the whole crossing curve at the witness coupling (L3/L3b proofs, grid of 127 points, L5 exact elimination with an independent SymPy checker and an independent candidate generation). Runner 1.3.0.
+  - `S1_sweep/`: the same analysis at 37 pre-fixed couplings, with the five documented code changes D-S1–D-S5 and a post-hoc divisibility audit. gen43-sweep 1.0.0, GRID DIGEST `0ee5305c…2a54`.
+- README: a Paper 3 section, one results row, the triple-crossing comparison row (the J₃ type is now checked), the C26 open item, and the layout. `.gitignore`: the two runners' default output folders.
+- `SHA256SUMS.txt` regenerated.
+
 ## After release B1 (2026-11-30): second paper added (documentation only)
 - New folder `paper_persistence_note_v1_0/`: the second paper, version 1.0, as posted on rxiVerse 2612.0001 v1 (PDF byte-identical, SHA-256 87901eac...22dfec), its LaTeX source, the 0.8-to-1.0 edit record, Claude's check of the live B1 record, a README and SHA256SUMS. README: links to the paper (opening section, B1 section, Layout, Citation). CITATION.cff: the paper added under references. No code, certificate or check changed.
 

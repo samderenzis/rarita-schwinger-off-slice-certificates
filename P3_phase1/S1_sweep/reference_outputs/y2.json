@@ -1,0 +1,26 @@
+{
+ "k00": {
+  "expected_C26_count": 28,
+  "inconsistent": [],
+  "pass": true,
+  "points": 28
+ },
+ "k15": {
+  "expected_C26_count": 28,
+  "inconsistent": [],
+  "pass": true,
+  "points": 28
+ },
+ "k20": {
+  "expected_C26_count": 24,
+  "inconsistent": [],
+  "pass": true,
+  "points": 24
+ },
+ "k35": {
+  "expected_C26_count": 16,
+  "inconsistent": [],
+  "pass": true,
+  "points": 16
+ }
+}

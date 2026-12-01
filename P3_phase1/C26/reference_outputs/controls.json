@@ -1,0 +1,712 @@
+{
+ "negative": [
+  {
+   "w": "1/100",
+   "tau": "1/20",
+   "status": "OK",
+   "k": 0,
+   "theta": "-1679/1000",
+   "valid": true,
+   "m_Q": 0,
+   "ranks": [
+    12,
+    8,
+    8
+   ],
+   "X2_ok": true,
+   "error": null
+  },
+  {
+   "w": "1/100",
+   "tau": "1/10",
+   "status": "OK",
+   "k": 0,
+   "theta": "-1637/1000",
+   "valid": true,
+   "m_Q": 0,
+   "ranks": [
+    12,
+    8,
+    8
+   ],
+   "X2_ok": true,
+   "error": null
+  },
+  {
+   "w": "1/100",
+   "tau": "1/5",
+   "status": "OK",
+   "k": 0,
+   "theta": "-311/200",
+   "valid": true,
+   "m_Q": 0,
+   "ranks": [
+    12,
+    8,
+    8
+   ],
+   "X2_ok": true,
+   "error": null
+  },
+  {
+   "w": "1/100",
+   "tau": "3/10",
+   "status": "OK",
+   "k": 0,
+   "theta": "-1503/1000",
+   "valid": true,
+   "m_Q": 0,
+   "ranks": [
+    12,
+    8,
+    8
+   ],
+   "X2_ok": true,
+   "error": null
+  },
+  {
+   "w": "1/100",
+   "tau": "1/2",
+   "status": "OK",
+   "k": 0,
+   "theta": "-1457/1000",
+   "valid": true,
+   "m_Q": 0,
+   "ranks": [
+    12,
+    8,
+    8
+   ],
+   "X2_ok": true,
+   "error": null
+  },
+  {
+   "w": "1/100",
+   "tau": "7/10",
+   "status": "OK",
+   "k": 0,
+   "theta": "-36/25",
+   "valid": true,
+   "m_Q": 0,
+   "ranks": [
+    12,
+    8,
+    8
+   ],
+   "X2_ok": true,
+   "error": null
+  },
+  {
+   "w": "1/100",
+   "tau": "9/10",
+   "status": "OK",
+   "k": 0,
+   "theta": "-287/200",
+   "valid": true,
+   "m_Q": 0,
+   "ranks": [
+    12,
+    8,
+    8
+   ],
+   "X2_ok": true,
+   "error": null
+  },
+  {
+   "w": "169/10000",
+   "tau": "1/20",
+   "status": "OK",
+   "k": 0,
+   "theta": "-619/500",
+   "valid": true,
+   "m_Q": 0,
+   "ranks": [
+    12,
+    8,
+    8
+   ],
+   "X2_ok": true,
+   "error": null
+  },
+  {
+   "w": "169/10000",
+   "tau": "1/10",
+   "status": "OK",
+   "k": 0,
+   "theta": "-263/200",
+   "valid": true,
+   "m_Q": 0,
+   "ranks": [
+    12,
+    8,
+    8
+   ],
+   "X2_ok": true,
+   "error": null
+  },
+  {
+   "w": "169/10000",
+   "tau": "1/5",
+   "status": "OK",
+   "k": 0,
+   "theta": "-1381/1000",
+   "valid": true,
+   "m_Q": 0,
+   "ranks": [
+    12,
+    8,
+    8
+   ],
+   "X2_ok": true,
+   "error": null
+  },
+  {
+   "w": "169/10000",
+   "tau": "3/10",
+   "status": "OK",
+   "k": 0,
+   "theta": "-1379/1000",
+   "valid": true,
+   "m_Q": 0,
+   "ranks": [
+    12,
+    8,
+    8
+   ],
+   "X2_ok": true,
+   "error": null
+  },
+  {
+   "w": "169/10000",
+   "tau": "1/2",
+   "status": "OK",
+   "k": 0,
+   "theta": "-27/20",
+   "valid": true,
+   "m_Q": 0,
+   "ranks": [
+    12,
+    8,
+    8
+   ],
+   "X2_ok": true,
+   "error": null
+  },
+  {
+   "w": "169/10000",
+   "tau": "7/10",
+   "status": "OK",
+   "k": 0,
+   "theta": "-1333/1000",
+   "valid": true,
+   "m_Q": 0,
+   "ranks": [
+    12,
+    8,
+    8
+   ],
+   "X2_ok": true,
+   "error": null
+  },
+  {
+   "w": "169/10000",
+   "tau": "9/10",
+   "status": "OK",
+   "k": 0,
+   "theta": "-1327/1000",
+   "valid": true,
+   "m_Q": 0,
+   "ranks": [
+    12,
+    8,
+    8
+   ],
+   "X2_ok": true,
+   "error": null
+  },
+  {
+   "w": "823/47648",
+   "tau": "1/20",
+   "status": "OK",
+   "k": 0,
+   "theta": "-243/200",
+   "valid": true,
+   "m_Q": 0,
+   "ranks": [
+    12,
+    8,
+    8
+   ],
+   "X2_ok": true,
+   "error": null
+  },
+  {
+   "w": "823/47648",
+   "tau": "1/10",
+   "status": "OK",
+   "k": 0,
+   "theta": "-1309/1000",
+   "valid": true,
+   "m_Q": 0,
+   "ranks": [
+    12,
+    8,
+    8
+   ],
+   "X2_ok": true,
+   "error": null
+  },
+  {
+   "w": "823/47648",
+   "tau": "1/5",
+   "status": "OK",
+   "k": 0,
+   "theta": "-277/200",
+   "valid": true,
+   "m_Q": 0,
+   "ranks": [
+    12,
+    8,
+    8
+   ],
+   "X2_ok": true,
+   "error": null
+  },
+  {
+   "w": "823/47648",
+   "tau": "3/10",
+   "status": "OK",
+   "k": 0,
+   "theta": "-173/125",
+   "valid": true,
+   "m_Q": 0,
+   "ranks": [
+    12,
+    8,
+    8
+   ],
+   "X2_ok": true,
+   "error": null
+  },
+  {
+   "w": "823/47648",
+   "tau": "1/2",
+   "status": "OK",
+   "k": 0,
+   "theta": "-1353/1000",
+   "valid": true,
+   "m_Q": 0,
+   "ranks": [
+    12,
+    8,
+    8
+   ],
+   "X2_ok": true,
+   "error": null
+  },
+  {
+   "w": "823/47648",
+   "tau": "7/10",
+   "status": "OK",
+   "k": 0,
+   "theta": "-267/200",
+   "valid": true,
+   "m_Q": 0,
+   "ranks": [
+    12,
+    8,
+    8
+   ],
+   "X2_ok": true,
+   "error": null
+  },
+  {
+   "w": "823/47648",
+   "tau": "9/10",
+   "status": "OK",
+   "k": 0,
+   "theta": "-166/125",
+   "valid": true,
+   "m_Q": 0,
+   "ranks": [
+    12,
+    8,
+    8
+   ],
+   "X2_ok": true,
+   "error": null
+  },
+  {
+   "w": "49/2500",
+   "tau": "1/20",
+   "status": "OK",
+   "k": 0,
+   "theta": "1/10",
+   "valid": true,
+   "m_Q": 0,
+   "ranks": [
+    12,
+    8,
+    8
+   ],
+   "X2_ok": true,
+   "error": null
+  },
+  {
+   "w": "49/2500",
+   "tau": "1/10",
+   "status": "OK",
+   "k": 0,
+   "theta": "-593/500",
+   "valid": true,
+   "m_Q": 0,
+   "ranks": [
+    12,
+    8,
+    8
+   ],
+   "X2_ok": true,
+   "error": null
+  },
+  {
+   "w": "49/2500",
+   "tau": "1/5",
+   "status": "OK",
+   "k": 0,
+   "theta": "-141/100",
+   "valid": true,
+   "m_Q": 0,
+   "ranks": [
+    12,
+    8,
+    8
+   ],
+   "X2_ok": true,
+   "error": null
+  },
+  {
+   "w": "49/2500",
+   "tau": "3/10",
+   "status": "OK",
+   "k": 0,
+   "theta": "-707/500",
+   "valid": true,
+   "m_Q": 0,
+   "ranks": [
+    12,
+    8,
+    8
+   ],
+   "X2_ok": true,
+   "error": null
+  },
+  {
+   "w": "49/2500",
+   "tau": "1/2",
+   "status": "OK",
+   "k": 0,
+   "theta": "-1369/1000",
+   "valid": true,
+   "m_Q": 0,
+   "ranks": [
+    12,
+    8,
+    8
+   ],
+   "X2_ok": true,
+   "error": null
+  },
+  {
+   "w": "49/2500",
+   "tau": "7/10",
+   "status": "OK",
+   "k": 0,
+   "theta": "-671/500",
+   "valid": true,
+   "m_Q": 0,
+   "ranks": [
+    12,
+    8,
+    8
+   ],
+   "X2_ok": true,
+   "error": null
+  },
+  {
+   "w": "49/2500",
+   "tau": "9/10",
+   "status": "OK",
+   "k": 0,
+   "theta": "-333/250",
+   "valid": true,
+   "m_Q": 0,
+   "ranks": [
+    12,
+    8,
+    8
+   ],
+   "X2_ok": true,
+   "error": null
+  },
+  {
+   "w": "289/10000",
+   "tau": "1/20",
+   "status": "OK",
+   "k": 0,
+   "theta": "1/10",
+   "valid": true,
+   "m_Q": 0,
+   "ranks": [
+    12,
+    8,
+    8
+   ],
+   "X2_ok": true,
+   "error": null
+  },
+  {
+   "w": "289/10000",
+   "tau": "1/10",
+   "status": "OK",
+   "k": 0,
+   "theta": "1/10",
+   "valid": true,
+   "m_Q": 0,
+   "ranks": [
+    12,
+    8,
+    8
+   ],
+   "X2_ok": true,
+   "error": null
+  },
+  {
+   "w": "289/10000",
+   "tau": "1/5",
+   "status": "OK",
+   "k": 0,
+   "theta": "1/10",
+   "valid": true,
+   "m_Q": 0,
+   "ranks": [
+    12,
+    8,
+    8
+   ],
+   "X2_ok": true,
+   "error": null
+  },
+  {
+   "w": "289/10000",
+   "tau": "3/10",
+   "status": "OK",
+   "k": 0,
+   "theta": "-767/500",
+   "valid": true,
+   "m_Q": 0,
+   "ranks": [
+    12,
+    8,
+    8
+   ],
+   "X2_ok": true,
+   "error": null
+  },
+  {
+   "w": "289/10000",
+   "tau": "1/2",
+   "status": "OK",
+   "k": 0,
+   "theta": "-351/250",
+   "valid": true,
+   "m_Q": 0,
+   "ranks": [
+    12,
+    8,
+    8
+   ],
+   "X2_ok": true,
+   "error": null
+  },
+  {
+   "w": "289/10000",
+   "tau": "7/10",
+   "status": "OK",
+   "k": 0,
+   "theta": "-1329/1000",
+   "valid": true,
+   "m_Q": 0,
+   "ranks": [
+    12,
+    8,
+    8
+   ],
+   "X2_ok": true,
+   "error": null
+  },
+  {
+   "w": "289/10000",
+   "tau": "9/10",
+   "status": "OK",
+   "k": 0,
+   "theta": "-651/500",
+   "valid": true,
+   "m_Q": 0,
+   "ranks": [
+    12,
+    8,
+    8
+   ],
+   "X2_ok": true,
+   "error": null
+  }
+ ],
+ "rotation": [
+  {
+   "tag": "R1",
+   "plane": [
+    0,
+    1
+   ],
+   "identity": {
+    "plane": [
+     0,
+     1
+    ],
+    "t": "1/2",
+    "xi_rot": [
+     "3/50",
+     "2/25",
+     "399/400",
+     "0"
+    ],
+    "P(Rxi) Shat = Shat P(xi) (exact, in Q(i)[theta]/(p))": true,
+    "L(Rxi) Shat proportional to S L(xi)": true,
+    "ratio": "1"
+   },
+   "ranks_base": [
+    12,
+    8,
+    7,
+    7
+   ],
+   "ranks_rot": [
+    12,
+    8,
+    7,
+    7
+   ],
+   "ranks_equal": true,
+   "power_traces_equal": true,
+   "checks_rot": [
+    [
+     "rank L = 4",
+     true
+    ],
+    [
+     "B is 16x12",
+     true
+    ],
+    [
+     "L B = 0 (exact)",
+     true
+    ],
+    [
+     "rank B = 12",
+     true
+    ],
+    [
+     "12 pivot rows found",
+     true
+    ],
+    [
+     "P B = B T exactly (16x12)",
+     true
+    ],
+    [
+     "T is 12x12",
+     true
+    ],
+    [
+     "d0 != 0 at the point",
+     true
+    ]
+   ],
+   "X6_ok": true
+  },
+  {
+   "tag": "R2",
+   "plane": [
+    2,
+    3
+   ],
+   "identity": {
+    "plane": [
+     2,
+     3
+    ],
+    "t": "1/2",
+    "xi_rot": [
+     "11/50",
+     "0",
+     "29637/50000",
+     "9879/12500"
+    ],
+    "P(Rxi) Shat = Shat P(xi) (exact, in Q(i)[theta]/(p))": true,
+    "L(Rxi) Shat proportional to S L(xi)": true,
+    "ratio": "1"
+   },
+   "ranks_base": [
+    12,
+    8,
+    7,
+    7
+   ],
+   "ranks_rot": [
+    12,
+    8,
+    7,
+    7
+   ],
+   "ranks_equal": true,
+   "power_traces_equal": true,
+   "checks_rot": [
+    [
+     "rank L = 4",
+     true
+    ],
+    [
+     "B is 16x12",
+     true
+    ],
+    [
+     "L B = 0 (exact)",
+     true
+    ],
+    [
+     "rank B = 12",
+     true
+    ],
+    [
+     "12 pivot rows found",
+     true
+    ],
+    [
+     "P B = B T exactly (16x12)",
+     true
+    ],
+    [
+     "T is 12x12",
+     true
+    ],
+    [
+     "d0 != 0 at the point",
+     true
+    ]
+   ],
+   "X6_ok": true
+  }
+ ],
+ "PASS": true,
+ "unavailable": []
+}

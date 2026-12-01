@@ -1,0 +1,433 @@
+{
+ "c26_calib": {
+  "PASS": true,
+  "deviation": "D1 (see DEVIATIONS.md): M3 equivalent at the host; M3b added and must be caught",
+  "mutants": [
+   {
+    "by": "L2: 12 - stable rank != 4 + m_Q",
+    "caught": true,
+    "detail": "ranks [12, 12]",
+    "engine": "E2",
+    "mutant": "M1"
+   },
+   {
+    "by": "L2: 12 - stable rank != 4 + m_Q",
+    "caught": true,
+    "detail": "ranks [12, 12]",
+    "engine": "E1",
+    "mutant": "M1"
+   },
+   {
+    "by": "path C check C2 (g = 0)",
+    "caught": true,
+    "detail": "",
+    "engine": "C",
+    "mutant": "M2"
+   },
+   {
+    "by": "output identical to the unmutated run (ranks and rank K)",
+    "caught": "EQUIVALENT",
+    "detail": "ranks [12, 8, 7, 7]",
+    "engine": "E2",
+    "mutant": "M3"
+   },
+   {
+    "by": "E1/E2 disagreement AND certified-anchor mismatch (X1)",
+    "caught": true,
+    "detail": "mutated ranks [12, 7, 7], L3 c_zero True",
+    "engine": "E2",
+    "mutant": "M3b"
+   },
+   {
+    "by": "E1 check 'P B = B T exactly (16x12)'",
+    "caught": true,
+    "detail": "failed checks: ['P B = B T exactly (16x12)']",
+    "engine": "E1",
+    "mutant": "M4"
+   },
+   {
+    "by": "E1 check 'B is 16x12'",
+    "caught": true,
+    "detail": "failed checks: ['B is 16x12']",
+    "engine": "E1",
+    "mutant": "M5"
+   },
+   {
+    "by": "L2 multiplicity / E1-E2 disagreement",
+    "caught": true,
+    "detail": "ranks [12, 12]",
+    "engine": "E1",
+    "mutant": "M6"
+   },
+   {
+    "by": "E1 check 'rank B = 12'",
+    "caught": true,
+    "detail": "failed checks: ['rank B = 12']",
+    "engine": "E1",
+    "mutant": "M7"
+   },
+   {
+    "by": "E1 check 'P B = B T exactly (16x12)'",
+    "caught": true,
+    "detail": "failed checks: ['P B = B T exactly (16x12)']",
+    "engine": "E1",
+    "mutant": "M8"
+   },
+   {
+    "by": "explicit verification l (A11 - r) = 0",
+    "caught": true,
+    "detail": "",
+    "engine": "L3",
+    "mutant": "M9"
+   },
+   {
+    "by": "C4 identity hash",
+    "caught": true,
+    "detail": "",
+    "engine": "C",
+    "mutant": "M10"
+   },
+   {
+    "by": "X4: float classification disagrees with exact ranks",
+    "caught": true,
+    "detail": "exact J2+3J1, float 5J1, ranks [12, 8, 7, 7]",
+    "engine": "L3",
+    "mutant": "M11"
+   },
+   {
+    "by": "sign/root validation (shift used for X9 must be -r)",
+    "caught": true,
+    "detail": "",
+    "engine": "E2",
+    "mutant": "M12"
+   },
+   {
+    "by": "path N (N1 / N2) or C4 hash",
+    "caught": true,
+    "detail": "['C4/N4 identity hash', 'N1 rational theta, p = x - theta']",
+    "engine": "N",
+    "mutant": "M13"
+   },
+   {
+    "by": "path C (C2) or C4 hash",
+    "caught": true,
+    "detail": "['C4/N4 identity hash', 'C2 g(w, theta, tau) = 0']",
+    "engine": "C",
+    "mutant": "M13"
+   }
+  ],
+  "mutants_caught": 13,
+  "mutants_equivalent": [
+   "M3"
+  ],
+  "mutants_missed": [],
+  "mutants_not_applicable": [],
+  "synthetic": [
+   {
+    "case": "m=1, c=0",
+    "direct": "5J1",
+    "draw": 1,
+    "l3": "5J1",
+    "pass": true,
+    "ranks": [
+     12,
+     7,
+     7
+    ],
+    "want": "5J1"
+   },
+   {
+    "case": "m=1, c=0",
+    "direct": "5J1",
+    "draw": 2,
+    "l3": "5J1",
+    "pass": true,
+    "ranks": [
+     12,
+     7,
+     7
+    ],
+    "want": "5J1"
+   },
+   {
+    "case": "m=1, c=0",
+    "direct": "5J1",
+    "draw": 3,
+    "l3": "5J1",
+    "pass": true,
+    "ranks": [
+     12,
+     7,
+     7
+    ],
+    "want": "5J1"
+   },
+   {
+    "case": "m=1, c!=0",
+    "direct": "J2+3J1",
+    "draw": 1,
+    "l3": "J2+3J1",
+    "pass": true,
+    "ranks": [
+     12,
+     8,
+     7,
+     7
+    ],
+    "want": "J2+3J1"
+   },
+   {
+    "case": "m=1, c!=0",
+    "direct": "J2+3J1",
+    "draw": 2,
+    "l3": "J2+3J1",
+    "pass": true,
+    "ranks": [
+     12,
+     8,
+     7,
+     7
+    ],
+    "want": "J2+3J1"
+   },
+   {
+    "case": "m=1, c!=0",
+    "direct": "J2+3J1",
+    "draw": 3,
+    "l3": "J2+3J1",
+    "pass": true,
+    "ranks": [
+     12,
+     8,
+     7,
+     7
+    ],
+    "want": "J2+3J1"
+   },
+   {
+    "case": "m=2, N_D=0, rank K=0",
+    "direct": "6J1",
+    "draw": 1,
+    "l3": "6J1",
+    "pass": true,
+    "ranks": [
+     12,
+     6,
+     6
+    ],
+    "want": "6J1"
+   },
+   {
+    "case": "m=2, N_D=0, rank K=0",
+    "direct": "6J1",
+    "draw": 2,
+    "l3": "6J1",
+    "pass": true,
+    "ranks": [
+     12,
+     6,
+     6
+    ],
+    "want": "6J1"
+   },
+   {
+    "case": "m=2, N_D=0, rank K=0",
+    "direct": "6J1",
+    "draw": 3,
+    "l3": "6J1",
+    "pass": true,
+    "ranks": [
+     12,
+     6,
+     6
+    ],
+    "want": "6J1"
+   },
+   {
+    "case": "m=2, N_D=0, rank K=1",
+    "direct": "J2+4J1",
+    "draw": 1,
+    "l3": "J2+4J1",
+    "pass": true,
+    "ranks": [
+     12,
+     7,
+     6,
+     6
+    ],
+    "want": "J2+4J1"
+   },
+   {
+    "case": "m=2, N_D=0, rank K=1",
+    "direct": "J2+4J1",
+    "draw": 2,
+    "l3": "J2+4J1",
+    "pass": true,
+    "ranks": [
+     12,
+     7,
+     6,
+     6
+    ],
+    "want": "J2+4J1"
+   },
+   {
+    "case": "m=2, N_D=0, rank K=1",
+    "direct": "J2+4J1",
+    "draw": 3,
+    "l3": "J2+4J1",
+    "pass": true,
+    "ranks": [
+     12,
+     7,
+     6,
+     6
+    ],
+    "want": "J2+4J1"
+   },
+   {
+    "case": "m=2, N_D=0, rank K=2",
+    "direct": "2J2+2J1",
+    "draw": 1,
+    "l3": "2J2+2J1",
+    "pass": true,
+    "ranks": [
+     12,
+     8,
+     6,
+     6
+    ],
+    "want": "2J2+2J1"
+   },
+   {
+    "case": "m=2, N_D=0, rank K=2",
+    "direct": "2J2+2J1",
+    "draw": 2,
+    "l3": "2J2+2J1",
+    "pass": true,
+    "ranks": [
+     12,
+     8,
+     6,
+     6
+    ],
+    "want": "2J2+2J1"
+   },
+   {
+    "case": "m=2, N_D=0, rank K=2",
+    "direct": "2J2+2J1",
+    "draw": 3,
+    "l3": "2J2+2J1",
+    "pass": true,
+    "ranks": [
+     12,
+     8,
+     6,
+     6
+    ],
+    "want": "2J2+2J1"
+   },
+   {
+    "case": "m=2, N_D!=0, N_D K=0",
+    "direct": "J2+4J1",
+    "draw": 1,
+    "l3": "J2+4J1",
+    "pass": true,
+    "ranks": [
+     12,
+     7,
+     6,
+     6
+    ],
+    "want": "J2+4J1"
+   },
+   {
+    "case": "m=2, N_D!=0, N_D K=0",
+    "direct": "J2+4J1",
+    "draw": 2,
+    "l3": "J2+4J1",
+    "pass": true,
+    "ranks": [
+     12,
+     7,
+     6,
+     6
+    ],
+    "want": "J2+4J1"
+   },
+   {
+    "case": "m=2, N_D!=0, N_D K=0",
+    "direct": "J2+4J1",
+    "draw": 3,
+    "l3": "J2+4J1",
+    "pass": true,
+    "ranks": [
+     12,
+     7,
+     6,
+     6
+    ],
+    "want": "J2+4J1"
+   },
+   {
+    "case": "m=2, N_D!=0, N_D K!=0",
+    "direct": "J3+3J1",
+    "draw": 1,
+    "l3": "J3+3J1",
+    "pass": true,
+    "ranks": [
+     12,
+     8,
+     7,
+     6,
+     6
+    ],
+    "want": "J3+3J1"
+   },
+   {
+    "case": "m=2, N_D!=0, N_D K!=0",
+    "direct": "J3+3J1",
+    "draw": 2,
+    "l3": "J3+3J1",
+    "pass": true,
+    "ranks": [
+     12,
+     8,
+     7,
+     6,
+     6
+    ],
+    "want": "J3+3J1"
+   },
+   {
+    "case": "m=2, N_D!=0, N_D K!=0",
+    "direct": "J3+3J1",
+    "draw": 3,
+    "l3": "J3+3J1",
+    "pass": true,
+    "ranks": [
+     12,
+     8,
+     7,
+     6,
+     6
+    ],
+    "want": "J3+3J1"
+   }
+  ],
+  "synthetic_pass": 21
+ },
+ "sweep_mutants": {
+  "S-M1": true,
+  "S-M2": true,
+  "S-M3": true,
+  "S-M4": true,
+  "S-M5": true
+ },
+ "witness": {
+  "evidence_digest": "1cc5759475b02ddb2bda3a3cf4654bc093b08070da51df238ed724fdacb2b1b0",
+  "l5_digest": "2f40409e821e209e99cfa9899a88e0789a4de5b740246d89f7261520046ec201",
+  "label": "EXACT-GEN",
+  "status": "COMPLETE"
+ }
+}

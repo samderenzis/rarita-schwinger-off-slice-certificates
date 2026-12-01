@@ -1,0 +1,5 @@
+ChatGPT verdict on C26 Addendum A (received 2026-12-01 10:00 CT, pasted by Sam)
+1. Method: OK, with one condition. Any genuine semisimple point must make all 48 conditions vanish, so it must make both random combinations vanish; its tau must appear among the common resultant candidates. If the exact interpolation degree bound is established and the remaining real roots are exhaustively ruled out, this confirms no candidate was missed. The second method does not reproduce the same gcd polynomial; it independently checks that no real candidate was overlooked.
+2. A becomes DONE, subject to Sam's runner 1.3.0 rerun confirming outputs and digests. [Owner rerun 09:55-09:57 CT reproduced all three digests and L5 GENERATION CHECK PASS.]
+3. Label: "EXACT-GEN; candidate completeness independently confirmed by two exact implementations using different methods, and settlement certificates independently verified (EXACT-X on the same stated mathematical model)."
+Overall: A moves from PARTLY to DONE. Human expert review remains outstanding; the shared-model limitation still applies.
