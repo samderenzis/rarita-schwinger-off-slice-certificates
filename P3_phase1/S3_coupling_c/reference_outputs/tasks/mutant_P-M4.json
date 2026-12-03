@@ -1,0 +1,7 @@
+{
+ "by": "c must be exact (Fraction or int), not float",
+ "caught": true,
+ "mutant": "P-M4",
+ "seconds": 0.2,
+ "task": "mutant"
+}

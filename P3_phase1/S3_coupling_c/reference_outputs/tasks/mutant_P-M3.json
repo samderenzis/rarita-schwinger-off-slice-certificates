@@ -1,0 +1,12 @@
+{
+ "caught": true,
+ "identity_E2_at_1/5": false,
+ "mutant": "P-M3",
+ "regression_E2": {
+  "S_equal": false,
+  "X_equal": false,
+  "d0_equal": false
+ },
+ "seconds": 1.2,
+ "task": "mutant"
+}

@@ -1,0 +1,353 @@
+{
+ "X1": true,
+ "X2": true,
+ "intertwiner": {
+  "pass": true,
+  "points": [
+   {
+    "B_eq_KS": true,
+    "E1_checks": [
+     [
+      "rank L = 4",
+      true
+     ],
+     [
+      "B is 16x12",
+      true
+     ],
+     [
+      "L B = 0 (exact)",
+      true
+     ],
+     [
+      "rank B = 12",
+      true
+     ],
+     [
+      "12 pivot rows found",
+      true
+     ],
+     [
+      "P B = B T exactly (16x12)",
+      true
+     ],
+     [
+      "T is 12x12",
+      true
+     ],
+     [
+      "d0 != 0 at the point",
+      true
+     ]
+    ],
+    "det_S": [
+     "3552713678800500929355621337890625/1333735776850284124449081472843776",
+     "0"
+    ],
+    "o": {
+     "L B = 0 (E1 L)": true,
+     "L B = 0 (E2 L)": true,
+     "L K = 0 (E1 L)": true,
+     "L K = 0 (E2 L)": true,
+     "rank B = 12": true,
+     "rank K = 12": true,
+     "rank L (E1) = 4": true,
+     "rank L (E2) = 4": true
+    },
+    "ok": true,
+    "point": {
+     "tau": "1/5",
+     "theta": "1/7"
+    },
+    "residual_zero": true
+   },
+   {
+    "B_eq_KS": true,
+    "E1_checks": [
+     [
+      "rank L = 4",
+      true
+     ],
+     [
+      "B is 16x12",
+      true
+     ],
+     [
+      "L B = 0 (exact)",
+      true
+     ],
+     [
+      "rank B = 12",
+      true
+     ],
+     [
+      "12 pivot rows found",
+      true
+     ],
+     [
+      "P B = B T exactly (16x12)",
+      true
+     ],
+     [
+      "T is 12x12",
+      true
+     ],
+     [
+      "d0 != 0 at the point",
+      true
+     ]
+    ],
+    "det_S": [
+     "281474976710656/282429536481",
+     "0"
+    ],
+    "o": {
+     "L B = 0 (E1 L)": true,
+     "L B = 0 (E2 L)": true,
+     "L K = 0 (E1 L)": true,
+     "L K = 0 (E2 L)": true,
+     "rank B = 12": true,
+     "rank K = 12": true,
+     "rank L (E1) = 4": true,
+     "rank L (E2) = 4": true
+    },
+    "ok": true,
+    "point": {
+     "tau": "1/2",
+     "theta": "-2/9"
+    },
+    "residual_zero": true
+   }
+  ],
+  "seconds": 4.9,
+  "task": "intertwiner"
+ },
+ "planted_bugs": {
+  "P-M1": {
+   "caught": true,
+   "identity_E2_at_1/5": false,
+   "mutant": "P-M1",
+   "regression_E2": {
+    "S_equal": true,
+    "X_equal": true,
+    "d0_equal": true
+   },
+   "seconds": 1.2,
+   "task": "mutant"
+  },
+  "P-M2": {
+   "caught": true,
+   "identity_E2_at_1/5": false,
+   "mutant": "P-M2",
+   "regression_E2": {
+    "S_equal": false,
+    "X_equal": false,
+    "d0_equal": false
+   },
+   "seconds": 1.2,
+   "task": "mutant"
+  },
+  "P-M3": {
+   "caught": true,
+   "identity_E2_at_1/5": false,
+   "mutant": "P-M3",
+   "regression_E2": {
+    "S_equal": false,
+    "X_equal": false,
+    "d0_equal": false
+   },
+   "seconds": 1.2,
+   "task": "mutant"
+  },
+  "P-M4": {
+   "by": "c must be exact (Fraction or int), not float",
+   "caught": true,
+   "mutant": "P-M4",
+   "seconds": 0.2,
+   "task": "mutant"
+  },
+  "P-M5": {
+   "caught": true,
+   "mutant": "P-M5",
+   "readback": "3/10",
+   "reported": "1/5",
+   "seconds": 1.5,
+   "task": "mutant"
+  },
+  "P-M6": {
+   "by": "S3 REFUSAL: pinned certificate G5-B20-crossing-poly-and-disc.json requested at c = 1/5 != -1/3",
+   "caught": true,
+   "mutant": "P-M6",
+   "seconds": 0.4,
+   "task": "mutant"
+  },
+  "P-M7": {
+   "caught": true,
+   "identity_E1_at_1/5": {
+    "X": true,
+    "Y": false
+   },
+   "mutant": "P-M7",
+   "proposed_Y(-1/3)_equals_derived": false,
+   "seconds": 1.7,
+   "task": "mutant"
+  },
+  "P-M8": {
+   "B_eq_KS": false,
+   "caught": true,
+   "mutant": "P-M8",
+   "seconds": 3.7,
+   "task": "mutant"
+  }
+ },
+ "regression": {
+  "degree_check": {
+   "3_not_square_in_Q(i)": true,
+   "m_not_in_Q(i,sqrt3)": true,
+   "squarefree_part_of_m2": 7352682
+  },
+  "identity_E1_at_-1/3": {
+   "X": true,
+   "Y": true
+  },
+  "identity_E1_symbolic_c": {
+   "X": true,
+   "Y": true
+  },
+  "identity_E2_at_-1/3": true,
+  "pass": true,
+  "regression_E1": {
+   "K": {
+    "S_equal": true,
+    "X_equal": true,
+    "Y_equal": true
+   },
+   "witness": {
+    "S_equal": true,
+    "X_equal": true,
+    "Y_equal": true
+   }
+  },
+  "regression_E2": {
+   "S_equal": true,
+   "X_equal": true,
+   "d0_equal": true
+  },
+  "seconds": 6.1,
+  "structure_at_-1/3": {
+   "B07_restricted_zero_blocks": [
+    "CERTIFIED",
+    "P K = K A exactly with A = (Ahat/delta)/d0, Ahat = rows 4..15 of M^-1 (d0 P) K; d0 A is polynomial, independent of pip, "
+   ],
+   "B08_rank_bound": [
+    "CERTIFIED",
+    "rows 0..3 of A - r are supported in columns 0..3 and rows 8..11 in columns 8..11; the 4x4 diagonal blocks 0..3 and 8..11"
+   ],
+   "B09_dispersion": [
+    "CERTIFIED",
+    "block-triangular A gives det(x - A) = det(x - A00) det(x - A11) det(x - A22), and exactly d0 det(x - A) = (x^2 - r^2)^4 Qhat(x) wherever d0 != 0, with Qhat even"
+   ],
+   "Qhat_equals_pinned_B36": true,
+   "Qhat_even_in_x": true,
+   "Qhat_exact_division": true,
+   "Qhat_sha256": "ad83380badf9548bb389ffda54633f1303e3319048e35d888c8d8b51ddbaab5b",
+   "Qhat_x_degree": 4,
+   "g_c_terms": 45,
+   "g_equals_pinned_B20": true,
+   "g_sha256": "b38f8c826b78461acc96586890fe98500a1e0f0e52728f00829c752d3e12cea7",
+   "seconds": 2.3,
+   "shape": "SAME (block pattern, rank bound, (x^2 - r^2)^4 Qhat with Qhat an even quartic)"
+  },
+  "task": "regression"
+ },
+ "x1job": {
+  "C26_evidence_digest": "1cc5759475b02ddb2bda3a3cf4654bc093b08070da51df238ed724fdacb2b1b0",
+  "C26_l5_digest": "2f40409e821e209e99cfa9899a88e0789a4de5b740246d89f7261520046ec201",
+  "c_installed": "-1/3",
+  "digest_objects": "the canonical JSON of the job's L5 digest object (gen43_sweep.py, res['l5_digest']) and of its evidence file, exactly as in S1",
+  "evidence_digest": "1cc5759475b02ddb2bda3a3cf4654bc093b08070da51df238ed724fdacb2b1b0",
+  "l5_digest": "2f40409e821e209e99cfa9899a88e0789a4de5b740246d89f7261520046ec201",
+  "pass": true,
+  "seconds": 134.1,
+  "status": "COMPLETE",
+  "task": "x1job"
+ },
+ "yhat": {
+  "2a_frozen_Y_in_solution_space": true,
+  "2b_proposed_Y_equals_derived_at_-1/3": true,
+  "2b_symbolic_c": "not evaluable: the derived solution space over K(c) is empty (see interpretation I-1)",
+  "2c_divergence_identity_at_-1/3": true,
+  "M_pivots_all_nonzero_constants": true,
+  "augmented_pivot": {
+   "r0": {
+    "S3^1 m^0": [
+     "0",
+     "-4"
+    ]
+   },
+   "r1": {
+    "S3^1 m^0": [
+     "0",
+     "-12"
+    ]
+   },
+   "roots": [
+    "-1/3"
+   ],
+   "row": 81
+  },
+  "checker_points": [
+   "(0, pi/2, 0, pi/2, 0)",
+   "(0, pi/3, 1/5, 2*pi/3, 0)"
+  ],
+  "direct_at_-1/3_dimension": 0,
+  "direct_at_-1/3_solvable": true,
+  "equations": 320,
+  "nonzero_residual_polynomials": 26,
+  "pass": true,
+  "q_appears": false,
+  "rank_M": 80,
+  "residual_roots_in_c": [
+   "-1/3"
+  ],
+  "route2_diagnostics": {
+   "c symbolic (real)": {
+    "charge(s=1)": null,
+    "combined(s=1)": null,
+    "dirac": "-1"
+   },
+   "c=-1/3": {
+    "charge(s=1)": null,
+    "combined(s=1)": null,
+    "dirac": "-1"
+   }
+  },
+  "route4_action_search": {
+   "hits": [
+    [
+     "GEN43_STAGE_B_B6_REPORT_2026-11-27_0200.md",
+     "lagrangian"
+    ],
+    [
+     "review/P1_reply_2026-11-27_1653.md",
+     "lagrangian"
+    ],
+    [
+     "notes_B1_2026-11-29/GEN43_CONSTRAINT_CONE_AND_LITERATURE_2026-11-29_2119.md",
+     "lagrangian"
+    ],
+    [
+     "notes_B1_2026-11-29/perplexity_2026-11-29/P2_reply_2026-11-29_1007.txt",
+     "lagrangian"
+    ]
+   ],
+   "n_hits": 4,
+   "note": "keyword search of the frozen certificates repository"
+  },
+  "second_derivatives_left": [],
+  "seconds": 44.7,
+  "symbolic_solution_space": "EMPTY over K(c)",
+  "task": "yhat",
+  "unknowns": 80
+ }
+}

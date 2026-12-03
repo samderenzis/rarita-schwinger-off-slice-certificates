@@ -1,0 +1,11 @@
+{
+ "caught": true,
+ "identity_E1_at_1/5": {
+  "X": true,
+  "Y": false
+ },
+ "mutant": "P-M7",
+ "proposed_Y(-1/3)_equals_derived": false,
+ "seconds": 1.7,
+ "task": "mutant"
+}

@@ -1,0 +1,75 @@
+{
+ "2d": {
+  "direct": "EMPTY",
+  "equal": true,
+  "symbolic": "EMPTY",
+  "symbolic_valid_at_c": true
+ },
+ "L_independent_of_c": true,
+ "c": "-1/4",
+ "c_readback": "-1/4",
+ "checker": {
+  "certificate_rechecked": true,
+  "checker_yM_zero": true,
+  "checker_yb": {
+   "S3^1 m^0": [
+    "0",
+    "-4"
+   ]
+  },
+  "mismatches": [],
+  "rows_match_at_points": true
+ },
+ "direct": {
+  "dimension": null,
+  "equations": 320,
+  "q_appears": false,
+  "rank_M": 80,
+  "second_derivatives_left": [],
+  "solvable": false
+ },
+ "identity_E1": {
+  "X": true,
+  "Y": true
+ },
+ "identity_E2": true,
+ "inconsistency_certificate": {
+  "row": 81,
+  "yM_zero": true,
+  "y_support_size": 4,
+  "yb": {
+   "S3^1 m^0": [
+    "0",
+    "-4"
+   ]
+  },
+  "yb_nonzero": true
+ },
+ "readback_ok": true,
+ "seconds": 18.5,
+ "status": "NOT APPLICABLE",
+ "structure": {
+  "B07_restricted_zero_blocks": [
+   "CERTIFIED",
+   "P K = K A exactly with A = (Ahat/delta)/d0, Ahat = rows 4..15 of M^-1 (d0 P) K; d0 A is polynomial, independent of pip, "
+  ],
+  "B08_rank_bound": [
+   "CERTIFIED",
+   "rows 0..3 of A - r are supported in columns 0..3 and rows 8..11 in columns 8..11; the 4x4 diagonal blocks 0..3 and 8..11"
+  ],
+  "B09_dispersion": [
+   "CERTIFIED",
+   "block-triangular A gives det(x - A) = det(x - A00) det(x - A11) det(x - A22), and exactly d0 det(x - A) = (x^2 - r^2)^4 Qhat(x) wherever d0 != 0, with Qhat even"
+  ],
+  "Qhat_even_in_x": true,
+  "Qhat_exact_division": true,
+  "Qhat_sha256": "9a92a6793351e7229ef470f20f2d23b7d176c46330edb097fd44209d4ffcb0dd",
+  "Qhat_x_degree": 4,
+  "g_c_terms": 65,
+  "g_sha256": "bd26ae499f81e9c97fea6e2e6556793629db0d76442b9d99c5a8833b90097375",
+  "seconds": 5.3,
+  "shape": "SAME (block pattern, rank bound, (x^2 - r^2)^4 Qhat with Qhat an even quartic)"
+ },
+ "task": "percjob",
+ "why": "no constant-matrix divergence operator Yhat(c) of the frozen form exists (route 1 inconsistent; certificate y M = 0, y b(c) != 0, re-verified by the checker); conditions (i)-(iv) passed"
+}

@@ -1,0 +1,7 @@
+{
+ "by": "S3 REFUSAL: pinned certificate G5-B20-crossing-poly-and-disc.json requested at c = 1/5 != -1/3",
+ "caught": true,
+ "mutant": "P-M6",
+ "seconds": 0.4,
+ "task": "mutant"
+}

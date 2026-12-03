@@ -1,0 +1,78 @@
+{
+ "2a_frozen_Y_in_solution_space": true,
+ "2b_proposed_Y_equals_derived_at_-1/3": true,
+ "2b_symbolic_c": "not evaluable: the derived solution space over K(c) is empty (see interpretation I-1)",
+ "2c_divergence_identity_at_-1/3": true,
+ "M_pivots_all_nonzero_constants": true,
+ "augmented_pivot": {
+  "r0": {
+   "S3^1 m^0": [
+    "0",
+    "-4"
+   ]
+  },
+  "r1": {
+   "S3^1 m^0": [
+    "0",
+    "-12"
+   ]
+  },
+  "roots": [
+   "-1/3"
+  ],
+  "row": 81
+ },
+ "checker_points": [
+  "(0, pi/2, 0, pi/2, 0)",
+  "(0, pi/3, 1/5, 2*pi/3, 0)"
+ ],
+ "direct_at_-1/3_dimension": 0,
+ "direct_at_-1/3_solvable": true,
+ "equations": 320,
+ "nonzero_residual_polynomials": 26,
+ "pass": true,
+ "q_appears": false,
+ "rank_M": 80,
+ "residual_roots_in_c": [
+  "-1/3"
+ ],
+ "route2_diagnostics": {
+  "c symbolic (real)": {
+   "charge(s=1)": null,
+   "combined(s=1)": null,
+   "dirac": "-1"
+  },
+  "c=-1/3": {
+   "charge(s=1)": null,
+   "combined(s=1)": null,
+   "dirac": "-1"
+  }
+ },
+ "route4_action_search": {
+  "hits": [
+   [
+    "GEN43_STAGE_B_B6_REPORT_2026-11-27_0200.md",
+    "lagrangian"
+   ],
+   [
+    "review/P1_reply_2026-11-27_1653.md",
+    "lagrangian"
+   ],
+   [
+    "notes_B1_2026-11-29/GEN43_CONSTRAINT_CONE_AND_LITERATURE_2026-11-29_2119.md",
+    "lagrangian"
+   ],
+   [
+    "notes_B1_2026-11-29/perplexity_2026-11-29/P2_reply_2026-11-29_1007.txt",
+    "lagrangian"
+   ]
+  ],
+  "n_hits": 4,
+  "note": "keyword search of the frozen certificates repository"
+ },
+ "second_derivatives_left": [],
+ "seconds": 44.7,
+ "symbolic_solution_space": "EMPTY over K(c)",
+ "task": "yhat",
+ "unknowns": 80
+}

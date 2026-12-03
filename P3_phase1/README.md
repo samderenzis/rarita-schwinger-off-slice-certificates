@@ -1,7 +1,7 @@
-# Paper 3, Phase 1: C26 and the S1 coupling sweep
+# Paper 3, Phase 1: C26, the S1 coupling sweep and S3
 
 **Pre-registered. AI review only (ChatGPT, Perplexity); no human expert has reviewed it.** Claude (Anthropic) built
-it; Sam DeRenzis (owner) authorised every stage and re-ran both computations on his own PC with identical digests.
+it; Sam DeRenzis (owner) authorised every stage and re-ran all three computations (C26, S1, S3) on his own PC with identical digests.
 Passing tests are not mathematical correctness. Characteristic speeds are not signal speeds (no causality claims).
 Whether the paper's Theorem 4.4 extends off the slice remains a hypothesis.
 
@@ -10,7 +10,8 @@ Whether the paper's Theorem 4.4 extends off the slice remains a hypothesis.
 B1 left one item open (C26): what is the Jordan structure where the constraint cone meets the light cone, away from
 the witness point? Two steps answered it on the stated model (G-5, frozen definitions shared with the earlier
 repositories), each with its own pre-registration, adversarial AI review, a calibration copy with planted errors, and
-an owner re-run.
+an owner re-run. A third step, S3 (2026-12-02), asked whether the answer depends on the Pauli structure coefficient c;
+see the S3 rows below.
 
 ## Results
 
@@ -28,6 +29,17 @@ Labels:
 | **S1 sweep:** the same L5 analysis at 37 pre-fixed couplings (μ = 0.100 … 0.170, step 0.002, plus the witness): all 37 COMPLETE; at every one, no simple-root crossing is semisimple (all J₂⊕3J₁); every off-slice m_Q ≥ 2 point is J₃⊕3J₁ | EXACT-GEN at each of the 37 sampled couplings |
 | S1: off-slice triple crossings (8 points) present for μ ≥ 0.124, absent for μ ≤ 0.122; the slice node (2J₂⊕2J₁, 2 points) present for 0.128 ≤ μ ≤ 0.162 | EXACT counts at sampled couplings; changes bracketed between grid points: (0.122, 0.124), (0.126, 0.128), (0.162, 0.164) — observed changes only |
 
+| **S3** (the Pauli structure coefficient c; X_A(c) = −(m/3)Γ_A + λc₁(F̸Γ_A + cΓ_AF̸); the paper's value is −1/3): at the witness coupling and the 9 pre-fixed values c ∈ {−1, −2/3, −1/2, −1/3, −1/4, −1/6, 0, 1/3, 1}, a divergence operator Ŷ of the frozen form (constant matrices) exists only at −1/3 (unique, equal to the frozen Y); at the other 8 the first-derivative cancellation system (320 equations, 80 unknowns, rank 80) is inconsistent | EXACT at the 9 grid values: per-c inconsistency certificates (y M = 0, y b(c) ≠ 0), re-verified by an independent checker, also identically on the chart (audit A-S3-1) |
+| S3: consequently the C26 method does not apply at the 8 new values (status NOT APPLICABLE); **the Jordan question there was not evaluated** | X4, X5 not evaluated |
+| S3 observation (outside the registered claims): with c symbolic the system has no solution over K(c), and its single obstruction is −12i√3 (c + 1/3); the factor (3c + 1) also appears in C19's l₅ (no link derived) | EXACT computation, reported as an observation only |
+
+**Not shown by S3:** the Jordan structure at any c ≠ −1/3; that theories with c ≠ −1/3 are inconsistent (only a
+constant-matrix divergence operator of the frozen form was examined); anything about other couplings or between grid
+values. S3 used one post-hoc, owner-approved amendment (A-1: check 2(b) is "not evaluable" where no derived operator
+exists) and has seven disclosed deviations (D-S3-1–D-S3-7, including out-of-order solvability evaluations at three
+grid values during development and a guarded, never-reached APPLICABLE branch). See its results record and deviation
+log.
+
 **Not shown:** anything between grid couplings; exact transition locations or their mechanism; other m, b₁, b₂ or
 coupling structures; strong hyperbolicity or the Main Theorem; signal speeds or causality; the full 16×16 operator.
 
@@ -40,6 +52,8 @@ coupling structures; strong hyperbolicity or the Main Theorem; signal speeds or 
 | C26-L5 evidence | `1cc5759475b02ddb2bda3a3cf4654bc093b08070da51df238ed724fdacb2b1b0` |
 | S1 GRID DIGEST (37 couplings) | `0ee5305c131a53ec67316616d95dfb9463c43070ea7b35aa94e89e8fa52d2a54` |
 | S1 code hash (gen43-sweep 1.0.0) | `e6673cd9ad77052141e84dd4ea93d82ebd68a725057d4fedea6ca941f4874c72` |
+| S3 GRID DIGEST (9 values of c) | `f0be30856ce8670f7dcee186f0c33278ff43a3cd000cfb494a3a4f59647396dc` |
+| S3 code hash (gen43-s3 1.0.0) | `aa4171610f82ab860919547cd7162b5cf6c11a24004c975a3c5e4cc0462c1c11` |
 
 ## How to re-run
 
@@ -50,7 +64,11 @@ repository root (Windows paths shown):
 ```
 python P3_phase1\C26\runner_1.3.0\run_c26.py --repo . --out out_c26 --stage all --workers 8
 python P3_phase1\S1_sweep\runner_1.0.0\gen43_sweep.py --repo . --out out_sweep --stage all --workers 8
+python P3_phase1\S3_coupling_c\runner_1.0.0\gen43_s3.py --repo . --out out_s3 --stage all --workers 8
 ```
+
+S3 prints `S1 calibration: PASS`, `X1 PASS, X2 PASS`, the grid (−1/3 APPLICABLE, the other 8 NOT APPLICABLE) and the
+S3 GRID DIGEST above (about 8–15 minutes, most of it the S1 calibration re-run).
 
 Expected: the C26 runner prints the three C26 digests, `L5 CHECK PASS`, `L5 GENERATION CHECK PASS` and `L5 COMPLETE`.
 The sweep prints `CALIB PASS`, `Y2 PASS`, `COMPLETE 37` and the GRID DIGEST above. Time on a 12-core desktop: about
@@ -68,6 +86,12 @@ The sweep prints `CALIB PASS`, `Y2 PASS`, `COMPLETE 37` and the GRID DIGEST abov
 | `S1_sweep/` | pre-registration v3 and results record v4 |
 | `S1_sweep/runner_1.0.0/` | gen43_sweep.py and the c26 package with the five documented changes D-S1–D-S5 (`DEVIATIONS.md`); the C26 witness results are reproduced exactly |
 | `S1_sweep/reference_outputs/` | the build-machine sweep: log, calibration, Y2, summary, and per coupling `result.json`, `gen_audit.json` (G1–G4 audit) and `l5.json` (per-coupling evidence files omitted; their SHA-256 is in each `result.json`) |
+| `S3_coupling_c/` | pre-registration v9, owner acceptance, results record v1.3, deviation log (D-S3-1–D-S3-7, amendment A-1) |
+| `S3_coupling_c/runner_1.0.0/` | gen43-s3 1.0.0: a copy of gen43-sweep 1.0.0 plus `gen43_s3.py`, `c26/model_c.py`, `c26/s3zero.py` (`DEVIATIONS_S3.md` there is the pre-review copy) |
+| `S3_coupling_c/reference_outputs/` | the build-machine run: log, calibration, S3-0, pilot, grid, summary, manifest, per-task results and evidence (inconsistency certificates, X(c) evidence); the S1-calibration sub-run and pickles omitted (re-running recreates them; their SHA-256 are in `S3_MANIFEST.json`) |
+| `S3_coupling_c/attempt1_stops/` | the two builder STOP records of the first attempt (driver argument bugs; sandbox paths redacted) |
+| `S3_coupling_c/audit/` | post-run audit A-S3-1: the checker's rows equal the runner's identically on the chart (not part of the registered run) |
+| `S3_coupling_c/owner_runs/`, `S3_coupling_c/review/` | the owner's console log and re-run record; every ChatGPT reply (pre-registration v2–v9, results R1 calibration – R4). The S3 calibration copy found 2/3 planted errors (it missed an overclaim); the copy and its answer key are not published. |
 | `S1_sweep/audit/` | the post-hoc check that d divides g and every row-0 condition (18/18), outside the pre-registered run and not independent |
 
 *Builder: Claude (Anthropic). Owner: Sam DeRenzis. AI-reviewed only.*

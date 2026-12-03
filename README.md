@@ -17,7 +17,7 @@ It continues two earlier repositories:
 
 The second paper, written up from release B1, is in [`paper_persistence_note_v1_0/`](paper_persistence_note_v1_0/) and on rxiVerse: [2612.0001](https://rxiverse.org/abs/2612.0001) (*The charged spin-3/2 Jordan-block obstruction off the Pauli slice: exact points, whole curves and an open parameter set*, version 1.0, AI review only).
 
-The pre-registered **Paper 3, Phase 1** work (C26: the Jordan structure on the whole crossing curve; S1: a sweep over 37 couplings) is in [`P3_phase1/`](P3_phase1/); see [Paper 3, Phase 1](#paper-3-phase-1-c26-and-the-s1-coupling-sweep).
+The pre-registered **Paper 3, Phase 1** work (C26: the Jordan structure on the whole crossing curve; S1: a sweep over 37 couplings; S3: varying the Pauli structure coefficient c) is in [`P3_phase1/`](P3_phase1/); see [Paper 3, Phase 1](#paper-3-phase-1-c26-and-the-s1-coupling-sweep).
 
 Internally this is the GEN43 project, Track B, Stage B, revision **B6.6.1** (package `0.7.8-stageB-B6.6.1`, verifier `gen43-mv/0.7.3-B6.6`), plus the **Stage B0** add-on (package `0.8.0-stageB-B0`, checker `gen43-mv-b0/0.8.0`; see [Stage B0](#stage-b0-pointwise-hypotheses-of-theorem-44)) and the exploratory **B1** checks (package `0.9.0-B1`; see [B1](#b1-persistence-and-the-secondary-constraint-exploratory)). B0 and B1 add new files only; no B6.6.1 or B0 file was changed. Paper 3, Phase 1 (C26 runner 1.3.0, gen43-sweep 1.0.0) also adds new files only.
 
@@ -38,6 +38,7 @@ Status labels:
 | det S⁰ = ∏ over σ₀, σ₁₂ = ±1 of [s + i(σ₀g + σ₁₂c₁₂ + σ₀σ₁₂c₃₄)], independent of τ; all 35 B6 strip bounds lie inside C₀. Confirmed by a blind derivation from a second AI model family and by an independent re-implementation (see the review record). | EXACT |
 | **Stage B0:** at the same 4 off-slice crossings, det S⁰ ≠ 0 (H3) and an explicit Jordan chain v → w with (P − r)v = 0, (P − r)w = v, v ≠ 0 (H12); dims ker Bʲ = (4, 5, 5) and multiplicity 5 at π′ = 1/2, the same J₂ ⊕ 3J₁ type that B36 found on ker L; the same chain at π′ ∈ {0, 1/3, 1/2, 1} | EXACT at 4 points (B42–B45) |
 | **Paper 3, Phase 1:** on the whole crossing curve (d₀ ≠ 0, \|τ\| < 1) at the witness coupling and at each of 37 sampled couplings μ ∈ [0.100, 0.170], no simple-root crossing is semisimple (all J₂ ⊕ 3J₁); every off-slice m_Q ≥ 2 point is J₃ ⊕ 3J₁; the slice node is J₂ ⊕ J₂ ⊕ 2J₁ where it exists. See [Paper 3, Phase 1](#paper-3-phase-1-c26-and-the-s1-coupling-sweep) | EXACT-GEN at the sampled couplings only (AI review only) |
+| **Paper 3, S3:** in the one-parameter Pauli family X_A(c) = −(m/3)Γ_A + λc₁(F̸Γ_A + c Γ_AF̸), a constant-matrix divergence operator of the frozen form (needed by the C26 method) exists at the paper's c = −1/3 and at none of 8 other pre-fixed values; so the Jordan question at those values was **not evaluated** (NOT APPLICABLE). See [Paper 3, Phase 1](#paper-3-phase-1-c26-and-the-s1-coupling-sweep) | EXACT at the 9 grid values, with re-verified inconsistency certificates (AI review only) |
 | The paper's Theorem 4.4 extends off the slice | **HYP** (not shown). At the 4 points every point-specific and machine-checkable hypothesis is now covered (H2, H4, H11 with q free; H3, H12 by B0); the analytic hypotheses, notably H8, and the theorem's proof are not machine-checked. See [`GEN43_THM44_HYPOTHESIS_STATUS_2026-11-29_0100.md`](GEN43_THM44_HYPOTHESIS_STATUS_2026-11-29_0100.md) |
 
 The γ-matrix identity det[γ^μ(a_μ + γ⁵b_μ)] = (a+b)²(a−b)² used in the det S⁰ argument is due to Deser and Waldron (hep-th/0112182, §2.1). It is also used in arXiv:2606.17139, eqs. 14–16.
@@ -124,9 +125,9 @@ as the second paper, rxiVerse [2612.0001](https://rxiverse.org/abs/2612.0001); P
 
 ## Paper 3, Phase 1: C26 and the S1 coupling sweep
 
-**Pre-registered; AI review only; owner re-runs identical.** Claude wrote the runners and records (2026-12-01); ChatGPT
+**Pre-registered; AI review only; owner re-runs identical.** Claude wrote the runners and records (2026-12-01 and, for S3, 2026-12-02); ChatGPT
 reviewed each pre-registration and each results record (each results review first ran on a calibration copy with
-three planted errors; Perplexity checked the C26 literature and claims). The owner re-ran both computations on his own
+three planted errors; Perplexity checked the C26 literature and claims). The owner re-ran all three computations (C26, S1, S3) on his own
 PC (Windows 11, Python 3.14.7) with every digest identical. That is reproducibility of the same code, not independent
 replication.
 
@@ -138,6 +139,13 @@ replication.
   with the same structure at each. The triple crossings are present from μ = 0.124 and the slice node for
   0.128 ≤ μ ≤ 0.162; changes are bracketed between grid points (observed changes only). Nothing is claimed between
   sampled couplings.
+- **S3** (2026-12-02) varies the Pauli structure coefficient c (the paper fixes c = −1/3) over 9 pre-fixed values at
+  the witness coupling. The divergence operator that the C26 method relies on, in its frozen form (constant
+  matrices), exists only at c = −1/3: at the 8 other values the defining linear system is inconsistent, with exact
+  certificates re-verified by an independent checker. Those values are NOT APPLICABLE, so **S3 could not answer its
+  Jordan question there**; nothing is claimed about the defect at c ≠ −1/3, and nothing about the consistency of those
+  theories. The obstruction is proportional to (c + 1/3) (an observation outside the registered claims). One
+  post-hoc amendment (A-1, owner-approved) and seven deviations are disclosed.
 
 Results table, digests, how to re-run, and layout: [`P3_phase1/README.md`](P3_phase1/README.md).
 
@@ -222,7 +230,7 @@ python tools\mutation_scan.py --workers 10
 | B1 exploratory checks (persistence, H11 link, Kronecker structure, secondary-constraint matrix) | `B1_persistence_checks/`, `B1_h11_and_limits/`, `B1_constraint_cone/` |
 | B1 notes, review rounds, proofs, errata; owner logs | `notes_B1_2026-11-29/`, `reference_outputs/owner_run_B1_2026-11-29/` |
 | Second paper (rxiVerse 2612.0001): PDF, LaTeX source, edit record | `paper_persistence_note_v1_0/` |
-| Paper 3, Phase 1: C26 and the S1 sweep (pre-registrations, results records, proofs, runners, reference outputs, owner logs, review replies) | `P3_phase1/` |
+| Paper 3, Phase 1: C26, the S1 sweep and S3 (pre-registrations, results records, proofs, runners, reference outputs, owner logs, review replies) | `P3_phase1/` |
 | Stage-specific READMEs | `README_STAGE_B.md`, `README_STAGE_A.md` |
 
 ## Ground rules

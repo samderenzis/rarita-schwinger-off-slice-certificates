@@ -1,0 +1,8 @@
+{
+ "caught": true,
+ "mutant": "P-M5",
+ "readback": "3/10",
+ "reported": "1/5",
+ "seconds": 1.5,
+ "task": "mutant"
+}

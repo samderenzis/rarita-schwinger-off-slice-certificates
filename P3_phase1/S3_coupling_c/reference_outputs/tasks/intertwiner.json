@@ -1,0 +1,121 @@
+{
+ "pass": true,
+ "points": [
+  {
+   "B_eq_KS": true,
+   "E1_checks": [
+    [
+     "rank L = 4",
+     true
+    ],
+    [
+     "B is 16x12",
+     true
+    ],
+    [
+     "L B = 0 (exact)",
+     true
+    ],
+    [
+     "rank B = 12",
+     true
+    ],
+    [
+     "12 pivot rows found",
+     true
+    ],
+    [
+     "P B = B T exactly (16x12)",
+     true
+    ],
+    [
+     "T is 12x12",
+     true
+    ],
+    [
+     "d0 != 0 at the point",
+     true
+    ]
+   ],
+   "det_S": [
+    "3552713678800500929355621337890625/1333735776850284124449081472843776",
+    "0"
+   ],
+   "o": {
+    "L B = 0 (E1 L)": true,
+    "L B = 0 (E2 L)": true,
+    "L K = 0 (E1 L)": true,
+    "L K = 0 (E2 L)": true,
+    "rank B = 12": true,
+    "rank K = 12": true,
+    "rank L (E1) = 4": true,
+    "rank L (E2) = 4": true
+   },
+   "ok": true,
+   "point": {
+    "tau": "1/5",
+    "theta": "1/7"
+   },
+   "residual_zero": true
+  },
+  {
+   "B_eq_KS": true,
+   "E1_checks": [
+    [
+     "rank L = 4",
+     true
+    ],
+    [
+     "B is 16x12",
+     true
+    ],
+    [
+     "L B = 0 (exact)",
+     true
+    ],
+    [
+     "rank B = 12",
+     true
+    ],
+    [
+     "12 pivot rows found",
+     true
+    ],
+    [
+     "P B = B T exactly (16x12)",
+     true
+    ],
+    [
+     "T is 12x12",
+     true
+    ],
+    [
+     "d0 != 0 at the point",
+     true
+    ]
+   ],
+   "det_S": [
+    "281474976710656/282429536481",
+    "0"
+   ],
+   "o": {
+    "L B = 0 (E1 L)": true,
+    "L B = 0 (E2 L)": true,
+    "L K = 0 (E1 L)": true,
+    "L K = 0 (E2 L)": true,
+    "rank B = 12": true,
+    "rank K = 12": true,
+    "rank L (E1) = 4": true,
+    "rank L (E2) = 4": true
+   },
+   "ok": true,
+   "point": {
+    "tau": "1/2",
+    "theta": "-2/9"
+   },
+   "residual_zero": true
+  }
+ ],
+ "seconds": 4.9,
+ "task": "intertwiner"
+}

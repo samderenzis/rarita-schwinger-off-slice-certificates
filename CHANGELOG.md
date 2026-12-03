@@ -1,5 +1,16 @@
 # Changelog
 
+## After release P3-S1 (2026-12-02): Paper 3, stage S3 added (new files only)
+- New: `P3_phase1/S3_coupling_c/`: stage S3 (the Pauli structure coefficient c), with pre-registration v9, owner
+  acceptance, results record v1.3, the revised deviation log (D-S3-1–D-S3-7, post-hoc amendment A-1), gen43-s3 1.0.0
+  (code hash `aa417161…1c11`), reference outputs, the two builder STOP records of the first attempt, the post-run
+  checker audit A-S3-1, the owner's console log (paths redacted) and every ChatGPT reply. S3 GRID DIGEST
+  `f0be3085…96dc` (build machine and owner PC identical).
+- README and `P3_phase1/README.md`: S3 results row, summary paragraph, digests, re-run command, layout.
+  `.gitignore`: `/out_s3/`.
+- No certificate, verifier, earlier P3 file, test or reference output changed. `SHA256SUMS.txt` and
+  `P3_phase1/SHA256SUMS` regenerated.
+
 ## After release P3-S1 (2026-12-01): DOI added (documentation only)
 - Zenodo archived release P3-S1: version DOI 10.5281/zenodo.24732872; the concept DOI 10.5281/zenodo.24645483 is unchanged and now resolves to P3-S1. README: the Citation section gives the P3-S1 DOI. CITATION.cff: the P3-S1 DOI added to identifiers. No other file changed.
 

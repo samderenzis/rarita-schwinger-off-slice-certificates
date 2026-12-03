@@ -1,0 +1,82 @@
+gen43-s3 1.0.0 (2026-12-02)   code hash 2ab26ab546ea943c908bc56ec37bec0e3f5cd11fa82e015fbb4d3390fe7f4d57
+started 2026-12-02 16:19:46   repo rarita-schwinger-off-slice-certificates
+== stage calib: the S1 calibration, re-run unchanged (S3 copy of gen43-sweep 1.0.0)
+  S1 calibration: PASS  (435 s)
+== stage zero: S3-0 (regression, identities, Yhat derivation, checker, intertwiner, X1, P-M1..P-M8)
+  regression   PASS  (6.3 s)
+  yhat         PASS  (45.0 s)
+  intertwiner  PASS  (5.2 s)
+  x1job        FAIL  (0.1 s)
+  Yhat over K(c): EMPTY over K(c); residual roots in c: ['-1/3']; at -1/3: solvable=True, dim=0
+  P-M1: caught  (1.4 s)
+  P-M2: caught  (1.3 s)
+  P-M3: caught  (1.4 s)
+  P-M4: caught  (0.3 s)
+  P-M5: caught  (1.6 s)
+  P-M6: caught  (0.5 s)
+  P-M7: caught  (1.8 s)
+  P-M8: caught  (3.9 s)
+*** STOP: X1 failed (S3-0 regression / Yhat at -1/3 / intertwiner / C26 digests)
+*** NOTE 2026-12-02 16:30 CT: STOP above was a driver bug: '--c -1/3' was parsed as an option, so the X1 job never ran. Fixed to '--c=-1/3' (code hash changes). Re-running from stage zero; the S1 calibration pass above stands (it does not use this code path).
+gen43-s3 1.0.0 (2026-12-02)   code hash caffba287da930e44d2e0e107fd83a7f2ff05e8d8ed975ffa022813284f0a7b8
+started 2026-12-02 16:31:00   repo rarita-schwinger-off-slice-certificates
+== stage zero: S3-0 (regression, identities, Yhat derivation, checker, intertwiner, X1, P-M1..P-M8)
+  regression   PASS  (6.7 s)
+  yhat         PASS  (45.7 s)
+  intertwiner  PASS  (5.1 s)
+  x1job        PASS  (136.7 s)
+  Yhat over K(c): EMPTY over K(c); residual roots in c: ['-1/3']; at -1/3: solvable=True, dim=0
+  P-M1: caught  (1.4 s)
+  P-M2: caught  (1.3 s)
+  P-M3: caught  (1.3 s)
+  P-M4: caught  (0.3 s)
+  P-M5: caught  (1.9 s)
+  P-M6: caught  (0.5 s)
+  P-M7: caught  (1.8 s)
+  P-M8: caught  (4.0 s)
+  X1 PASS, X2 PASS
+finished 2026-12-02 16:34:26
+gen43-s3 1.0.0 (2026-12-02)   code hash caffba287da930e44d2e0e107fd83a7f2ff05e8d8ed975ffa022813284f0a7b8
+started 2026-12-02 16:34:27   repo rarita-schwinger-off-slice-certificates
+== stage pilot: development values c = -2/7, 1/5 (development data only, not results)
+  c = -2/7 : ERROR  (0.0 s; structure None s)
+*** STOP: pilot ERROR at c = -2/7: no result: [Errno 2] No such file or directory: '<build>/out/tasks/percjob_-2_7.json'
+*** NOTE 2026-12-02 16:36 CT: STOP above was a second driver bug of the same kind: the per-c task's argument '-2/7' was parsed as an option, so the job never ran. Fixed by passing task arguments after '--'. Stage zero is re-run under the fixed code before the pilot.
+gen43-s3 1.0.0 (2026-12-02)   code hash 7cd51feb2c57e253c3ca4f7dd40facfad67edb97b76eb05f75c7bc291b8d44de
+started 2026-12-02 16:36:50   repo rarita-schwinger-off-slice-certificates
+== stage zero: S3-0 (regression, identities, Yhat derivation, checker, intertwiner, X1, P-M1..P-M8)
+  regression   PASS  (6.7 s)
+  yhat         PASS  (45.0 s)
+  intertwiner  PASS  (4.9 s)
+  x1job        PASS  (139.8 s)
+  Yhat over K(c): EMPTY over K(c); residual roots in c: ['-1/3']; at -1/3: solvable=True, dim=0
+  P-M1: caught  (1.4 s)
+  P-M2: caught  (1.4 s)
+  P-M3: caught  (1.3 s)
+  P-M4: caught  (0.3 s)
+  P-M5: caught  (1.6 s)
+  P-M6: caught  (0.5 s)
+  P-M7: caught  (1.8 s)
+  P-M8: caught  (3.9 s)
+  X1 PASS, X2 PASS
+finished 2026-12-02 16:40:19
+gen43-s3 1.0.0 (2026-12-02)   code hash 7cd51feb2c57e253c3ca4f7dd40facfad67edb97b76eb05f75c7bc291b8d44de
+started 2026-12-02 16:40:19   repo rarita-schwinger-off-slice-certificates
+== stage pilot: development values c = -2/7, 1/5 (development data only, not results)
+  c = -2/7 : NOT APPLICABLE  (19.4 s; structure 5.4 s)
+  c = 1/5  : NOT APPLICABLE  (19.2 s; structure 5.4 s)
+finished 2026-12-02 16:40:57
+gen43-s3 1.0.0 (2026-12-02)   code hash 7cd51feb2c57e253c3ca4f7dd40facfad67edb97b76eb05f75c7bc291b8d44de
+started 2026-12-02 16:40:57   repo rarita-schwinger-off-slice-certificates
+== stage grid: the 9 pre-registered values of c
+  c = -1   : NOT APPLICABLE  structure: SAME  (18.3 s)  certificate y b(c) = {'S3^1 m^0': ['0', '4']}
+  c = -2/3 : NOT APPLICABLE  structure: SAME  (18.8 s)  certificate y b(c) = {'S3^1 m^0': ['0', '4']}
+  c = -1/2 : NOT APPLICABLE  structure: SAME  (18.1 s)  certificate y b(c) = {'S3^1 m^0': ['0', '4']}
+  c = -1/3 : APPLICABLE      structure: SAME  (15.6 s)
+  c = -1/4 : NOT APPLICABLE  structure: SAME  (17.9 s)  certificate y b(c) = {'S3^1 m^0': ['0', '-4']}
+  c = -1/6 : NOT APPLICABLE  structure: SAME  (18.6 s)  certificate y b(c) = {'S3^1 m^0': ['0', '-4']}
+  c = 0    : NOT APPLICABLE  structure: SAME  (15.7 s)  certificate y b(c) = {'S3^1 m^0': ['0', '-4']}
+  c = 1/3  : NOT APPLICABLE  structure: SAME  (18.3 s)  certificate y b(c) = {'S3^1 m^0': ['0', '-4']}
+  c = 1    : NOT APPLICABLE  structure: SAME  (18.3 s)  certificate y b(c) = {'S3^1 m^0': ['0', '-8']}
+  summary: -1: NOT APPLICABLE, -2/3: NOT APPLICABLE, -1/2: NOT APPLICABLE, -1/3: APPLICABLE, -1/4: NOT APPLICABLE, -1/6: NOT APPLICABLE, 0: NOT APPLICABLE, 1/3: NOT APPLICABLE, 1: NOT APPLICABLE
+finished 2026-12-02 16:43:37

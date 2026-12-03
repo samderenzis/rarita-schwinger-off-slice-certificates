@@ -1,0 +1,665 @@
+{
+ "-1": {
+  "2d": {
+   "direct": "EMPTY",
+   "equal": true,
+   "symbolic": "EMPTY",
+   "symbolic_valid_at_c": true
+  },
+  "L_independent_of_c": true,
+  "c": "-1",
+  "c_readback": "-1",
+  "checker": {
+   "certificate_rechecked": true,
+   "checker_yM_zero": true,
+   "checker_yb": {
+    "S3^1 m^0": [
+     "0",
+     "4"
+    ]
+   },
+   "mismatches": [],
+   "rows_match_at_points": true
+  },
+  "direct": {
+   "dimension": null,
+   "equations": 320,
+   "q_appears": false,
+   "rank_M": 80,
+   "second_derivatives_left": [],
+   "solvable": false
+  },
+  "identity_E1": {
+   "X": true,
+   "Y": true
+  },
+  "identity_E2": true,
+  "inconsistency_certificate": {
+   "row": 81,
+   "yM_zero": true,
+   "y_support_size": 4,
+   "yb": {
+    "S3^1 m^0": [
+     "0",
+     "4"
+    ]
+   },
+   "yb_nonzero": true
+  },
+  "readback_ok": true,
+  "seconds": 17.8,
+  "status": "NOT APPLICABLE",
+  "structure": {
+   "B07_restricted_zero_blocks": [
+    "CERTIFIED",
+    "P K = K A exactly with A = (Ahat/delta)/d0, Ahat = rows 4..15 of M^-1 (d0 P) K; d0 A is polynomial, independent of pip, "
+   ],
+   "B08_rank_bound": [
+    "CERTIFIED",
+    "rows 0..3 of A - r are supported in columns 0..3 and rows 8..11 in columns 8..11; the 4x4 diagonal blocks 0..3 and 8..11"
+   ],
+   "B09_dispersion": [
+    "CERTIFIED",
+    "block-triangular A gives det(x - A) = det(x - A00) det(x - A11) det(x - A22), and exactly d0 det(x - A) = (x^2 - r^2)^4 Qhat(x) wherever d0 != 0, with Qhat even"
+   ],
+   "Qhat_even_in_x": true,
+   "Qhat_exact_division": true,
+   "Qhat_sha256": "6627d7c84bc28fafb059da373707d897ca54ea32ff2c5e82311b673aaaa6ea1c",
+   "Qhat_x_degree": 4,
+   "g_c_terms": 65,
+   "g_sha256": "bd6cf131da110863d2138df39ca593226b6fbb85de14fe5a5b4082fda15b89fd",
+   "seconds": 5.3,
+   "shape": "SAME (block pattern, rank bound, (x^2 - r^2)^4 Qhat with Qhat an even quartic)"
+  },
+  "task": "percjob",
+  "wall_seconds": 18.1,
+  "why": "no constant-matrix divergence operator Yhat(c) of the frozen form exists (route 1 inconsistent; certificate y M = 0, y b(c) != 0, re-verified by the checker); conditions (i)-(iv) passed"
+ },
+ "-1/2": {
+  "2d": {
+   "direct": "EMPTY",
+   "equal": true,
+   "symbolic": "EMPTY",
+   "symbolic_valid_at_c": true
+  },
+  "L_independent_of_c": true,
+  "c": "-1/2",
+  "c_readback": "-1/2",
+  "checker": {
+   "certificate_rechecked": true,
+   "checker_yM_zero": true,
+   "checker_yb": {
+    "S3^1 m^0": [
+     "0",
+     "4"
+    ]
+   },
+   "mismatches": [],
+   "rows_match_at_points": true
+  },
+  "direct": {
+   "dimension": null,
+   "equations": 320,
+   "q_appears": false,
+   "rank_M": 80,
+   "second_derivatives_left": [],
+   "solvable": false
+  },
+  "identity_E1": {
+   "X": true,
+   "Y": true
+  },
+  "identity_E2": true,
+  "inconsistency_certificate": {
+   "row": 81,
+   "yM_zero": true,
+   "y_support_size": 4,
+   "yb": {
+    "S3^1 m^0": [
+     "0",
+     "4"
+    ]
+   },
+   "yb_nonzero": true
+  },
+  "readback_ok": true,
+  "seconds": 17.5,
+  "status": "NOT APPLICABLE",
+  "structure": {
+   "B07_restricted_zero_blocks": [
+    "CERTIFIED",
+    "P K = K A exactly with A = (Ahat/delta)/d0, Ahat = rows 4..15 of M^-1 (d0 P) K; d0 A is polynomial, independent of pip, "
+   ],
+   "B08_rank_bound": [
+    "CERTIFIED",
+    "rows 0..3 of A - r are supported in columns 0..3 and rows 8..11 in columns 8..11; the 4x4 diagonal blocks 0..3 and 8..11"
+   ],
+   "B09_dispersion": [
+    "CERTIFIED",
+    "block-triangular A gives det(x - A) = det(x - A00) det(x - A11) det(x - A22), and exactly d0 det(x - A) = (x^2 - r^2)^4 Qhat(x) wherever d0 != 0, with Qhat even"
+   ],
+   "Qhat_even_in_x": true,
+   "Qhat_exact_division": true,
+   "Qhat_sha256": "778adc733b5b9f1da1a4a8494daf1e45a4a667666205e1c62b3bc2eaa0d39bfb",
+   "Qhat_x_degree": 4,
+   "g_c_terms": 65,
+   "g_sha256": "6a35bb725f5f27859f2e04f989265ca82227e6551875f40bd132b0ef086b6b3e",
+   "seconds": 5.1,
+   "shape": "SAME (block pattern, rank bound, (x^2 - r^2)^4 Qhat with Qhat an even quartic)"
+  },
+  "task": "percjob",
+  "wall_seconds": 17.7,
+  "why": "no constant-matrix divergence operator Yhat(c) of the frozen form exists (route 1 inconsistent; certificate y M = 0, y b(c) != 0, re-verified by the checker); conditions (i)-(iv) passed"
+ },
+ "-1/3": {
+  "2b_proposed_Y_equals_derived": true,
+  "2c_divergence_identity": true,
+  "2d": {
+   "direct": "solutions",
+   "non_specialisable_at_c": true,
+   "symbolic_valid_at_c": false,
+   "why": "the augmented pivot r(c) of the symbolic elimination vanishes at this c"
+  },
+  "L_independent_of_c": true,
+  "c": "-1/3",
+  "c_readback": "-1/3",
+  "direct": {
+   "dimension": 0,
+   "equations": 320,
+   "q_appears": false,
+   "rank_M": 80,
+   "second_derivatives_left": [],
+   "solvable": true
+  },
+  "identity_E1": {
+   "X": true,
+   "Y": true
+  },
+  "identity_E2": true,
+  "readback_ok": true,
+  "seconds": 15.8,
+  "status": "APPLICABLE",
+  "structure": {
+   "B07_restricted_zero_blocks": [
+    "CERTIFIED",
+    "P K = K A exactly with A = (Ahat/delta)/d0, Ahat = rows 4..15 of M^-1 (d0 P) K; d0 A is polynomial, independent of pip, "
+   ],
+   "B08_rank_bound": [
+    "CERTIFIED",
+    "rows 0..3 of A - r are supported in columns 0..3 and rows 8..11 in columns 8..11; the 4x4 diagonal blocks 0..3 and 8..11"
+   ],
+   "B09_dispersion": [
+    "CERTIFIED",
+    "block-triangular A gives det(x - A) = det(x - A00) det(x - A11) det(x - A22), and exactly d0 det(x - A) = (x^2 - r^2)^4 Qhat(x) wherever d0 != 0, with Qhat even"
+   ],
+   "Qhat_equals_pinned_B36": true,
+   "Qhat_even_in_x": true,
+   "Qhat_exact_division": true,
+   "Qhat_sha256": "ad83380badf9548bb389ffda54633f1303e3319048e35d888c8d8b51ddbaab5b",
+   "Qhat_x_degree": 4,
+   "g_c_terms": 45,
+   "g_equals_pinned_B20": true,
+   "g_sha256": "b38f8c826b78461acc96586890fe98500a1e0f0e52728f00829c752d3e12cea7",
+   "seconds": 2.3,
+   "shape": "SAME (block pattern, rank bound, (x^2 - r^2)^4 Qhat with Qhat an even quartic)"
+  },
+  "task": "percjob",
+  "wall_seconds": 16.0
+ },
+ "-1/4": {
+  "2d": {
+   "direct": "EMPTY",
+   "equal": true,
+   "symbolic": "EMPTY",
+   "symbolic_valid_at_c": true
+  },
+  "L_independent_of_c": true,
+  "c": "-1/4",
+  "c_readback": "-1/4",
+  "checker": {
+   "certificate_rechecked": true,
+   "checker_yM_zero": true,
+   "checker_yb": {
+    "S3^1 m^0": [
+     "0",
+     "-4"
+    ]
+   },
+   "mismatches": [],
+   "rows_match_at_points": true
+  },
+  "direct": {
+   "dimension": null,
+   "equations": 320,
+   "q_appears": false,
+   "rank_M": 80,
+   "second_derivatives_left": [],
+   "solvable": false
+  },
+  "identity_E1": {
+   "X": true,
+   "Y": true
+  },
+  "identity_E2": true,
+  "inconsistency_certificate": {
+   "row": 81,
+   "yM_zero": true,
+   "y_support_size": 4,
+   "yb": {
+    "S3^1 m^0": [
+     "0",
+     "-4"
+    ]
+   },
+   "yb_nonzero": true
+  },
+  "readback_ok": true,
+  "seconds": 18.5,
+  "status": "NOT APPLICABLE",
+  "structure": {
+   "B07_restricted_zero_blocks": [
+    "CERTIFIED",
+    "P K = K A exactly with A = (Ahat/delta)/d0, Ahat = rows 4..15 of M^-1 (d0 P) K; d0 A is polynomial, independent of pip, "
+   ],
+   "B08_rank_bound": [
+    "CERTIFIED",
+    "rows 0..3 of A - r are supported in columns 0..3 and rows 8..11 in columns 8..11; the 4x4 diagonal blocks 0..3 and 8..11"
+   ],
+   "B09_dispersion": [
+    "CERTIFIED",
+    "block-triangular A gives det(x - A) = det(x - A00) det(x - A11) det(x - A22), and exactly d0 det(x - A) = (x^2 - r^2)^4 Qhat(x) wherever d0 != 0, with Qhat even"
+   ],
+   "Qhat_even_in_x": true,
+   "Qhat_exact_division": true,
+   "Qhat_sha256": "9a92a6793351e7229ef470f20f2d23b7d176c46330edb097fd44209d4ffcb0dd",
+   "Qhat_x_degree": 4,
+   "g_c_terms": 65,
+   "g_sha256": "bd26ae499f81e9c97fea6e2e6556793629db0d76442b9d99c5a8833b90097375",
+   "seconds": 5.3,
+   "shape": "SAME (block pattern, rank bound, (x^2 - r^2)^4 Qhat with Qhat an even quartic)"
+  },
+  "task": "percjob",
+  "wall_seconds": 18.8,
+  "why": "no constant-matrix divergence operator Yhat(c) of the frozen form exists (route 1 inconsistent; certificate y M = 0, y b(c) != 0, re-verified by the checker); conditions (i)-(iv) passed"
+ },
+ "-1/6": {
+  "2d": {
+   "direct": "EMPTY",
+   "equal": true,
+   "symbolic": "EMPTY",
+   "symbolic_valid_at_c": true
+  },
+  "L_independent_of_c": true,
+  "c": "-1/6",
+  "c_readback": "-1/6",
+  "checker": {
+   "certificate_rechecked": true,
+   "checker_yM_zero": true,
+   "checker_yb": {
+    "S3^1 m^0": [
+     "0",
+     "-4"
+    ]
+   },
+   "mismatches": [],
+   "rows_match_at_points": true
+  },
+  "direct": {
+   "dimension": null,
+   "equations": 320,
+   "q_appears": false,
+   "rank_M": 80,
+   "second_derivatives_left": [],
+   "solvable": false
+  },
+  "identity_E1": {
+   "X": true,
+   "Y": true
+  },
+  "identity_E2": true,
+  "inconsistency_certificate": {
+   "row": 81,
+   "yM_zero": true,
+   "y_support_size": 4,
+   "yb": {
+    "S3^1 m^0": [
+     "0",
+     "-4"
+    ]
+   },
+   "yb_nonzero": true
+  },
+  "readback_ok": true,
+  "seconds": 18.1,
+  "status": "NOT APPLICABLE",
+  "structure": {
+   "B07_restricted_zero_blocks": [
+    "CERTIFIED",
+    "P K = K A exactly with A = (Ahat/delta)/d0, Ahat = rows 4..15 of M^-1 (d0 P) K; d0 A is polynomial, independent of pip, "
+   ],
+   "B08_rank_bound": [
+    "CERTIFIED",
+    "rows 0..3 of A - r are supported in columns 0..3 and rows 8..11 in columns 8..11; the 4x4 diagonal blocks 0..3 and 8..11"
+   ],
+   "B09_dispersion": [
+    "CERTIFIED",
+    "block-triangular A gives det(x - A) = det(x - A00) det(x - A11) det(x - A22), and exactly d0 det(x - A) = (x^2 - r^2)^4 Qhat(x) wherever d0 != 0, with Qhat even"
+   ],
+   "Qhat_even_in_x": true,
+   "Qhat_exact_division": true,
+   "Qhat_sha256": "d4bf6428a7060e4ad3f21d24d3f013ce1486e0905f52d6ca3bda955e7a4577ba",
+   "Qhat_x_degree": 4,
+   "g_c_terms": 65,
+   "g_sha256": "8bd18e15f7763a3f93a1b3b232bd901702dd6bb883a507d98b06364e7595bec0",
+   "seconds": 4.7,
+   "shape": "SAME (block pattern, rank bound, (x^2 - r^2)^4 Qhat with Qhat an even quartic)"
+  },
+  "task": "percjob",
+  "wall_seconds": 18.3,
+  "why": "no constant-matrix divergence operator Yhat(c) of the frozen form exists (route 1 inconsistent; certificate y M = 0, y b(c) != 0, re-verified by the checker); conditions (i)-(iv) passed"
+ },
+ "-2/3": {
+  "2d": {
+   "direct": "EMPTY",
+   "equal": true,
+   "symbolic": "EMPTY",
+   "symbolic_valid_at_c": true
+  },
+  "L_independent_of_c": true,
+  "c": "-2/3",
+  "c_readback": "-2/3",
+  "checker": {
+   "certificate_rechecked": true,
+   "checker_yM_zero": true,
+   "checker_yb": {
+    "S3^1 m^0": [
+     "0",
+     "4"
+    ]
+   },
+   "mismatches": [],
+   "rows_match_at_points": true
+  },
+  "direct": {
+   "dimension": null,
+   "equations": 320,
+   "q_appears": false,
+   "rank_M": 80,
+   "second_derivatives_left": [],
+   "solvable": false
+  },
+  "identity_E1": {
+   "X": true,
+   "Y": true
+  },
+  "identity_E2": true,
+  "inconsistency_certificate": {
+   "row": 81,
+   "yM_zero": true,
+   "y_support_size": 4,
+   "yb": {
+    "S3^1 m^0": [
+     "0",
+     "4"
+    ]
+   },
+   "yb_nonzero": true
+  },
+  "readback_ok": true,
+  "seconds": 18.5,
+  "status": "NOT APPLICABLE",
+  "structure": {
+   "B07_restricted_zero_blocks": [
+    "CERTIFIED",
+    "P K = K A exactly with A = (Ahat/delta)/d0, Ahat = rows 4..15 of M^-1 (d0 P) K; d0 A is polynomial, independent of pip, "
+   ],
+   "B08_rank_bound": [
+    "CERTIFIED",
+    "rows 0..3 of A - r are supported in columns 0..3 and rows 8..11 in columns 8..11; the 4x4 diagonal blocks 0..3 and 8..11"
+   ],
+   "B09_dispersion": [
+    "CERTIFIED",
+    "block-triangular A gives det(x - A) = det(x - A00) det(x - A11) det(x - A22), and exactly d0 det(x - A) = (x^2 - r^2)^4 Qhat(x) wherever d0 != 0, with Qhat even"
+   ],
+   "Qhat_even_in_x": true,
+   "Qhat_exact_division": true,
+   "Qhat_sha256": "2c0ebb17c7d02b32730a45e52cd203e58a6ccf3260845dee4d41573684931599",
+   "Qhat_x_degree": 4,
+   "g_c_terms": 65,
+   "g_sha256": "f9557dc95e2b6b816d08039400b7f8c56c9821270677ec55cde79a4de2ac6360",
+   "seconds": 5.4,
+   "shape": "SAME (block pattern, rank bound, (x^2 - r^2)^4 Qhat with Qhat an even quartic)"
+  },
+  "task": "percjob",
+  "wall_seconds": 18.8,
+  "why": "no constant-matrix divergence operator Yhat(c) of the frozen form exists (route 1 inconsistent; certificate y M = 0, y b(c) != 0, re-verified by the checker); conditions (i)-(iv) passed"
+ },
+ "0": {
+  "2d": {
+   "direct": "EMPTY",
+   "equal": true,
+   "symbolic": "EMPTY",
+   "symbolic_valid_at_c": true
+  },
+  "L_independent_of_c": true,
+  "c": "0",
+  "c_readback": "0",
+  "checker": {
+   "certificate_rechecked": true,
+   "checker_yM_zero": true,
+   "checker_yb": {
+    "S3^1 m^0": [
+     "0",
+     "-4"
+    ]
+   },
+   "mismatches": [],
+   "rows_match_at_points": true
+  },
+  "direct": {
+   "dimension": null,
+   "equations": 320,
+   "q_appears": false,
+   "rank_M": 80,
+   "second_derivatives_left": [],
+   "solvable": false
+  },
+  "identity_E1": {
+   "X": true,
+   "Y": true
+  },
+  "identity_E2": true,
+  "inconsistency_certificate": {
+   "row": 81,
+   "yM_zero": true,
+   "y_support_size": 4,
+   "yb": {
+    "S3^1 m^0": [
+     "0",
+     "-4"
+    ]
+   },
+   "yb_nonzero": true
+  },
+  "readback_ok": true,
+  "seconds": 15.7,
+  "status": "NOT APPLICABLE",
+  "structure": {
+   "B07_restricted_zero_blocks": [
+    "CERTIFIED",
+    "P K = K A exactly with A = (Ahat/delta)/d0, Ahat = rows 4..15 of M^-1 (d0 P) K; d0 A is polynomial, independent of pip, "
+   ],
+   "B08_rank_bound": [
+    "CERTIFIED",
+    "rows 0..3 of A - r are supported in columns 0..3 and rows 8..11 in columns 8..11; the 4x4 diagonal blocks 0..3 and 8..11"
+   ],
+   "B09_dispersion": [
+    "CERTIFIED",
+    "block-triangular A gives det(x - A) = det(x - A00) det(x - A11) det(x - A22), and exactly d0 det(x - A) = (x^2 - r^2)^4 Qhat(x) wherever d0 != 0, with Qhat even"
+   ],
+   "Qhat_even_in_x": true,
+   "Qhat_exact_division": true,
+   "Qhat_sha256": "e9d9ac0f3828f269b3b6be406e9148e36996451a12a80a54c1ecc9d5f36952fa",
+   "Qhat_x_degree": 4,
+   "g_c_terms": 65,
+   "g_sha256": "bb616b6fcb295a54990db79eeacc7f6a6bf97259a7c2951bc08f787b479c8f22",
+   "seconds": 3.0,
+   "shape": "SAME (block pattern, rank bound, (x^2 - r^2)^4 Qhat with Qhat an even quartic)"
+  },
+  "task": "percjob",
+  "wall_seconds": 16.0,
+  "why": "no constant-matrix divergence operator Yhat(c) of the frozen form exists (route 1 inconsistent; certificate y M = 0, y b(c) != 0, re-verified by the checker); conditions (i)-(iv) passed"
+ },
+ "1": {
+  "2d": {
+   "direct": "EMPTY",
+   "equal": true,
+   "symbolic": "EMPTY",
+   "symbolic_valid_at_c": true
+  },
+  "L_independent_of_c": true,
+  "c": "1",
+  "c_readback": "1",
+  "checker": {
+   "certificate_rechecked": true,
+   "checker_yM_zero": true,
+   "checker_yb": {
+    "S3^1 m^0": [
+     "0",
+     "-8"
+    ]
+   },
+   "mismatches": [],
+   "rows_match_at_points": true
+  },
+  "direct": {
+   "dimension": null,
+   "equations": 320,
+   "q_appears": false,
+   "rank_M": 80,
+   "second_derivatives_left": [],
+   "solvable": false
+  },
+  "identity_E1": {
+   "X": true,
+   "Y": true
+  },
+  "identity_E2": true,
+  "inconsistency_certificate": {
+   "row": 81,
+   "yM_zero": true,
+   "y_support_size": 4,
+   "yb": {
+    "S3^1 m^0": [
+     "0",
+     "-8"
+    ]
+   },
+   "yb_nonzero": true
+  },
+  "readback_ok": true,
+  "seconds": 17.8,
+  "status": "NOT APPLICABLE",
+  "structure": {
+   "B07_restricted_zero_blocks": [
+    "CERTIFIED",
+    "P K = K A exactly with A = (Ahat/delta)/d0, Ahat = rows 4..15 of M^-1 (d0 P) K; d0 A is polynomial, independent of pip, "
+   ],
+   "B08_rank_bound": [
+    "CERTIFIED",
+    "rows 0..3 of A - r are supported in columns 0..3 and rows 8..11 in columns 8..11; the 4x4 diagonal blocks 0..3 and 8..11"
+   ],
+   "B09_dispersion": [
+    "CERTIFIED",
+    "block-triangular A gives det(x - A) = det(x - A00) det(x - A11) det(x - A22), and exactly d0 det(x - A) = (x^2 - r^2)^4 Qhat(x) wherever d0 != 0, with Qhat even"
+   ],
+   "Qhat_even_in_x": true,
+   "Qhat_exact_division": true,
+   "Qhat_sha256": "0982c83cf4659ee0ac06bf5bef13b0f076076a8c31b60a787f8cbb3928112d33",
+   "Qhat_x_degree": 4,
+   "g_c_terms": 65,
+   "g_sha256": "6cf6ea4ad80ac1cd1bb58e17a566a790f372104c60d9fd04bec6531f15b0f9df",
+   "seconds": 5.1,
+   "shape": "SAME (block pattern, rank bound, (x^2 - r^2)^4 Qhat with Qhat an even quartic)"
+  },
+  "task": "percjob",
+  "wall_seconds": 18.0,
+  "why": "no constant-matrix divergence operator Yhat(c) of the frozen form exists (route 1 inconsistent; certificate y M = 0, y b(c) != 0, re-verified by the checker); conditions (i)-(iv) passed"
+ },
+ "1/3": {
+  "2d": {
+   "direct": "EMPTY",
+   "equal": true,
+   "symbolic": "EMPTY",
+   "symbolic_valid_at_c": true
+  },
+  "L_independent_of_c": true,
+  "c": "1/3",
+  "c_readback": "1/3",
+  "checker": {
+   "certificate_rechecked": true,
+   "checker_yM_zero": true,
+   "checker_yb": {
+    "S3^1 m^0": [
+     "0",
+     "-4"
+    ]
+   },
+   "mismatches": [],
+   "rows_match_at_points": true
+  },
+  "direct": {
+   "dimension": null,
+   "equations": 320,
+   "q_appears": false,
+   "rank_M": 80,
+   "second_derivatives_left": [],
+   "solvable": false
+  },
+  "identity_E1": {
+   "X": true,
+   "Y": true
+  },
+  "identity_E2": true,
+  "inconsistency_certificate": {
+   "row": 81,
+   "yM_zero": true,
+   "y_support_size": 4,
+   "yb": {
+    "S3^1 m^0": [
+     "0",
+     "-4"
+    ]
+   },
+   "yb_nonzero": true
+  },
+  "readback_ok": true,
+  "seconds": 17.5,
+  "status": "NOT APPLICABLE",
+  "structure": {
+   "B07_restricted_zero_blocks": [
+    "CERTIFIED",
+    "P K = K A exactly with A = (Ahat/delta)/d0, Ahat = rows 4..15 of M^-1 (d0 P) K; d0 A is polynomial, independent of pip, "
+   ],
+   "B08_rank_bound": [
+    "CERTIFIED",
+    "rows 0..3 of A - r are supported in columns 0..3 and rows 8..11 in columns 8..11; the 4x4 diagonal blocks 0..3 and 8..11"
+   ],
+   "B09_dispersion": [
+    "CERTIFIED",
+    "block-triangular A gives det(x - A) = det(x - A00) det(x - A11) det(x - A22), and exactly d0 det(x - A) = (x^2 - r^2)^4 Qhat(x) wherever d0 != 0, with Qhat even"
+   ],
+   "Qhat_even_in_x": true,
+   "Qhat_exact_division": true,
+   "Qhat_sha256": "4c8b2051288e527cab03cf7fec008ce18d31966aab79768bf62b753fa4b418d7",
+   "Qhat_x_degree": 4,
+   "g_c_terms": 65,
+   "g_sha256": "71ef03ce41ca5ec5a8bce75c6c6a8e08ee297e267abced0e213148fde24c5eb0",
+   "seconds": 5.0,
+   "shape": "SAME (block pattern, rank bound, (x^2 - r^2)^4 Qhat with Qhat an even quartic)"
+  },
+  "task": "percjob",
+  "wall_seconds": 17.7,
+  "why": "no constant-matrix divergence operator Yhat(c) of the frozen form exists (route 1 inconsistent; certificate y M = 0, y b(c) != 0, re-verified by the checker); conditions (i)-(iv) passed"
+ }
+}

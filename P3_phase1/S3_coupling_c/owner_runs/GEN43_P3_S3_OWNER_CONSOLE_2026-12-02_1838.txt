@@ -1,0 +1,40 @@
+Owner re-run console (Sam DeRenzis, Ryzen 9900X), 2026-12-02. Work-folder path redacted as <work>.
+
+PS> $W = "<work>"
+PS> Expand-Archive "<BHMAP>\12_Paper3\GEN43_P3_S3_RUNNER_2026-12-02_1659.zip" "$W\s3" -Force
+PS> python "$W\s3\gen43_s3\gen43_s3.py" --repo "$W\certs\rarita-schwinger-off-slice-certificates" --out "$W\out_s3_owner" --stage all --workers 20
+gen43-s3 1.0.0 (2026-12-02)   code hash aa4171610f82ab860919547cd7162b5cf6c11a24004c975a3c5e4cc0462c1c11
+started 2026-12-02 18:30:37   repo rarita-schwinger-off-slice-certificates
+== stage calib: the S1 calibration, re-run unchanged (S3 copy of gen43-sweep 1.0.0)
+  S1 calibration: PASS  (236 s)
+== stage zero: S3-0 (regression, identities, Yhat derivation, checker, intertwiner, X1, P-M1..P-M8)
+  regression   PASS  (4.4 s)
+  yhat         PASS  (28.7 s)
+  intertwiner  PASS  (3.6 s)
+  x1job        PASS  (73.2 s)
+  Yhat over K(c): EMPTY over K(c); residual roots in c: ['-1/3']; at -1/3: solvable=True, dim=0
+  P-M1: caught  (1.2 s)
+  P-M2: caught  (1.2 s)
+  P-M3: caught  (1.2 s)
+  P-M4: caught  (0.4 s)
+  P-M5: caught  (1.2 s)
+  P-M6: caught  (0.5 s)
+  P-M7: caught  (1.3 s)
+  P-M8: caught  (2.6 s)
+  X1 PASS, X2 PASS
+== stage pilot: development values c = -2/7, 1/5 (development data only, not results)
+  c = -2/7 : NOT APPLICABLE  (11.9 s; structure 3.5 s)
+  c = 1/5  : NOT APPLICABLE  (12.0 s; structure 3.5 s)
+== stage grid: the 9 pre-registered values of c
+  c = -1   : NOT APPLICABLE  structure: SAME  (11.7 s)  certificate y b(c) = {'S3^1 m^0': ['0', '4']}
+  c = -2/3 : NOT APPLICABLE  structure: SAME  (11.9 s)  certificate y b(c) = {'S3^1 m^0': ['0', '4']}
+  c = -1/2 : NOT APPLICABLE  structure: SAME  (11.8 s)  certificate y b(c) = {'S3^1 m^0': ['0', '4']}
+  c = -1/3 : APPLICABLE      structure: SAME  (10.3 s)
+  c = -1/4 : NOT APPLICABLE  structure: SAME  (11.8 s)  certificate y b(c) = {'S3^1 m^0': ['0', '-4']}
+  c = -1/6 : NOT APPLICABLE  structure: SAME  (11.9 s)  certificate y b(c) = {'S3^1 m^0': ['0', '-4']}
+  c = 0    : NOT APPLICABLE  structure: SAME  (10.1 s)  certificate y b(c) = {'S3^1 m^0': ['0', '-4']}
+  c = 1/3  : NOT APPLICABLE  structure: SAME  (11.9 s)  certificate y b(c) = {'S3^1 m^0': ['0', '-4']}
+  c = 1    : NOT APPLICABLE  structure: SAME  (11.8 s)  certificate y b(c) = {'S3^1 m^0': ['0', '-8']}
+  summary: -1: NOT APPLICABLE, -2/3: NOT APPLICABLE, -1/2: NOT APPLICABLE, -1/3: APPLICABLE, -1/4: NOT APPLICABLE, -1/6: NOT APPLICABLE, 0: NOT APPLICABLE, 1/3: NOT APPLICABLE, 1: NOT APPLICABLE
+  S3 GRID DIGEST sha256 = f0be30856ce8670f7dcee186f0c33278ff43a3cd000cfb494a3a4f59647396dc
+finished 2026-12-02 18:38:40

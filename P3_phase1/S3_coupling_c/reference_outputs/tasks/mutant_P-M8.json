@@ -1,0 +1,7 @@
+{
+ "B_eq_KS": false,
+ "caught": true,
+ "mutant": "P-M8",
+ "seconds": 3.7,
+ "task": "mutant"
+}
