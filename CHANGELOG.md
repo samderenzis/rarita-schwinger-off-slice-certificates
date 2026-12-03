@@ -1,5 +1,8 @@
 # Changelog
 
+## After release P3-S2 (2026-12-03): DOI added (documentation only)
+- Zenodo archived release P3-S2: version DOI 10.5281/zenodo.24771166; the concept DOI 10.5281/zenodo.24645483 is unchanged and now resolves to P3-S2. README: the Citation section gives the P3-S2 DOI. CITATION.cff: the P3-S2 DOI added to identifiers. No other file changed.
+
 ## Release P3-S2 (package 0.12.0-P3S2), 2026-12-03: Paper 3, stage S2 and the interpretive note (new stage files, plus documentation and metadata updates)
 - New: `P3_phase1/S2_mass_and_b2/`: stage S2 (other values of b₂ and the mass), with pre-registration v7, owner
   acceptance, results record v1.4, the deviation log (C-1–C-5, D-S2-1–D-S2-17; amendment A-S2-1), the two fix

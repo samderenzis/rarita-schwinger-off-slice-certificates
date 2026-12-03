@@ -23,6 +23,9 @@ identifiers:
   - type: doi
     value: "10.5281/zenodo.24766372"
     description: "Zenodo DOI of release P3-S3"
+  - type: doi
+    value: "10.5281/zenodo.24771166"
+    description: "Zenodo DOI of release P3-S2"
 repository-code: "https://github.com/samderenzis/rarita-schwinger-off-slice-certificates"
 license: MIT
 version: "0.12.0-P3S2"
