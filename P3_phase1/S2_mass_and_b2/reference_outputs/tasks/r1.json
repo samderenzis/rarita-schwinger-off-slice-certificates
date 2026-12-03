@@ -1,0 +1,29 @@
+{
+ "B07_restricted_zero_blocks": [
+  "CERTIFIED",
+  "P K = K A exactly with A = (Ahat/delta)/d0, Ahat = rows 4..15 of M^-1 (d0 P) K; d0 A is polynomial, independent of pip, with the claimed zero blocks"
+ ],
+ "B08_rank_bound": [
+  "CERTIFIED",
+  "rows 0..3 of A - r are supported in columns 0..3 and rows 8..11 in columns 8..11; the 4x4 diagonal blocks 0..3 and 8..11 of A - r have rank <= 2 identically (al"
+ ],
+ "B09_dispersion": [
+  "CERTIFIED",
+  "block-triangular A gives det(x - A) = det(x - A00) det(x - A11) det(x - A22), and exactly d0 det(x - A) = (x^2 - r^2)^4 Qhat(x) wherever d0 != 0, with Qhat even in x and lc_x Qhat = d0"
+ ],
+ "Qhat_equals_pinned_B36": true,
+ "Qhat_even_in_x": true,
+ "Qhat_sha256": "ad83380badf9548bb389ffda54633f1303e3319048e35d888c8d8b51ddbaab5b",
+ "Qhat_x_degree": 4,
+ "g_equals_pinned_B20": true,
+ "g_sha256": "b38f8c826b78461acc96586890fe98500a1e0f0e52728f00829c752d3e12cea7",
+ "g_terms": 45,
+ "pass": true,
+ "point": {
+  "b2": "1/3",
+  "m2": "823/142944"
+ },
+ "seconds": 2.3,
+ "shape": "SAME (B07 block pattern, B08 rank bound, B09 (x^2 - r^2)^4 Qhat with Qhat an even quartic)",
+ "task": "r1"
+}

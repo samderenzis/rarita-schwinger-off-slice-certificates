@@ -1,0 +1,21 @@
+gen43-s2 1.0.0 (2026-12-02)   code hash 2fe4798a3e7a697f0c59f2498c5bdd55ccdc4cd5ce655899640e55b2c9ca7ee9
+started 2026-12-02 20:37:59   repo rarita-schwinger-off-slice-certificates
+== stage calib: the S1 calibration and the S3 planted bugs, re-run unchanged (gen43_s3.py calib + zero)
+  gen43_s3 --stage calib: return code 0  (411 s)
+  gen43_s3 --stage zero: return code 0  (185 s)
+  S1 calibration + S3-0 (X1) + P-M1..P-M8 (X2): PASS
+== stage zero: S2-0 (K self-test, R1, R2, R3, the paper's point, Q-M1..Q-M8)
+  kself       PASS  (0.5 s)
+  r1          PASS  (2.4 s)
+  r2          PASS  (125.9 s)
+  r3          FAIL  (265.5 s)
+  paperpoint  PASS  (25.6 s)
+  Q-M1: caught  (1.5 s)
+  Q-M2: caught  (3.5 s)
+  Q-M3: NOT CAUGHT  (1.8 s)
+  Q-M4: caught  (3.9 s)
+  Q-M5: caught  (2.4 s)
+  Q-M6: caught  (44.3 s)
+  Q-M7: caught  (3.9 s)
+  Q-M8: caught  (9.5 s)
+*** STOP: Y1 failed (K self-test / R1 / R2 / R3 / the paper's point)

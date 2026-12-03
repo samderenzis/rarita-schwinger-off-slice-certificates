@@ -1,0 +1,11 @@
+{
+ "B09": [
+  "REFUTED",
+  "middle block: det(x d0 - d0A_11) != d0^3 Qhat"
+ ],
+ "Qhat_equals_pinned_B36": false,
+ "caught": true,
+ "mutant": "Q-M5",
+ "seconds": 2.3,
+ "task": "mutant"
+}

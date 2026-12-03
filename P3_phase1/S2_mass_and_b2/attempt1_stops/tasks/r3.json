@@ -1,0 +1,66 @@
+{
+ "compare": {
+  "Y3_findings": true,
+  "evidence_digest": true,
+  "l5_digest": true,
+  "label": true,
+  "mQ2_types": true,
+  "rational_candidate_points": true,
+  "status": true,
+  "status_L5": true,
+  "status_generation": true,
+  "status_mQ2": true
+ },
+ "got": {
+  "Y3_findings": [],
+  "evidence_digest": "1d526ba7e49c52c54a272432bc2062ae12ce3477504aaa1464c362226ad2f407",
+  "l5_digest": "18696909e8b87862dfeea9d2616b61fd3224314fa01978ead44bca7a6f109f9f",
+  "label": "EXACT-GEN",
+  "mQ2_types": [
+   [
+    "2J2+2J1"
+   ],
+   [
+    "J3+3J1"
+   ]
+  ],
+  "rational_candidate_points": [
+   {
+    "L3": "J2+3J1",
+    "m_Q": 1,
+    "tau": "0",
+    "type": "J2+3J1",
+    "valid": true
+   },
+   {
+    "L3": "J2+3J1",
+    "m_Q": 1,
+    "tau": "0",
+    "type": "J2+3J1",
+    "valid": true
+   },
+   {
+    "L3": "J2+3J1",
+    "m_Q": 1,
+    "tau": "0",
+    "type": "J2+3J1",
+    "valid": true
+   },
+   {
+    "L3": "J2+3J1",
+    "m_Q": 1,
+    "tau": "0",
+    "type": "J2+3J1",
+    "valid": true
+   }
+  ],
+  "status": "COMPLETE",
+  "status_L5": "COMPLETE",
+  "status_generation": "PASS",
+  "status_mQ2": "COMPLETE"
+ },
+ "pass": false,
+ "point_readback_ok": false,
+ "seconds": 265.4,
+ "task": "r3"
+}

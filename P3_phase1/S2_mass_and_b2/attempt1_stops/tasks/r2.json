@@ -1,0 +1,13 @@
+{
+ "C26_evidence_digest": "1cc5759475b02ddb2bda3a3cf4654bc093b08070da51df238ed724fdacb2b1b0",
+ "C26_l5_digest": "2f40409e821e209e99cfa9899a88e0789a4de5b740246d89f7261520046ec201",
+ "digest_objects": "the canonical JSON of the job's L5 digest object (gen43_sweep.py, res['l5_digest']) and the SHA-256 of its evidence file l5_evidence.json, exactly as in S1 and S3 X1",
+ "evidence_digest": "1cc5759475b02ddb2bda3a3cf4654bc093b08070da51df238ed724fdacb2b1b0",
+ "l5_digest": "2f40409e821e209e99cfa9899a88e0789a4de5b740246d89f7261520046ec201",
+ "pass": true,
+ "point_readback_ok": true,
+ "readback_ok": true,
+ "seconds": 125.9,
+ "status": "COMPLETE",
+ "task": "r2"
+}

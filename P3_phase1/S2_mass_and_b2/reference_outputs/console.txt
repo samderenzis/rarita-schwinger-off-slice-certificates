@@ -1,0 +1,37 @@
+gen43-s2 1.0.0 (2026-12-02)   code hash a69bb12649c833b28cb5bc8cc1a980b2ae1bf7f4d00a2717e421c069ee002f45
+started 2026-12-02 21:28:43   repo rarita-schwinger-off-slice-certificates
+== stage calib: the S1 calibration and the S3 planted bugs, re-run unchanged (gen43_s3.py calib + zero)
+  gen43_s3 --stage calib: return code 0  (403 s)
+  gen43_s3 --stage zero: return code 0  (178 s)
+  S1 calibration + S3-0 (X1) + P-M1..P-M8 (X2): PASS
+== stage zero: S2-0 (K self-test, R1, R2, R3, the paper's point, Q-M1..Q-M8)
+  kself       PASS  (0.4 s)
+  r1          PASS  (2.4 s)
+  r2          PASS  (127.1 s)
+  r3          PASS  (286.0 s)
+  paperpoint  PASS  (32.7 s)
+  Q-M1: caught  (1.7 s)
+  Q-M2: caught  (3.7 s)
+  Q-M3: caught  (2.0 s)
+  Q-M4: caught  (3.7 s)
+  Q-M5: caught  (2.3 s)
+  Q-M6: caught  (44.6 s)
+  Q-M7: caught  (3.7 s)
+  Q-M8: caught  (8.8 s)
+  Y1 PASS, Y2 (Q-M1..Q-M8) PASS
+== stage pilot: the development values (development data only, not results)
+  (b2, m2/m0^2) = (2/5, 1): COMPLETE  R4 PASS  structure SAME  I2 1225  L5 COMPLETE  simple non-J2+3J1: 0  mQ>=2 types [['2J2+2J1'], ['J3+3J1']]  (198.8 s)
+  (b2, m2/m0^2) = (1/3, 3/2): COMPLETE  R4 PASS  structure SAME  I2 1225  L5 COMPLETE  simple non-J2+3J1: 0  mQ>=2 types [['2J2+2J1'], ['J3+3J1']]  (184.6 s)
+== stage grid: the 9 pre-registered new points
+  (b2, m2/m0^2) = (1/5, 1): COMPLETE  R4 PASS  structure SAME  I2 1225  L5 COMPLETE  simple non-J2+3J1: 0  mQ>=2 types [['2J2+2J1'], ['J3+3J1']]  (204.1 s)
+  (b2, m2/m0^2) = (1/4, 1): COMPLETE  R4 PASS  structure SAME  I2 1225  L5 COMPLETE  simple non-J2+3J1: 0  mQ>=2 types [['J3+3J1'], ['2J2+2J1']]  (197.5 s)
+  (b2, m2/m0^2) = (1/2, 1): COMPLETE  R4 PASS  structure SAME  I2 1225  L5 COMPLETE  simple non-J2+3J1: 0  mQ>=2 types [['2J2+2J1']]  (180.2 s)
+  (b2, m2/m0^2) = (2/3, 1): COMPLETE  R4 PASS  structure SAME  I2 1225  L5 COMPLETE  simple non-J2+3J1: 0  mQ>=2 types [['2J2+2J1']]  (162.4 s)
+  (b2, m2/m0^2) = (1, 1): INCONCLUSIVE  R4 PASS  structure SAME  I2 1225  L5 INCONCLUSIVE (resultant vanished identically (row 0))  simple non-J2+3J1: ?  mQ>=2 types []  (31.6 s)
+  (b2, m2/m0^2) = (1/3, 1/4): COMPLETE  R4 PASS  structure SAME  I2 1225  L5 COMPLETE  simple non-J2+3J1: 0  mQ>=2 types [['2J2+2J1'], ['J3+3J1']]  (184.3 s)
+  (b2, m2/m0^2) = (1/3, 1/2): COMPLETE  R4 PASS  structure SAME  I2 1225  L5 COMPLETE  simple non-J2+3J1: 0  mQ>=2 types [['2J2+2J1'], ['J3+3J1']]  (180.1 s)
+  (b2, m2/m0^2) = (1/3, 2): COMPLETE  R4 PASS  structure SAME  I2 1225  L5 COMPLETE  simple non-J2+3J1: 0  mQ>=2 types [['J3+3J1'], ['2J2+2J1']]  (163.9 s)
+  (b2, m2/m0^2) = (1/3, 4): COMPLETE  R4 PASS  structure SAME  I2 1225  L5 COMPLETE  simple non-J2+3J1: 0  mQ>=2 types [['2J2+2J1'], ['J3+3J1']]  (170.1 s)
+  summary: b2=1_5_m2=823_142944: COMPLETE, b2=1_4_m2=823_142944: COMPLETE, b2=1_2_m2=823_142944: COMPLETE, b2=2_3_m2=823_142944: COMPLETE, b2=1_m2=823_142944: INCONCLUSIVE, b2=1_3_m2=823_571776: COMPLETE, b2=1_3_m2=823_285888: COMPLETE, b2=1_3_m2=823_71472: COMPLETE, b2=1_3_m2=823_35736: COMPLETE
+  S2 GRID DIGEST sha256 = f905bb497135b4eaf0652a1f21d2a66dc7d447091125f6f10672bc66468e35e8
+finished 2026-12-02 22:18:01

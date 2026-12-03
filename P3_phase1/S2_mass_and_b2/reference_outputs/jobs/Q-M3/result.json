@@ -1,0 +1,45 @@
+{
+ "curve": {
+  "g_degrees_theta_tau": [
+   4,
+   8
+  ],
+  "g_equals_Qhat_r": true,
+  "g_irreducible_over_Q": false,
+  "lc_real_roots_anywhere": 0
+ },
+ "key": "Q-M3",
+ "l5_early_return": "resultant vanished identically (row 0)",
+ "l5_status_engine": "INCONCLUSIVE",
+ "label": "none",
+ "log": [
+  "  g: degrees [4, 8], irreducible False, g = Qhat(r): True; leading coefficient in theta has 0 real zeros"
+ ],
+ "mu": "sqrt(3*m2)",
+ "point_expected": [
+  "2/5",
+  "823/142944"
+ ],
+ "point_readback": {
+  "Ein_consistent": true,
+  "b1": "1",
+  "b1^2": "1",
+  "b2": "1/3",
+  "b2^2": "1/9",
+  "lam2": "1/3",
+  "m2": "823/95296",
+  "mu_branch": "lam=+sqrt(lam2) > 0 <=> mu > 0 (ray mode of the verifier model)",
+  "q_slope": "1/3",
+  "q_slope_consistent": true
+ },
+ "point_readback_ok": false,
+ "readback_ok": false,
+ "seconds": 1.5,
+ "seed": 20262099,
+ "status": "INCONCLUSIVE",
+ "status_L5": "INCONCLUSIVE (resultant vanished identically (row 0))",
+ "version": "gen43-sweep 1.0.0 (2026-12-01)",
+ "w_expected": "823/47648",
+ "w_readback": "823/47648",
+ "w_readback_note": "unique match via monomial theta^2 tau^0 (2 rational candidate(s))"
+}

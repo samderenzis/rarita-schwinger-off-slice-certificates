@@ -1,0 +1,674 @@
+{
+ "Y1": false,
+ "Y2_S2": false,
+ "kself": {
+  "degree": {
+   "b2=1_3_m2=823_142944": {
+    "[K:Q(i)] = 4": true,
+    "squarefree_part_of_m2": 7352682
+   },
+   "b2=1_3_m2=823_95296": {
+    "[K:Q(i)] = 4": true,
+    "squarefree_part_of_m2": 1225447
+   },
+   "b2=2_5_m2=823_142944": {
+    "[K:Q(i)] = 4": true,
+    "squarefree_part_of_m2": 7352682
+   }
+  },
+  "pass": true,
+  "seconds": 0.4,
+  "self_test": {
+   "(lam c1)^-1 = -16 i s / 3": true,
+   "(lam c1)^2 = -3/256": true,
+   "MM * MM = m^2": true,
+   "charpoly (Berkowitz) = SymPy on a fixed 5x5": true,
+   "det (cofactor) = SymPy": true,
+   "inverse of 0 refused": true,
+   "lam_c1_is_i_s_over_16": true,
+   "matrix inverse checked": true,
+   "pass": true,
+   "s * s = 3": true,
+   "sqrt2 refused": true,
+   "sqrt6 left over refused": true,
+   "x * x^-1 = 1 (mixed element)": true
+  },
+  "task": "kself"
+ },
+ "paperpoint": {
+  "I1": {
+   "S_equal": true,
+   "X_equal": true,
+   "Y": "E2 has no Y object; E1's Y is checked against the R4a-derived Yhat (deviation log D-S2-1)",
+   "d0_equal": true,
+   "seconds": 0.8
+  },
+  "I2": {
+   "bounds": {
+    "tau": 24,
+    "theta": 48
+   },
+   "d0_degree_theta": 4,
+   "failures": [],
+   "inversions": 3166,
+   "n_failures": 0,
+   "nodes": [
+    49,
+    25
+   ],
+   "nodes_agree": 1225,
+   "nodes_total": 1225,
+   "pass": true,
+   "per_tau": [
+    {
+     "nodes_ok": 49,
+     "tau": "-12/53"
+    },
+    {
+     "nodes_ok": 49,
+     "tau": "-11/53"
+    },
+    {
+     "nodes_ok": 49,
+     "tau": "-10/53"
+    },
+    {
+     "nodes_ok": 49,
+     "tau": "-9/53"
+    },
+    {
+     "nodes_ok": 49,
+     "tau": "-8/53"
+    },
+    {
+     "nodes_ok": 49,
+     "tau": "-7/53"
+    },
+    {
+     "nodes_ok": 49,
+     "tau": "-6/53"
+    },
+    {
+     "nodes_ok": 49,
+     "tau": "-5/53"
+    },
+    {
+     "nodes_ok": 49,
+     "tau": "-4/53"
+    },
+    {
+     "nodes_ok": 49,
+     "tau": "-3/53"
+    },
+    {
+     "nodes_ok": 49,
+     "tau": "-2/53"
+    },
+    {
+     "nodes_ok": 49,
+     "tau": "-1/53"
+    },
+    {
+     "nodes_ok": 49,
+     "tau": "0"
+    },
+    {
+     "nodes_ok": 49,
+     "tau": "1/53"
+    },
+    {
+     "nodes_ok": 49,
+     "tau": "2/53"
+    },
+    {
+     "nodes_ok": 49,
+     "tau": "3/53"
+    },
+    {
+     "nodes_ok": 49,
+     "tau": "4/53"
+    },
+    {
+     "nodes_ok": 49,
+     "tau": "5/53"
+    },
+    {
+     "nodes_ok": 49,
+     "tau": "6/53"
+    },
+    {
+     "nodes_ok": 49,
+     "tau": "7/53"
+    },
+    {
+     "nodes_ok": 49,
+     "tau": "8/53"
+    },
+    {
+     "nodes_ok": 49,
+     "tau": "9/53"
+    },
+    {
+     "nodes_ok": 49,
+     "tau": "10/53"
+    },
+    {
+     "nodes_ok": 49,
+     "tau": "11/53"
+    },
+    {
+     "nodes_ok": 49,
+     "tau": "12/53"
+    }
+   ],
+   "rhs_degree_upper_bounds": {
+    "Qhat_coeff_degrees_theta_tau": [
+     [
+      4,
+      8
+     ],
+     [
+      4,
+      4
+     ],
+     [
+      4,
+      0
+     ]
+    ],
+    "tau": 24,
+    "theta": 48
+   },
+   "seconds": 8.9,
+   "theta_replacements": []
+  },
+  "I3": [
+   {
+    "B_eq_KS": true,
+    "E1_checks": [
+     [
+      "rank L = 4",
+      true
+     ],
+     [
+      "B is 16x12",
+      true
+     ],
+     [
+      "L B = 0 (exact)",
+      true
+     ],
+     [
+      "rank B = 12",
+      true
+     ],
+     [
+      "12 pivot rows found",
+      true
+     ],
+     [
+      "P B = B T exactly (16x12)",
+      true
+     ],
+     [
+      "T is 12x12",
+      true
+     ],
+     [
+      "d0 != 0 at the point",
+      true
+     ]
+    ],
+    "det_S_nonzero": true,
+    "o": {
+     "L B = 0 (E1 L)": true,
+     "L B = 0 (E2 L)": true,
+     "L K = 0 (E1 L)": true,
+     "L K = 0 (E2 L)": true,
+     "rank B = 12": true,
+     "rank K = 12": true,
+     "rank L (E1) = 4": true,
+     "rank L (E2) = 4": true
+    },
+    "ok": true,
+    "point": {
+     "interval": [
+      "1/7",
+      "1/7"
+     ],
+     "p": [
+      "-1/7",
+      "1"
+     ],
+     "tau": "1/53"
+    },
+    "residual_zero": true
+   },
+   {
+    "B_eq_KS": true,
+    "E1_checks": [
+     [
+      "rank L = 4",
+      true
+     ],
+     [
+      "B is 16x12",
+      true
+     ],
+     [
+      "L B = 0 (exact)",
+      true
+     ],
+     [
+      "rank B = 12",
+      true
+     ],
+     [
+      "12 pivot rows found",
+      true
+     ],
+     [
+      "P B = B T exactly (16x12)",
+      true
+     ],
+     [
+      "T is 12x12",
+      true
+     ],
+     [
+      "d0 != 0 at the point",
+      true
+     ]
+    ],
+    "det_S_nonzero": true,
+    "o": {
+     "L B = 0 (E1 L)": true,
+     "L B = 0 (E2 L)": true,
+     "L K = 0 (E1 L)": true,
+     "L K = 0 (E2 L)": true,
+     "rank B = 12": true,
+     "rank K = 12": true,
+     "rank L (E1) = 4": true,
+     "rank L (E2) = 4": true
+    },
+    "ok": true,
+    "point": {
+     "interval": [
+      "24/7",
+      "24/7"
+     ],
+     "p": [
+      "-24/7",
+      "1"
+     ],
+     "tau": "12/53"
+    },
+    "residual_zero": true
+   }
+  ],
+  "R4": {
+   "outcome": "PASS",
+   "why": "R4a unique = frozen Y; R4b holds"
+  },
+  "R4a": {
+   "dimension": 0,
+   "equals_frozen_Y": true,
+   "equations": 320,
+   "q_appears": false,
+   "rank": 80,
+   "second_derivatives_left": [],
+   "seconds": 7.2,
+   "solvable": true,
+   "unknowns": 80
+  },
+  "R4b": {
+   "entries_vanish": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "holds": true,
+   "seconds": 1.5
+  },
+  "R5": {
+   "E1": {
+    "b1": "1",
+    "b2": "1/3",
+    "c": "-1/3",
+    "lam2": {
+     "1": [
+      "1/2",
+      "0"
+     ]
+    },
+    "lam2_is_1/2": true,
+    "lam_c1": "(I/16) * sqrt3",
+    "lam_sign": "+",
+    "m_sign": "+",
+    "mass_coefficient_of_m": [
+     "-1/3"
+    ],
+    "pip": [
+     "1/2"
+    ],
+    "stray_components_in_X": false
+   },
+   "E1_matches": true,
+   "E2": {
+    "Ein_consistent": true,
+    "b1": "1",
+    "b1^2": "1",
+    "b2": "1/3",
+    "b2^2": "1/9",
+    "lam2": "1/2",
+    "m2": "823/142944",
+    "mu_branch": "lam=+sqrt(lam2) > 0 <=> mu > 0 (ray mode of the verifier model)",
+    "q_slope": "1/3",
+    "q_slope_consistent": true
+   },
+   "E2_matches": true
+  },
+  "degree_[K:Q(i)]=4": true,
+  "pass": true,
+  "point": {
+   "b1": "1",
+   "b2": "1/3",
+   "c": "-1/3",
+   "lam2": "1/2",
+   "m2": "823/142944",
+   "pip": "1/2",
+   "w": "823/47648"
+  },
+  "seconds": 25.4,
+  "status": "APPLICABLE",
+  "structure": {
+   "B07_restricted_zero_blocks": [
+    "CERTIFIED",
+    "P K = K A exactly with A = (Ahat/delta)/d0, Ahat = rows 4..15 of M^-1 (d0 P) K; d0 A is polynomial, independent of pip, with the claimed zero blocks"
+   ],
+   "B08_rank_bound": [
+    "CERTIFIED",
+    "rows 0..3 of A - r are supported in columns 0..3 and rows 8..11 in columns 8..11; the 4x4 diagonal blocks 0..3 and 8..11 of A - r have rank <= 2 identically (al"
+   ],
+   "B09_dispersion": [
+    "CERTIFIED",
+    "block-triangular A gives det(x - A) = det(x - A00) det(x - A11) det(x - A22), and exactly d0 det(x - A) = (x^2 - r^2)^4 Qhat(x) wherever d0 != 0, with Qhat even in x and lc_x Qhat = d0"
+   ],
+   "Qhat_equals_pinned_B36": true,
+   "Qhat_even_in_x": true,
+   "Qhat_sha256": "ad83380badf9548bb389ffda54633f1303e3319048e35d888c8d8b51ddbaab5b",
+   "Qhat_x_degree": 4,
+   "g_equals_pinned_B20": true,
+   "g_sha256": "b38f8c826b78461acc96586890fe98500a1e0f0e52728f00829c752d3e12cea7",
+   "g_terms": 45,
+   "point": {
+    "b2": "1/3",
+    "m2": "823/142944"
+   },
+   "seconds": 2.5,
+   "shape": "SAME (B07 block pattern, B08 rank bound, B09 (x^2 - r^2)^4 Qhat with Qhat an even quartic)"
+  },
+  "task": "paperpoint"
+ },
+ "planted_bugs": {
+  "Q-M1": {
+   "by": "S2 REFUSAL: pinned certificate G5-B20-crossing-poly-and-disc.json requested at the non-paper point (b2, m2) = (2/5, 823/142944)",
+   "caught": true,
+   "mutant": "Q-M1",
+   "seconds": 1.4,
+   "task": "mutant"
+  },
+  "Q-M2": {
+   "I1": {
+    "S_equal": false,
+    "X_equal": false,
+    "Y": "E2 has no Y object; E1's Y is checked against the R4a-derived Yhat (deviation log D-S2-1)",
+    "d0_equal": true,
+    "seconds": 0.8
+   },
+   "caught": true,
+   "mutant": "Q-M2",
+   "readback_E1": {
+    "b1": "2/5",
+    "b2": "1",
+    "c": "-1/3",
+    "lam2": {
+     "1": [
+      "1/2",
+      "0"
+     ]
+    },
+    "lam2_is_1/2": true,
+    "lam_c1": "(I/16) * sqrt3",
+    "lam_sign": "+",
+    "m_sign": "+",
+    "mass_coefficient_of_m": [
+     "-1/3"
+    ],
+    "pip": [
+     "1/2"
+    ],
+    "stray_components_in_X": false
+   },
+   "seconds": 3.4,
+   "task": "mutant"
+  },
+  "Q-M3": {
+   "caught": false,
+   "l5check_pass": null,
+   "mutant": "Q-M3",
+   "point_readback": null,
+   "point_readback_ok": null,
+   "seconds": 1.7,
+   "task": "mutant"
+  },
+  "Q-M4": {
+   "I1": {
+    "S_equal": false,
+    "X_equal": false,
+    "Y": "E2 has no Y object; E1's Y is checked against the R4a-derived Yhat (deviation log D-S2-1)",
+    "d0_equal": false,
+    "seconds": 1.0
+   },
+   "caught": true,
+   "mutant": "Q-M4",
+   "readback_E1": {
+    "b1": "1",
+    "b2": "1/3",
+    "c": "-1/3",
+    "lam2": {
+     "1": [
+      "1/2",
+      "0"
+     ]
+    },
+    "lam2_is_1/2": true,
+    "lam_c1": "(I/16) * sqrt3",
+    "lam_sign": "+",
+    "m_sign": "?",
+    "mass_coefficient_of_m": [
+     "0"
+    ],
+    "pip": [
+     "1/2"
+    ],
+    "stray_components_in_X": true
+   },
+   "seconds": 3.7,
+   "task": "mutant"
+  },
+  "Q-M5": {
+   "B09": [
+    "REFUTED",
+    "middle block: det(x d0 - d0A_11) != d0^3 Qhat"
+   ],
+   "Qhat_equals_pinned_B36": false,
+   "caught": true,
+   "mutant": "Q-M5",
+   "seconds": 2.3,
+   "task": "mutant"
+  },
+  "Q-M6": {
+   "altered_rechecked": false,
+   "caught": true,
+   "mutant": "Q-M6",
+   "seconds": 43.9,
+   "task": "mutant",
+   "unaltered_rechecked": true
+  },
+  "Q-M7": {
+   "I1": {
+    "S_equal": false,
+    "X_equal": false,
+    "Y": "E2 has no Y object; E1's Y is checked against the R4a-derived Yhat (deviation log D-S2-1)",
+    "d0_equal": false,
+    "seconds": 0.9
+   },
+   "caught": true,
+   "mutant": "Q-M7",
+   "readback_E1": {
+    "b1": "1",
+    "b2": "2/5",
+    "c": "-1/3",
+    "lam2": {
+     "1": [
+      "1/2",
+      "0"
+     ]
+    },
+    "lam2_is_1/2": true,
+    "lam_c1": "(I/16) * sqrt3",
+    "lam_sign": "+",
+    "m_sign": "?",
+    "mass_coefficient_of_m": [
+     "1/3"
+    ],
+    "pip": [
+     "1/2"
+    ],
+    "stray_components_in_X": false
+   },
+   "seconds": 3.7,
+   "task": "mutant"
+  },
+  "Q-M8": {
+   "R4a_solvable": true,
+   "caught": true,
+   "classified": "ERROR",
+   "data_from": "b2=2_5_m2=823_142944",
+   "mutant": "Q-M8",
+   "seconds": 9.2,
+   "task": "mutant",
+   "why": "R4b false without an exact, independently re-verified witness"
+  }
+ },
+ "r1": {
+  "B07_restricted_zero_blocks": [
+   "CERTIFIED",
+   "P K = K A exactly with A = (Ahat/delta)/d0, Ahat = rows 4..15 of M^-1 (d0 P) K; d0 A is polynomial, independent of pip, with the claimed zero blocks"
+  ],
+  "B08_rank_bound": [
+   "CERTIFIED",
+   "rows 0..3 of A - r are supported in columns 0..3 and rows 8..11 in columns 8..11; the 4x4 diagonal blocks 0..3 and 8..11 of A - r have rank <= 2 identically (al"
+  ],
+  "B09_dispersion": [
+   "CERTIFIED",
+   "block-triangular A gives det(x - A) = det(x - A00) det(x - A11) det(x - A22), and exactly d0 det(x - A) = (x^2 - r^2)^4 Qhat(x) wherever d0 != 0, with Qhat even in x and lc_x Qhat = d0"
+  ],
+  "Qhat_equals_pinned_B36": true,
+  "Qhat_even_in_x": true,
+  "Qhat_sha256": "ad83380badf9548bb389ffda54633f1303e3319048e35d888c8d8b51ddbaab5b",
+  "Qhat_x_degree": 4,
+  "g_equals_pinned_B20": true,
+  "g_sha256": "b38f8c826b78461acc96586890fe98500a1e0f0e52728f00829c752d3e12cea7",
+  "g_terms": 45,
+  "pass": true,
+  "point": {
+   "b2": "1/3",
+   "m2": "823/142944"
+  },
+  "seconds": 2.3,
+  "shape": "SAME (B07 block pattern, B08 rank bound, B09 (x^2 - r^2)^4 Qhat with Qhat an even quartic)",
+  "task": "r1"
+ },
+ "r2": {
+  "C26_evidence_digest": "1cc5759475b02ddb2bda3a3cf4654bc093b08070da51df238ed724fdacb2b1b0",
+  "C26_l5_digest": "2f40409e821e209e99cfa9899a88e0789a4de5b740246d89f7261520046ec201",
+  "digest_objects": "the canonical JSON of the job's L5 digest object (gen43_sweep.py, res['l5_digest']) and the SHA-256 of its evidence file l5_evidence.json, exactly as in S1 and S3 X1",
+  "evidence_digest": "1cc5759475b02ddb2bda3a3cf4654bc093b08070da51df238ed724fdacb2b1b0",
+  "l5_digest": "2f40409e821e209e99cfa9899a88e0789a4de5b740246d89f7261520046ec201",
+  "pass": true,
+  "point_readback_ok": true,
+  "readback_ok": true,
+  "seconds": 125.9,
+  "status": "COMPLETE",
+  "task": "r2"
+ },
+ "r3": {
+  "compare": {
+   "Y3_findings": true,
+   "evidence_digest": true,
+   "l5_digest": true,
+   "label": true,
+   "mQ2_types": true,
+   "rational_candidate_points": true,
+   "status": true,
+   "status_L5": true,
+   "status_generation": true,
+   "status_mQ2": true
+  },
+  "got": {
+   "Y3_findings": [],
+   "evidence_digest": "1d526ba7e49c52c54a272432bc2062ae12ce3477504aaa1464c362226ad2f407",
+   "l5_digest": "18696909e8b87862dfeea9d2616b61fd3224314fa01978ead44bca7a6f109f9f",
+   "label": "EXACT-GEN",
+   "mQ2_types": [
+    [
+     "2J2+2J1"
+    ],
+    [
+     "J3+3J1"
+    ]
+   ],
+   "rational_candidate_points": [
+    {
+     "L3": "J2+3J1",
+     "m_Q": 1,
+     "tau": "0",
+     "type": "J2+3J1",
+     "valid": true
+    },
+    {
+     "L3": "J2+3J1",
+     "m_Q": 1,
+     "tau": "0",
+     "type": "J2+3J1",
+     "valid": true
+    },
+    {
+     "L3": "J2+3J1",
+     "m_Q": 1,
+     "tau": "0",
+     "type": "J2+3J1",
+     "valid": true
+    },
+    {
+     "L3": "J2+3J1",
+     "m_Q": 1,
+     "tau": "0",
+     "type": "J2+3J1",
+     "valid": true
+    }
+   ],
+   "status": "COMPLETE",
+   "status_L5": "COMPLETE",
+   "status_generation": "PASS",
+   "status_mQ2": "COMPLETE"
+  },
+  "pass": false,
+  "point_readback_ok": false,
+  "seconds": 265.4,
+  "task": "r3"
+ }
+}

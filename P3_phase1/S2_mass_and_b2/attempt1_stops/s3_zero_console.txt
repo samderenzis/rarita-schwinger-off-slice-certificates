@@ -1,0 +1,20 @@
+gen43-s3 1.0.0 (2026-12-02)   code hash 7de5417992e947b29beb3ab9b8ffc23117a6c64cec4996d6b5564ef01bc52b03
+started 2026-12-02 20:44:50   repo rarita-schwinger-off-slice-certificates
+== stage zero: S3-0 (regression, identities, Yhat derivation, checker, intertwiner, X1, P-M1..P-M8)
+  regression   PASS  (5.5 s)
+  yhat         PASS  (40.6 s)
+  intertwiner  PASS  (5.0 s)
+  x1job        PASS  (122.3 s)
+  Yhat over K(c): EMPTY over K(c); residual roots in c: ['-1/3']; at -1/3: solvable=True, dim=0
+  P-M1: caught  (1.3 s)
+  P-M2: caught  (1.2 s)
+  P-M3: caught  (1.3 s)
+  P-M4: caught  (0.4 s)
+  P-M5: caught  (1.7 s)
+  P-M6: caught  (0.4 s)
+  P-M7: caught  (1.5 s)
+  P-M8: caught  (3.5 s)
+  X1 PASS, X2 PASS
+finished 2026-12-02 20:47:55
+
+--- stderr ---

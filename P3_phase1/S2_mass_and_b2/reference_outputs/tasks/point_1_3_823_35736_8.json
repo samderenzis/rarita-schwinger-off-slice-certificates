@@ -1,0 +1,1550 @@
+{
+ "I1": {
+  "S_equal": true,
+  "X_equal": true,
+  "Y": "E2 has no Y object; E1's Y is checked against the R4a-derived Yhat (deviation log D-S2-1)",
+  "d0_equal": true,
+  "seconds": 0.8
+ },
+ "I2": {
+  "bounds": {
+   "tau": 24,
+   "theta": 48
+  },
+  "d0_degree_theta": 4,
+  "failures": [],
+  "inversions": 3166,
+  "n_failures": 0,
+  "nodes": [
+   49,
+   25
+  ],
+  "nodes_agree": 1225,
+  "nodes_total": 1225,
+  "pass": true,
+  "per_tau": [
+   {
+    "nodes_ok": 49,
+    "tau": "-12/53"
+   },
+   {
+    "nodes_ok": 49,
+    "tau": "-11/53"
+   },
+   {
+    "nodes_ok": 49,
+    "tau": "-10/53"
+   },
+   {
+    "nodes_ok": 49,
+    "tau": "-9/53"
+   },
+   {
+    "nodes_ok": 49,
+    "tau": "-8/53"
+   },
+   {
+    "nodes_ok": 49,
+    "tau": "-7/53"
+   },
+   {
+    "nodes_ok": 49,
+    "tau": "-6/53"
+   },
+   {
+    "nodes_ok": 49,
+    "tau": "-5/53"
+   },
+   {
+    "nodes_ok": 49,
+    "tau": "-4/53"
+   },
+   {
+    "nodes_ok": 49,
+    "tau": "-3/53"
+   },
+   {
+    "nodes_ok": 49,
+    "tau": "-2/53"
+   },
+   {
+    "nodes_ok": 49,
+    "tau": "-1/53"
+   },
+   {
+    "nodes_ok": 49,
+    "tau": "0"
+   },
+   {
+    "nodes_ok": 49,
+    "tau": "1/53"
+   },
+   {
+    "nodes_ok": 49,
+    "tau": "2/53"
+   },
+   {
+    "nodes_ok": 49,
+    "tau": "3/53"
+   },
+   {
+    "nodes_ok": 49,
+    "tau": "4/53"
+   },
+   {
+    "nodes_ok": 49,
+    "tau": "5/53"
+   },
+   {
+    "nodes_ok": 49,
+    "tau": "6/53"
+   },
+   {
+    "nodes_ok": 49,
+    "tau": "7/53"
+   },
+   {
+    "nodes_ok": 49,
+    "tau": "8/53"
+   },
+   {
+    "nodes_ok": 49,
+    "tau": "9/53"
+   },
+   {
+    "nodes_ok": 49,
+    "tau": "10/53"
+   },
+   {
+    "nodes_ok": 49,
+    "tau": "11/53"
+   },
+   {
+    "nodes_ok": 49,
+    "tau": "12/53"
+   }
+  ],
+  "rhs_degree_upper_bounds": {
+   "Qhat_coeff_degrees_theta_tau": [
+    [
+     4,
+     8
+    ],
+    [
+     4,
+     4
+    ],
+    [
+     4,
+     0
+    ]
+   ],
+   "tau": 24,
+   "theta": 48
+  },
+  "seconds": 9.0,
+  "theta_replacements": []
+ },
+ "I3": [
+  {
+   "B_eq_KS": true,
+   "E1_checks": [
+    [
+     "rank L = 4",
+     true
+    ],
+    [
+     "B is 16x12",
+     true
+    ],
+    [
+     "L B = 0 (exact)",
+     true
+    ],
+    [
+     "rank B = 12",
+     true
+    ],
+    [
+     "12 pivot rows found",
+     true
+    ],
+    [
+     "P B = B T exactly (16x12)",
+     true
+    ],
+    [
+     "T is 12x12",
+     true
+    ],
+    [
+     "d0 != 0 at the point",
+     true
+    ]
+   ],
+   "det_S_nonzero": true,
+   "o": {
+    "L B = 0 (E1 L)": true,
+    "L B = 0 (E2 L)": true,
+    "L K = 0 (E1 L)": true,
+    "L K = 0 (E2 L)": true,
+    "rank B = 12": true,
+    "rank K = 12": true,
+    "rank L (E1) = 4": true,
+    "rank L (E2) = 4": true
+   },
+   "ok": true,
+   "point": {
+    "interval": [
+     "1/7",
+     "1/7"
+    ],
+    "p": [
+     "-1/7",
+     "1"
+    ],
+    "tau": "1/53"
+   },
+   "residual_zero": true
+  },
+  {
+   "B_eq_KS": true,
+   "E1_checks": [
+    [
+     "rank L = 4",
+     true
+    ],
+    [
+     "B is 16x12",
+     true
+    ],
+    [
+     "L B = 0 (exact)",
+     true
+    ],
+    [
+     "rank B = 12",
+     true
+    ],
+    [
+     "12 pivot rows found",
+     true
+    ],
+    [
+     "P B = B T exactly (16x12)",
+     true
+    ],
+    [
+     "T is 12x12",
+     true
+    ],
+    [
+     "d0 != 0 at the point",
+     true
+    ]
+   ],
+   "det_S_nonzero": true,
+   "o": {
+    "L B = 0 (E1 L)": true,
+    "L B = 0 (E2 L)": true,
+    "L K = 0 (E1 L)": true,
+    "L K = 0 (E2 L)": true,
+    "rank B = 12": true,
+    "rank K = 12": true,
+    "rank L (E1) = 4": true,
+    "rank L (E2) = 4": true
+   },
+   "ok": true,
+   "point": {
+    "interval": [
+     "24/7",
+     "24/7"
+    ],
+    "p": [
+     "-24/7",
+     "1"
+    ],
+    "tau": "12/53"
+   },
+   "residual_zero": true
+  }
+ ],
+ "R4": {
+  "outcome": "PASS",
+  "why": "R4a unique = frozen Y; R4b holds"
+ },
+ "R4a": {
+  "dimension": 0,
+  "equals_frozen_Y": true,
+  "equations": 320,
+  "q_appears": false,
+  "rank": 80,
+  "second_derivatives_left": [],
+  "seconds": 7.3,
+  "solvable": true,
+  "unknowns": 80
+ },
+ "R4b": {
+  "entries_vanish": [
+   true,
+   true,
+   true,
+   true
+  ],
+  "holds": true,
+  "seconds": 1.6
+ },
+ "R5": {
+  "E1": {
+   "b1": "1",
+   "b2": "1/3",
+   "c": "-1/3",
+   "lam2": {
+    "1": [
+     "1/2",
+     "0"
+    ]
+   },
+   "lam2_is_1/2": true,
+   "lam_c1": "(I/16) * sqrt3",
+   "lam_sign": "+",
+   "m_sign": "+",
+   "mass_coefficient_of_m": [
+    "-1/3"
+   ],
+   "pip": [
+    "1/2"
+   ],
+   "stray_components_in_X": false
+  },
+  "E1_matches": true,
+  "E2": {
+   "Ein_consistent": true,
+   "b1": "1",
+   "b1^2": "1",
+   "b2": "1/3",
+   "b2^2": "1/9",
+   "lam2": "1/2",
+   "m2": "823/35736",
+   "mu_branch": "lam=+sqrt(lam2) > 0 <=> mu > 0 (ray mode of the verifier model)",
+   "q_slope": "1/3",
+   "q_slope_consistent": true
+  },
+  "E2_matches": true
+ },
+ "degree_[K:Q(i)]=4": true,
+ "job": {
+  "Y3_findings": [],
+  "candidates": [
+   {
+    "factor_degree": 1,
+    "n_real_roots": 1,
+    "settled_by": "rational tau: classified exactly by the C26 pipeline (all re"
+   },
+   {
+    "factor_degree": 4,
+    "n_real_roots": 2,
+    "settled_by": "excluded (E1): every common theta has d0 = 0 or m_Q >= 2; th"
+   },
+   {
+    "factor_degree": 8,
+    "n_real_roots": 4,
+    "settled_by": "excluded: every common theta has d0 = 0 (outside the claim)"
+   },
+   {
+    "factor_degree": 8,
+    "n_real_roots": 2,
+    "settled_by": "excluded: every common theta has d0 = 0 (outside the claim)"
+   },
+   {
+    "factor_degree": 8,
+    "n_real_roots": 4,
+    "settled_by": "eliminated: for some adjugate row no theta satisfies all nec"
+   }
+  ],
+  "curve": {
+   "g_degrees_theta_tau": [
+    4,
+    8
+   ],
+   "g_equals_Qhat_r": true,
+   "g_irreducible_over_Q": true,
+   "lc_real_roots_anywhere": 0
+  },
+  "evidence_digest": "c64b03357077183e2dc8338bd78241dd5b143ff43d76f39de7eec17bc27dc6f0",
+  "gen_audit_digest": "f05fa4a7ccb48e4111fed187adc68084bc76bf9a23fe6e316f06569d3e256bd8",
+  "generation_G_failures": [],
+  "generation_pass": true,
+  "l5_candidates_unsettled": [],
+  "l5_digest": "0b3ba6d6030d4334f4d382881e8e4e98100a1abddc9c927045ff1fa504ffe80a",
+  "l5check_fails": [],
+  "l5check_pass": true,
+  "label": "EXACT-GEN",
+  "mQ_ge2": [
+   {
+    "branches": [
+     {
+      "L3b": "2J2+2J1",
+      "N_D_K_zero": null,
+      "N_D_zero": true,
+      "d0_nonzero": true,
+      "rank_K": 2,
+      "ranks": [
+       12,
+       8,
+       6,
+       6
+      ],
+      "slice_theta_zero": true,
+      "theta": "repeated (-p1/2)",
+      "type": "2J2+2J1"
+     }
+    ],
+    "deg_common_theta": 2,
+    "factor": [
+     "2377",
+     "0",
+     "..."
+    ],
+    "factor_degree": 4,
+    "factor_full": [
+     "2377",
+     "0",
+     "-348014",
+     "0",
+     "2377"
+    ],
+    "real_points": 2,
+    "real_roots_in_(-1,1)": [
+     [
+      "-1/2",
+      "0"
+     ],
+     [
+      "0",
+      "1/2"
+     ]
+    ],
+    "status": "SETTLED"
+   },
+   {
+    "branches": [
+     {
+      "L3b": "J3+3J1",
+      "N_D_K_zero": false,
+      "N_D_zero": false,
+      "d0_nonzero": true,
+      "rank_K": 2,
+      "ranks": [
+       12,
+       8,
+       7,
+       6,
+       6
+      ],
+      "slice_theta_zero": false,
+      "theta": "quadratic",
+      "type": "J3+3J1"
+     }
+    ],
+    "deg_common_theta": 2,
+    "disc_signs": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "factor": [
+     "1898853684121",
+     "0",
+     "..."
+    ],
+    "factor_degree": 20,
+    "factor_full": [
+     "1898853684121",
+     "0",
+     "3968201741235903354",
+     "0",
+     "680401908315305102821",
+     "0",
+     "-6492668867272906767944",
+     "0",
+     "9966955823810227885954",
+     "0",
+     "1300749790069411493788",
+     "0",
+     "9966955823810227885954",
+     "0",
+     "-6492668867272906767944",
+     "0",
+     "680401908315305102821",
+     "0",
+     "3968201741235903354",
+     "0",
+     "1898853684121"
+    ],
+    "real_points": 8,
+    "real_roots_in_(-1,1)": [
+     [
+      "-3/4",
+      "-1/2"
+     ],
+     [
+      "-1/2",
+      "0"
+     ],
+     [
+      "0",
+      "1/2"
+     ],
+     [
+      "1/2",
+      "3/4"
+     ]
+    ],
+    "status": "SETTLED"
+   }
+  ],
+  "mQ_ge2_NUM_other": [
+   {
+    "slopes": [
+     2.0,
+     2.0,
+     1.0,
+     1.0,
+     0.0
+    ],
+    "tau": "-0.0826468611634336",
+    "theta": "0.0"
+   },
+   {
+    "slopes": [
+     2.0,
+     2.0,
+     1.0,
+     1.0,
+     0.0
+    ],
+    "tau": "0.0826468611634336",
+    "theta": "0.0"
+   }
+  ],
+  "mQ_ge2_NUM_quadratic": [
+   {
+    "eps": "0.0",
+    "slopes": [
+     2.0,
+     2.0,
+     1.0,
+     1.0,
+     0.0
+    ],
+    "tau": "-0.0826468611634336",
+    "theta": "0.0"
+   },
+   {
+    "eps": "0.0",
+    "slopes": [
+     2.0,
+     2.0,
+     1.0,
+     1.0,
+     0.0
+    ],
+    "tau": "-0.0826468611634336",
+    "theta": "0.0"
+   },
+   {
+    "eps": "0.0",
+    "slopes": [
+     2.0,
+     2.0,
+     1.0,
+     1.0,
+     0.0
+    ],
+    "tau": "0.0826468611634336",
+    "theta": "0.0"
+   },
+   {
+    "eps": "0.0",
+    "slopes": [
+     2.0,
+     2.0,
+     1.0,
+     1.0,
+     0.0
+    ],
+    "tau": "0.0826468611634336",
+    "theta": "0.0"
+   },
+   {
+    "eps": "5.271924928",
+    "slopes": [
+     3.0,
+     1.0,
+     1.0,
+     1.0,
+     0.0
+    ],
+    "tau": "-0.639781299002944",
+    "theta": "1.38572417149121"
+   },
+   {
+    "eps": "-5.271924928",
+    "slopes": [
+     3.0,
+     1.0,
+     1.0,
+     1.0,
+     0.0
+    ],
+    "tau": "-0.639781299002944",
+    "theta": "-1.38572417149121"
+   },
+   {
+    "eps": "5.405995984",
+    "slopes": [
+     3.0,
+     1.0,
+     1.0,
+     1.0,
+     0.0
+    ],
+    "tau": "-0.374947035691965",
+    "theta": "1.42096471565036"
+   },
+   {
+    "eps": "-5.405995984",
+    "slopes": [
+     3.0,
+     1.0,
+     1.0,
+     1.0,
+     0.0
+    ],
+    "tau": "-0.374947035691965",
+    "theta": "-1.42096471565036"
+   },
+   {
+    "eps": "5.405995984",
+    "slopes": [
+     3.0,
+     1.0,
+     1.0,
+     1.0,
+     0.0
+    ],
+    "tau": "0.374947035691965",
+    "theta": "1.42096471565036"
+   },
+   {
+    "eps": "-5.405995984",
+    "slopes": [
+     3.0,
+     1.0,
+     1.0,
+     1.0,
+     0.0
+    ],
+    "tau": "0.374947035691965",
+    "theta": "-1.42096471565036"
+   },
+   {
+    "eps": "5.271924928",
+    "slopes": [
+     3.0,
+     1.0,
+     1.0,
+     1.0,
+     0.0
+    ],
+    "tau": "0.639781299002944",
+    "theta": "1.38572417149121"
+   },
+   {
+    "eps": "-5.271924928",
+    "slopes": [
+     3.0,
+     1.0,
+     1.0,
+     1.0,
+     0.0
+    ],
+    "tau": "0.639781299002944",
+    "theta": "-1.38572417149121"
+   }
+  ],
+  "mQ_ge2_settled": true,
+  "point_readback": {
+   "Ein_consistent": true,
+   "b1": "1",
+   "b1^2": "1",
+   "b2": "1/3",
+   "b2^2": "1/9",
+   "lam2": "1/2",
+   "m2": "823/35736",
+   "mu_branch": "lam=+sqrt(lam2) > 0 <=> mu > 0 (ray mode of the verifier model)",
+   "q_slope": "1/3",
+   "q_slope_consistent": true
+  },
+  "point_readback_ok": true,
+  "rational_candidate_points": [
+   {
+    "L3": "J2+3J1",
+    "m_Q": 1,
+    "tau": "0",
+    "type": "J2+3J1",
+    "valid": true
+   },
+   {
+    "L3": "J2+3J1",
+    "m_Q": 1,
+    "tau": "0",
+    "type": "J2+3J1",
+    "valid": true
+   },
+   {
+    "L3": "J2+3J1",
+    "m_Q": 1,
+    "tau": "0",
+    "type": "J2+3J1",
+    "valid": true
+   },
+   {
+    "L3": "J2+3J1",
+    "m_Q": 1,
+    "tau": "0",
+    "type": "J2+3J1",
+    "valid": true
+   }
+  ],
+  "readback_ok": true,
+  "seconds": 122.2,
+  "status": "COMPLETE",
+  "status_L5": "COMPLETE",
+  "status_generation": "PASS",
+  "status_mQ2": "COMPLETE",
+  "w_readback": "823/11912",
+  "wall_seconds": 122.4
+ },
+ "point": {
+  "b1": "1",
+  "b2": "1/3",
+  "c": "-1/3",
+  "lam2": "1/2",
+  "m2": "823/35736",
+  "pip": "1/2",
+  "w": "823/11912"
+ },
+ "pointwise": {
+  "E1_subset": [
+   {
+    "B_eq_KS": true,
+    "E1_checks": [
+     [
+      "rank L = 4",
+      true
+     ],
+     [
+      "B is 16x12",
+      true
+     ],
+     [
+      "L B = 0 (exact)",
+      true
+     ],
+     [
+      "rank B = 12",
+      true
+     ],
+     [
+      "12 pivot rows found",
+      true
+     ],
+     [
+      "P B = B T exactly (16x12)",
+      true
+     ],
+     [
+      "T is 12x12",
+      true
+     ],
+     [
+      "d0 != 0 at the point",
+      true
+     ]
+    ],
+    "det_S_nonzero": true,
+    "o": {
+     "L B = 0 (E1 L)": true,
+     "L B = 0 (E2 L)": true,
+     "L K = 0 (E1 L)": true,
+     "L K = 0 (E2 L)": true,
+     "rank B = 12": true,
+     "rank K = 12": true,
+     "rank L (E1) = 4": true,
+     "rank L (E2) = 4": true
+    },
+    "ok": true,
+    "point": {
+     "interval": [
+      "-3/2",
+      "-1"
+     ],
+     "p": [
+      "6095961/567582976",
+      "0",
+      "-22871/11912",
+      "0",
+      "1"
+     ],
+     "tau": "1/10"
+    },
+    "residual_zero": true,
+    "root": "smallest",
+    "tau": "1/10"
+   },
+   {
+    "B_eq_KS": true,
+    "E1_checks": [
+     [
+      "rank L = 4",
+      true
+     ],
+     [
+      "B is 16x12",
+      true
+     ],
+     [
+      "L B = 0 (exact)",
+      true
+     ],
+     [
+      "rank B = 12",
+      true
+     ],
+     [
+      "12 pivot rows found",
+      true
+     ],
+     [
+      "P B = B T exactly (16x12)",
+      true
+     ],
+     [
+      "T is 12x12",
+      true
+     ],
+     [
+      "d0 != 0 at the point",
+      true
+     ]
+    ],
+    "det_S_nonzero": true,
+    "o": {
+     "L B = 0 (E1 L)": true,
+     "L B = 0 (E2 L)": true,
+     "L K = 0 (E1 L)": true,
+     "L K = 0 (E2 L)": true,
+     "rank B = 12": true,
+     "rank K = 12": true,
+     "rank L (E1) = 4": true,
+     "rank L (E2) = 4": true
+    },
+    "ok": true,
+    "point": {
+     "interval": [
+      "-3/2",
+      "-5/4"
+     ],
+     "p": [
+      "202994401401/164031480064",
+      "0",
+      "-524999/202504",
+      "0",
+      "1"
+     ],
+     "tau": "1/2"
+    },
+    "residual_zero": true,
+    "root": "smallest",
+    "tau": "1/2"
+   }
+  ],
+  "L5_claims_all_simple_J2+3J1": true,
+  "inconsistent": [],
+  "n_points": 32,
+  "pass": true,
+  "points": [
+   {
+    "L3": "J2+3J1",
+    "agrees_with_L5": true,
+    "index": 0,
+    "interval": [
+     "-3/2",
+     "-1"
+    ],
+    "m_Q": 1,
+    "p": [
+     "6459700016763081/211178055676170496",
+     "0",
+     "-398493119/229770568",
+     "0",
+     "1"
+    ],
+    "tau": "1/20",
+    "type_E2": "J2+3J1",
+    "valid": true
+   },
+   {
+    "L3": "J2+3J1",
+    "agrees_with_L5": true,
+    "index": 1,
+    "interval": [
+     "-1/4",
+     "-1/8"
+    ],
+    "m_Q": 1,
+    "p": [
+     "6459700016763081/211178055676170496",
+     "0",
+     "-398493119/229770568",
+     "0",
+     "1"
+    ],
+    "tau": "1/20",
+    "type_E2": "J2+3J1",
+    "valid": true
+   },
+   {
+    "L3": "J2+3J1",
+    "agrees_with_L5": true,
+    "index": 2,
+    "interval": [
+     "0",
+     "1/4"
+    ],
+    "m_Q": 1,
+    "p": [
+     "6459700016763081/211178055676170496",
+     "0",
+     "-398493119/229770568",
+     "0",
+     "1"
+    ],
+    "tau": "1/20",
+    "type_E2": "J2+3J1",
+    "valid": true
+   },
+   {
+    "L3": "J2+3J1",
+    "agrees_with_L5": true,
+    "index": 3,
+    "interval": [
+     "1",
+     "2"
+    ],
+    "m_Q": 1,
+    "p": [
+     "6459700016763081/211178055676170496",
+     "0",
+     "-398493119/229770568",
+     "0",
+     "1"
+    ],
+    "tau": "1/20",
+    "type_E2": "J2+3J1",
+    "valid": true
+   },
+   {
+    "L3": "J2+3J1",
+    "agrees_with_L5": true,
+    "index": 0,
+    "interval": [
+     "-3/2",
+     "-1"
+    ],
+    "m_Q": 1,
+    "p": [
+     "6095961/567582976",
+     "0",
+     "-22871/11912",
+     "0",
+     "1"
+    ],
+    "tau": "1/10",
+    "type_E2": "J2+3J1",
+    "valid": true
+   },
+   {
+    "L3": "J2+3J1",
+    "agrees_with_L5": true,
+    "index": 1,
+    "interval": [
+     "-1/8",
+     "-1/16"
+    ],
+    "m_Q": 1,
+    "p": [
+     "6095961/567582976",
+     "0",
+     "-22871/11912",
+     "0",
+     "1"
+    ],
+    "tau": "1/10",
+    "type_E2": "J2+3J1",
+    "valid": true
+   },
+   {
+    "L3": "J2+3J1",
+    "agrees_with_L5": true,
+    "index": 2,
+    "interval": [
+     "0",
+     "1/8"
+    ],
+    "m_Q": 1,
+    "p": [
+     "6095961/567582976",
+     "0",
+     "-22871/11912",
+     "0",
+     "1"
+    ],
+    "tau": "1/10",
+    "type_E2": "J2+3J1",
+    "valid": true
+   },
+   {
+    "L3": "J2+3J1",
+    "agrees_with_L5": true,
+    "index": 3,
+    "interval": [
+     "1",
+     "2"
+    ],
+    "m_Q": 1,
+    "p": [
+     "6095961/567582976",
+     "0",
+     "-22871/11912",
+     "0",
+     "1"
+    ],
+    "tau": "1/10",
+    "type_E2": "J2+3J1",
+    "valid": true
+   },
+   {
+    "L3": "J2+3J1",
+    "agrees_with_L5": true,
+    "index": 0,
+    "interval": [
+     "-3/2",
+     "-1"
+    ],
+    "m_Q": 1,
+    "p": [
+     "361235858841/954106982656",
+     "0",
+     "-1104311/488392",
+     "0",
+     "1"
+    ],
+    "tau": "1/5",
+    "type_E2": "J2+3J1",
+    "valid": true
+   },
+   {
+    "L3": "J2+3J1",
+    "agrees_with_L5": true,
+    "index": 1,
+    "interval": [
+     "-1/2",
+     "-1/4"
+    ],
+    "m_Q": 1,
+    "p": [
+     "361235858841/954106982656",
+     "0",
+     "-1104311/488392",
+     "0",
+     "1"
+    ],
+    "tau": "1/5",
+    "type_E2": "J2+3J1",
+    "valid": true
+   },
+   {
+    "L3": "J2+3J1",
+    "agrees_with_L5": true,
+    "index": 2,
+    "interval": [
+     "0",
+     "1/2"
+    ],
+    "m_Q": 1,
+    "p": [
+     "361235858841/954106982656",
+     "0",
+     "-1104311/488392",
+     "0",
+     "1"
+    ],
+    "tau": "1/5",
+    "type_E2": "J2+3J1",
+    "valid": true
+   },
+   {
+    "L3": "J2+3J1",
+    "agrees_with_L5": true,
+    "index": 3,
+    "interval": [
+     "1",
+     "2"
+    ],
+    "m_Q": 1,
+    "p": [
+     "361235858841/954106982656",
+     "0",
+     "-1104311/488392",
+     "0",
+     "1"
+    ],
+    "tau": "1/5",
+    "type_E2": "J2+3J1",
+    "valid": true
+   },
+   {
+    "L3": "J2+3J1",
+    "agrees_with_L5": true,
+    "index": 0,
+    "interval": [
+     "-3/2",
+     "-5/4"
+    ],
+    "m_Q": 1,
+    "p": [
+     "752990390509535721/939317904981012736",
+     "0",
+     "-1186184751/484592072",
+     "0",
+     "1"
+    ],
+    "tau": "3/10",
+    "type_E2": "J2+3J1",
+    "valid": true
+   },
+   {
+    "L3": "J2+3J1",
+    "agrees_with_L5": true,
+    "index": 1,
+    "interval": [
+     "-3/4",
+     "-1/2"
+    ],
+    "m_Q": 1,
+    "p": [
+     "752990390509535721/939317904981012736",
+     "0",
+     "-1186184751/484592072",
+     "0",
+     "1"
+    ],
+    "tau": "3/10",
+    "type_E2": "J2+3J1",
+    "valid": true
+   },
+   {
+    "L3": "J2+3J1",
+    "agrees_with_L5": true,
+    "index": 2,
+    "interval": [
+     "1/2",
+     "3/4"
+    ],
+    "m_Q": 1,
+    "p": [
+     "752990390509535721/939317904981012736",
+     "0",
+     "-1186184751/484592072",
+     "0",
+     "1"
+    ],
+    "tau": "3/10",
+    "type_E2": "J2+3J1",
+    "valid": true
+   },
+   {
+    "L3": "J2+3J1",
+    "agrees_with_L5": true,
+    "index": 3,
+    "interval": [
+     "5/4",
+     "3/2"
+    ],
+    "m_Q": 1,
+    "p": [
+     "752990390509535721/939317904981012736",
+     "0",
+     "-1186184751/484592072",
+     "0",
+     "1"
+    ],
+    "tau": "3/10",
+    "type_E2": "J2+3J1",
+    "valid": true
+   },
+   {
+    "L3": "J2+3J1",
+    "agrees_with_L5": true,
+    "index": 0,
+    "interval": [
+     "-3/2",
+     "-5/4"
+    ],
+    "m_Q": 1,
+    "p": [
+     "202994401401/164031480064",
+     "0",
+     "-524999/202504",
+     "0",
+     "1"
+    ],
+    "tau": "1/2",
+    "type_E2": "J2+3J1",
+    "valid": true
+   },
+   {
+    "L3": "J2+3J1",
+    "agrees_with_L5": true,
+    "index": 1,
+    "interval": [
+     "-1",
+     "-3/4"
+    ],
+    "m_Q": 1,
+    "p": [
+     "202994401401/164031480064",
+     "0",
+     "-524999/202504",
+     "0",
+     "1"
+    ],
+    "tau": "1/2",
+    "type_E2": "J2+3J1",
+    "valid": true
+   },
+   {
+    "L3": "J2+3J1",
+    "agrees_with_L5": true,
+    "index": 2,
+    "interval": [
+     "3/4",
+     "1"
+    ],
+    "m_Q": 1,
+    "p": [
+     "202994401401/164031480064",
+     "0",
+     "-524999/202504",
+     "0",
+     "1"
+    ],
+    "tau": "1/2",
+    "type_E2": "J2+3J1",
+    "valid": true
+   },
+   {
+    "L3": "J2+3J1",
+    "agrees_with_L5": true,
+    "index": 3,
+    "interval": [
+     "5/4",
+     "3/2"
+    ],
+    "m_Q": 1,
+    "p": [
+     "202994401401/164031480064",
+     "0",
+     "-524999/202504",
+     "0",
+     "1"
+    ],
+    "tau": "1/2",
+    "type_E2": "J2+3J1",
+    "valid": true
+   },
+   {
+    "L3": "J2+3J1",
+    "agrees_with_L5": true,
+    "index": 0,
+    "interval": [
+     "-3/2",
+     "-5/4"
+    ],
+    "m_Q": 1,
+    "p": [
+     "312030765933373881/224520115176407296",
+     "0",
+     "-624711719/236917768",
+     "0",
+     "1"
+    ],
+    "tau": "7/10",
+    "type_E2": "J2+3J1",
+    "valid": true
+   },
+   {
+    "L3": "J2+3J1",
+    "agrees_with_L5": true,
+    "index": 1,
+    "interval": [
+     "-1",
+     "-3/4"
+    ],
+    "m_Q": 1,
+    "p": [
+     "312030765933373881/224520115176407296",
+     "0",
+     "-624711719/236917768",
+     "0",
+     "1"
+    ],
+    "tau": "7/10",
+    "type_E2": "J2+3J1",
+    "valid": true
+   },
+   {
+    "L3": "J2+3J1",
+    "agrees_with_L5": true,
+    "index": 2,
+    "interval": [
+     "3/4",
+     "1"
+    ],
+    "m_Q": 1,
+    "p": [
+     "312030765933373881/224520115176407296",
+     "0",
+     "-624711719/236917768",
+     "0",
+     "1"
+    ],
+    "tau": "7/10",
+    "type_E2": "J2+3J1",
+    "valid": true
+   },
+   {
+    "L3": "J2+3J1",
+    "agrees_with_L5": true,
+    "index": 3,
+    "interval": [
+     "5/4",
+     "3/2"
+    ],
+    "m_Q": 1,
+    "p": [
+     "312030765933373881/224520115176407296",
+     "0",
+     "-624711719/236917768",
+     "0",
+     "1"
+    ],
+    "tau": "7/10",
+    "type_E2": "J2+3J1",
+    "valid": true
+   },
+   {
+    "L3": "J2+3J1",
+    "agrees_with_L5": true,
+    "index": 0,
+    "interval": [
+     "-3/2",
+     "-5/4"
+    ],
+    "m_Q": 1,
+    "p": [
+     "69532978905645276681/48381468459096330496",
+     "0",
+     "-9216704031/3477839432",
+     "0",
+     "1"
+    ],
+    "tau": "9/10",
+    "type_E2": "J2+3J1",
+    "valid": true
+   },
+   {
+    "L3": "J2+3J1",
+    "agrees_with_L5": true,
+    "index": 1,
+    "interval": [
+     "-1",
+     "-3/4"
+    ],
+    "m_Q": 1,
+    "p": [
+     "69532978905645276681/48381468459096330496",
+     "0",
+     "-9216704031/3477839432",
+     "0",
+     "1"
+    ],
+    "tau": "9/10",
+    "type_E2": "J2+3J1",
+    "valid": true
+   },
+   {
+    "L3": "J2+3J1",
+    "agrees_with_L5": true,
+    "index": 2,
+    "interval": [
+     "3/4",
+     "1"
+    ],
+    "m_Q": 1,
+    "p": [
+     "69532978905645276681/48381468459096330496",
+     "0",
+     "-9216704031/3477839432",
+     "0",
+     "1"
+    ],
+    "tau": "9/10",
+    "type_E2": "J2+3J1",
+    "valid": true
+   },
+   {
+    "L3": "J2+3J1",
+    "agrees_with_L5": true,
+    "index": 3,
+    "interval": [
+     "5/4",
+     "3/2"
+    ],
+    "m_Q": 1,
+    "p": [
+     "69532978905645276681/48381468459096330496",
+     "0",
+     "-9216704031/3477839432",
+     "0",
+     "1"
+    ],
+    "tau": "9/10",
+    "type_E2": "J2+3J1",
+    "valid": true
+   },
+   {
+    "L3": "J2+3J1",
+    "agrees_with_L5": true,
+    "index": 0,
+    "interval": [
+     "-3/2",
+     "-1"
+    ],
+    "m_Q": 1,
+    "p": [
+     "361235858841/954106982656",
+     "0",
+     "-1104311/488392",
+     "0",
+     "1"
+    ],
+    "tau": "-1/5",
+    "type_E2": "J2+3J1",
+    "valid": true
+   },
+   {
+    "L3": "J2+3J1",
+    "agrees_with_L5": true,
+    "index": 1,
+    "interval": [
+     "-1/2",
+     "-1/4"
+    ],
+    "m_Q": 1,
+    "p": [
+     "361235858841/954106982656",
+     "0",
+     "-1104311/488392",
+     "0",
+     "1"
+    ],
+    "tau": "-1/5",
+    "type_E2": "J2+3J1",
+    "valid": true
+   },
+   {
+    "L3": "J2+3J1",
+    "agrees_with_L5": true,
+    "index": 2,
+    "interval": [
+     "0",
+     "1/2"
+    ],
+    "m_Q": 1,
+    "p": [
+     "361235858841/954106982656",
+     "0",
+     "-1104311/488392",
+     "0",
+     "1"
+    ],
+    "tau": "-1/5",
+    "type_E2": "J2+3J1",
+    "valid": true
+   },
+   {
+    "L3": "J2+3J1",
+    "agrees_with_L5": true,
+    "index": 3,
+    "interval": [
+     "1",
+     "2"
+    ],
+    "m_Q": 1,
+    "p": [
+     "361235858841/954106982656",
+     "0",
+     "-1104311/488392",
+     "0",
+     "1"
+    ],
+    "tau": "-1/5",
+    "type_E2": "J2+3J1",
+    "valid": true
+   }
+  ]
+ },
+ "seconds": 169.7,
+ "status": "COMPLETE",
+ "structure": {
+  "B07_restricted_zero_blocks": [
+   "CERTIFIED",
+   "P K = K A exactly with A = (Ahat/delta)/d0, Ahat = rows 4..15 of M^-1 (d0 P) K; d0 A is polynomial, independent of pip, with the claimed zero blocks"
+  ],
+  "B08_rank_bound": [
+   "CERTIFIED",
+   "rows 0..3 of A - r are supported in columns 0..3 and rows 8..11 in columns 8..11; the 4x4 diagonal blocks 0..3 and 8..11 of A - r have rank <= 2 identically (al"
+  ],
+  "B09_dispersion": [
+   "CERTIFIED",
+   "block-triangular A gives det(x - A) = det(x - A00) det(x - A11) det(x - A22), and exactly d0 det(x - A) = (x^2 - r^2)^4 Qhat(x) wherever d0 != 0, with Qhat even in x and lc_x Qhat = d0"
+  ],
+  "Qhat_even_in_x": true,
+  "Qhat_sha256": "9fa71afe3d10783c45c561a6039c303e8b32d6e7215906b5432d9e8a6bcfe232",
+  "Qhat_x_degree": 4,
+  "g_sha256": "fc5553ca8b60a5b6168730c18e17804d5728d7a99105395a32825fe0252a9cb6",
+  "g_terms": 45,
+  "point": {
+   "b2": "1/3",
+   "m2": "823/35736"
+  },
+  "seconds": 2.2,
+  "shape": "SAME (B07 block pattern, B08 rank bound, B09 (x^2 - r^2)^4 Qhat with Qhat an even quartic)"
+ },
+ "task": "point"
+}

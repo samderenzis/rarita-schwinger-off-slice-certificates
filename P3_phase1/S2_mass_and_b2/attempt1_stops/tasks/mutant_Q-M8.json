@@ -1,0 +1,10 @@
+{
+ "R4a_solvable": true,
+ "caught": true,
+ "classified": "ERROR",
+ "data_from": "b2=2_5_m2=823_142944",
+ "mutant": "Q-M8",
+ "seconds": 9.2,
+ "task": "mutant",
+ "why": "R4b false without an exact, independently re-verified witness"
+}

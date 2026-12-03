@@ -1,7 +1,7 @@
 # rarita-schwinger-off-slice-certificates
 
 ![Status](https://img.shields.io/badge/status-AI--reviewed_·_not_human--verified-yellow?style=flat-square)
-![Release](https://img.shields.io/badge/release-P3--S3-blue?style=flat-square)
+![Release](https://img.shields.io/badge/release-P3--S2-blue?style=flat-square)
 [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24645483-blue?style=flat-square)](https://doi.org/10.5281/zenodo.24645483)
 
 > **This is AI-collaborative work. It was built by Claude (Anthropic) under the owner's direction, and reviewed by two other AI systems (ChatGPT and Perplexity). No human expert has verified it.** Passing the checks below shows that the stated exact claims are certified by the included verifier. It does not establish anything beyond those claims.
@@ -17,9 +17,9 @@ It continues two earlier repositories:
 
 The second paper, written up from release B1, is in [`paper_persistence_note_v1_0/`](paper_persistence_note_v1_0/) and on rxiVerse: [2612.0001](https://rxiverse.org/abs/2612.0001) (*The charged spin-3/2 Jordan-block obstruction off the Pauli slice: exact points, whole curves and an open parameter set*, version 1.0, AI review only).
 
-The pre-registered **Paper 3, Phase 1** work (C26: the Jordan structure on the whole crossing curve; S1: a sweep over 37 couplings; S3: varying the Pauli structure coefficient c) is in [`P3_phase1/`](P3_phase1/); see [Paper 3, Phase 1](#paper-3-phase-1-c26-and-the-s1-coupling-sweep).
+The pre-registered **Paper 3, Phase 1** work (C26: the Jordan structure on the whole crossing curve; S1: a sweep over 37 couplings; S2: other values of b₂ and of the mass; S3: varying the Pauli structure coefficient c), with an interpretive note on the Jordan structure, is in [`P3_phase1/`](P3_phase1/); see [Paper 3, Phase 1](#paper-3-phase-1-c26-and-the-s1-coupling-sweep).
 
-Internally this is the GEN43 project, Track B, Stage B, revision **B6.6.1** (package `0.7.8-stageB-B6.6.1`, verifier `gen43-mv/0.7.3-B6.6`), plus the **Stage B0** add-on (package `0.8.0-stageB-B0`, checker `gen43-mv-b0/0.8.0`; see [Stage B0](#stage-b0-pointwise-hypotheses-of-theorem-44)) and the exploratory **B1** checks (package `0.9.0-B1`; see [B1](#b1-persistence-and-the-secondary-constraint-exploratory)). B0 and B1 add new files only; no B6.6.1 or B0 file was changed. Paper 3, Phase 1 (C26 runner 1.3.0, gen43-sweep 1.0.0) also adds new files only.
+Internally this is the GEN43 project, Track B, Stage B, revision **B6.6.1** (package `0.7.8-stageB-B6.6.1`, verifier `gen43-mv/0.7.3-B6.6`), plus the **Stage B0** add-on (package `0.8.0-stageB-B0`, checker `gen43-mv-b0/0.8.0`; see [Stage B0](#stage-b0-pointwise-hypotheses-of-theorem-44)) and the exploratory **B1** checks (package `0.9.0-B1`; see [B1](#b1-persistence-and-the-secondary-constraint-exploratory)). B0 and B1 add new files only; no B6.6.1 or B0 file was changed. Paper 3, Phase 1 (C26 runner 1.3.0, gen43-sweep 1.0.0, gen43-s3 1.0.0, gen43-s2 1.0.0) adds new stage files and updates repository documentation and metadata.
 
 ## What it shows
 
@@ -38,6 +38,7 @@ Status labels:
 | det S⁰ = ∏ over σ₀, σ₁₂ = ±1 of [s + i(σ₀g + σ₁₂c₁₂ + σ₀σ₁₂c₃₄)], independent of τ; all 35 B6 strip bounds lie inside C₀. Confirmed by a blind derivation from a second AI model family and by an independent re-implementation (see the review record). | EXACT |
 | **Stage B0:** at the same 4 off-slice crossings, det S⁰ ≠ 0 (H3) and an explicit Jordan chain v → w with (P − r)v = 0, (P − r)w = v, v ≠ 0 (H12); dims ker Bʲ = (4, 5, 5) and multiplicity 5 at π′ = 1/2, the same J₂ ⊕ 3J₁ type that B36 found on ker L; the same chain at π′ ∈ {0, 1/3, 1/2, 1} | EXACT at 4 points (B42–B45) |
 | **Paper 3, Phase 1:** on the whole crossing curve (d₀ ≠ 0, \|τ\| < 1) at the witness coupling and at each of 37 sampled couplings μ ∈ [0.100, 0.170], no simple-root crossing is semisimple (all J₂ ⊕ 3J₁); every off-slice m_Q ≥ 2 point is J₃ ⊕ 3J₁; the slice node is J₂ ⊕ J₂ ⊕ 2J₁ where it exists. See [Paper 3, Phase 1](#paper-3-phase-1-c26-and-the-s1-coupling-sweep) | EXACT-GEN at the sampled couplings only (AI review only) |
+| **Paper 3, S2:** at 9 pre-registered points in b₂ and the mass (one coupling each), 8 are COMPLETE with the same structure on the whole crossing curve (every simple crossing J₂ ⊕ 3J₁; slice node J₂ ⊕ J₂ ⊕ 2J₁; off-slice m_Q ≥ 2 points J₃ ⊕ 3J₁, which are absent at b₂ = 1/2 and 2/3); b₂ = 1 is INCONCLUSIVE (the elimination cannot settle it). See [Paper 3, Phase 1](#paper-3-phase-1-c26-and-the-s1-coupling-sweep) | EXACT-GEN at the 8 COMPLETE points only (AI review only) |
 | **Paper 3, S3:** in the one-parameter Pauli family X_A(c) = −(m/3)Γ_A + λc₁(F̸Γ_A + c Γ_AF̸), a constant-matrix divergence operator of the frozen form (needed by the C26 method) exists at the paper's c = −1/3 and at none of 8 other pre-fixed values; so the Jordan question at those values was **not evaluated** (NOT APPLICABLE). See [Paper 3, Phase 1](#paper-3-phase-1-c26-and-the-s1-coupling-sweep) | EXACT at the 9 grid values, with re-verified inconsistency certificates (AI review only) |
 | The paper's Theorem 4.4 extends off the slice | **HYP** (not shown). At the 4 points every point-specific and machine-checkable hypothesis is now covered (H2, H4, H11 with q free; H3, H12 by B0); the analytic hypotheses, notably H8, and the theorem's proof are not machine-checked. See [`GEN43_THM44_HYPOTHESIS_STATUS_2026-11-29_0100.md`](GEN43_THM44_HYPOTHESIS_STATUS_2026-11-29_0100.md) |
 
@@ -125,9 +126,9 @@ as the second paper, rxiVerse [2612.0001](https://rxiverse.org/abs/2612.0001); P
 
 ## Paper 3, Phase 1: C26 and the S1 coupling sweep
 
-**Pre-registered; AI review only; owner re-runs identical.** Claude wrote the runners and records (2026-12-01 and, for S3, 2026-12-02); ChatGPT
+**Pre-registered; AI review only; owner re-runs identical.** Claude wrote the runners and records (2026-12-01 and, for S2 and S3, 2026-12-02); ChatGPT
 reviewed each pre-registration and each results record (each results review first ran on a calibration copy with
-three planted errors; Perplexity checked the C26 literature and claims). The owner re-ran all three computations (C26, S1, S3) on his own
+three planted errors; Perplexity checked the C26 literature and claims). The owner re-ran all four computations (C26, S1, S2, S3) on his own
 PC (Windows 11, Python 3.14.7) with every digest identical. That is reproducibility of the same code, not independent
 replication.
 
@@ -146,6 +147,18 @@ replication.
   Jordan question there**; nothing is claimed about the defect at c ≠ −1/3, and nothing about the consistency of those
   theories. The obstruction is proportional to (c + 1/3) (an observation outside the registered claims). One
   post-hoc amendment (A-1, owner-approved) and seven deviations are disclosed.
+- **S2** (2026-12-02) repeats the analysis at 9 pre-registered points in the background parameter b₂ and the mass
+  (one coupling each). 8 are COMPLETE with the same structure on the whole crossing curve; the off-slice triple
+  crossings are absent at b₂ = 1/2 and 2/3. At b₂ = 1 (equal spheres) the crossing polynomial is reducible and the
+  elimination cannot settle the point, so it is INCONCLUSIVE (its 32 pointwise roots are J₂ ⊕ 3J₁, pointwise only).
+  The first attempt stopped on two builder errors before any grid point; one amendment (A-S2-1, the INCONCLUSIVE rule
+  for that case) was ratified by the owner at 22:31 CT, after the run ended at 22:18 CT. Not every ChatGPT reply to S2 was kept (see its README).
+- **Interpretive note** (2026-12-02): [`P3_phase1/Jordan_structure_note/`](P3_phase1/Jordan_structure_note/) explains
+  why these types occur: by lemma L3, J₂ ⊕ 3J₁ at a simple crossing is the same statement as "the inter-block coupling
+  u is non-zero" there, so the computational finding is that u does not vanish at any simple crossing on the whole curve at
+  the COMPLETE points (+r only; not at b₂ = 1, between points, or at other c). It changes no
+  result, label or scope, and makes no claim about strong hyperbolicity. Accepted by ChatGPT and Perplexity (six
+  rounds, AI review only).
 
 Results table, digests, how to re-run, and layout: [`P3_phase1/README.md`](P3_phase1/README.md).
 
@@ -199,7 +212,7 @@ python tools\mutation_scan.py --workers 10
 - μ < 0.10;
 - zero-speed rank on whole surfaces;
 - 3 unresolved Miller–Rabin mutants in the mutation scan;
-- B1: the Jordan structure where the constraint cone meets the light cone, at points other than the witness (C26: answered on the whole crossing curve at the witness coupling and at 37 sampled couplings, see `P3_phase1/`; between the sampled couplings it remains open); an independent construction of the B20 polynomial g; the Porrati–Rahman √(3/2) normalization question (the DPW map and the flat-space Velo–Zwanziger benchmark are now in B1);
+- B1: the Jordan structure where the constraint cone meets the light cone, at points other than the witness (C26: answered on the whole crossing curve at the witness coupling and at 37 sampled couplings, and by S2 at 8 points in b₂ and the mass, see `P3_phase1/`; between the sampled points it remains open, and b₂ = 1 is unsettled); an independent construction of the B20 polynomial g; the Porrati–Rahman √(3/2) normalization question (the DPW map and the flat-space Velo–Zwanziger benchmark are now in B1);
 - an independent B0 checker written from the C4 specification;
 - B0 mutation-scan test gaps (malformed-input guards, reducible-quartic branches; see the B0 results record);
 - the analytic hypotheses of Theorem 4.4 off the slice (H6–H10, notably H8 coercivity), which are not machine-checked;
@@ -230,7 +243,7 @@ python tools\mutation_scan.py --workers 10
 | B1 exploratory checks (persistence, H11 link, Kronecker structure, secondary-constraint matrix) | `B1_persistence_checks/`, `B1_h11_and_limits/`, `B1_constraint_cone/` |
 | B1 notes, review rounds, proofs, errata; owner logs | `notes_B1_2026-11-29/`, `reference_outputs/owner_run_B1_2026-11-29/` |
 | Second paper (rxiVerse 2612.0001): PDF, LaTeX source, edit record | `paper_persistence_note_v1_0/` |
-| Paper 3, Phase 1: C26, the S1 sweep and S3 (pre-registrations, results records, proofs, runners, reference outputs, owner logs, review replies) | `P3_phase1/` |
+| Paper 3, Phase 1: C26, the S1 sweep, S2 and S3 (pre-registrations, results records, proofs, runners, reference outputs, owner logs, review replies), and the interpretive note on the Jordan structure | `P3_phase1/` |
 | Stage-specific READMEs | `README_STAGE_B.md`, `README_STAGE_A.md` |
 
 ## Ground rules

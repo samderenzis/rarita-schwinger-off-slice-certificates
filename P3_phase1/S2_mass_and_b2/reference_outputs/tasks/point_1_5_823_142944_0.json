@@ -1,0 +1,1555 @@
+{
+ "I1": {
+  "S_equal": true,
+  "X_equal": true,
+  "Y": "E2 has no Y object; E1's Y is checked against the R4a-derived Yhat (deviation log D-S2-1)",
+  "d0_equal": true,
+  "seconds": 1.1
+ },
+ "I2": {
+  "bounds": {
+   "tau": 24,
+   "theta": 48
+  },
+  "d0_degree_theta": 4,
+  "failures": [],
+  "inversions": 3166,
+  "n_failures": 0,
+  "nodes": [
+   49,
+   25
+  ],
+  "nodes_agree": 1225,
+  "nodes_total": 1225,
+  "pass": true,
+  "per_tau": [
+   {
+    "nodes_ok": 49,
+    "tau": "-12/53"
+   },
+   {
+    "nodes_ok": 49,
+    "tau": "-11/53"
+   },
+   {
+    "nodes_ok": 49,
+    "tau": "-10/53"
+   },
+   {
+    "nodes_ok": 49,
+    "tau": "-9/53"
+   },
+   {
+    "nodes_ok": 49,
+    "tau": "-8/53"
+   },
+   {
+    "nodes_ok": 49,
+    "tau": "-7/53"
+   },
+   {
+    "nodes_ok": 49,
+    "tau": "-6/53"
+   },
+   {
+    "nodes_ok": 49,
+    "tau": "-5/53"
+   },
+   {
+    "nodes_ok": 49,
+    "tau": "-4/53"
+   },
+   {
+    "nodes_ok": 49,
+    "tau": "-3/53"
+   },
+   {
+    "nodes_ok": 49,
+    "tau": "-2/53"
+   },
+   {
+    "nodes_ok": 49,
+    "tau": "-1/53"
+   },
+   {
+    "nodes_ok": 49,
+    "tau": "0"
+   },
+   {
+    "nodes_ok": 49,
+    "tau": "1/53"
+   },
+   {
+    "nodes_ok": 49,
+    "tau": "2/53"
+   },
+   {
+    "nodes_ok": 49,
+    "tau": "3/53"
+   },
+   {
+    "nodes_ok": 49,
+    "tau": "4/53"
+   },
+   {
+    "nodes_ok": 49,
+    "tau": "5/53"
+   },
+   {
+    "nodes_ok": 49,
+    "tau": "6/53"
+   },
+   {
+    "nodes_ok": 49,
+    "tau": "7/53"
+   },
+   {
+    "nodes_ok": 49,
+    "tau": "8/53"
+   },
+   {
+    "nodes_ok": 49,
+    "tau": "9/53"
+   },
+   {
+    "nodes_ok": 49,
+    "tau": "10/53"
+   },
+   {
+    "nodes_ok": 49,
+    "tau": "11/53"
+   },
+   {
+    "nodes_ok": 49,
+    "tau": "12/53"
+   }
+  ],
+  "rhs_degree_upper_bounds": {
+   "Qhat_coeff_degrees_theta_tau": [
+    [
+     4,
+     8
+    ],
+    [
+     4,
+     4
+    ],
+    [
+     4,
+     0
+    ]
+   ],
+   "tau": 24,
+   "theta": 48
+  },
+  "seconds": 9.8,
+  "theta_replacements": []
+ },
+ "I3": [
+  {
+   "B_eq_KS": true,
+   "E1_checks": [
+    [
+     "rank L = 4",
+     true
+    ],
+    [
+     "B is 16x12",
+     true
+    ],
+    [
+     "L B = 0 (exact)",
+     true
+    ],
+    [
+     "rank B = 12",
+     true
+    ],
+    [
+     "12 pivot rows found",
+     true
+    ],
+    [
+     "P B = B T exactly (16x12)",
+     true
+    ],
+    [
+     "T is 12x12",
+     true
+    ],
+    [
+     "d0 != 0 at the point",
+     true
+    ]
+   ],
+   "det_S_nonzero": true,
+   "o": {
+    "L B = 0 (E1 L)": true,
+    "L B = 0 (E2 L)": true,
+    "L K = 0 (E1 L)": true,
+    "L K = 0 (E2 L)": true,
+    "rank B = 12": true,
+    "rank K = 12": true,
+    "rank L (E1) = 4": true,
+    "rank L (E2) = 4": true
+   },
+   "ok": true,
+   "point": {
+    "interval": [
+     "1/7",
+     "1/7"
+    ],
+    "p": [
+     "-1/7",
+     "1"
+    ],
+    "tau": "1/53"
+   },
+   "residual_zero": true
+  },
+  {
+   "B_eq_KS": true,
+   "E1_checks": [
+    [
+     "rank L = 4",
+     true
+    ],
+    [
+     "B is 16x12",
+     true
+    ],
+    [
+     "L B = 0 (exact)",
+     true
+    ],
+    [
+     "rank B = 12",
+     true
+    ],
+    [
+     "12 pivot rows found",
+     true
+    ],
+    [
+     "P B = B T exactly (16x12)",
+     true
+    ],
+    [
+     "T is 12x12",
+     true
+    ],
+    [
+     "d0 != 0 at the point",
+     true
+    ]
+   ],
+   "det_S_nonzero": true,
+   "o": {
+    "L B = 0 (E1 L)": true,
+    "L B = 0 (E2 L)": true,
+    "L K = 0 (E1 L)": true,
+    "L K = 0 (E2 L)": true,
+    "rank B = 12": true,
+    "rank K = 12": true,
+    "rank L (E1) = 4": true,
+    "rank L (E2) = 4": true
+   },
+   "ok": true,
+   "point": {
+    "interval": [
+     "24/7",
+     "24/7"
+    ],
+    "p": [
+     "-24/7",
+     "1"
+    ],
+    "tau": "12/53"
+   },
+   "residual_zero": true
+  }
+ ],
+ "R4": {
+  "outcome": "PASS",
+  "why": "R4a unique = frozen Y; R4b holds"
+ },
+ "R4a": {
+  "dimension": 0,
+  "equals_frozen_Y": true,
+  "equations": 320,
+  "q_appears": false,
+  "rank": 80,
+  "second_derivatives_left": [],
+  "seconds": 7.5,
+  "solvable": true,
+  "unknowns": 80
+ },
+ "R4b": {
+  "entries_vanish": [
+   true,
+   true,
+   true,
+   true
+  ],
+  "holds": true,
+  "seconds": 2.2
+ },
+ "R5": {
+  "E1": {
+   "b1": "1",
+   "b2": "1/5",
+   "c": "-1/3",
+   "lam2": {
+    "1": [
+     "1/2",
+     "0"
+    ]
+   },
+   "lam2_is_1/2": true,
+   "lam_c1": "(I/16) * sqrt3",
+   "lam_sign": "+",
+   "m_sign": "+",
+   "mass_coefficient_of_m": [
+    "-1/3"
+   ],
+   "pip": [
+    "1/2"
+   ],
+   "stray_components_in_X": false
+  },
+  "E1_matches": true,
+  "E2": {
+   "Ein_consistent": true,
+   "b1": "1",
+   "b1^2": "1",
+   "b2": "1/5",
+   "b2^2": "1/25",
+   "lam2": "1/2",
+   "m2": "823/142944",
+   "mu_branch": "lam=+sqrt(lam2) > 0 <=> mu > 0 (ray mode of the verifier model)",
+   "q_slope": "1/3",
+   "q_slope_consistent": true
+  },
+  "E2_matches": true
+ },
+ "degree_[K:Q(i)]=4": true,
+ "job": {
+  "Y3_findings": [],
+  "candidates": [
+   {
+    "factor_degree": 1,
+    "n_real_roots": 1,
+    "settled_by": "rational tau: classified exactly by the C26 pipeline (all re"
+   },
+   {
+    "factor_degree": 8,
+    "n_real_roots": 2,
+    "settled_by": "eliminated: for some adjugate row no theta satisfies all nec"
+   },
+   {
+    "factor_degree": 4,
+    "n_real_roots": 2,
+    "settled_by": "excluded (E1): every common theta has d0 = 0 or m_Q >= 2; th"
+   },
+   {
+    "factor_degree": 8,
+    "n_real_roots": 4,
+    "settled_by": "excluded: every common theta has d0 = 0 (outside the claim)"
+   },
+   {
+    "factor_degree": 8,
+    "n_real_roots": 2,
+    "settled_by": "excluded: every common theta has d0 = 0 (outside the claim)"
+   },
+   {
+    "factor_degree": 8,
+    "n_real_roots": 4,
+    "settled_by": "eliminated: for some adjugate row no theta satisfies all nec"
+   }
+  ],
+  "curve": {
+   "g_degrees_theta_tau": [
+    4,
+    8
+   ],
+   "g_equals_Qhat_r": true,
+   "g_irreducible_over_Q": true,
+   "lc_real_roots_anywhere": 0
+  },
+  "evidence_digest": "49f8f5ba0c856ddf55dfca266af89c9c26c7ef3e1105703291a561c03fad05b9",
+  "gen_audit_digest": "c96209e0cfddbf71e07b27268acdea333647525bc2ff1a2809145b6d3759e311",
+  "generation_G_failures": [],
+  "generation_pass": true,
+  "l5_candidates_unsettled": [],
+  "l5_digest": "e10654a96f21eba8c06c95f6ac1a516b3c2acaa1df3f64df5d079c8b24a8b21a",
+  "l5check_fails": [],
+  "l5check_pass": true,
+  "label": "EXACT-GEN",
+  "mQ_ge2": [
+   {
+    "branches": [
+     {
+      "L3b": "2J2+2J1",
+      "N_D_K_zero": null,
+      "N_D_zero": true,
+      "d0_nonzero": true,
+      "rank_K": 2,
+      "ranks": [
+       12,
+       8,
+       6,
+       6
+      ],
+      "slice_theta_zero": true,
+      "theta": "repeated (-p1/2)",
+      "type": "2J2+2J1"
+     }
+    ],
+    "deg_common_theta": 2,
+    "factor": [
+     "8989",
+     "0",
+     "..."
+    ],
+    "factor_degree": 4,
+    "factor_full": [
+     "8989",
+     "0",
+     "-2134303",
+     "0",
+     "8989"
+    ],
+    "real_points": 2,
+    "real_roots_in_(-1,1)": [
+     [
+      "-1/2",
+      "0"
+     ],
+     [
+      "0",
+      "1/2"
+     ]
+    ],
+    "status": "SETTLED"
+   },
+   {
+    "branches": [
+     {
+      "L3b": "J3+3J1",
+      "N_D_K_zero": false,
+      "N_D_zero": false,
+      "d0_nonzero": true,
+      "rank_K": 2,
+      "ranks": [
+       12,
+       8,
+       7,
+       6,
+       6
+      ],
+      "slice_theta_zero": false,
+      "theta": "quadratic",
+      "type": "J3+3J1"
+     }
+    ],
+    "deg_common_theta": 2,
+    "disc_signs": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "factor": [
+     "5281193465860835730601",
+     "0",
+     "..."
+    ],
+    "factor_degree": 20,
+    "factor_full": [
+     "5281193465860835730601",
+     "0",
+     "34216632466183967783591194",
+     "0",
+     "40259316665480187423491685813",
+     "0",
+     "-976246263335745562482790148808",
+     "0",
+     "2350458621090932367520852698786",
+     "0",
+     "1102601073137499995820052884828",
+     "0",
+     "2350458621090932367520852698786",
+     "0",
+     "-976246263335745562482790148808",
+     "0",
+     "40259316665480187423491685813",
+     "0",
+     "34216632466183967783591194",
+     "0",
+     "5281193465860835730601"
+    ],
+    "real_points": 8,
+    "real_roots_in_(-1,1)": [
+     [
+      "-3/4",
+      "-1/2"
+     ],
+     [
+      "-1/2",
+      "0"
+     ],
+     [
+      "0",
+      "1/2"
+     ],
+     [
+      "1/2",
+      "3/4"
+     ]
+    ],
+    "status": "SETTLED"
+   }
+  ],
+  "mQ_ge2_NUM_other": [
+   {
+    "slopes": [
+     2.0,
+     2.0,
+     1.0,
+     1.0,
+     0.0
+    ],
+    "tau": "-0.064898028633683",
+    "theta": "0.0"
+   },
+   {
+    "slopes": [
+     2.0,
+     2.0,
+     1.0,
+     1.0,
+     0.0
+    ],
+    "tau": "0.064898028633683",
+    "theta": "0.0"
+   }
+  ],
+  "mQ_ge2_NUM_quadratic": [
+   {
+    "eps": "0.0",
+    "slopes": [
+     2.0,
+     2.0,
+     1.0,
+     1.0,
+     0.0
+    ],
+    "tau": "-0.064898028633683",
+    "theta": "0.0"
+   },
+   {
+    "eps": "0.0",
+    "slopes": [
+     2.0,
+     2.0,
+     1.0,
+     1.0,
+     0.0
+    ],
+    "tau": "-0.064898028633683",
+    "theta": "0.0"
+   },
+   {
+    "eps": "0.0",
+    "slopes": [
+     2.0,
+     2.0,
+     1.0,
+     1.0,
+     0.0
+    ],
+    "tau": "0.064898028633683",
+    "theta": "0.0"
+   },
+   {
+    "eps": "0.0",
+    "slopes": [
+     2.0,
+     2.0,
+     1.0,
+     1.0,
+     0.0
+    ],
+    "tau": "0.064898028633683",
+    "theta": "0.0"
+   },
+   {
+    "eps": "9.480063428",
+    "slopes": [
+     3.0,
+     1.0,
+     1.0,
+     1.0,
+     0.0
+    ],
+    "tau": "-0.542232659456933",
+    "theta": "1.24591617095142"
+   },
+   {
+    "eps": "-9.480063428",
+    "slopes": [
+     3.0,
+     1.0,
+     1.0,
+     1.0,
+     0.0
+    ],
+    "tau": "-0.542232659456933",
+    "theta": "-1.24591617095142"
+   },
+   {
+    "eps": "10.06965481",
+    "slopes": [
+     3.0,
+     1.0,
+     1.0,
+     1.0,
+     0.0
+    ],
+    "tau": "-0.218076074264191",
+    "theta": "1.32340314624734"
+   },
+   {
+    "eps": "-10.06965481",
+    "slopes": [
+     3.0,
+     1.0,
+     1.0,
+     1.0,
+     0.0
+    ],
+    "tau": "-0.218076074264191",
+    "theta": "-1.32340314624734"
+   },
+   {
+    "eps": "10.06965481",
+    "slopes": [
+     3.0,
+     1.0,
+     1.0,
+     1.0,
+     0.0
+    ],
+    "tau": "0.218076074264191",
+    "theta": "1.32340314624734"
+   },
+   {
+    "eps": "-10.06965481",
+    "slopes": [
+     3.0,
+     1.0,
+     1.0,
+     1.0,
+     0.0
+    ],
+    "tau": "0.218076074264191",
+    "theta": "-1.32340314624734"
+   },
+   {
+    "eps": "9.480063428",
+    "slopes": [
+     3.0,
+     1.0,
+     1.0,
+     1.0,
+     0.0
+    ],
+    "tau": "0.542232659456933",
+    "theta": "1.24591617095142"
+   },
+   {
+    "eps": "-9.480063428",
+    "slopes": [
+     3.0,
+     1.0,
+     1.0,
+     1.0,
+     0.0
+    ],
+    "tau": "0.542232659456933",
+    "theta": "-1.24591617095142"
+   }
+  ],
+  "mQ_ge2_settled": true,
+  "point_readback": {
+   "Ein_consistent": true,
+   "b1": "1",
+   "b1^2": "1",
+   "b2": "1/5",
+   "b2^2": "1/25",
+   "lam2": "1/2",
+   "m2": "823/142944",
+   "mu_branch": "lam=+sqrt(lam2) > 0 <=> mu > 0 (ray mode of the verifier model)",
+   "q_slope": "1/3",
+   "q_slope_consistent": true
+  },
+  "point_readback_ok": true,
+  "rational_candidate_points": [
+   {
+    "L3": "J2+3J1",
+    "m_Q": 1,
+    "tau": "0",
+    "type": "J2+3J1",
+    "valid": true
+   },
+   {
+    "L3": "J2+3J1",
+    "m_Q": 1,
+    "tau": "0",
+    "type": "J2+3J1",
+    "valid": true
+   },
+   {
+    "L3": "J2+3J1",
+    "m_Q": 1,
+    "tau": "0",
+    "type": "J2+3J1",
+    "valid": true
+   },
+   {
+    "L3": "J2+3J1",
+    "m_Q": 1,
+    "tau": "0",
+    "type": "J2+3J1",
+    "valid": true
+   }
+  ],
+  "readback_ok": true,
+  "seconds": 146.1,
+  "status": "COMPLETE",
+  "status_L5": "COMPLETE",
+  "status_generation": "PASS",
+  "status_mQ2": "COMPLETE",
+  "w_readback": "823/47648",
+  "wall_seconds": 146.4
+ },
+ "point": {
+  "b1": "1",
+  "b2": "1/5",
+  "c": "-1/3",
+  "lam2": "1/2",
+  "m2": "823/142944",
+  "pip": "1/2",
+  "w": "823/47648"
+ },
+ "pointwise": {
+  "E1_subset": [
+   {
+    "B_eq_KS": true,
+    "E1_checks": [
+     [
+      "rank L = 4",
+      true
+     ],
+     [
+      "B is 16x12",
+      true
+     ],
+     [
+      "L B = 0 (exact)",
+      true
+     ],
+     [
+      "rank B = 12",
+      true
+     ],
+     [
+      "12 pivot rows found",
+      true
+     ],
+     [
+      "P B = B T exactly (16x12)",
+      true
+     ],
+     [
+      "T is 12x12",
+      true
+     ],
+     [
+      "d0 != 0 at the point",
+      true
+     ]
+    ],
+    "det_S_nonzero": true,
+    "o": {
+     "L B = 0 (E1 L)": true,
+     "L B = 0 (E2 L)": true,
+     "L K = 0 (E1 L)": true,
+     "L K = 0 (E2 L)": true,
+     "rank B = 12": true,
+     "rank K = 12": true,
+     "rank L (E1) = 4": true,
+     "rank L (E2) = 4": true
+    },
+    "ok": true,
+    "point": {
+     "interval": [
+      "-3/2",
+      "-1"
+     ],
+     "p": [
+      "61039939189514884/543304948155450625",
+      "0",
+      "-5394091001/2948368900",
+      "0",
+      "1"
+     ],
+     "tau": "1/10"
+    },
+    "residual_zero": true,
+    "root": "smallest",
+    "tau": "1/10"
+   },
+   {
+    "B_eq_KS": true,
+    "E1_checks": [
+     [
+      "rank L = 4",
+      true
+     ],
+     [
+      "B is 16x12",
+      true
+     ],
+     [
+      "L B = 0 (exact)",
+      true
+     ],
+     [
+      "rank B = 12",
+      true
+     ],
+     [
+      "12 pivot rows found",
+      true
+     ],
+     [
+      "P B = B T exactly (16x12)",
+      true
+     ],
+     [
+      "T is 12x12",
+      true
+     ],
+     [
+      "d0 != 0 at the point",
+      true
+     ]
+    ],
+    "det_S_nonzero": true,
+    "o": {
+     "L B = 0 (E1 L)": true,
+     "L B = 0 (E2 L)": true,
+     "L K = 0 (E1 L)": true,
+     "L K = 0 (E2 L)": true,
+     "rank B = 12": true,
+     "rank K = 12": true,
+     "rank L (E1) = 4": true,
+     "rank L (E2) = 4": true
+    },
+    "ok": true,
+    "point": {
+     "interval": [
+      "-3/2",
+      "-5/4"
+     ],
+     "p": [
+      "281192586364804/231801386250625",
+      "0",
+      "-142526009/60900100",
+      "0",
+      "1"
+     ],
+     "tau": "1/2"
+    },
+    "residual_zero": true,
+    "root": "smallest",
+    "tau": "1/2"
+   }
+  ],
+  "L5_claims_all_simple_J2+3J1": true,
+  "inconsistent": [],
+  "n_points": 32,
+  "pass": true,
+  "points": [
+   {
+    "L3": "J2+3J1",
+    "agrees_with_L5": true,
+    "index": 0,
+    "interval": [
+     "-3/2",
+     "-1"
+    ],
+    "m_Q": 1,
+    "p": [
+     "1366690944452914084/54986039712914700625",
+     "0",
+     "-44519910401/29661028900",
+     "0",
+     "1"
+    ],
+    "tau": "1/20",
+    "type_E2": "J2+3J1",
+    "valid": true
+   },
+   {
+    "L3": "J2+3J1",
+    "agrees_with_L5": true,
+    "index": 1,
+    "interval": [
+     "-1/4",
+     "-1/8"
+    ],
+    "m_Q": 1,
+    "p": [
+     "1366690944452914084/54986039712914700625",
+     "0",
+     "-44519910401/29661028900",
+     "0",
+     "1"
+    ],
+    "tau": "1/20",
+    "type_E2": "J2+3J1",
+    "valid": true
+   },
+   {
+    "L3": "J2+3J1",
+    "agrees_with_L5": true,
+    "index": 2,
+    "interval": [
+     "0",
+     "1/4"
+    ],
+    "m_Q": 1,
+    "p": [
+     "1366690944452914084/54986039712914700625",
+     "0",
+     "-44519910401/29661028900",
+     "0",
+     "1"
+    ],
+    "tau": "1/20",
+    "type_E2": "J2+3J1",
+    "valid": true
+   },
+   {
+    "L3": "J2+3J1",
+    "agrees_with_L5": true,
+    "index": 3,
+    "interval": [
+     "1",
+     "2"
+    ],
+    "m_Q": 1,
+    "p": [
+     "1366690944452914084/54986039712914700625",
+     "0",
+     "-44519910401/29661028900",
+     "0",
+     "1"
+    ],
+    "tau": "1/20",
+    "type_E2": "J2+3J1",
+    "valid": true
+   },
+   {
+    "L3": "J2+3J1",
+    "agrees_with_L5": true,
+    "index": 0,
+    "interval": [
+     "-3/2",
+     "-1"
+    ],
+    "m_Q": 1,
+    "p": [
+     "61039939189514884/543304948155450625",
+     "0",
+     "-5394091001/2948368900",
+     "0",
+     "1"
+    ],
+    "tau": "1/10",
+    "type_E2": "J2+3J1",
+    "valid": true
+   },
+   {
+    "L3": "J2+3J1",
+    "agrees_with_L5": true,
+    "index": 1,
+    "interval": [
+     "-1/2",
+     "-1/4"
+    ],
+    "m_Q": 1,
+    "p": [
+     "61039939189514884/543304948155450625",
+     "0",
+     "-5394091001/2948368900",
+     "0",
+     "1"
+    ],
+    "tau": "1/10",
+    "type_E2": "J2+3J1",
+    "valid": true
+   },
+   {
+    "L3": "J2+3J1",
+    "agrees_with_L5": true,
+    "index": 2,
+    "interval": [
+     "0",
+     "1/2"
+    ],
+    "m_Q": 1,
+    "p": [
+     "61039939189514884/543304948155450625",
+     "0",
+     "-5394091001/2948368900",
+     "0",
+     "1"
+    ],
+    "tau": "1/10",
+    "type_E2": "J2+3J1",
+    "valid": true
+   },
+   {
+    "L3": "J2+3J1",
+    "agrees_with_L5": true,
+    "index": 3,
+    "interval": [
+     "1",
+     "2"
+    ],
+    "m_Q": 1,
+    "p": [
+     "61039939189514884/543304948155450625",
+     "0",
+     "-5394091001/2948368900",
+     "0",
+     "1"
+    ],
+    "tau": "1/10",
+    "type_E2": "J2+3J1",
+    "valid": true
+   },
+   {
+    "L3": "J2+3J1",
+    "agrees_with_L5": true,
+    "index": 0,
+    "interval": [
+     "-3/2",
+     "-5/4"
+    ],
+    "m_Q": 1,
+    "p": [
+     "2278196907272521/3277797229202500",
+     "0",
+     "-247541069/114504100",
+     "0",
+     "1"
+    ],
+    "tau": "1/5",
+    "type_E2": "J2+3J1",
+    "valid": true
+   },
+   {
+    "L3": "J2+3J1",
+    "agrees_with_L5": true,
+    "index": 1,
+    "interval": [
+     "-3/4",
+     "-1/2"
+    ],
+    "m_Q": 1,
+    "p": [
+     "2278196907272521/3277797229202500",
+     "0",
+     "-247541069/114504100",
+     "0",
+     "1"
+    ],
+    "tau": "1/5",
+    "type_E2": "J2+3J1",
+    "valid": true
+   },
+   {
+    "L3": "J2+3J1",
+    "agrees_with_L5": true,
+    "index": 2,
+    "interval": [
+     "1/2",
+     "3/4"
+    ],
+    "m_Q": 1,
+    "p": [
+     "2278196907272521/3277797229202500",
+     "0",
+     "-247541069/114504100",
+     "0",
+     "1"
+    ],
+    "tau": "1/5",
+    "type_E2": "J2+3J1",
+    "valid": true
+   },
+   {
+    "L3": "J2+3J1",
+    "agrees_with_L5": true,
+    "index": 3,
+    "interval": [
+     "5/4",
+     "3/2"
+    ],
+    "m_Q": 1,
+    "p": [
+     "2278196907272521/3277797229202500",
+     "0",
+     "-247541069/114504100",
+     "0",
+     "1"
+    ],
+    "tau": "1/5",
+    "type_E2": "J2+3J1",
+    "valid": true
+   },
+   {
+    "L3": "J2+3J1",
+    "agrees_with_L5": true,
+    "index": 0,
+    "interval": [
+     "-3/2",
+     "-5/4"
+    ],
+    "m_Q": 1,
+    "p": [
+     "13399327471506309124/13384697066429550625",
+     "0",
+     "-33264505481/14634040900",
+     "0",
+     "1"
+    ],
+    "tau": "3/10",
+    "type_E2": "J2+3J1",
+    "valid": true
+   },
+   {
+    "L3": "J2+3J1",
+    "agrees_with_L5": true,
+    "index": 1,
+    "interval": [
+     "-1",
+     "-3/4"
+    ],
+    "m_Q": 1,
+    "p": [
+     "13399327471506309124/13384697066429550625",
+     "0",
+     "-33264505481/14634040900",
+     "0",
+     "1"
+    ],
+    "tau": "3/10",
+    "type_E2": "J2+3J1",
+    "valid": true
+   },
+   {
+    "L3": "J2+3J1",
+    "agrees_with_L5": true,
+    "index": 2,
+    "interval": [
+     "3/4",
+     "1"
+    ],
+    "m_Q": 1,
+    "p": [
+     "13399327471506309124/13384697066429550625",
+     "0",
+     "-33264505481/14634040900",
+     "0",
+     "1"
+    ],
+    "tau": "3/10",
+    "type_E2": "J2+3J1",
+    "valid": true
+   },
+   {
+    "L3": "J2+3J1",
+    "agrees_with_L5": true,
+    "index": 3,
+    "interval": [
+     "5/4",
+     "3/2"
+    ],
+    "m_Q": 1,
+    "p": [
+     "13399327471506309124/13384697066429550625",
+     "0",
+     "-33264505481/14634040900",
+     "0",
+     "1"
+    ],
+    "tau": "3/10",
+    "type_E2": "J2+3J1",
+    "valid": true
+   },
+   {
+    "L3": "J2+3J1",
+    "agrees_with_L5": true,
+    "index": 0,
+    "interval": [
+     "-3/2",
+     "-5/4"
+    ],
+    "m_Q": 1,
+    "p": [
+     "281192586364804/231801386250625",
+     "0",
+     "-142526009/60900100",
+     "0",
+     "1"
+    ],
+    "tau": "1/2",
+    "type_E2": "J2+3J1",
+    "valid": true
+   },
+   {
+    "L3": "J2+3J1",
+    "agrees_with_L5": true,
+    "index": 1,
+    "interval": [
+     "-1",
+     "-3/4"
+    ],
+    "m_Q": 1,
+    "p": [
+     "281192586364804/231801386250625",
+     "0",
+     "-142526009/60900100",
+     "0",
+     "1"
+    ],
+    "tau": "1/2",
+    "type_E2": "J2+3J1",
+    "valid": true
+   },
+   {
+    "L3": "J2+3J1",
+    "agrees_with_L5": true,
+    "index": 2,
+    "interval": [
+     "3/4",
+     "1"
+    ],
+    "m_Q": 1,
+    "p": [
+     "281192586364804/231801386250625",
+     "0",
+     "-142526009/60900100",
+     "0",
+     "1"
+    ],
+    "tau": "1/2",
+    "type_E2": "J2+3J1",
+    "valid": true
+   },
+   {
+    "L3": "J2+3J1",
+    "agrees_with_L5": true,
+    "index": 3,
+    "interval": [
+     "5/4",
+     "3/2"
+    ],
+    "m_Q": 1,
+    "p": [
+     "281192586364804/231801386250625",
+     "0",
+     "-142526009/60900100",
+     "0",
+     "1"
+    ],
+    "tau": "1/2",
+    "type_E2": "J2+3J1",
+    "valid": true
+   },
+   {
+    "L3": "J2+3J1",
+    "agrees_with_L5": true,
+    "index": 0,
+    "interval": [
+     "-5/4",
+     "-9/8"
+    ],
+    "m_Q": 1,
+    "p": [
+     "428209528701967505284/336248217784866450625",
+     "0",
+     "-172983683801/73348288900",
+     "0",
+     "1"
+    ],
+    "tau": "7/10",
+    "type_E2": "J2+3J1",
+    "valid": true
+   },
+   {
+    "L3": "J2+3J1",
+    "agrees_with_L5": true,
+    "index": 1,
+    "interval": [
+     "-1",
+     "-7/8"
+    ],
+    "m_Q": 1,
+    "p": [
+     "428209528701967505284/336248217784866450625",
+     "0",
+     "-172983683801/73348288900",
+     "0",
+     "1"
+    ],
+    "tau": "7/10",
+    "type_E2": "J2+3J1",
+    "valid": true
+   },
+   {
+    "L3": "J2+3J1",
+    "agrees_with_L5": true,
+    "index": 2,
+    "interval": [
+     "7/8",
+     "1"
+    ],
+    "m_Q": 1,
+    "p": [
+     "428209528701967505284/336248217784866450625",
+     "0",
+     "-172983683801/73348288900",
+     "0",
+     "1"
+    ],
+    "tau": "7/10",
+    "type_E2": "J2+3J1",
+    "valid": true
+   },
+   {
+    "L3": "J2+3J1",
+    "agrees_with_L5": true,
+    "index": 3,
+    "interval": [
+     "9/8",
+     "5/4"
+    ],
+    "m_Q": 1,
+    "p": [
+     "428209528701967505284/336248217784866450625",
+     "0",
+     "-172983683801/73348288900",
+     "0",
+     "1"
+    ],
+    "tau": "7/10",
+    "type_E2": "J2+3J1",
+    "valid": true
+   },
+   {
+    "L3": "J2+3J1",
+    "agrees_with_L5": true,
+    "index": 0,
+    "interval": [
+     "-5/4",
+     "-9/8"
+    ],
+    "m_Q": 1,
+    "p": [
+     "1174979566124379903364/909968746087903650625",
+     "0",
+     "-285199553561/120662752900",
+     "0",
+     "1"
+    ],
+    "tau": "9/10",
+    "type_E2": "J2+3J1",
+    "valid": true
+   },
+   {
+    "L3": "J2+3J1",
+    "agrees_with_L5": true,
+    "index": 1,
+    "interval": [
+     "-1",
+     "-7/8"
+    ],
+    "m_Q": 1,
+    "p": [
+     "1174979566124379903364/909968746087903650625",
+     "0",
+     "-285199553561/120662752900",
+     "0",
+     "1"
+    ],
+    "tau": "9/10",
+    "type_E2": "J2+3J1",
+    "valid": true
+   },
+   {
+    "L3": "J2+3J1",
+    "agrees_with_L5": true,
+    "index": 2,
+    "interval": [
+     "7/8",
+     "1"
+    ],
+    "m_Q": 1,
+    "p": [
+     "1174979566124379903364/909968746087903650625",
+     "0",
+     "-285199553561/120662752900",
+     "0",
+     "1"
+    ],
+    "tau": "9/10",
+    "type_E2": "J2+3J1",
+    "valid": true
+   },
+   {
+    "L3": "J2+3J1",
+    "agrees_with_L5": true,
+    "index": 3,
+    "interval": [
+     "9/8",
+     "5/4"
+    ],
+    "m_Q": 1,
+    "p": [
+     "1174979566124379903364/909968746087903650625",
+     "0",
+     "-285199553561/120662752900",
+     "0",
+     "1"
+    ],
+    "tau": "9/10",
+    "type_E2": "J2+3J1",
+    "valid": true
+   },
+   {
+    "L3": "J2+3J1",
+    "agrees_with_L5": true,
+    "index": 0,
+    "interval": [
+     "-3/2",
+     "-5/4"
+    ],
+    "m_Q": 1,
+    "p": [
+     "2278196907272521/3277797229202500",
+     "0",
+     "-247541069/114504100",
+     "0",
+     "1"
+    ],
+    "tau": "-1/5",
+    "type_E2": "J2+3J1",
+    "valid": true
+   },
+   {
+    "L3": "J2+3J1",
+    "agrees_with_L5": true,
+    "index": 1,
+    "interval": [
+     "-3/4",
+     "-1/2"
+    ],
+    "m_Q": 1,
+    "p": [
+     "2278196907272521/3277797229202500",
+     "0",
+     "-247541069/114504100",
+     "0",
+     "1"
+    ],
+    "tau": "-1/5",
+    "type_E2": "J2+3J1",
+    "valid": true
+   },
+   {
+    "L3": "J2+3J1",
+    "agrees_with_L5": true,
+    "index": 2,
+    "interval": [
+     "1/2",
+     "3/4"
+    ],
+    "m_Q": 1,
+    "p": [
+     "2278196907272521/3277797229202500",
+     "0",
+     "-247541069/114504100",
+     "0",
+     "1"
+    ],
+    "tau": "-1/5",
+    "type_E2": "J2+3J1",
+    "valid": true
+   },
+   {
+    "L3": "J2+3J1",
+    "agrees_with_L5": true,
+    "index": 3,
+    "interval": [
+     "5/4",
+     "3/2"
+    ],
+    "m_Q": 1,
+    "p": [
+     "2278196907272521/3277797229202500",
+     "0",
+     "-247541069/114504100",
+     "0",
+     "1"
+    ],
+    "tau": "-1/5",
+    "type_E2": "J2+3J1",
+    "valid": true
+   }
+  ]
+ },
+ "seconds": 203.8,
+ "status": "COMPLETE",
+ "structure": {
+  "B07_restricted_zero_blocks": [
+   "CERTIFIED",
+   "P K = K A exactly with A = (Ahat/delta)/d0, Ahat = rows 4..15 of M^-1 (d0 P) K; d0 A is polynomial, independent of pip, with the claimed zero blocks"
+  ],
+  "B08_rank_bound": [
+   "CERTIFIED",
+   "rows 0..3 of A - r are supported in columns 0..3 and rows 8..11 in columns 8..11; the 4x4 diagonal blocks 0..3 and 8..11 of A - r have rank <= 2 identically (al"
+  ],
+  "B09_dispersion": [
+   "CERTIFIED",
+   "block-triangular A gives det(x - A) = det(x - A00) det(x - A11) det(x - A22), and exactly d0 det(x - A) = (x^2 - r^2)^4 Qhat(x) wherever d0 != 0, with Qhat even in x and lc_x Qhat = d0"
+  ],
+  "Qhat_even_in_x": true,
+  "Qhat_sha256": "0fdb6d068fd62b77ce528f5c1a294aee316b2179a433a50779fc3b877500c99e",
+  "Qhat_x_degree": 4,
+  "g_sha256": "b2d798e01559f309032d6d76b9e608274bed56c1c6cd5172df527e392b3ca1a2",
+  "g_terms": 45,
+  "point": {
+   "b2": "1/5",
+   "m2": "823/142944"
+  },
+  "seconds": 2.7,
+  "shape": "SAME (B07 block pattern, B08 rank bound, B09 (x^2 - r^2)^4 Qhat with Qhat an even quartic)"
+ },
+ "task": "point"
+}

@@ -1,0 +1,7 @@
+{
+ "by": "S2 REFUSAL: pinned certificate G5-B20-crossing-poly-and-disc.json requested at the non-paper point (b2, m2) = (2/5, 823/142944)",
+ "caught": true,
+ "mutant": "Q-M1",
+ "seconds": 1.6,
+ "task": "mutant"
+}

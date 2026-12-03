@@ -1,0 +1,8 @@
+{
+ "altered_rechecked": false,
+ "caught": true,
+ "mutant": "Q-M6",
+ "seconds": 44.4,
+ "task": "mutant",
+ "unaltered_rechecked": true
+}

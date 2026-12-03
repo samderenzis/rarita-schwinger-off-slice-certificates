@@ -1,0 +1,9 @@
+{
+ "caught": false,
+ "l5check_pass": null,
+ "mutant": "Q-M3",
+ "point_readback": null,
+ "point_readback_ok": null,
+ "seconds": 1.7,
+ "task": "mutant"
+}

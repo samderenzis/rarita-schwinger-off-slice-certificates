@@ -1,5 +1,25 @@
 # Changelog
 
+## Release P3-S2 (package 0.12.0-P3S2), 2026-12-03: Paper 3, stage S2 and the interpretive note (new stage files, plus documentation and metadata updates)
+- New: `P3_phase1/S2_mass_and_b2/`: stage S2 (other values of b₂ and the mass), with pre-registration v7, owner
+  acceptance, results record v1.4, the deviation log (C-1–C-5, D-S2-1–D-S2-17; amendment A-S2-1), the two fix
+  documents after attempt 1, gen43-s2 1.0.0 (code hash `a69bb126…2f45`) with its fix and controller tests, reference
+  outputs, attempt 1 (sandbox paths redacted), the fix-test results, the post-run b₂ = 1 diagnostic, the owner re-run
+  record (paths redacted) and ChatGPT's results-review round-6 reply. S2 GRID DIGEST `f905bb49…35e8` from the builder
+  run (documented in results record v1.4); the owner's later re-run, documented separately in `owner_runs/`, gave the
+  same digest. The other ChatGPT replies to S2 were not kept in the project archive; this is stated in
+  the folder's README.
+- New: `P3_phase1/Jordan_structure_note/`: the interpretive clarification of the Jordan structure (C26, S1, S2),
+  version 6, its acceptance record and every ChatGPT and Perplexity reply (rounds 1–6). It changes no result, label or
+  scope.
+- New: `P3_phase1/C26/README.md` and `P3_phase1/S1_sweep/README.md`: pointers to the note (and, for C26, to the
+  EXACT-GEN label set by Addendum A). The frozen C26 and S1 records are unchanged.
+- README and `P3_phase1/README.md`: S2 results rows and paragraph, the note, digests, re-run command, layout, open
+  items; the L3 coupling row is called u (the proof file calls it c), because c also names the S3 coefficient.
+  Release badge P3-S2. CITATION.cff: version 0.12.0-P3S2, date and one abstract sentence. `.gitignore`: `/out_s2/`.
+- No certificate, verifier, earlier P3 record, test or reference output changed. `SHA256SUMS.txt` and
+  `P3_phase1/SHA256SUMS` regenerated.
+
 ## After release P3-S3 (2026-12-02): DOI added (documentation only)
 - Zenodo archived release P3-S3: version DOI 10.5281/zenodo.24766372; the concept DOI 10.5281/zenodo.24645483 is unchanged and now resolves to P3-S3. README: the Citation section gives the P3-S3 DOI. CITATION.cff: the P3-S3 DOI added to identifiers. No other file changed.
 

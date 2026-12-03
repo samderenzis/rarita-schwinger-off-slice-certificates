@@ -1,0 +1,7 @@
+gen43-s3 1.0.0 (2026-12-02)   code hash 7de5417992e947b29beb3ab9b8ffc23117a6c64cec4996d6b5564ef01bc52b03
+started 2026-12-02 20:37:59   repo rarita-schwinger-off-slice-certificates
+== stage calib: the S1 calibration, re-run unchanged (S3 copy of gen43-sweep 1.0.0)
+  S1 calibration: PASS  (411 s)
+finished 2026-12-02 20:44:50
+
+--- stderr ---

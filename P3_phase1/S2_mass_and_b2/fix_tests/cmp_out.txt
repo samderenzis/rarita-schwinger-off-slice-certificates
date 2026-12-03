@@ -1,0 +1,6 @@
+s3_calib.json fixed==attempt1: True  fixed==S3_published: True
+s3_zero.json fixed==attempt1: True  fixed==S3_published: True
+s1calib/calib_sweep.json fixed==attempt1: True  fixed==S3_published: True
+X1 True X2 True x1 digests 2f40409e 1cc57594 P-M caught True
+S1 calib keys ['c26_calib', 'sweep_mutants', 'witness']
+sweep_mutants {'S-M1': True, 'S-M2': True, 'S-M3': True, 'S-M4': True, 'S-M5': True}

@@ -1,0 +1,1 @@
+{"g_degrees_theta_tau": ["4", "8"], "g_equals_Qhat_r": true, "g_irreducible_over_Q": false, "lc_real_roots_anywhere": 0, "lc_theta_of_g": "1/6561*x^8 + 68/6561*x^6 + 386/2187*x^4 + 68/6561*x^2 + 1/6561", "reason": "resultant vanished identically (row 0)", "status": "INCONCLUSIVE", "w": "823/47648"}

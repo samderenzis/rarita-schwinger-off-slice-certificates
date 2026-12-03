@@ -1,0 +1,14 @@
+{
+ "error": "Traceback (most recent call last):\n  File \"<sandbox>/gen43_sweep.py\", line 99, in job_main\n    _job(a, jd, w, res)\n    ~~~~^^^^^^^^^^^^^^^\n  File \"<sandbox>/gen43_sweep.py\", line 165, in _job\n    dig = {\"status\": rec[\"status\"], \"candidates\": [{k: v for k, v in c.items()} for c in rec[\"candidates\"]],\n                                                                                         ~~~^^^^^^^^^^^^^^\nKeyError: 'candidates'\n",
+ "key": "Q-M3",
+ "mu": "sqrt(3*m2)",
+ "point_expected": [
+  "2/5",
+  "823/142944"
+ ],
+ "seconds": 1.4,
+ "seed": 20262099,
+ "status": "ERROR",
+ "version": "gen43-sweep 1.0.0 (2026-12-01)",
+ "w_expected": "823/47648"
+}
