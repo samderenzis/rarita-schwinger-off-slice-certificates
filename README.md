@@ -246,7 +246,7 @@ The code is under the [MIT License](LICENSE). Written material (reports, notes, 
 
 ## Citation
 
-Archived on Zenodo. Concept DOI (all versions; resolves to the latest): [10.5281/zenodo.24645483](https://doi.org/10.5281/zenodo.24645483). Release B0: [10.5281/zenodo.24645484](https://doi.org/10.5281/zenodo.24645484). Release B1: [10.5281/zenodo.24703483](https://doi.org/10.5281/zenodo.24703483). Release P3-S1 (Paper 3, Phase 1): [10.5281/zenodo.24732872](https://doi.org/10.5281/zenodo.24732872). Release B6.6.1 was published before the Zenodo archive was enabled and has no DOI. See also [`CITATION.cff`](CITATION.cff).
+Archived on Zenodo. Concept DOI (all versions; resolves to the latest): [10.5281/zenodo.24645483](https://doi.org/10.5281/zenodo.24645483). Release B0: [10.5281/zenodo.24645484](https://doi.org/10.5281/zenodo.24645484). Release B1: [10.5281/zenodo.24703483](https://doi.org/10.5281/zenodo.24703483). Release P3-S1 (Paper 3, Phase 1): [10.5281/zenodo.24732872](https://doi.org/10.5281/zenodo.24732872). Release P3-S3 (Paper 3, stage S3): [10.5281/zenodo.24766372](https://doi.org/10.5281/zenodo.24766372). Release B6.6.1 was published before the Zenodo archive was enabled and has no DOI. See also [`CITATION.cff`](CITATION.cff).
 
 Papers: S. DeRenzis, *A Jordan-block obstruction to L² well-posedness for charged spin-3/2 fields*, rxiVerse [2611.0051](https://rxiverse.org/abs/2611.0051) (2026); S. DeRenzis, *The charged spin-3/2 Jordan-block obstruction off the Pauli slice: exact points, whole curves and an open parameter set*, rxiVerse [2612.0001](https://rxiverse.org/abs/2612.0001) (2026). Both are AI-collaborative and have AI review only.
 
