@@ -1,6 +1,8 @@
 # Changelog
 
-## After release P3-S1 (2026-12-02): Paper 3, stage S3 added (new files only)
+## Release P3-S3 (package 0.11.0-P3S3), 2026-12-02: Paper 3, stage S3 (new files only)
+Release preparation (documentation only): CITATION.cff version 0.11.0-P3S3, date and one abstract sentence; README release badge. The contents below were added in commit cf9786a; nothing else changed.
+
 - New: `P3_phase1/S3_coupling_c/`: stage S3 (the Pauli structure coefficient c), with pre-registration v9, owner
   acceptance, results record v1.3, the revised deviation log (D-S3-1–D-S3-7, post-hoc amendment A-1), gen43-s3 1.0.0
   (code hash `aa417161…1c11`), reference outputs, the two builder STOP records of the first attempt, the post-run
