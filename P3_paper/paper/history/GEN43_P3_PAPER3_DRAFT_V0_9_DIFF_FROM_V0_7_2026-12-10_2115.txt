@@ -1,0 +1,103 @@
+2c2
+< GEN43 Paper 3, draft v0.7 (Markdown). Drafted by Claude under write-up outline v3
+---
+> GEN43 Paper 3, draft v0.9 (Markdown). Drafted by Claude under write-up outline v3
+4c4,24
+< Status: SEVENTH DRAFT. Text ready for the owner's acceptance; then release work. Not for release.
+---
+> Status: NINTH DRAFT. The text of v0.7 was accepted by the owner (2026-12-10 18:54 CT); v0.8 and v0.9 are release step 2. Not for release.
+> Changes from v0.8 (ChatGPT step-2 review R1, 2026-12-10: ACCEPT WITH CHANGES, two wording corrections; digests, scope and
+> the digest tool CORRECT; the four out-of-scope hashes to stay unchanged):
+>  x. Appendix A: the transcription statement narrowed to the three witness label and data cells that the script renders
+>     (witness 1, witness 2, the m_Q = 2 node); the other source checks described separately.
+>  y. Appendix E: the opening sentence no longer says that every record is in the archive (A1 v4 is not).
+>  Nothing else changed.
+> Changes from v0.7 (release step 2, canonical-content digests; owner go-ahead 2026-12-10 18:40 CT). Under the text
+> acceptance, only [Draft note] items and the release details they name may change. Only Appendices A and E and the
+> title line changed:
+>  u. Appendix A: the four raw-byte SHA-256 values replaced by gen43-canon/1 canonical-content digests (and the G4-d
+>     record's digest added to the m_Q = 2 row); the [Draft note] replaced by the witness-check statement (script
+>     version 1.2, accepted by ChatGPT R4 and by the owner) and a shorter note on the release location. The row data
+>     cells are unchanged.
+>  v. Appendix E: digest column relabelled gen43-canon-text/1 and filled for every listed record (all Markdown records
+>     are stored with LF endings, so their digests equal the SHA-256 values v0.7 showed); the A1 v4 row now states that
+>     the file is not in the archive (missing-record note); rows added for the text acceptance and the witness check;
+>     the [Draft note] shortened.
+>  w. Title line: "Draft v0.7" -> "Draft v0.8".
+>  Not changed (proposed separately to the owner): raw-byte hashes in §8 (l5.json), §9.2 (gate.json, run-1 record)
+>     and Appendix C (run-2 record).
+70c90
+< Draft v0.7, December 2026
+---
+> Draft v0.9, December 2026
+591c611
+< | Witness | Data | Source file | SHA-256 |
+---
+> | Witness | Data | Source file | Digest (gen43-canon/1) |
+593,597c613,617
+< | 1 (+r, w = 823/47648) | τ = 0; θ ∈ [−2, −1], root of θ² + (3/2)θ + 600/1489; m_Q = 1; ranks 12, 8, 7, 7; J₂⊕3J₁ | certificates repo, P3_phase1/S1_sweep/reference_outputs/jobs/wit/l5.json | `45cbbeb641fb274cedba21ad6b0e62be0d45912c71d55af9b2655e3a76a6631e` |
+< | 1 (summary) | rational_candidate_points | …/jobs/wit/result.json | `77264bdb25c874c0dc36ea5c735fd2147d7219a1fa66a4101facd0d9de274c54` |
+< | 2 (+r, b₂ = 1, line 1) | θ root of 2978θ² + 4467θ − 1778 in [−59865/32768, −14965/8192]; generic ranks 12, 8, 7, 7, …; E ∩ (−1, 1) = ∅ | Stage 2 output line_E2_1.json | `250bc87034e6582e4dedf11af5d0c6c894196d8bb42c3102e23805cd9ca236e1` (builder copy, LF) |
+< | 2 | the same, route N | Stage 2 output line_N_1.json | `cb047a49f8772172febd9392cb45c1a9dafbeeb88eac2c256faff1f866eb72b7` (builder copy, LF) |
+< | m_Q = 2 node (§8.2) | τ = ±1/10, θ = 0; ranks 12, 8, 6, 6; 2J₂⊕2J₁ | …/jobs/wit/result.json (mQ_ge2); Stage 3/4 run 2 G4-d | as above |
+---
+> | 1 (+r, w = 823/47648) | τ = 0; θ ∈ [−2, −1], root of θ² + (3/2)θ + 600/1489; m_Q = 1; ranks 12, 8, 7, 7; J₂⊕3J₁ | certificates repo, P3_phase1/S1_sweep/reference_outputs/jobs/wit/l5.json | `1325943e8931468d133449d85fb25e22b7c4a15f29eecaa4c969d4a6a694097a` |
+> | 1 (summary) | rational_candidate_points | …/jobs/wit/result.json | `30dcedbb6fd8a2052bdf2f063509016aaf6366d1f289d463d99c29e4643431ef` |
+> | 2 (+r, b₂ = 1, line 1) | θ root of 2978θ² + 4467θ − 1778 in [−59865/32768, −14965/8192]; generic ranks 12, 8, 7, 7, …; E ∩ (−1, 1) = ∅ | Stage 2 output line_E2_1.json | `4983853c6227833ba1476f8121a434c7f9ece0195c755d07432d5ed2412738d6` |
+> | 2 | the same, route N | Stage 2 output line_N_1.json | `7350cdbcf4757b4f7245387b5a78499f2978466a81698ea08f2c5bfa969c09d6` |
+> | m_Q = 2 node (§8.2) | τ = ±1/10, θ = 0; ranks 12, 8, 6, 6; 2J₂⊕2J₁ | …/jobs/wit/result.json (mQ_ge2); Stage 3/4 run 2 G4-d, g4d/g4d_S1_wit.json | result.json as above; g4d_S1_wit.json `2f229aa0998639828aba25430eda2f970cf991e191f499de8e13618cb518f783` |
+599c619,623
+< [Draft note: before release, a short disclosed deterministic script will check each displayed witness against its certificate (permitted by outline §4c). The builder-copy hashes are raw-byte hashes of Linux outputs; the release will state the canonical-content digest instead, per the Stage 3/4 lesson.]
+---
+> The digests are canonical-content digests (gen43-canon/1): each file is parsed as JSON, written again with sorted keys and no spaces (ASCII), and hashed with SHA-256. They do not depend on line endings, indentation or key order.
+> 
+> Every row was checked against its source files by a short, disclosed, deterministic script (GEN43_P3_WITNESS_CHECK_V1_2_2026-12-10_2010.py, version 1.2; Python standard library only). It reads existing files only, searches for nothing and classifies nothing; its only arithmetic is exact (the sign of each displayed quadratic at the ends of its interval, and the root of each recorded linear factor). It also confirms the transcription: the label and data cells of the three witness rows (witness 1, witness 2 and the m_Q = 2 node) are rendered from the script's values and must appear verbatim in the accepted text, draft v0.7. It checks the other rows separately against their source files (the result.json summary, route N of witness 2 and the G4-d record), and it pins the five digests shown above. Result: 55 checks and 60 self-test items, all passed; reference report digest `ebb68e296096cc290602321c2b0361a54024ba7c2ae4f854353d62822cde8d67`, reproduced byte for byte on the owner's Windows PC. Review was by AI only (four ChatGPT rounds; the first on a calibration copy with three planted defects, all found).
+> 
+> [Draft note: the release location of the script and its report will be added at release.]
+696c720,722
+< All records are in the project archive (BHMAP, folder 12_Paper3 unless noted). Review of every record was by AI only.
+---
+> The records listed are in the project archive (BHMAP, folder 12_Paper3), except Amendment A1 v4: that file is not in the archive, and its absence is documented in the note cited in its row. Review of every record was by AI only.
+> 
+> Digests are canonical-content digests (gen43-canon-text/1): SHA-256 of the file's UTF-8 text after removing a leading byte-order mark and writing every line ending as LF. They do not depend on Windows or Linux line endings; for a record stored with LF endings, as all the Markdown records are, the digest equals the file's plain SHA-256.
+698c724
+< | Stage | Record | SHA-256 (where cited) |
+---
+> | Stage | Record | Digest (gen43-canon-text/1) |
+700c726
+< | Plan | GEN43_P3_PLAN_V5_2_2026-12-03_0757.md | |
+---
+> | Plan | GEN43_P3_PLAN_V5_2_2026-12-03_0757.md | `ad6d02f660874ad5c2810baa41ee8c72f02c90e87b0fddda0b6b0227898097f1` |
+702,707c728,736
+< | R | GEN43_P3_STAGE_R_CLOSURE_2026-12-05_0632.md | |
+< | 1 | GEN43_P3_STAGE_1_R10_RESULTS_RECORD_2026-12-06_1200.md; GEN43_P3_STAGE_1_CLOSURE_2026-12-06_1230.md | |
+< | 0 | GEN43_P3_STAGE_0_RESULTS_RECORD_2026-12-07_1210.md (rev. 2); GEN43_P3_STAGE_0_CLOSURE_2026-12-07_1210.md | `5faac0e97324d3f26aca60bcafdd7a9f94797ae50d660b7fb187d7b7874ec9af` (record) |
+< | 2 | GEN43_P3_STAGE_2_RESULTS_RECORD_2026-12-07_1500.md (v3); GEN43_P3_STAGE_2_CLOSURE_2026-12-07_1505.md | `17c96e44f94b68ff2bd389cb763d165c52a332c57c808bf869b648bd75e6c68e` (record) |
+< | 3/4 | GEN43_P3_STAGE_34_RESULTS_RECORD_2026-12-08_1830.md (run 1, v2) | |
+< | 3/4 | GEN43_P3_STAGE_34_AMENDMENT_A1_2026-12-08_1915.md (A1 v4) | |
+---
+> | R | GEN43_P3_STAGE_R_CLOSURE_2026-12-05_0632.md | `c02616556c52e979fe5baf8f8da8cbaa95f49dc0d7f51470628ca8b4e15fbafb` |
+> | 1 | GEN43_P3_STAGE_1_R10_RESULTS_RECORD_2026-12-06_1200.md | `411a4187d8fdf605da6c84aeb153652aa53b420711ec69f20f8efcce46846cbb` |
+> | 1 | GEN43_P3_STAGE_1_CLOSURE_2026-12-06_1230.md | `46f8aacda062a585a0a75bc745f08971006a253d39a60df3fbae1e12c64fb32e` |
+> | 0 | GEN43_P3_STAGE_0_RESULTS_RECORD_2026-12-07_1210.md (rev. 2) | `5faac0e97324d3f26aca60bcafdd7a9f94797ae50d660b7fb187d7b7874ec9af` |
+> | 0 | GEN43_P3_STAGE_0_CLOSURE_2026-12-07_1210.md | `6c7f79fc2e10b85fa1dc69fef07e32ffa5e9e743ef9fddaf7d9da6f090453ec5` |
+> | 2 | GEN43_P3_STAGE_2_RESULTS_RECORD_2026-12-07_1500.md (v3) | `17c96e44f94b68ff2bd389cb763d165c52a332c57c808bf869b648bd75e6c68e` |
+> | 2 | GEN43_P3_STAGE_2_CLOSURE_2026-12-07_1505.md | `1e040fd6a9e62ceab5d7547217e7a24fcb8f0e6625d918e86b44b45e174a7839` |
+> | 3/4 | GEN43_P3_STAGE_34_RESULTS_RECORD_2026-12-08_1830.md (run 1, v2) | `816cd4ecb57cc41a22b1454c8342bc77a96b49cb12bc51e50c81abdd91195832` |
+> | 3/4 | GEN43_P3_STAGE_34_AMENDMENT_A1_2026-12-08_1915.md (A1 v4, ratified 2026-12-08 18:44 CT) | file not in the archive; see GEN43_P3_STAGE_34_A1_V4_MISSING_RECORD_NOTE_2026-12-10_2050.md, `6c95356077955679429898e8e5c92426360757ac0c0b40ab87d0c881df5f00ef`. Filed predecessor A1 v3, GEN43_P3_STAGE_34_AMENDMENT_A1_2026-12-08_1900.md: `3a036cf125b5006552032da5707939a91bfc4a5af1dfd92b2b61a434fb60e2e8` |
+709,710c738,745
+< | 3/4 | GEN43_P3_STAGE_34_CLOSURE_2026-12-09_1840.md; GEN43_P3_STAGE_34_RUN2_OWNER_RERUN_DIGESTS_2026-12-09_1835.txt | |
+< | Write-up | GEN43_P3_WRITEUP_OUTLINE_2026-12-09_1930.md (v3); GEN43_P3_WRITEUP_APPROVAL_2026-12-09_1856.md | |
+---
+> | 3/4 | GEN43_P3_STAGE_34_CLOSURE_2026-12-09_1840.md | `1d09f51870d3331bf4090f21cf0808be54f4a85e0656bb55615528b5e3e64cbe` |
+> | 3/4 | GEN43_P3_STAGE_34_RUN2_OWNER_RERUN_DIGESTS_2026-12-09_1835.txt (stored with Windows line endings) | `f64bf487fdaba1f91b16b2eee0293edeaa4da58c305f7e99d5ad7623b9a83d6f` |
+> | Write-up | GEN43_P3_WRITEUP_OUTLINE_2026-12-09_1930.md (v3) | `9e78a72baa19bccf2f7019b9e01ee68546b4c9c94e38b157206911d247e135ef` |
+> | Write-up | GEN43_P3_WRITEUP_APPROVAL_2026-12-09_1856.md | `6382df0b25009f04f6c77a3abc35404e726c49bdb445665592f1983dd6e4ea09` |
+> | Text | GEN43_P3_PAPER3_TEXT_ACCEPTANCE_2026-12-10_1854.md (accepted text: draft v0.7, `8055446a96269b377e3381f85c4a2b91ffed86f0ccf43721244a1aadd8c9d5b4`) | `e4d9da79e6a5aa9ef4643e6abfe85064f948cf878b9195a72e6e0eada76f93d0` |
+> | Witness check | GEN43_P3_WITNESS_CHECK_V1_2_2026-12-10_2010.py (version 1.2) | `76d5301280d82e52ad473aab2c4970d01b8eb377854d8039593e6a1dedbabba5` |
+> | Witness check | GEN43_P3_WITNESS_CHECK_RESULTS_RECORD_2026-12-10_2030.md | `05bf4fd4a3a6f007894263f077d5d86baec5bf59817339fd51ebde32a3a5df41` |
+> | Witness check | GEN43_P3_WITNESS_CHECK_ACCEPTANCE_2026-12-10_2040.md | `adbb8ebe3fe48d620d6d951152da5249d921bcd8a9c213ebab0a278b4dcc91b5` |
+712c747
+< [Draft note: SHA-256 values are of the builder's copies of the Markdown records; the release will list every record.]
+---
+> [Draft note: the release will list every record of the release package, with its digest, at the release location.]

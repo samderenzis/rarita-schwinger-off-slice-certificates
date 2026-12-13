@@ -1,0 +1,38 @@
+1c1,2
+< """GEN43 Paper 3 witness check, version 1.2, release candidate 2 (2026-12-10).
+---
+> """GEN43 Paper 3 witness check, version 1.2 (release version, 2026-12-10). Reviewed as release candidate RC2
+> (GEN43_P3_WITNESS_CHECK_RC2_2026-12-10_1945.py); this file adds the three R3 changes only.
+10c11,12
+< Everything else is comparison of recorded values with displayed or expected values.
+---
+> Everything else is comparison of recorded values with displayed or expected values (rationals are compared and
+> ordered as exact Fractions; no floating point is used).
+13,14c15,18
+< it reads the v0.7 Markdown file itself (SHA-256 checked), renders each Appendix A row from DISPLAYED (render_rows),
+< and requires that exact text in Appendix A. So the paper's row and DISPLAYED cannot disagree without a FAIL.
+---
+> it reads the v0.7 Markdown file itself (SHA-256 checked), renders each Appendix A row from DISPLAYED together with
+> the separately pinned CONTEXT["W2_b2"] (b2 = 1, shown in the witness 2 label) (render_rows), and requires that exact
+> text in Appendix A. So the paper's row and DISPLAYED cannot disagree without a FAIL. CONTEXT["W2_b2"] is also checked
+> against route_E2.json and route_N.json (check W2-b2).
+21c25
+<   python GEN43_P3_WITNESS_CHECK_RC2_2026-12-10_1945.py --paper PAPER_MD --cert CERT_REPO_DIR --s2 STAGE2_OUT_DIR
+---
+>   python GEN43_P3_WITNESS_CHECK_V1_2_2026-12-10_2010.py --paper PAPER_MD --cert CERT_REPO_DIR --s2 STAGE2_OUT_DIR
+43c47
+< VERSION = "gen43-p3-witness-check 1.2-rc2 (2026-12-10)"
+---
+> VERSION = "gen43-p3-witness-check 1.2 (2026-12-10)"
+336c340
+<         got = sorted((F(r[1]) for r in roots), key=float) if exact else None
+---
+>         got = sorted(F(r[1]) for r in roots) if exact else None
+348c352
+<         c.add("W2-%s-endpoints" % route, sorted(ep.keys(), key=lambda s: float(F(s))) == EXPECTED["W2_endpoints"]
+---
+>         c.add("W2-%s-endpoints" % route, sorted(ep.keys(), key=F) == EXPECTED["W2_endpoints"]
+375c379
+<     theta_p = ["0", "1"] if F(d["theta"]) == 0 else [str(-F(d["theta"])), "1"]   # the linear p(theta) = theta - theta0
+---
+>     theta_p = ["0", "1"]   # the recorded linear p(theta) = theta for the displayed theta = 0 (a literal, no arithmetic)

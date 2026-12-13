@@ -1,0 +1,82 @@
+--- /home/claude/handoff15/GEN43_P3_RELEASE_STEP3_PLAN_2026-12-11_1845.md	2026-12-11 18:44:10.094558348 -0600
++++ GEN43_P3_RELEASE_STEP3_PLAN_V2_2026-12-11_1850.md	2026-12-11 18:46:53.830568081 -0600
+@@ -1,6 +1,13 @@
+-# GEN43 Paper 3, release step 3: release location and package plan
++# GEN43 Paper 3, release step 3: release location and package plan (v2)
+ 
+-- **Written:** 2026-12-11, 18:45 CT, by Claude (builder). For ChatGPT review, then the owner's decision.
++- **Written:** 2026-12-11, 18:45 CT (v1); v2 18:50 CT, by Claude (builder). For ChatGPT review, then the owner's
++  decision.
++- **Changes from v1** (ChatGPT step-3 R1, ACCEPT WITH CHANGES, GEN43_P3_RELEASE_STEP3_REVIEW_R1_CHATGPT_2026-12-11_1846.md):
++  1. Manifest scope defined, non-circular (§3a): the two manifests in `P3_paper/` cover every payload file and not
++     themselves or each other; the repository's root `SHA256SUMS.txt` covers them one way.
++  2. The Appendix E sentence (§5) and the checks (§6) changed to match that scope.
++  Also from the reviewer's notes: the README marks which records are accepted, superseded, historical or disclosed
++  missing (§3a); check 6 compares the package with the reviewed inventory and folder structure. Nothing else changed.
+ - **Status:** PLAN ONLY. Approval of this plan is not authorisation to build or push anything. Claude never commits
+   or pushes; Sam pushes.
+ - **Basis:** Paper 3 text v0.7 accepted (2026-12-10 18:54 CT); release step 1 (witness check v1.2) accepted
+@@ -43,8 +50,8 @@
+ | `witness_check/` | witness-check script v1.2 (and RC1, RC2), results record, owner run files, acceptance, review prompts and replies | 24 |
+ | `release/` | the canonical-digest tool, the step-2 and step-3 records, reviews and acceptances | 8 + step 3 |
+ | `P3_paper/README.md` | what the paper claims and does not claim (copied from §1.3–1.4 of the accepted text, no new claims), the folder map, how to re-run, AI-only review | new |
+-| `P3_paper/SHA256SUMS` | raw SHA-256 of every file in `P3_paper/` | new |
+-| `P3_paper/DIGESTS.txt` | gen43-canon-text/1 (or gen43-canon/1 for JSON) digest of every file, printed by the step-2 tool; this is the list that Appendix E's draft note promises | new |
++| `P3_paper/SHA256SUMS` | raw SHA-256 of every payload file (§3a) | new |
++| `P3_paper/DIGESTS.txt` | gen43-canon-text/1 (or gen43-canon/1 for JSON) digest of every payload file (§3a), printed by the step-2 tool; this is the list that Appendix E's draft note promises | new |
+ 
+ Current count without the paper and the step-3 files: 317 files, 202.7 MB. Largest files: Stage 3/4 run-1 and
+ run-2 outputs, 49.1 MB each (under GitHub's 50 MB warning size and 100 MB limit). The repository is about 24 MB
+@@ -53,6 +60,18 @@
+ Every record listed in Appendix E of v0.9 is in this inventory, except A1 v4, which is not in the archive (its
+ missing-record note is included instead).
+ 
++### 3a. Manifest scope (non-circular)
++
++- **Payload files:** every file under `P3_paper/` except the two manifests `P3_paper/SHA256SUMS` and
++  `P3_paper/DIGESTS.txt`. The payload includes `P3_paper/README.md`.
++- `P3_paper/SHA256SUMS` and `P3_paper/DIGESTS.txt` each list every payload file exactly once. Neither lists itself
++  or the other.
++- One-way cover: the repository's root `SHA256SUMS.txt` lists every file of the repository except itself, as it does
++  now; so it covers the two `P3_paper/` manifests. Nothing covers the root file, as in earlier releases.
++- `P3_paper/README.md` states this scope in one sentence, and marks each record's status: accepted (ratified or
++  accepted by the owner), superseded (an earlier version, kept as history), historical (review prompts and AI
++  replies), or disclosed missing (A1 v4, with its note).
++
+ ## 4. What is NOT uploaded
+ 
+ - Calibration copies (18 in these groups) and their runs: they contain planted errors.
+@@ -67,19 +86,27 @@
+   repository, folder `P3_paper/`, archived on Zenodo under the concept DOI 10.5281/zenodo.24645483. The frozen S1/S2
+   sources are in releases P3-S1 (10.5281/zenodo.24732872) and P3-S2 (10.5281/zenodo.24771166)."
+ - Appendix A (line 623): "The script and its report are in the same release, folder `P3_paper/witness_check/`."
+-- Appendix E (line 747): "Every file of the release package is listed with its digest in `P3_paper/DIGESTS.txt`."
++- Appendix E (line 747): "Every release payload file (every file in `P3_paper/` except the two manifests
++  `SHA256SUMS` and `DIGESTS.txt`) is listed with its digest in `P3_paper/DIGESTS.txt`."
+ 
+ These are release details named by the draft notes, so they are within the text acceptance. No other text changes
+ in step 3.
+ 
+ ## 6. Checks before Sam pushes (in the package, step 4 onward)
+ 
+-1. `verify_clone.py`: every SHA256SUMS entry matches, and no file is unlisted (as in P3-S2).
+-2. Every Appendix E digest printed in the release copy equals the digest that the step-2 tool prints for the file
++1. `verify_clone.py`, root: every entry of the root `SHA256SUMS.txt` matches, and no repository file except the
++   root file itself is unlisted (as in P3-S2).
++2. `verify_clone.py`, `P3_paper/`: every payload file (§3a) is listed exactly once in `P3_paper/SHA256SUMS` and
++   exactly once in `P3_paper/DIGESTS.txt`, each entry matches, no listed file is missing, no unlisted payload file
++   exists, and neither manifest lists itself or the other.
++3. Every Appendix E digest printed in the release copy equals the digest that the step-2 tool prints for the file
+    in `P3_paper/`.
+-3. No file name contains CALIBRATION, ANSWER_KEY or PRIVATE; personal-path scan clean.
+-4. No existing file outside the four named in §1 changes (`git status` shows only those as modified).
+-5. ChatGPT reviews the package before the push; Sam pushes and makes the GitHub release.
++4. No file name contains CALIBRATION, ANSWER_KEY or PRIVATE; personal-path scan clean, including the text files
++   inside every zip.
++5. No existing file outside the four named in §1 changes (`git status` shows only those as modified).
++6. The payload equals the reviewed inventory (by SHA-256) plus only the named new files (README, the release copy and
++   PDF, the accepted text v0.7, the step-3 and step-4 records), each in the subfolder that §3 gives it.
++7. ChatGPT reviews the package before the push; Sam pushes and makes the GitHub release.
+ 
+ ## 7. Order from here
+ 

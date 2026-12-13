@@ -1,0 +1,82 @@
+# GEN43 Paper 3, Stage 0: proposed Amendment A-0-1 (before the official run)
+
+- **Recorded:** 2026-12-06, about 14:00 CT, by Claude (builder). Proposed to the pre-registration v4
+  (GEN43_P3_STAGE_0_PREREGISTRATION_2026-12-06_1325.md), which was accepted by ChatGPT round 4 and authorised by the owner
+  at 13:22 CT.
+- **Status:** PROPOSED. It needs a ChatGPT check and the owner's ratification before the affected steps run (v4 §13).
+- **What has run so far:** only development runs, to build the code.
+  - No step of the official run has started.
+  - Development used only a **non-frozen** parameter point (b₂ = 2/5, m² = 823/142944, μ = 3/20), plus the paper's
+    witness slice for the known answers K1 and K9. Both K1 and K9 were reproduced exactly by route N.
+  - These runs will be listed as D-0-2 in the results record.
+- **Why:** while building, three points came up that v4 does not settle precisely. Rather than decide them silently, they
+  are fixed here before the run.
+
+## A. Scope of "stored typed points" (v4 §5 item 2, I8, G0-c)
+
+**Finding.** The frozen records hold typed points in two formats.
+
+| Format | Where | Count |
+|---|---|---|
+| (i) **rational τ, θ a root of a stated polynomial p with an isolating interval**, which is the format v4 §5 says N reads ("point, defining polynomial, isolating interval") | C26 grid (all 5 couplings are frozen S1 couplings) | 127 |
+| | S1 rational candidates | 72 |
+| | S2 rational candidates at the 8 COMPLETE points | 32 |
+| | b₂ = 1 pointwise roots | 32 |
+| | B0 chain points | 4 |
+| | **total** | **267** (the exact count and digest are fixed by the stored-point step) |
+| (ii) **m_Q ≥ 2 records**: τ is a root of an irreducible factor of degree 4 or 20, given by its coefficients and τ-intervals. θ is **not stored**; the frozen record says only "quadratic" or "repeated" over Q(τ). Their ranks were computed by the frozen L5 engine on E2's object over that tower | S1 and S2 | about 57 records |
+
+**Proposed.**
+- I8 and G0-c apply to every format-(i) point.
+- Format-(ii) records are listed, with their count and digest, but are **not re-ranked** in Stage 0. The reasons:
+  - they lack the coordinates N is pre-registered to read;
+  - E1 has no exact route at algebraic τ, so G0-c there would be NOT TESTABLE by construction;
+  - re-running the frozen L5 tower for E2 would cost roughly a full S1/S2 job per point.
+- The format-(ii) types stay as in the frozen records, and **AGREE does not cover them**. The results record says so in
+  its scope statement and claims table.
+
+**Alternative, if the reviewer prefers it.** N could compute its own rank sequences at the format-(ii) records:
+- N derives θ itself over Q(i)(τ₀), from g_N and ∂_xQ̂_N at x = r;
+- the result is compared with the stored E2 ranks, reported as I8-ext;
+- E1 is not run there (NOT TESTABLE);
+- this adds roughly an hour of build time.
+
+## B. Where the mutants are evaluated (v4 §7)
+
+v4 does not say at which frozen points the mutants' ray-mode invariants are computed.
+
+**Proposed.**
+- General-mode checks (I1 general, I2, I3, I3′, F, S9, K checks) are run for every mutant.
+- Ray-mode invariants (I1 per point, I4, I5, I6) are run for the mutants **at the witness point only** (b₂ = 1/3,
+  m² = 823/142944, w = 823/47648). This applies to Z1, Z2, Z3, Z5 and Z8.
+- Z6 (the E2 shift) runs at the witness point.
+- Z7 (the digest tamper) runs once.
+
+The expected verdicts of §7 are unchanged. Each is a statement about the invariant, and it is tested where the invariant
+is computed.
+
+## C. How the characteristic polynomials are computed (disclosure; no change to any invariant)
+
+v4 §3 says χ_full is computed "by fraction-free elimination". A direct 16×16 fraction-free elimination in (x, θ, τ) took
+214 s at the development point, which would not fit the budget for N, N′ and E1 at 46 points. Both methods below give
+the same polynomial exactly. Neither changes what is compared.
+
+1. **Bipartite reduction.** Where the matrix's non-zero pattern is bipartite with equal parts (checked exactly at run
+   time; true for N's representation), P = [[0, B], [C, 0]] after a symmetric permutation. Then
+   det(x d₀ − d₀P) = det(y d₀² − (d₀C)(d₀B)) with y = x², an exact identity. The 8×8 determinant is then taken by
+   fraction-free elimination. At the development point this gave the identical polynomial: 2673 terms, degrees (16, 64,
+   32), in 28 s. Exact equality with the direct 16×16 elimination was checked: `EQUAL True`.
+2. **Exact interpolation in θ.** Where the pattern is not bipartite (N′, and possibly E1's representation):
+   - the determinant is computed by fraction-free elimination at the integer nodes θ = 0, 1, …, D;
+   - D is a **rigorous** degree bound: the sum over rows of each row's maximum θ-degree;
+   - the polynomial is reconstructed by exact Newton interpolation over Q(i)[x, τ].
+
+   A degree bound plus D + 1 distinct nodes determines the polynomial uniquely. This is the same argument ChatGPT's R2
+   required, here applied to one route's own polynomial, with that route's own bound.
+
+The method used for each polynomial is recorded.
+
+## D. Not changed
+
+The question, the invariants I1–I8 and F, the known answers K1–K9, the mutant definitions and expected verdicts, the stop
+rules, the outcomes, the AGREE scope (apart from section A) and the budget are unchanged.

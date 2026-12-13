@@ -1,5 +1,16 @@
 # Changelog
 
+## Release P3 (package 0.13.0-P3), 2026-12-12: Paper 3 (new folder, plus documentation and metadata updates)
+- New: `P3_paper/`: Paper 3, *Certified Jordan classification at sampled light-cone crossings in a fixed-background,
+  Pauli-coupled charged Rarita–Schwinger model*, release copy version 1.0 (Markdown, the source of record, and PDF),
+  with Plan v5.2, stages R, 0, 1, 2 and 3/4, the witness check, the paper's drafts and reviews and the release records
+  (393 payload files; the plan and inventory accepted as release step 3). Two manifests, `P3_paper/SHA256SUMS` and
+  `P3_paper/DIGESTS.txt`, list every payload file (not themselves). Amendment A1 v4 of Stage 3/4 is not in the project
+  archive (disclosed in `P3_paper/stage_34/`).
+- README: release badge P3; one results row; a Paper 3 (release P3) section; a layout row; the Citation section.
+  CITATION.cff: version 0.13.0-P3, date and one abstract sentence.
+- No certificate, verifier, earlier P3 record, test or reference output changed. `SHA256SUMS.txt` regenerated.
+
 ## After release P3-S2 (2026-12-03): DOI added (documentation only)
 - Zenodo archived release P3-S2: version DOI 10.5281/zenodo.24771166; the concept DOI 10.5281/zenodo.24645483 is unchanged and now resolves to P3-S2. README: the Citation section gives the P3-S2 DOI. CITATION.cff: the P3-S2 DOI added to identifiers. No other file changed.
 

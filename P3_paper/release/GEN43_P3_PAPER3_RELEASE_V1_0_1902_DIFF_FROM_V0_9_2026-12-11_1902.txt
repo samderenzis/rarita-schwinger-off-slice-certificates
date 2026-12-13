@@ -1,0 +1,148 @@
+--- /home/claude/audit/BH/BHMAP/12_Paper3/GEN43_P3_PAPER3_DRAFT_V0_9_2026-12-10_2115.md	2026-12-11 18:30:40.000000000 -0600
++++ GEN43_P3_PAPER3_RELEASE_V1_0_2026-12-11_1902.md	2026-12-11 18:59:07.202611675 -0600
+@@ -1,93 +1,8 @@
+-<!--
+-GEN43 Paper 3, draft v0.9 (Markdown). Drafted by Claude under write-up outline v3
+-(GEN43_P3_WRITEUP_OUTLINE_2026-12-09_1930.md), owner approval 2026-12-09 18:56 CT.
+-Status: NINTH DRAFT. The text of v0.7 was accepted by the owner (2026-12-10 18:54 CT); v0.8 and v0.9 are release step 2. Not for release.
+-Changes from v0.8 (ChatGPT step-2 review R1, 2026-12-10: ACCEPT WITH CHANGES, two wording corrections; digests, scope and
+-the digest tool CORRECT; the four out-of-scope hashes to stay unchanged):
+- x. Appendix A: the transcription statement narrowed to the three witness label and data cells that the script renders
+-    (witness 1, witness 2, the m_Q = 2 node); the other source checks described separately.
+- y. Appendix E: the opening sentence no longer says that every record is in the archive (A1 v4 is not).
+- Nothing else changed.
+-Changes from v0.7 (release step 2, canonical-content digests; owner go-ahead 2026-12-10 18:40 CT). Under the text
+-acceptance, only [Draft note] items and the release details they name may change. Only Appendices A and E and the
+-title line changed:
+- u. Appendix A: the four raw-byte SHA-256 values replaced by gen43-canon/1 canonical-content digests (and the G4-d
+-    record's digest added to the m_Q = 2 row); the [Draft note] replaced by the witness-check statement (script
+-    version 1.2, accepted by ChatGPT R4 and by the owner) and a shorter note on the release location. The row data
+-    cells are unchanged.
+- v. Appendix E: digest column relabelled gen43-canon-text/1 and filled for every listed record (all Markdown records
+-    are stored with LF endings, so their digests equal the SHA-256 values v0.7 showed); the A1 v4 row now states that
+-    the file is not in the archive (missing-record note); rows added for the text acceptance and the witness check;
+-    the [Draft note] shortened.
+- w. Title line: "Draft v0.7" -> "Draft v0.8".
+- Not changed (proposed separately to the owner): raw-byte hashes in §8 (l5.json), §9.2 (gate.json, run-1 record)
+-    and Appendix C (run-2 record).
+-Changes from v0.6 (ChatGPT round 5, 2026-12-10: ACCEPT WITH CHANGES; l, n, o, p, r MADE; m, q PARTLY MADE; results,
+-scope, C7 coverage and the tau = +-1 wording unchanged):
+- s. §2.4: the Levi sentence replaced by the reviewer's exact wording (TV19: the generalized Levi conditions are
+-    NECESSARY for C^inf well-posedness when the coefficients are C^inf; "decide" removed).
+- t. References [P1], [P2]: the version designations ("version 2", "version 1.0") removed, as the reviewer suggested,
+-    because the bibliography check could not confirm them on rxiVerse. (Both papers print them on their own title
+-    pages; the year 2026 is kept.) DOIs unchanged; they are those printed in the papers and in the publication record.
+- Item r: the reviewer noted Perplexity did not check [P1] Table 1. Claude checked it against Paper 1's own PDF
+-    (paper/main.pdf, §5, Table 1: dim ker(P - r)^j = 4, 6, 6, j = 1, 2, 3).
+-Changes from v0.5Changes from v0.5 (Perplexity bibliography check, 2026-12-10 17:46, GEN43_P3_PAPER3_BIBLIOGRAPHY_CHECK_PERPLEXITY_
+-2026-12-10_1746.md; the journal data were re-checked by Claude on arXiv, numdam, Frontiers and EJDE pages, and the
+-[P1]/[P2] internal citations against the papers' own sources):
+- m. References: full entries for [AR20] (Class. Quantum Grav. 37 (2020) 185012), [A19] (J. Hyperbolic Differ. Equ.
+-    16 (2019) 193-221; journal title differs from the arXiv title), [A22] (Class. Quantum Grav. 39 (2022) 215004),
+-    [ARH24] (title added; Front. Phys. vol. 12 is the 2024 volume, article published 2025) and [M14] (J. Ec. polytech.
+-    Math. 1 (2014) 39-70). New entry [TV19]. Both bibliography draft notes replaced.
+- n. [P1]: Zenodo DOI changed from 24413648 (release v1.0.0, which did not yet contain the paper) to the concept DOI
+-    24413647, as Paper 2 and the Paper 1 repository cite it.
+- o. §2.4: the claim that [AR20], [A19], [A22], [ARH24] all analyse "how strong hyperbolicity depends on the choice of
+-    reduction" narrowed to what each paper does (Perplexity: supported for AR20, A19; partly for A22, ARH24).
+- p. §2.4, §7.3: strong hyperbolicity cited as [AR20, §II, Defs. 1-2]: real eigenvalues enter through Def. 1
+-    (hyperbolicity), uniform diagonalisability through Def. 2.
+- q. §2.4: the uncited Levi sentence narrowed to characteristics of constant multiplicity and C^inf well-posedness,
+-    cited to [TV19]. The Gevrey part is dropped (not checked in a source).
+- r. Appendix B: dim ker(P - r)^j = 4, 6, 6 cited to [P1, §5, Table 1] (Prop. 5.2 gives the chain).
+- Not changed: [P1] and [P2] titles (rxiVerse capitalises them in title case; same words); "version 2" of [P1].
+-Changes from v0.4Changes from v0.4 (ChatGPT round 4, 2026-12-10: ACCEPT WITH CHANGES; (j) MADE, (k) MADE; B08 provenance in §2.3 and
+-§4.1 CORRECT; Stage 1 citation CORRECT; one wording clarification required):
+- l. §4.1: the Stage 1 sentence replaced by the reviewer's exact wording. u = (p, 0, 0, 0) is stated for the specified
+-    eigenvector bases, before and after the explicit similarity; u = 0 iff p = 0 is stated as the basis-independent
+-    condition; the citation now adds Appendix A, R18 of the pre-registration. Checked against the pre-registration
+-    (family construction; Appendix A, "Left null vector and coupling row (R18)"). Nothing else changed.
+-Changes from v0.3 (ChatGPT round 3, 2026-12-09: ACCEPT WITH CHANGES; 8 MADE, 1 PARTLY MADE):
+- j. §2.3, §4.1: B08 provenance. The certificate report (Stage B report 2026-11-26, row (g) R8; Stage B3 report, R2)
+-    defines B08 as BOTH the outer-block bounds rank(A00 - r) <= 2, rank(A22 - r) <= 2 (all 3x3 minors vanish) AND the
+-    consequence rank(A - r) <= 2 + 4 + 2 = 8, using the zero pattern B07z. [P2, §2] quotes only the consequence.
+-    Both statements are now cited to the certificate report; [P2] is cited for the full-matrix form.
+- k. Title block: "Draft v0.2" corrected to "Draft v0.4".
+-Changes from v0.2 (ChatGPT round 2, 2026-12-09: ACCEPT WITH CHANGES; 7 MADE, 1 PARTLY MADE; 9 corrections):
+- a. §3: removed "every point has lambda^2 = 1/2"; lambda^2 = w/(6m^2), which is 1/2 only where w = 3m^2.
+- b. Abstract: the background is the family R_t x S^2(1/b1) x S^2(1/b2) at the frozen values, not only b2 = 1/3.
+- c. §1.2: geometric multiplicity >= 4 attributed to the rank bound, not to the outer blocks alone.
+- d. §2.3, §4.1: the B08 label explained (block bounds H2; with H1 they give rank(A - r) <= 8, the form in [P2]).
+- e. Abstract: the two-method statement qualified by branch and evidence route.
+- f. Abstract, §7.3 (Q3): non-semisimplicity is of the light-cone crossing eigenvalue on the stated branch.
+- g. §7.3: the -r counterpart at the 41 R0-covered points stated.
+- h. §4.2: signed notation A - sigma r, sigma = +1 / -1.
+- i. §1.5: the completed Stage R literature checks distinguished from the pending final bibliography check.
+- Also: §4.1 cites the Stage 1 construction for the planted coupling p.
+-Changes from v0.1 (ChatGPT round 1 on the calibration copy, 2026-12-09: all 3 planted errors found; ACCEPT WITH
+-CHANGES). The real v0.1 already had the three planted values right (35/35; Q2 = 41 points; 12, 8, 7, 7). v0.2 also:
+- 1. §1.2, §2.3: geometric multiplicity. v0.1 misquoted [P2, B08] as rank(A − r) >= 8; it is <= 8. Fixed, and the
+-    "exactly two types" argument now rests on Lemma 0 and L3 (H1-H4) and on the computed rank sequences (§4.1).
+- 2. §4.1: full block structure H1-H4, Lemma 0, Lemma L3, with sources.
+- 3. Abstract: the formulation result's coverage (+r 45 points, -r 41 points) stated explicitly.
+- 4. §9.2: the erratum cites gate.json and the run-1 record with SHA-256.
+- 5. §5.1: the 48-digest owner reproduction cites the Stage 1 closure.
+- 6. Appendix B: the tau = 1/10 node attributed to [P1, Prop. 5.2] and [P2, §6] (draft note removed).
+-Builder notes for reviewers are marked [Draft note: ...] and are removed before release.
+--->
+-
+ # Certified Jordan classification at sampled light-cone crossings in a fixed-background, Pauli-coupled charged Rarita–Schwinger model
+ 
+ **Sam DeRenzis**
+ 
+-Draft v0.9, December 2026
++Release P3 (version 1.0), December 2026
+ 
+ *AI-collaborative work; reviewed by AI systems only, not by a human expert (see the AI-use disclosure).*
+ 
+@@ -154,7 +69,7 @@
+ 
+ ### 1.5 How the work was done
+ 
+-Every stage was pre-registered and reviewed adversarially by an AI system (ChatGPT), including calibration rounds with planted errors. Every computational stage ran on frozen code, and the owner re-ran it on his own machine. The theorem-level statements taken from the literature were checked by a second AI system (Perplexity) during Stage R; the final check of the bibliography is still to be done before release. No human expert has reviewed any of it. §9 gives the audit trail, including two places where the records needed correction.
++Every stage was pre-registered and reviewed adversarially by an AI system (ChatGPT), including calibration rounds with planted errors. Every computational stage ran on frozen code, and the owner re-ran it on his own machine. The theorem-level statements taken from the literature were checked by a second AI system (Perplexity) during Stage R. No human expert has reviewed any of it. §9 gives the audit trail, including two places where the records needed correction.
+ 
+ ---
+ 
+@@ -214,8 +129,6 @@
+ 
+ [AR20] treats constant coefficients and sets lower-order terms to zero. For systems with characteristics of constant multiplicity, Taglialatela and Vaillant show that the generalized Levi conditions are necessary for C^∞ well-posedness when the coefficients are C^∞ [TV19]. These questions are outside the scope of this paper.
+ 
+-[Draft note: the references and the statements cited here were checked by Perplexity on 2026-12-10 (GEN43_P3_PAPER3_BIBLIOGRAPHY_CHECK_PERPLEXITY_2026-12-10_1746.md). The theorem-level statements used are those verified in Stage R (results record v5, §3.0–3.1).]
+-
+ ---
+ 
+ ## 3. The frozen parameter set
+@@ -539,7 +452,7 @@
+ 
+ ### 9.3 Code and data
+ 
+-[Draft note: the release location (certificates repository and Zenodo DOI) for the Paper 3 stage code and outputs will be added at release; the frozen S1/S2 sources are in release P3-S1 (10.5281/zenodo.24732872) and P3-S2 (10.5281/zenodo.24771166).]
++The stage code, inputs and outputs are in release P3 (package 0.13.0-P3) of the certificates repository, folder `P3_paper/`, archived on Zenodo under the concept DOI 10.5281/zenodo.24645483. The frozen S1/S2 sources are in releases P3-S1 (10.5281/zenodo.24732872) and P3-S2 (10.5281/zenodo.24771166).
+ 
+ ### 9.4 AI-only review
+ 
+@@ -593,8 +506,6 @@
+ 
+ ## References
+ 
+-[Draft note: entries checked by Perplexity on 2026-12-10 and re-checked by Claude against arXiv, the publishers' pages and, for [P1] and [P2], the papers themselves. The Zenodo DOIs did not resolve for Perplexity; they are those in the publication record (2026-12-03 00:43).]
+-
+ - **[P1]** S. DeRenzis, *A Jordan-block obstruction to L² well-posedness for charged spin-3/2 fields* (2026). rxiVerse 2611.0051. Code and data: doi:10.5281/zenodo.24413647.
+ - **[P2]** S. DeRenzis, *The charged spin-3/2 Jordan-block obstruction off the Pauli slice: exact points, whole curves and an open parameter set* (2026). rxiVerse 2612.0001. Certificates: doi:10.5281/zenodo.24703483.
+ - **[AR20]** F. Abalos, O. Reula, *On necessary and sufficient conditions for strong hyperbolicity in systems with constraints*, Class. Quantum Grav. 37 (2020) 185012. doi:10.1088/1361-6382/ab954c. arXiv:1811.05558.
+@@ -620,7 +531,7 @@
+ 
+ Every row was checked against its source files by a short, disclosed, deterministic script (GEN43_P3_WITNESS_CHECK_V1_2_2026-12-10_2010.py, version 1.2; Python standard library only). It reads existing files only, searches for nothing and classifies nothing; its only arithmetic is exact (the sign of each displayed quadratic at the ends of its interval, and the root of each recorded linear factor). It also confirms the transcription: the label and data cells of the three witness rows (witness 1, witness 2 and the m_Q = 2 node) are rendered from the script's values and must appear verbatim in the accepted text, draft v0.7. It checks the other rows separately against their source files (the result.json summary, route N of witness 2 and the G4-d record), and it pins the five digests shown above. Result: 55 checks and 60 self-test items, all passed; reference report digest `ebb68e296096cc290602321c2b0361a54024ba7c2ae4f854353d62822cde8d67`, reproduced byte for byte on the owner's Windows PC. Review was by AI only (four ChatGPT rounds; the first on a calibration copy with three planted defects, all found).
+ 
+-[Draft note: the release location of the script and its report will be added at release.]
++The script and its report are in the same release, folder `P3_paper/witness_check/`.
+ 
+ ## Appendix B. Higher-multiplicity examples
+ 
+@@ -744,4 +655,4 @@
+ | Witness check | GEN43_P3_WITNESS_CHECK_RESULTS_RECORD_2026-12-10_2030.md | `05bf4fd4a3a6f007894263f077d5d86baec5bf59817339fd51ebde32a3a5df41` |
+ | Witness check | GEN43_P3_WITNESS_CHECK_ACCEPTANCE_2026-12-10_2040.md | `adbb8ebe3fe48d620d6d951152da5249d921bcd8a9c213ebab0a278b4dcc91b5` |
+ 
+-[Draft note: the release will list every record of the release package, with its digest, at the release location.]
++Every release payload file (every file in `P3_paper/` except the two manifests `SHA256SUMS` and `DIGESTS.txt`) is listed with its digest in `P3_paper/DIGESTS.txt`.

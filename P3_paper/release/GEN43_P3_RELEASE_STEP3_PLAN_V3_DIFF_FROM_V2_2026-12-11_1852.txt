@@ -1,0 +1,62 @@
+--- ../handoff16/GEN43_P3_RELEASE_STEP3_PLAN_V2_2026-12-11_1850.md	2026-12-11 18:46:53.830568081 -0600
++++ GEN43_P3_RELEASE_STEP3_PLAN_V3_2026-12-11_1852.md	2026-12-11 18:49:08.654829880 -0600
+@@ -1,7 +1,14 @@
+-# GEN43 Paper 3, release step 3: release location and package plan (v2)
++# GEN43 Paper 3, release step 3: release location and package plan (v3)
+ 
+-- **Written:** 2026-12-11, 18:45 CT (v1); v2 18:50 CT, by Claude (builder). For ChatGPT review, then the owner's
+-  decision.
++- **Written:** 2026-12-11, 18:45 CT (v1); v2 18:50 CT; v3 18:52 CT, by Claude (builder). For ChatGPT review, then
++  the owner's decision.
++- **Changes from v2** (ChatGPT step-3 R2, ACCEPT WITH CHANGES, one required change):
++  1. Check 6 now names where each paper file comes from: the v0.7 acceptance record
++     (GEN43_P3_PAPER3_TEXT_ACCEPTANCE_2026-12-10_1854.md) is already in the reviewed inventory and goes in `paper/`.
++  2. **Builder error found while making change 1, disclosed:** inventory v1 left out the 25 paper drafts, diffs and
++     paper review prompts and replies that §3 assigns to `paper/` and `paper/history/` (including the accepted text
++     v0.7). Inventory v2 (GEN43_P3_RELEASE_STEP3_INVENTORY_V2_2026-12-11_1852.txt) adds them: 342 files,
++     203,244,430 bytes; personal-path scan of the 25 clean. §3 and check 6 now match inventory v2.
+ - **Changes from v1** (ChatGPT step-3 R1, ACCEPT WITH CHANGES, GEN43_P3_RELEASE_STEP3_REVIEW_R1_CHATGPT_2026-12-11_1846.md):
+   1. Manifest scope defined, non-circular (§3a): the two manifests in `P3_paper/` cover every payload file and not
+      themselves or each other; the repository's root `SHA256SUMS.txt` covers them one way.
+@@ -42,8 +49,8 @@
+ 
+ | Subfolder | Contents | Files now |
+ |---|---|---|
+-| `paper/` | the release copy (Markdown, then PDF; made in step 4); the accepted text v0.7 and its acceptance record | from step 4 |
+-| `paper/history/` | drafts v0.1–v0.9, their diffs, every paper review prompt and ChatGPT reply, the bibliography check (Perplexity) | about 30 |
++| `paper/` | the release copy (Markdown, then PDF; made in step 4); the accepted text v0.7 (GEN43_P3_PAPER3_DRAFT_V0_7_2026-12-10_1855.md) and its acceptance record (GEN43_P3_PAPER3_TEXT_ACCEPTANCE_2026-12-10_1854.md) | 2 + step 4 |
++| `paper/history/` | drafts v0.1–v0.6, v0.8, v0.9, their diffs, every paper review prompt and ChatGPT reply, the bibliography check (Perplexity) and its prompt | 26 |
+ | `plan/` | Plan v5.2 | 1 |
+ | `stage_R/`, `stage_0/`, `stage_1/`, `stage_2/`, `stage_34/` | every pre-registration version, amendment, results record, closure, runner zip, output zip, diagnostics zip, owner run record, review prompt and AI reply; the A1 v4 missing-record note goes in `stage_34/` | 30, 33, 129, 27, 52 |
+ | `writeup/` | write-up outline versions, the owner's approval, review prompts and replies | 10 |
+@@ -53,7 +60,7 @@
+ | `P3_paper/SHA256SUMS` | raw SHA-256 of every payload file (§3a) | new |
+ | `P3_paper/DIGESTS.txt` | gen43-canon-text/1 (or gen43-canon/1 for JSON) digest of every payload file (§3a), printed by the step-2 tool; this is the list that Appendix E's draft note promises | new |
+ 
+-Current count without the paper and the step-3 files: 317 files, 202.7 MB. Largest files: Stage 3/4 run-1 and
++Current count (inventory v2), without the step-3 and step-4 files: 342 files, 203.2 MB. Largest files: Stage 3/4 run-1 and
+ run-2 outputs, 49.1 MB each (under GitHub's 50 MB warning size and 100 MB limit). The repository is about 24 MB
+ now; it will be about 230 MB after this release.
+ 
+@@ -77,7 +84,7 @@
+ - Calibration copies (18 in these groups) and their runs: they contain planted errors.
+ - Every answer key (`06_StageB/PRIVATE`).
+ - BHMAP's own files (sorter, launcher, data files, logs, AI instructions, resume briefs, handoff manifests).
+-- Anything with a personal path. A scan of all 317 candidate files, including the text files inside every zip, found
++- Anything with a personal path. A scan of all 342 candidate files (inventory v2), including the text files inside every zip, found
+   none; it is repeated on the final package.
+ 
+ ## 5. The three release-location draft notes (resolved in step 4, wording here for review)
+@@ -104,8 +111,10 @@
+ 4. No file name contains CALIBRATION, ANSWER_KEY or PRIVATE; personal-path scan clean, including the text files
+    inside every zip.
+ 5. No existing file outside the four named in §1 changes (`git status` shows only those as modified).
+-6. The payload equals the reviewed inventory (by SHA-256) plus only the named new files (README, the release copy and
+-   PDF, the accepted text v0.7, the step-3 and step-4 records), each in the subfolder that §3 gives it.
++6. The payload equals the 342 files of inventory v2 (by SHA-256), each exactly once, plus only these new files:
++   `P3_paper/README.md`, the release copy and its PDF (`paper/`), and the step-3 and step-4 records (`release/`).
++   Each file is in the subfolder that §3 gives it; in particular the accepted text v0.7 and its acceptance record
++   (both in inventory v2) are each present exactly once, in `paper/`.
+ 7. ChatGPT reviews the package before the push; Sam pushes and makes the GitHub release.
+ 
+ ## 7. Order from here

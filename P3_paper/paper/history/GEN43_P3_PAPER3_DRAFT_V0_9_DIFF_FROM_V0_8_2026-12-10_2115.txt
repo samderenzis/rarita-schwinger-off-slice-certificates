@@ -1,0 +1,26 @@
+2c2
+< GEN43 Paper 3, draft v0.8 (Markdown). Drafted by Claude under write-up outline v3
+---
+> GEN43 Paper 3, draft v0.9 (Markdown). Drafted by Claude under write-up outline v3
+4c4,10
+< Status: EIGHTH DRAFT. The text of v0.7 was accepted by the owner (2026-12-10 18:54 CT); v0.8 is release step 2. Not for release.
+---
+> Status: NINTH DRAFT. The text of v0.7 was accepted by the owner (2026-12-10 18:54 CT); v0.8 and v0.9 are release step 2. Not for release.
+> Changes from v0.8 (ChatGPT step-2 review R1, 2026-12-10: ACCEPT WITH CHANGES, two wording corrections; digests, scope and
+> the digest tool CORRECT; the four out-of-scope hashes to stay unchanged):
+>  x. Appendix A: the transcription statement narrowed to the three witness label and data cells that the script renders
+>     (witness 1, witness 2, the m_Q = 2 node); the other source checks described separately.
+>  y. Appendix E: the opening sentence no longer says that every record is in the archive (A1 v4 is not).
+>  Nothing else changed.
+84c90
+< Draft v0.8, December 2026
+---
+> Draft v0.9, December 2026
+615c621
+< Every row was checked against its source files by a short, disclosed, deterministic script (GEN43_P3_WITNESS_CHECK_V1_2_2026-12-10_2010.py, version 1.2; Python standard library only). It reads existing files only, searches for nothing and classifies nothing; its only arithmetic is exact (the sign of each displayed quadratic at the ends of its interval, and the root of each recorded linear factor). It also confirms the transcription: each row above is rendered from the script's values and must appear verbatim in the accepted text, draft v0.7. Result: 55 checks and 60 self-test items, all passed; reference report digest `ebb68e296096cc290602321c2b0361a54024ba7c2ae4f854353d62822cde8d67`, reproduced byte for byte on the owner's Windows PC. The script pins the five digests shown above. Review was by AI only (four ChatGPT rounds; the first on a calibration copy with three planted defects, all found).
+---
+> Every row was checked against its source files by a short, disclosed, deterministic script (GEN43_P3_WITNESS_CHECK_V1_2_2026-12-10_2010.py, version 1.2; Python standard library only). It reads existing files only, searches for nothing and classifies nothing; its only arithmetic is exact (the sign of each displayed quadratic at the ends of its interval, and the root of each recorded linear factor). It also confirms the transcription: the label and data cells of the three witness rows (witness 1, witness 2 and the m_Q = 2 node) are rendered from the script's values and must appear verbatim in the accepted text, draft v0.7. It checks the other rows separately against their source files (the result.json summary, route N of witness 2 and the G4-d record), and it pins the five digests shown above. Result: 55 checks and 60 self-test items, all passed; reference report digest `ebb68e296096cc290602321c2b0361a54024ba7c2ae4f854353d62822cde8d67`, reproduced byte for byte on the owner's Windows PC. Review was by AI only (four ChatGPT rounds; the first on a calibration copy with three planted defects, all found).
+714c720
+< All records are in the project archive (BHMAP, folder 12_Paper3 unless noted). Review of every record was by AI only.
+---
+> The records listed are in the project archive (BHMAP, folder 12_Paper3), except Amendment A1 v4: that file is not in the archive, and its absence is documented in the note cited in its row. Review of every record was by AI only.

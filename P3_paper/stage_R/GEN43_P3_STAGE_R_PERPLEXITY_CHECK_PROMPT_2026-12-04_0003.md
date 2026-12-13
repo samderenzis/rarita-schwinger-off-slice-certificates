@@ -1,0 +1,11 @@
+Literature check for the GEN43 Stage R results record (attached: GEN43_P3_STAGE_R_RESULTS_RECORD_2026-12-04_0003.md (version 3), sections 3.0–3.1 and 4). The literature was read through a fetch tool that summarises full texts by theorem number, so every cited number needs checking against the full text.
+
+For each item, open the full text and say CORRECT / WRONG (give the right number or wording) / CANNOT CHECK:
+1. Abalos–Reula 2020 (arXiv:1811.05558): §II "we set any lower order term to zero"; Def. 2 (strong hyperbolicity, four equivalent forms); Theorem 1 (angle criterion, proof in App. A); Lemma 2 (§III C: diagonalising degree-0 reduction ⇔ all Kronecker Jordan blocks size 1 ⇔ singular values O(ε⁰) or O(ε¹)); Theorem 2 (hyperbolizer ⇔ hyperbolicity + uniform angle condition, eq. 10); §IV.B.1 ADM: J₂(0) block for b = 0, no hyperbolizer; reductions may be k-dependent, pseudo-differential of degree 0.
+2. Abalos 2022 (arXiv:2111.06295): §4 drops lower-order terms because strong hyperbolicity "is not affected by them"; Theorem 8 (§3, subsidiary system under identities (25)–(26)); Theorem 11 (§4); Theorem 12 (§5).
+3. Abalos–Reula–Hilditch (arXiv:2410.18286): no numbered theorems; Condition 1 (generalised Kreiss: singular values grow linearly away from finitely many real roots) is needed for the §3/§4.1 construction; no obstruction result; no intertwining map; complete proof deferred.
+4. Métivier 2014 (arXiv:1310.4760 / doi:10.5802/jep.3): Lemma 1.1 and Prop. 1.3 (L² estimate ⇒ symbolic estimate and bounded microlocal symmetrizer; recovers Ivrii–Petkov); Prop. 5.1 (equivalent forms); Thm 1.5 (Lipschitz symmetrizer sufficient); Prop. 3.7–3.8 (bounded symmetrizer not sufficient); Def. 4.1 / Prop. 4.2 (strong hyperbolicity defined for L + B for every B).
+5. Abalos 2019 (arXiv:1707.05011): Theorem 1 (square case iff); Theorem 2 (rectangular: necessary only); Theorem 5 (singular value of order ε^l ⇔ l-Jordan block); Theorem 6 (then every reduction fails: no hyperbolizer); Theorem 7 (kernel-basis test).
+6. Is there any published result (not in the list above) stating a constrained, variable-coefficient L² necessity lemma like paper 1's Theorem 4.4 (resolvent bound only on the constraint kernel, no invariance assumed)? Give it if you find one.
+
+Overall: OK / CORRECTIONS NEEDED.

@@ -1,0 +1,178 @@
+gen43-p3-witness-check 1.1-rc1 (2026-12-10)
+Checks Paper 3 draft v0.7, Appendix A, against its source files.
+
+PASS  PAPER-sha          draft v0.7 SHA-256 (CRLF read as LF) is the accepted text's
+      found: 8055446a96269b377e3381f85c4a2b91ffed86f0ccf43721244a1aadd8c9d5b4
+PASS  PAPER-W1           Appendix A contains the exact row text that DISPLAYED[W1] transcribes
+      found: found
+PASS  PAPER-W2           Appendix A contains the exact row text that DISPLAYED[W2] transcribes
+      found: found
+PASS  PAPER-NODE         Appendix A contains the exact row text that DISPLAYED[NODE] transcribes
+      found: found
+PASS  PAPER-shas         Appendix A shows the four SHA-256 values that DISPLAYED transcribes
+      found: 4 of 4 found
+PASS  W1-w               w = mu^2 = 823/47648 (l5.w, result.w_expected, result.w_readback, result.mu)
+      found: ["823/47648", "823/47648", "823/47648", "sqrt(823/47648)"]
+PASS  W1-row             exactly one l5.rational_candidates entry with tau = 0 and interval [-2, -1]
+      found: 1 found
+PASS  W1-poly            its polynomial p = ["600/1489", "3/2", "1"] (ascending)
+      found: ["600/1489", "3/2", "1"]
+PASS  W1-mQ              m_Q = 1
+      found: 1
+PASS  W1-ranks           ranks = [12, 8, 7, 7]
+      found: [12, 8, 7, 7]
+PASS  W1-type            type = L3 = J2+3J1, valid, c_zero false
+      found: {"L3": "J2+3J1", "c_zero": false, "type": "J2+3J1", "valid": true}
+PASS  W1-root            p(a) * p(b) < 0 strictly: exactly one root of the displayed quadratic inside (a, b)
+      found: p(a)=2089/1489, p(b)=-289/2978
+PASS  W1-summary         result.rational_candidate_points at tau = 0 equals l5 row for row (4 rows, the witness among them); label EXACT-GEN; status COMPLETE
+      found: l5 rows 4, result rows 4; label=EXACT-GEN; status=COMPLETE
+PASS  W1-G4d             second source: Stage 3/4 run-2 G4-d record for S1_wit has the same entry (route N ranks and type)
+      found: {"n": 1, "ok": true, "ranks_N": [12, 8, 7, 7], "type_N": "J2+3J1"}
+PASS  W1-b2              context: G4-d record states point S1_wit, b2 = 1/3, m2 = 823/142944, w = 823/47648
+      found: {"b2": "1/3", "m2": "823/142944", "point": "S1_wit", "w": "823/47648"}
+PASS  W2-E2-line         line 1, route E2, not a mutant
+      found: {"line": 1, "mut": null, "route": "E2"}
+PASS  W2-E2-poly         theta minimal polynomial = ["-1778", "4467", "2978"] (ascending), irreducible over Q
+      found: [["-1778", "4467", "2978"], true]
+PASS  W2-E2-interval     isolating interval = [-59865/32768, -14965/8192]
+      found: [["-59865/32768", "-14965/8192"], true]
+PASS  W2-E2-ranks        generic ranks begin [12, 8, 7, 7]; generic type J2+3J1; m_gen = 1
+      found: {"m_gen": 1, "ranks": [12, 8, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7], "type": "J2+3J1"}
+PASS  W2-E2-E            E = {-1, 1} exactly (exact roots, not admissible, embedding confirmed, Smith = direct), so E intersect (-1, 1) is empty; no extraneous norm roots
+      found: {"extraneous": [], "inside": [], "records_ok": true, "roots": ["1", "-1"]}
+PASS  W2-E2-endpoints    endpoint records for tau = -1 and 1 present, Smith = direct (chart edge; no classification claimed)
+      found: ["-1", "1"]
+PASS  W2-N-line          line 1, route N, not a mutant
+      found: {"line": 1, "mut": null, "route": "N"}
+PASS  W2-N-poly          theta minimal polynomial = ["-1778", "4467", "2978"] (ascending), irreducible over Q
+      found: [["-1778", "4467", "2978"], true]
+PASS  W2-N-interval      isolating interval = [-59865/32768, -14965/8192]
+      found: [["-59865/32768", "-14965/8192"], true]
+PASS  W2-N-ranks         generic ranks begin [12, 8, 7, 7]; generic type J2+3J1; m_gen = 1
+      found: {"m_gen": 1, "ranks": [12, 8, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7], "type": "J2+3J1"}
+PASS  W2-N-E             E = {-1, 1} exactly (exact roots, not admissible, embedding confirmed, Smith = direct), so E intersect (-1, 1) is empty; no extraneous norm roots
+      found: {"extraneous": [], "inside": [], "records_ok": true, "roots": ["1", "-1"]}
+PASS  W2-N-endpoints     endpoint records for tau = -1 and 1 present, Smith = direct (chart edge; no classification claimed)
+      found: ["-1", "1"]
+PASS  W2-agree           routes E2 and N agree on each of: field, generic_rank_sequence, generic_type, m_gen, E, endpoints, d0_on_line
+      found: all agree
+PASS  W2-root            p(a) * p(b) < 0 strictly: exactly one root of the displayed quadratic inside (a, b)
+      found: p(a)=389464769/536870912, p(b)=-8496951/33554432
+PASS  W2-lines           lines.json line k = 1 has the same polynomial and interval
+      found: [["-1778", "4467", "2978"], "-59865/32768", "-14965/8192"]
+PASS  W2-b2              context: route_E2.json and route_N.json state b2 = 1, m2 = 823/142944, w = 823/47648
+      found: [{"b2": "1", "m2": "823/142944", "pip": "1/2", "w": "823/47648"}, {"b2": "1", "m2": "823/142944", "pip": "1/2", "w": "823/47648"}]
+PASS  NODE-count         result.mQ_ge2 has exactly 2 rational tau* entries
+      found: 2
+PASS  NODE-1/10-factor   result.mQ_ge2 entry with linear factor whose root is tau = 1/10: SETTLED, one real point
+      found: {"factor": ["-1", "10"], "index": 0, "real_points": 1, "status": "SETTLED"}
+PASS  NODE-1/10-point    its point: theta = 0 exactly, m_Q = 2, ranks [12, 8, 6, 6], 2J2+2J1 (= L3b), d0 != 0, on the slice
+      found: {"L3b": "2J2+2J1", "interval": ["0", "0"], "m_Q": 2, "p": ["0", "1"], "ranks": [12, 8, 6, 6], "type": "2J2+2J1"}
+PASS  NODE-1/10-l5       l5.rational_candidates has the same point (tau = 1/10, theta = 0)
+      found: {"n": 1, "ranks": [12, 8, 6, 6], "type": "2J2+2J1"}
+PASS  NODE-1/10-G4d      second source: G4-d entry at tau = 1/10, theta = 0: route N ranks and type, and exactly the checks d0_of_x_nonzero, g_of_x_is_0, p_linear, p_of_x_is_0, all true
+      found: {"exact_root_checks": {"d0_of_x_nonzero": true, "g_of_x_is_0": true, "p_linear": true, "p_of_x_is_0": true}, "index": 8, "ok": true, "ranks_N": [12, 8, 6, 6], "type_N": "2J2+2J1"}
+PASS  NODE--1/10-factor  result.mQ_ge2 entry with linear factor whose root is tau = -1/10: SETTLED, one real point
+      found: {"factor": ["1", "10"], "index": 1, "real_points": 1, "status": "SETTLED"}
+PASS  NODE--1/10-point   its point: theta = 0 exactly, m_Q = 2, ranks [12, 8, 6, 6], 2J2+2J1 (= L3b), d0 != 0, on the slice
+      found: {"L3b": "2J2+2J1", "interval": ["0", "0"], "m_Q": 2, "p": ["0", "1"], "ranks": [12, 8, 6, 6], "type": "2J2+2J1"}
+PASS  NODE--1/10-l5      l5.rational_candidates has the same point (tau = -1/10, theta = 0)
+      found: {"n": 1, "ranks": [12, 8, 6, 6], "type": "2J2+2J1"}
+PASS  NODE--1/10-G4d     second source: G4-d entry at tau = -1/10, theta = 0: route N ranks and type, and exactly the checks d0_of_x_nonzero, g_of_x_is_0, p_linear, p_of_x_is_0, all true
+      found: {"exact_root_checks": {"d0_of_x_nonzero": true, "g_of_x_is_0": true, "p_linear": true, "p_of_x_is_0": true}, "index": 1, "ok": true, "ranks_N": [12, 8, 6, 6], "type_N": "2J2+2J1"}
+PASS  G4d-pass           G4-d record for S1_wit: pass, no fails, entry count consistent
+      found: {"fails": [], "n_entries": 10, "pass": true}
+PASS  SHA-l5             SHA-256 of P3_phase1/S1_sweep/reference_outputs/jobs/wit/l5.json equals the displayed value (bytes as read, or with CRLF read as LF)
+      found: 45cbbeb641fb274cedba21ad6b0e62be0d45912c71d55af9b2655e3a76a6631e
+PASS  SHA-result         SHA-256 of P3_phase1/S1_sweep/reference_outputs/jobs/wit/result.json equals the displayed value (bytes as read, or with CRLF read as LF)
+      found: 77264bdb25c874c0dc36ea5c735fd2147d7219a1fa66a4101facd0d9de274c54
+PASS  SHA-E2             SHA-256 of line_E2_1.json equals the displayed value (bytes as read, or with CRLF read as LF)
+      found: 250bc87034e6582e4dedf11af5d0c6c894196d8bb42c3102e23805cd9ca236e1
+PASS  SHA-N              SHA-256 of line_N_1.json equals the displayed value (bytes as read, or with CRLF read as LF)
+      found: cb047a49f8772172febd9392cb45c1a9dafbeeb88eac2c256faff1f866eb72b7
+PASS  SUMS-l5            certificates repo P3_phase1/SHA256SUMS lists the displayed value for S1_sweep/reference_outputs/jobs/wit/l5.json
+      found: "45cbbeb641fb274cedba21ad6b0e62be0d45912c71d55af9b2655e3a76a6631e"
+PASS  SUMS-result        certificates repo P3_phase1/SHA256SUMS lists the displayed value for S1_sweep/reference_outputs/jobs/wit/result.json
+      found: "77264bdb25c874c0dc36ea5c735fd2147d7219a1fa66a4101facd0d9de274c54"
+PASS  SUMS-E2            Stage 2 manifest_output.json lists the displayed value for line_E2_1.json
+      found: "250bc87034e6582e4dedf11af5d0c6c894196d8bb42c3102e23805cd9ca236e1"
+PASS  SUMS-N             Stage 2 manifest_output.json lists the displayed value for line_N_1.json
+      found: "cb047a49f8772172febd9392cb45c1a9dafbeeb88eac2c256faff1f866eb72b7"
+PASS  SUMS-g4d           run-2 manifest_output.json lists this file's SHA-256 for g4d/g4d_S1_wit.json
+      found: "3b48bb444882cd5591643f09149453feec119e123c524c389d2f70692d84ba40"
+PASS  CANON-l5           gen43-canon/1 digest of P3_phase1/S1_sweep/reference_outputs/jobs/wit/l5.json equals the pinned value
+      found: 1325943e8931468d133449d85fb25e22b7c4a15f29eecaa4c969d4a6a694097a
+PASS  CANON-result       gen43-canon/1 digest of P3_phase1/S1_sweep/reference_outputs/jobs/wit/result.json equals the pinned value
+      found: 30dcedbb6fd8a2052bdf2f063509016aaf6366d1f289d463d99c29e4643431ef
+PASS  CANON-E2           gen43-canon/1 digest of line_E2_1.json equals the pinned value
+      found: 4983853c6227833ba1476f8121a434c7f9ece0195c755d07432d5ed2412738d6
+PASS  CANON-N            gen43-canon/1 digest of line_N_1.json equals the pinned value
+      found: 7350cdbcf4757b4f7245387b5a78499f2978466a81698ea08f2c5bfa969c09d6
+PASS  CANON-g4d          gen43-canon/1 digest of g4d/g4d_S1_wit.json equals the pinned value
+      found: 2f229aa0998639828aba25430eda2f970cf991e191f499de8e13618cb518f783
+
+Canonical-content digests (gen43-canon/1) of the cited source files:
+1325943e8931468d133449d85fb25e22b7c4a15f29eecaa4c969d4a6a694097a  P3_phase1/S1_sweep/reference_outputs/jobs/wit/l5.json
+30dcedbb6fd8a2052bdf2f063509016aaf6366d1f289d463d99c29e4643431ef  P3_phase1/S1_sweep/reference_outputs/jobs/wit/result.json
+4983853c6227833ba1476f8121a434c7f9ece0195c755d07432d5ed2412738d6  line_E2_1.json
+7350cdbcf4757b4f7245387b5a78499f2978466a81698ea08f2c5bfa969c09d6  line_N_1.json
+2f229aa0998639828aba25430eda2f970cf991e191f499de8e13618cb518f783  g4d/g4d_S1_wit.json
+
+Self-test (gen43-canon/1 invariance and sensitivity; strict root test; planted errors must be detected by the named check):
+PASS  CANON-l5 same under CRLF
+PASS  CANON-l5 same under indent
+PASS  CANON-l5 same under key order
+PASS  CANON-l5 same under BOM
+PASS  CANON-l5 changes when content changes
+PASS  CANON-result same under CRLF
+PASS  CANON-result same under indent
+PASS  CANON-result same under key order
+PASS  CANON-result same under BOM
+PASS  CANON-result changes when content changes
+PASS  CANON-E2 same under CRLF
+PASS  CANON-E2 same under indent
+PASS  CANON-E2 same under key order
+PASS  CANON-E2 same under BOM
+PASS  CANON-E2 changes when content changes
+PASS  CANON-N same under CRLF
+PASS  CANON-N same under indent
+PASS  CANON-N same under key order
+PASS  CANON-N same under BOM
+PASS  CANON-N changes when content changes
+PASS  CANON-g4d same under CRLF
+PASS  CANON-g4d same under indent
+PASS  CANON-g4d same under key order
+PASS  CANON-g4d same under BOM
+PASS  CANON-g4d changes when content changes
+PASS  ROOT end-point root x(x - 1) on [0, 1] rejected
+PASS  ROOT reversed interval rejected
+PASS  M1 displayed W1 ranks 12,8,7,6 -> W1-ranks FAILS
+PASS  M2 displayed W1 poly c0 600/1498 -> W1-poly FAILS
+PASS  M3 displayed W1 interval [-1, 0] -> W1-row FAILS
+PASS  M4 displayed W1 w 823/47649 -> W1-w FAILS
+PASS  M5 displayed W2 poly c1 4476 -> W2-E2-poly FAILS
+PASS  M6 displayed W2 interval hi -14966/8192 -> W2-N-interval FAILS
+PASS  M7 displayed W2 coefficients swapped -> W2-N-poly FAILS
+PASS  M8 displayed NODE ranks 12,8,6,5 -> NODE-1/10-point FAILS
+PASS  M9 displayed NODE theta 1/10 -> NODE--1/10-point FAILS
+PASS  M10 displayed W1 SHA one digit -> SHA-l5 FAILS
+PASS  M11 source N: extra E root 1/2 -> W2-N-E FAILS
+PASS  M12 source E2: generic rank 4th entry 6 -> W2-E2-ranks FAILS
+PASS  M13 source E2: generic ranks differ from N after position 4 -> W2-agree FAILS
+PASS  M14 source N: one endpoint record changed -> W2-agree FAILS
+PASS  M15 source E2: d0_on_line changed -> W2-agree FAILS
+PASS  M16 source E2: E emptied -> W2-E2-E FAILS
+PASS  M17 source N: E root -1 marked admissible -> W2-N-E FAILS
+PASS  M18 source g4d: exact-root key replaced (still 4 true values) -> NODE--1/10-G4d FAILS
+PASS  M19 source g4d: node type_N changed -> NODE--1/10-G4d FAILS
+PASS  M20 source result: node ranks 12,8,6,5 -> NODE-1/10-point FAILS
+PASS  M21 source result: tau = 0 summary row duplicated -> W1-summary FAILS
+PASS  M22 source result: tau = 0 summary row type changed -> W1-summary FAILS
+PASS  M23 source l5: content changed (seconds), canonical digest must differ -> CANON-l5 FAILS
+PASS  M24 paper: Appendix A W1 row altered (600/1489 -> 600/1498) -> PAPER-W1 FAILS
+PASS  M25 paper: E2 SHA-256 cell altered -> PAPER-shas FAILS
+PASS  baseline: unmutated inputs pass
+
+Checks: 55; self-test items: 53; result: ALL PASS
+REPORT DIGEST (SHA-256 of the UTF-8 bytes of all lines above, LF endings): ec25000757b99072b50a4dd0d9aef89035a13340e88fd1c17a8ae1f6e916e41c

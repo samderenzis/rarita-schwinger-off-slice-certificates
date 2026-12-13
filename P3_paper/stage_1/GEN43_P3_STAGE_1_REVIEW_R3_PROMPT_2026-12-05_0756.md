@@ -1,0 +1,7 @@
+Round 3 (focused). Attached: GEN43_P3_STAGE_1_PREREGISTRATION_2026-12-05_0756.md (version 3). It applies R14–R17; §12 (v3 entry) lists each change.
+- R14: the production code (ctx_free) defines Q̂ := det(x·d₀ − d₀A₁₁)/d₀³ (an exact division the code checks), which for the 4×4 block equals d₀·det(x − A₁₁). So d₀³ is correct for that Q̂, and B09 reads d₀·det(x − A) = (x² − r²)⁴Q̂. Appendix A now uses this normalisation; in family 4g, g = (θ − ⅓)(θ − τ), whose factor θ − ⅓ is the excluded set d₀ = 0.
+- R15: the similarity is explicit, S = diag(S₀, S₁, S₀) with S₀, S₁ printed (no randomness), and the exact design check was re-run after it: B07, B08 ranks (2, 2), B09 with the production Q̂, Q̂ an even quartic, and every listed Jordan type unchanged.
+- R16: if E2 is NOT TESTABLE, the E1/E2 comparison on the model is a mandatory Stage 0 entry gate; Stage 0 must also re-derive model → d₀A.
+- R17: the driver checks the truth digest against the first logged digest before every run and before issuing any result, and refuses on a mismatch; the log is kept outside the truth folder.
+Also added from your round-2 notes: the T4/T5 condition comparison and T5b's interpolation bound (Sylvester bound c·b + a·e, bound + 1 points plus one consistency point) in the results record; T5a/T5b reported separately; F3 in its own section; a note on θ-degrees.
+Please check these four amendments. Verdict: ACCEPT / ACCEPT WITH CHANGES / REJECT.

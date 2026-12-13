@@ -1,0 +1,3 @@
+Round 4 (final focused check). Attached: GEN43_P3_STAGE_1_PREREGISTRATION_2026-12-05_0759.md (version 4). Only R18 changed (§12, v4 entry; Appendix A, new bullet "Left null vector and coupling row (R18)").
+You were right: after the similarity, ℓ′ = ℓS₁⁻¹ = (1, −1, 0, 0) and the row ℓ′A′₁₀ = (p, −p, p, −p). Appendix A now gives both the pre- and post-similarity values. With the transformed r-eigenvectors K′₀ = K′₂ = S₀[e₀ e₁], u′ = ℓ′[A′₁₀K′₀ | A′₁₂K′₂] = (p, 0, 0, 0). u = 0 ⇔ p = 0 in every basis, confirmed exactly by the basis-free test the L5 conditions use (rank[A′₀₀ − r; ℓ′A′₁₀] = 2 at p = 0, 3 at p ≠ 0). For 4e, ℓ₂′ = (0, 0, 2, −1) and the coupling keeps rank 2. The L3/L3b classifications are unchanged.
+Verdict: ACCEPT / ACCEPT WITH CHANGES / REJECT.

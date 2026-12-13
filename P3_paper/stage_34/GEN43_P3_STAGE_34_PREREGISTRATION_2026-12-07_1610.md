@@ -1,0 +1,374 @@
+# GEN43 Paper 3, plan v5.2, Stage 3/4 (the −r branch and the semisimple search): pre-registration, version 3
+
+- **Recorded:** v1 2026-12-07, about 15:15 CT; v2 about 16:00 CT; **v3 about 16:10 CT**, by Claude (builder).
+  - v3 applies ChatGPT round 2 (ACCEPT WITH CHANGES, R9 only; GEN43_P3_STAGE_34_REVIEW_R2_CHATGPT_2026-12-07_1552.md).
+  - §12 maps the change. v1 and v2 are kept unedited.
+  - v2 applies ChatGPT round 1 (ACCEPT WITH CHANGES, R1–R8; GEN43_P3_STAGE_34_REVIEW_R1_CHATGPT_2026-12-07_1545.md).
+  - §11 maps each change. R5 is answered with a correction to the reviewer's premise.
+  - v1 is kept unedited.
+- **Status:** NOT AUTHORISED. Nothing here may run until ChatGPT gives an ACCEPT and the owner gives the go-ahead.
+  Approval of this text is not authorisation to execute.
+- **Plan:** Paper 3 plan v5.2 (GEN43_P3_PLAN_V5_2_2026-12-03_0757.md). The minimum Paper 3 path is
+  R → 1 → 0 → 2 → **3/4**:
+  - Stage R closed 2026-12-05;
+  - Stage 1 closed 2026-12-06;
+  - Stage 0 closed 2026-12-07 with AGREE;
+  - Stage 2 closed 2026-12-07 with CLASSIFIED (GEN43_P3_STAGE_2_CLOSURE_2026-12-07_1505.md).
+- **Review:** AI only. No human expert has reviewed this work.
+- **Frozen files are not edited.** This covers:
+  - runner_1.0.0;
+  - the Stage 0, Stage 1 and Stage 2 runners;
+  - the Phase 2.1 bundle;
+  - `gen43_trackb`;
+  - `bhmap_defs.py`;
+  - all certificates.
+
+  Stage 3/4 adds new files only.
+- **Frozen point set (D-R-1):** 46 points.
+  - 45 are COMPLETE for +r: the 37 S1 couplings (including the witness) and 8 S2 points.
+  - The 46th is b₂ = 1.
+  - No new points.
+
+## 0. Question and deliverable
+
+**Plan v5.2, Stage 3/4.** Using the R0 outcome, decide two things:
+- the −r branch at every frozen point;
+- the semisimple search on both branches.
+
+The search reports, per point and branch, one of four outcomes:
+
+| Outcome | Meaning |
+|---|---|
+| **u-ZERO** | a certified simple crossing with u = 0, i.e. a semisimple (5J₁) simple crossing |
+| **u-NONZERO** | certified u ≠ 0 at every simple crossing on the whole admissible set, i.e. every simple crossing is J₂⊕3J₁ |
+| **NO SIMPLE CROSSINGS** | no admissible simple crossing |
+| **INCONCLUSIVE** | with the reason |
+
+- u is the L3 coupling row, defined in the Jordan-structure note GEN43_P3_INTERPRETIVE_CLARIFICATION_JORDAN_STRUCTURE.
+  At a simple crossing (m_Q = 1), with H1–H4: u ≠ 0 ⟺ J₂⊕3J₁, and u = 0 ⟺ 5J₁.
+- The admissible set is d₀ ≠ 0, |τ| < 1, on the real crossing set.
+- **EXACT-GEN is used only with two distinct exact methods and verified certificates. No interpolation.**
+
+**Deliverable:** a 46 × 2 table (point × branch). Each entry has a traceability column with:
+- the outcome;
+- the method, one of **DIRECT**, **REUSED** (+r records), **R0** (Stage R) or **R0-C**;
+- the exact source files with their SHA-256;
+- the domain.
+
+A coverage summary is added on top of the table. Every row states that the chart edge τ = ±1 is excluded.
+
+**Scope of the claims (the covector coverage).**
+- All sources and all steps use the ray chart ξ′(τ) = (2τ, 0, 1 − τ², 0), with r = 1 + τ², on the admissible domain
+  d₀ ≠ 0, |τ| < 1.
+- The chart covers the half-plane ξ₃ > 0 of the (ξ₁, ξ₃) plane.
+- The opposite half-plane is covered by D1 (linearity), which holds at every point by (c) of §2. The type of ∓r at −ξ
+  equals the type of ±r at ξ. So the two branches on the chart determine both branches at −ξ.
+- No claim is made for covectors outside the (ξ₁, ξ₃) plane beyond what the source records state.
+
+## 1. What is reused, and on what basis
+
+| Entries | Source | Basis for reuse |
+|---|---|---|
+| +r at the 37 S1 couplings | S1 L5 records (`S1_sweep/reference_outputs/jobs/k00..k35, wit/l5.json`, status COMPLETE; label EXACT-GEN per the S1 record) | Stage 0 AGREE (the plan's stop rule is not triggered); file SHA-256 checked against Stage 0's frozen-input manifest |
+| +r at the 8 S2 COMPLETE points | S2 records (`S2_mass_and_b2/reference_outputs/jobs/<key>/result.json`: `status` COMPLETE, `label` EXACT-GEN) | same |
+| +r at b₂ = 1 | Stage 2 (CLASSIFIED; J₂⊕3J₁ at every admissible point, so u ≠ 0 by L3) | Stage 2 closure; the run digests |
+| −r at the 41 points with b₂ = 1/3 | Stage R, R0 PROVED: the −r type equals the +r type at every admissible covector ("from +r by R0 (D3)") | the Stage R closure |
+
+- Reused entries are **copied, not recomputed**. They are copied only after a **reuse gate**, run in Step S, passes
+  for each source.
+
+**The reuse gate.** A failed gate makes that entry INCONCLUSIVE, with the reason.
+- **G1, pinning (R4).** Every file of the source job folder is pinned:
+  - S1 and S2: `result.json`, `l5.json` and `gen_audit.json`;
+  - C26: `l5.json`, `l5_evidence.json`, `l5_generation_check.json` and `grid.json`.
+
+  Each file's SHA-256 must equal its line in the frozen repository's `P3_phase1/SHA256SUMS`, and its entry in the
+  Stage 0 frozen-input manifest where it has one. For the Stage 2 sources (+r at b₂ = 1), the Stage 2 run digests and
+  the closure note are pinned.
+- **G2, chart and domain (R3).** The source's recorded chart and domain must be the ray chart and d₀ ≠ 0, |τ| < 1:
+  - the source pre-registration or record states them;
+  - the job's recorded point read-back (`point_readback_ok`, `readback_ok`, or the C26 anchors) is true;
+  - its w matches the frozen point.
+- **G3, an exhaustive simple-crossing search (R7, R9).** u-NONZERO is copied only if the source certifies that the
+  search for u = 0 was exhaustive over the whole admissible curve.
+
+  **Source format.** The S1 records (37 jobs, `k00`–`k35` and `wit`) and the S2 records (8 jobs) use the **same**
+  `result.json` schema. Both were written by `gen43-sweep 1.0.0`. The witness is S1 job `wit`. Its `evidence_digest`
+  equals the SHA-256 of C26's `l5_evidence.json`, and the C26 files are pinned under G1 as its evidence.
+
+  **Every field below must exist and have the stated value.** An absent field, or any other value, fails G3 and makes
+  the entry INCONCLUSIVE. No field is optional, and none is treated as passing when missing.
+
+  | Field | Required value | What it establishes |
+  |---|---|---|
+  | `status` | `"COMPLETE"` | the point verdict |
+  | `label` | `"EXACT-GEN"` | two exact implementations, verified certificates |
+  | `status_L5` | `"COMPLETE"` | the L5 simple-crossing search settled |
+  | `status_generation` | `"PASS"` | independent candidate generation |
+  | `generation_pass` | `true` | same, as a flag |
+  | `generation_leftover_ok` | `true` | no generation leftover |
+  | `generation_G_failures` | empty list | no generation failure |
+  | `l5check_pass` | `true` | the independent L5 checker passed |
+  | `l5check_fails` | empty list | no checker failure |
+  | `l5_candidates_unsettled` | empty list | every candidate settled |
+  | each entry of `candidates` and of `l5_candidates_E1` | a non-empty `settled_by` | how it was settled |
+  | each entry of `rational_candidate_points` with `m_Q` = 1 | `type` = `"J2+3J1"` and `valid` = `true` | no u = 0 at a found simple crossing |
+  | `readback_ok` (and, for S2, `point_readback_ok`) | `true` | the job ran at the frozen point |
+  | `w_readback` = `w_expected` = the frozen w | equal strings | the same |
+
+- **What G3 does not require.** `l5_status_engine` is not required to be COMPLETE: in S2 it can read INCONCLUSIVE when
+  the engine hands candidates to the E1 settlement, as recorded in `l5_candidates_E1`. The record's verdict is
+  `status_L5`, and every handed-over candidate must still carry its `settled_by`.
+- **Pinning.** `gen_audit.json` and `l5.json` (the generation audit and the L5 evidence) are pinned under G1.
+- **Schema check.** While drafting v3, the builder read the keys of all 45 records: the schema is present in every
+  one. Values were not evaluated. Step S checks every field at run time.
+
+  This is the S2 record's definition: "every simple crossing on the whole real crossing curve (d₀ ≠ 0, |τ| < 1) is
+  J₂⊕3J₁", by L5 elimination with two exact implementations (EXACT-GEN). Nothing is inferred from the absence of a
+  candidate alone.
+
+## 2. Step R0-C: the reflection for all b₂ (the separately authorised step Stage R described)
+
+**Idea** (Stage R record §2.5):
+- The half-turns in the (1, 2) and (3, 4) frame planes together send ξ ↦ −ξ.
+- Their spinor factor is proportional to S_π = Γ¹Γ²Γ³Γ⁴.
+- If this composite map is a symmetry of the principal symbol for all b₁ and b₂, then D2 (A(−ξ) is similar to A(ξ))
+  holds at every frozen point.
+- D1 (linearity) then gives D3: the −r type equals the +r type at every admissible covector.
+
+**Maps, fixed now:**
+- Frame reflection R = diag(1, −1, −1, −1, −1) on the indices ρ = 0..4.
+- Spinor map S_π = Γ¹Γ²Γ³Γ⁴, in N's representation.
+- Vector-spinor map Ŝ = (−I₄) ⊗ S_π on the 16 components (the vector index a = 1..4 picks up the sign −1).
+
+**Checks.** All are exact, with b₁, b₂, m, λ̃, q, π′ and ξ₁..ξ₄ all **symbolic and independent**, using route N's
+general symbol (Stage 0's `n_derive.Symbol`, unchanged):
+
+| Id | Identity |
+|---|---|
+| (a) | S_π Γ^A S_π⁻¹ = R^A_A Γ^A for every A, and S_π S^ρ S_π⁻¹ = R^ρ_ρ S^ρ for every ρ. So d₀ = det S⁰ is unchanged |
+| (b) | Ŝ · d₀P(ξ) = d₀P(−ξ) · Ŝ and L(−ξ) · Ŝ = S_π · L(ξ), as identities in symbolic ξ |
+| (c) | d₀P and L are homogeneous of degree 1 in ξ (R0-1 and R0-2 at general b₂; B18 covered only b₂ = 1/3) |
+| (d) | Ŝ and S_π are invertible (exact inverses exhibited) |
+
+**Second route (R2).** E1 is the frozen model `bhmap_defs` (Psym and Lsym, S^ρ and its own Γ = `bhmap_defs.G`), through
+Stage 0's unchanged `gate_g0` code. In **its own representation** it checks **all of (a)–(d)**:
+- S_π^E1 = Γ¹Γ²Γ³Γ⁴ from E1's Γ;
+- Ŝ^E1 = (−I₄) ⊗ S_π^E1. All four vector blocks carry the same S_π, so the vector-block order does not matter.
+
+These checks are exact, with symbolic ξ:
+- at each of the 5 uncovered points (b₂ = 1/5, 1/4, 1/2, 2/3, 1);
+- at one covered point, b₂ = 1/3, as the positive control.
+
+The other parameters take each point's frozen values.
+
+**Derivation if (a)–(d) hold** (the argument of Stage R R0-4a, written out; R2):
+1. By (c), L(−ξ) = −L(ξ), so ker L(−ξ) = ker L(ξ) =: W. Also d₀P(−ξ) = −d₀P(ξ).
+2. By (b) and the invertibility of S_π (d), L(ξ)Ŝw = −L(−ξ)Ŝw = −S_π L(ξ)w = 0 for w ∈ W. So Ŝ maps W into W.
+   Ŝ is invertible, and dim W = 12 (rank L = 4 for every real ξ ≠ 0: B01, B12; L depends only on the Γ's and ξ). So Ŝ
+   maps W onto W.
+3. By (b), P(ξ) preserves W (LP = C₁L, B03). The induced 12 × 12 operators satisfy A(−ξ) = G A(ξ) G⁻¹, where G is the
+   matrix of Ŝ restricted to W in the kernel chart. d₀ is a frame constant and is unchanged (a), so it cancels. This
+   is D2.
+4. By step 1, A(−ξ) = −A(ξ) on the same W (D1). Hence A(ξ) is similar to −A(ξ).
+5. Therefore the rank sequences of (A(ξ) − r)^j and (A(ξ) + r)^j coincide for all j. The Jordan type at −r equals the
+   type at +r at ξ (D3).
+
+**The domain.** D3 compares the two branches at the **same** covector ξ, so at the same τ and the same d₀. The domain
+conditions d₀ ≠ 0 and |τ| < 1 are therefore identical on both sides. The intermediate covector −ξ lies outside the chart
+(ξ₃ < 0). It enters only through steps 2 and 3, which hold for every real ξ ≠ 0, and d₀ is constant there.
+
+**Scope of the two routes.**
+- N checks (a)–(d) symbolically in all parameters. This is the proof.
+- E1 checks (a)–(d) at the 6 values. This is corroboration of every part at the frozen points, not a second
+  general-parameter proof.
+
+**Outcomes:**
+
+| Outcome | Condition | Consequence |
+|---|---|---|
+| **PROVED** | (a)–(d) by N, and E1 confirms (a)–(d) at all 6 values | −r = +r entry by entry at the 5 points (and again at the 41) |
+| **NOT PROVED** | anything else | the 5 points need direct −r classification (Steps D and F) |
+
+## 3. Step D: direct −r classification at b₂ = 1 (always run)
+
+This is a direct check, independent of R0-C, at the one point where the machinery already exists.
+- **Machinery:** Stage 2's line classifier (`line_classify`, `kfield`, unchanged), with the target −r instead of +r:
+  - M_j = (A + r)^j, j = 1..12;
+  - Smith forms by localisation, with the same certificates;
+  - direct elimination at the candidate points;
+  - m_Q⁻ = the multiplicity of x = −r in Q̂.
+  - The **new code** is limited to a sign parameter and the wiring. It is listed in the record with its diff.
+- **Crossing set:** Q̂ is even in x (I6, re-checked here exactly), so Q̂(−r) = Q̂(r) = g. The −r crossing set is
+  therefore the same four lines. L-1's data are reused, and the evenness is re-checked.
+- **Both routes**, E2 and N, on all four lines. Agreement is required as in Stage 2 §6.
+- **Expected if R0-C is PROVED:** exactly the Stage 2 result: m_Q⁻ = 1, generic J₂⊕3J₁, E ∩ (−1, 1) = ∅. A mismatch is
+  a **STOP**.
+- **Boundary τ = ±1:** not classified and not claimed, as in Stage 2 (the charts degenerate there).
+
+## 4. Step F: fallback for the 4 S2 b₂-axis points (only if R0-C is NOT PROVED)
+
+Direct whole-curve −r classification at those points needs the S2 elimination pipeline adapted to −r. Plan v5.2 asks
+for this, but it is a substantial new build.
+
+**Path chosen (R1):** a controlled stopping rule. If R0-C is NOT PROVED:
+- those 4 entries are recorded as INCONCLUSIVE ("−r not classified: R0-C not proved; direct whole-curve −r
+  classification needs its own pre-registration");
+- the stage closes with **PARTLY COMPLETE**.
+
+This path **does not satisfy plan v5.2's minimum finish line** (two-branch coverage at every frozen point), and the
+record must say so. Before Paper 3 may claim complete two-branch coverage, one of two things must happen:
+- the owner explicitly approves the reduced scope;
+- a separately pre-registered direct −r classification of the 4 points closes the gap.
+
+Nothing is adapted silently.
+
+**Context only, never a result:** Stage 0's I8 already compared −r rank sequences by E1, E2 and N at the stored points
+of those 4 points. Those data are quoted, not used.
+
+## 5. Step S: the semisimple-search table
+
+Step S assembles the 46 × 2 table from §1, R0-C, D and F:
+
+| Branch, points | Outcome rule |
+|---|---|
+| +r, the 45 COMPLETE points | u-NONZERO when the source record's simple-crossing status is COMPLETE with no u = 0 candidate (L5); its EXACT-GEN label is quoted. u-ZERO or INCONCLUSIVE, if a record says so, is copied as it is |
+| +r, b₂ = 1 | u-NONZERO from Stage 2 (on the four lines, every admissible point is a simple crossing of type J₂⊕3J₁, two routes, exact) |
+| −r, the 41 points | the +r entry, "by R0 (D3)" |
+| −r, the 4 S2 b₂-axis points | the +r entry "by R0-C" if PROVED; otherwise INCONCLUSIVE (§4) |
+| −r, b₂ = 1 | from Step D (direct), and, if R0-C is PROVED, also "by R0-C"; the two must agree |
+
+- **NO SIMPLE CROSSINGS** is used only if a source record states that no admissible simple crossing exists.
+- **The label EXACT-GEN** is given only where the source certifies two distinct exact methods with verified
+  certificates:
+  - the S1 and S2 records;
+  - Stage 2: two routes, Smith forms and direct elimination, exact;
+  - Step D: the same.
+
+  An entry obtained by reflection carries its source's label plus "via R0 or R0-C (DERIVED)".
+
+## 6. Calibration and mutants (must-detect, fixed now)
+
+| Id | Target | Construction | Must |
+|---|---|---|---|
+| RC-P | R0-C positive control | the checks (a)–(d) specialised to b₂ = 1/3 (the Stage R B14 case) | pass |
+| RC-M1 | R0-C must-fail | d₀P replaced by d₀P + ξ₁ d₀ I₁₆. The added term commutes with Ŝ but is odd in ξ, so the two sides of (b) differ by 2ξ₁d₀Ŝ ≠ 0 | (b) fails |
+| RC-M2 | R0-C must-fail | S_π replaced by Γ¹Γ² (one half-turn only, which does not send ξ to −ξ), with Ŝ = (−I₄) ⊗ Γ¹Γ². **Registered witness, exact:** at ξ = (0, 0, 1, 0), the L-part residual L(−ξ)Ŝ − Γ¹Γ²L(ξ) is non-zero, with 8 non-zero entries, entry (0, 2) = 2. The true S_π gives 0 there. L depends only on the Γ's and ξ, so the witness is parameter-free; it was computed while drafting v2 with Stage 0's N code. No frozen point was used | (b) fails, with this witness reproduced |
+| C1⁻–C7⁻ | Step D calibration | Stage 2's families C1–C7 (Stage 2 pre-registration v4 §5, with the C7 reading of Stage 2 results record v3 D-2-8: entry τ − (θ − 1)/2, θ the root of θ² − 3 in [−2, −1], zero ≈ −1.366 outside, extraneous norm root ≈ +0.366 rejected), with every block at −r instead of r (target −r) and the remainder at −r − k | Stage 2's expected answers, mirrored: C1⁻ {1/3, 5J₁}; C2⁻ {−2/5, J₃⊕3J₁, multiplicity 6}; C3⁻ ∅; C4⁻ {(√3 − 1)/2 with √3 = +1.732, 5J₁}; C5⁻ ∅; C6⁻ ∅ (τ = 1 boundary data, 5J₁); C7⁻ ∅ with one extraneous root rejected |
+| Z-A⁻ | Step D mutant, E2, line 1 | d₀A + (d₀τ/7) I₁₂. The multiplicity of −r in A + τ/7 equals that of −r − τ/7 in A. That value equals −r only at τ = 0. It never equals +r: with **r = 1 + τ²** (the ray chart; not √(1 − τ²)), −r − τ/7 = r means 14τ² + τ + 14 = 0, whose discriminant is 1 − 784 < 0, so there is no real root. It equals ±s at most at isolated τ. So, as polynomials in τ, the multiplicity is ≤ 2, and the generic rank of A_mut + r is ≥ 10 against 8. The generic rank is computed exactly, not assumed | generic rank sequence differs |
+| Z-B⁻ | Step D mutant, N, line 1 | T_N + I. The multiplicity of −r in T_N + I equals that of −r − 1 = −(2 + τ²) in T_N, which is neither ±r for real τ, so it is ≤ 2 and the generic rank is ≥ 10 | generic rank sequence differs |
+
+- RC-M1 and RC-M2 are run with route N only.
+- **Route coverage of the calibration.** C1⁻–C7⁻ test the line classifier with target −r, which is shared code: E2 and
+  N differ only in their input matrices.
+- The route-specific inputs are tested by the mutants: Z-A⁻ on E2 and Z-B⁻ on N.
+- Every sign-sensitive component is recomputed for −r: the shift, the m_Q⁻ polynomial, the Smith certificates and the
+  direct elimination. **No +r certificate is reused in Step D.**
+
+## 7. Agreement, outcomes, stop rules
+
+**Stage outcomes:**
+
+| Outcome | Meaning |
+|---|---|
+| **COMPLETE** | every one of the 92 entries is u-ZERO, u-NONZERO or NO SIMPLE CROSSINGS, each with a source and a method |
+| **PARTLY COMPLETE** | some entries INCONCLUSIVE, each with a reason (for example the Step F fallback) |
+
+**STOP** (halt, investigate, record):
+- a calibration or mutant answered wrongly;
+- RC-P fails;
+- route N and E1 disagree on R0-C at any of the 6 values;
+- Step D disagrees with +r while R0-C is PROVED;
+- E2 and N disagree in Step D;
+- a reused source file's SHA-256 differs from Stage 0's manifest;
+- any change to the environment or input manifest.
+
+**What COMPLETE will mean, and what it does not.** It means a certificate-backed answer, at all 46 frozen points and
+on both branches, to whether a semisimple simple crossing exists on the admissible set. It does **not** cover:
+- types at the chart edge τ = ±1;
+- m_Q ≥ 2 crossings beyond the existing records;
+- new parameter points;
+- the c-family;
+- anything about the PDE;
+- human verification.
+
+## 8. Determinism, budget, records
+
+- **Arithmetic:** exact only (python-flint; SymPy only inside the frozen E1 code). No floating point in any decision.
+- **Budget (R6):** 9 hours of wall-clock time on the reference machine with 2 workers. The registered worst case is:
+
+  | Step | Worst case |
+  |---|---|
+  | R0-C (N) and the controls | 30 min |
+  | E1 at 6 values (15 min each, sequential) | 90 min |
+  | Calibration C1⁻–C7⁻ and the mutants | 30 min |
+  | Step D, 8 jobs × 90 min, 2 at a time | 360 min |
+  | Step S | 10 min |
+  | **Total** | **520 min (8 h 40 min)** |
+
+  The total is within 9 hours. From the Stage 2 timings, the expected total is under 30 minutes.
+- **Timeouts are deterministic.**
+  - A job over its limit is killed and recorded as TIMEOUT.
+  - When the global 9-hour limit expires, every running job is killed and recorded as TIMEOUT.
+  - A TIMEOUT is never a success. For an E1 value it means NOT PROVED for R0-C, so Step F applies. For a Step D job it
+    makes that line and route UNRESOLVED, and the −r entry at b₂ = 1 then rests on R0-C alone, labelled as such, or
+    is INCONCLUSIVE if R0-C is NOT PROVED.
+- **Manifests and logs:** as in Stage 2:
+  - environment and input manifests at start and end;
+  - an output manifest;
+  - a hash-chained run log, with each result file's digest logged when it is written, before any comparison;
+  - canonical reproduction digests (independent of line endings);
+  - the Stage 0 and Stage 2 code, hash-pinned and unchanged.
+- **Files:** new files only, in `P3_phase1/Stage34/`.
+- **Review and closure:**
+  - a results record with the 46 × 2 table and a claims table;
+  - a ChatGPT review (calibration copy first, with the private key in 06_StageB/PRIVATE);
+  - the owner's re-run with matching digests;
+  - the owner's acceptance.
+
+## 9. Not in Stage 3/4
+
+- no new parameter points;
+- no c-family (deferred to Stage 6);
+- no Levi, C^∞ or Gevrey conditions, and no PDE growth;
+- no boundary τ = ±1 types;
+- no re-typing of the existing m_Q ≥ 2 records;
+- no Paper 3 assembly (the witnesses and the coverage table for the paper are a later step);
+- no comparisons (Stage 5).
+
+## 10. Open questions for review
+
+- **Q1.** Plan v5.2 says that if the reflection is proved, the −r results come from +r. Is R0-C, checked symbolically
+  in b₁ and b₂ by N and confirmed by E1 at the 6 values, an adequate proof for the 5 uncovered points?
+- **Q2.** Is the fixed fallback in §4 (INCONCLUSIVE and PARTLY COMPLETE, with a separate pre-registration for direct
+  whole-curve −r) acceptable? Or must the direct −r pipeline be built in this stage regardless?
+- **Q3.** Should Step D still run at b₂ = 1 if R0-C is PROVED? It is proposed as an independent cross-check.
+- **Q4.** Are the calibrations and mutants (RC-P, RC-M1, RC-M2, C1⁻–C7⁻, Z-A⁻, Z-B⁻) sufficient?
+- **Q5.** Is the u-NONZERO reading of the +r records right? The +r records are COMPLETE with no u = 0 candidate.
+
+## 11. Change log v1 → v2 (ChatGPT round 1: ACCEPT WITH CHANGES)
+
+| Change | Where | What changed |
+|---|---|---|
+| R1 | §4 | the fallback path is chosen explicitly: PARTLY COMPLETE does not satisfy the plan's minimum finish line, and an owner-approved scope reduction or a separate direct −r stage is required before any claim of complete two-branch coverage |
+| R2 | §2 | the derivation is written out in steps 1–5; the domain is the same covector on both branches; E1 now checks all of (a)–(d) in its own representation; the scopes of N (proof) and E1 (corroboration) are stated |
+| R3 | §0, §1 | the covector coverage is stated (the ray chart, the half-plane ξ₃ > 0, the opposite half by D1); reuse gate G2 |
+| R4 | §1 | reuse gate G1: every source file is pinned against `P3_phase1/SHA256SUMS` and the Stage 0 manifest |
+| R5 | §6 Z-A⁻ | **premise corrected.** r = 1 + τ² on the ray chart, not √(1 − τ²). The equation −r − τ/7 = r is 14τ² + τ + 14 = 0, with discriminant −783, so there is no real root, and the original statement was right. The algebra is now shown, and it is noted that the generic rank is computed exactly, not assumed |
+| R6 | §8 | the budget is 9 h with a coherent worst case (8 h 40 min); deterministic TIMEOUT rules |
+| R7 | §1 | reuse gate G3: the exact fields and certificates required for u-NONZERO; anything absent makes the entry INCONCLUSIVE |
+| R8 | §6 | an exact RC-M2 witness (computed while drafting v2, parameter-free); the exact C7 reading and mirrored expected answers; the route coverage of the calibration; no +r certificate reused in Step D |
+
+Optional suggestions, adopted:
+- NO SIMPLE CROSSINGS;
+- a traceability column;
+- the method labels DIRECT, REUSED, R0, R0-C;
+- the boundary exclusion on every row;
+- the Stage 2 boundary distinction kept: Step D does not classify τ = ±1.
+
+## 12. Change log v2 → v3 (ChatGPT round 2: ACCEPT WITH CHANGES)
+
+| Change | Where | What changed |
+|---|---|---|
+| R9 | §1, G3 | the field rule is made explicit for the shared S1/S2 `result.json` schema (`gen43-sweep 1.0.0`): every listed field is mandatory with a stated passing value; absent or any other value means INCONCLUSIVE; `l5check_pass` exists in both formats and is mandatory; the role of `l5_status_engine` is explained; the witness's C26 evidence link is stated |
+| Optional suggestions | §2, §5 | the results record will give the exact residual or certificate for each identity; the method labels and the per-row boundary exclusion are kept |

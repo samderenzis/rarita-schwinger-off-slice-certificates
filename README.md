@@ -1,7 +1,7 @@
 # rarita-schwinger-off-slice-certificates
 
 ![Status](https://img.shields.io/badge/status-AI--reviewed_·_not_human--verified-yellow?style=flat-square)
-![Release](https://img.shields.io/badge/release-P3--S2-blue?style=flat-square)
+![Release](https://img.shields.io/badge/release-P3-blue?style=flat-square)
 [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24645483-blue?style=flat-square)](https://doi.org/10.5281/zenodo.24645483)
 
 > **This is AI-collaborative work. It was built by Claude (Anthropic) under the owner's direction, and reviewed by two other AI systems (ChatGPT and Perplexity). No human expert has verified it.** Passing the checks below shows that the stated exact claims are certified by the included verifier. It does not establish anything beyond those claims.
@@ -40,6 +40,7 @@ Status labels:
 | **Paper 3, Phase 1:** on the whole crossing curve (d₀ ≠ 0, \|τ\| < 1) at the witness coupling and at each of 37 sampled couplings μ ∈ [0.100, 0.170], no simple-root crossing is semisimple (all J₂ ⊕ 3J₁); every off-slice m_Q ≥ 2 point is J₃ ⊕ 3J₁; the slice node is J₂ ⊕ J₂ ⊕ 2J₁ where it exists. See [Paper 3, Phase 1](#paper-3-phase-1-c26-and-the-s1-coupling-sweep) | EXACT-GEN at the sampled couplings only (AI review only) |
 | **Paper 3, S2:** at 9 pre-registered points in b₂ and the mass (one coupling each), 8 are COMPLETE with the same structure on the whole crossing curve (every simple crossing J₂ ⊕ 3J₁; slice node J₂ ⊕ J₂ ⊕ 2J₁; off-slice m_Q ≥ 2 points J₃ ⊕ 3J₁, which are absent at b₂ = 1/2 and 2/3); b₂ = 1 is INCONCLUSIVE (the elimination cannot settle it). See [Paper 3, Phase 1](#paper-3-phase-1-c26-and-the-s1-coupling-sweep) | EXACT-GEN at the 8 COMPLETE points only (AI review only) |
 | **Paper 3, S3:** in the one-parameter Pauli family X_A(c) = −(m/3)Γ_A + λc₁(F̸Γ_A + c Γ_AF̸), a constant-matrix divergence operator of the frozen form (needed by the C26 method) exists at the paper's c = −1/3 and at none of 8 other pre-fixed values; so the Jordan question at those values was **not evaluated** (NOT APPLICABLE). See [Paper 3, Phase 1](#paper-3-phase-1-c26-and-the-s1-coupling-sweep) | EXACT at the 9 grid values, with re-verified inconsistency certificates (AI review only) |
+| **Paper 3 (release P3):** at each of 46 frozen parameter points, on both branches (+r and −r), in the ray chart's admissible domain (d₀ ≠ 0, −1 < τ < 1), every admissible simple light-cone crossing has Jordan type J₂⊕3J₁ and none is semisimple; b₂ = 1 (inconclusive in S2) is classified there. A formulation result covers +r at 45 points and −r at 41 only. Nothing between the points, at τ = ±1, or at higher-multiplicity crossings (observations only). See [Paper 3 (release P3)](#paper-3-release-p3) | EXACT-GEN at the 46 points only (AI review only) |
 | The paper's Theorem 4.4 extends off the slice | **HYP** (not shown). At the 4 points every point-specific and machine-checkable hypothesis is now covered (H2, H4, H11 with q free; H3, H12 by B0); the analytic hypotheses, notably H8, and the theorem's proof are not machine-checked. See [`GEN43_THM44_HYPOTHESIS_STATUS_2026-11-29_0100.md`](GEN43_THM44_HYPOTHESIS_STATUS_2026-11-29_0100.md) |
 
 The γ-matrix identity det[γ^μ(a_μ + γ⁵b_μ)] = (a+b)²(a−b)² used in the det S⁰ argument is due to Deser and Waldron (hep-th/0112182, §2.1). It is also used in arXiv:2606.17139, eqs. 14–16.
@@ -162,6 +163,17 @@ replication.
 
 Results table, digests, how to re-run, and layout: [`P3_phase1/README.md`](P3_phase1/README.md).
 
+## Paper 3 (release P3)
+
+**Pre-registered; AI review only.** The paper *Certified Jordan classification at sampled light-cone crossings in a
+fixed-background, Pauli-coupled charged Rarita–Schwinger model* (release P3, version 1.0) and its full record are in
+[`P3_paper/`](P3_paper/): the paper (Markdown, the source of record, and PDF), Plan v5.2, stages R, 0, 1, 2 and 3/4
+with every pre-registration, amendment, results record, runner, output and owner run record, the witness check, and
+every review prompt and AI reply that was kept. One ratified record (amendment A1 v4 of Stage 3/4) is not in the
+project archive; this is disclosed, and it was not reconstructed. Claims and limits: the paper, §1.3–1.4, and
+[`P3_paper/README.md`](P3_paper/README.md). Stage 2 of the paper classifies b₂ = 1, which S2 above left INCONCLUSIVE;
+the S2 record is unchanged.
+
 ## Verdict meanings
 
 - **CERTIFIED:** every check stated by the certificate was proven.
@@ -212,7 +224,7 @@ python tools\mutation_scan.py --workers 10
 - μ < 0.10;
 - zero-speed rank on whole surfaces;
 - 3 unresolved Miller–Rabin mutants in the mutation scan;
-- B1: the Jordan structure where the constraint cone meets the light cone, at points other than the witness (C26: answered on the whole crossing curve at the witness coupling and at 37 sampled couplings, and by S2 at 8 points in b₂ and the mass, see `P3_phase1/`; between the sampled points it remains open, and b₂ = 1 is unsettled); an independent construction of the B20 polynomial g; the Porrati–Rahman √(3/2) normalization question (the DPW map and the flat-space Velo–Zwanziger benchmark are now in B1);
+- B1: the Jordan structure where the constraint cone meets the light cone, at points other than the witness (C26: answered on the whole crossing curve at the witness coupling and at 37 sampled couplings, and by S2 at 8 points in b₂ and the mass, see `P3_phase1/`; between the sampled points it remains open; b₂ = 1, unsettled by S2, is classified by Paper 3 at its frozen points, see `P3_paper/`); an independent construction of the B20 polynomial g; the Porrati–Rahman √(3/2) normalization question (the DPW map and the flat-space Velo–Zwanziger benchmark are now in B1);
 - an independent B0 checker written from the C4 specification;
 - B0 mutation-scan test gaps (malformed-input guards, reducible-quartic branches; see the B0 results record);
 - the analytic hypotheses of Theorem 4.4 off the slice (H6–H10, notably H8 coercivity), which are not machine-checked;
@@ -244,6 +256,7 @@ python tools\mutation_scan.py --workers 10
 | B1 notes, review rounds, proofs, errata; owner logs | `notes_B1_2026-11-29/`, `reference_outputs/owner_run_B1_2026-11-29/` |
 | Second paper (rxiVerse 2612.0001): PDF, LaTeX source, edit record | `paper_persistence_note_v1_0/` |
 | Paper 3, Phase 1: C26, the S1 sweep, S2 and S3 (pre-registrations, results records, proofs, runners, reference outputs, owner logs, review replies), and the interpretive note on the Jordan structure | `P3_phase1/` |
+| Paper 3 (release P3): the paper, Plan v5.2, stages R, 0, 1, 2, 3/4, the witness check, the release records | `P3_paper/` |
 | Stage-specific READMEs | `README_STAGE_B.md`, `README_STAGE_A.md` |
 
 ## Ground rules
@@ -259,7 +272,7 @@ The code is under the [MIT License](LICENSE). Written material (reports, notes, 
 
 ## Citation
 
-Archived on Zenodo. Concept DOI (all versions; resolves to the latest): [10.5281/zenodo.24645483](https://doi.org/10.5281/zenodo.24645483). Release B0: [10.5281/zenodo.24645484](https://doi.org/10.5281/zenodo.24645484). Release B1: [10.5281/zenodo.24703483](https://doi.org/10.5281/zenodo.24703483). Release P3-S1 (Paper 3, Phase 1): [10.5281/zenodo.24732872](https://doi.org/10.5281/zenodo.24732872). Release P3-S3 (Paper 3, stage S3): [10.5281/zenodo.24766372](https://doi.org/10.5281/zenodo.24766372). Release P3-S2 (Paper 3, stage S2 and the interpretive note): [10.5281/zenodo.24771166](https://doi.org/10.5281/zenodo.24771166). Release B6.6.1 was published before the Zenodo archive was enabled and has no DOI. See also [`CITATION.cff`](CITATION.cff).
+Archived on Zenodo. Concept DOI (all versions; resolves to the latest): [10.5281/zenodo.24645483](https://doi.org/10.5281/zenodo.24645483). Release B0: [10.5281/zenodo.24645484](https://doi.org/10.5281/zenodo.24645484). Release B1: [10.5281/zenodo.24703483](https://doi.org/10.5281/zenodo.24703483). Release P3-S1 (Paper 3, Phase 1): [10.5281/zenodo.24732872](https://doi.org/10.5281/zenodo.24732872). Release P3-S3 (Paper 3, stage S3): [10.5281/zenodo.24766372](https://doi.org/10.5281/zenodo.24766372). Release P3-S2 (Paper 3, stage S2 and the interpretive note): [10.5281/zenodo.24771166](https://doi.org/10.5281/zenodo.24771166). Release P3 (Paper 3): the version DOI is added here once Zenodo has issued it. Release B6.6.1 was published before the Zenodo archive was enabled and has no DOI. See also [`CITATION.cff`](CITATION.cff).
 
 Papers: S. DeRenzis, *A Jordan-block obstruction to L² well-posedness for charged spin-3/2 fields*, rxiVerse [2611.0051](https://rxiverse.org/abs/2611.0051) (2026); S. DeRenzis, *The charged spin-3/2 Jordan-block obstruction off the Pauli slice: exact points, whole curves and an open parameter set*, rxiVerse [2612.0001](https://rxiverse.org/abs/2612.0001) (2026). Both are AI-collaborative and have AI review only.
 
