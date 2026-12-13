@@ -1,5 +1,8 @@
 # Changelog
 
+## After release P3 (2026-12-12): DOI added (documentation only)
+- Zenodo archived release P3: version DOI 10.5281/zenodo.25140919; the concept DOI 10.5281/zenodo.24645483 is unchanged and now resolves to P3. README: the Citation section gives the P3 DOI. CITATION.cff: the P3 DOI added to identifiers. No other file changed.
+
 ## Release P3 (package 0.13.0-P3), 2026-12-12: Paper 3 (new folder, plus documentation and metadata updates)
 - New: `P3_paper/`: Paper 3, *Certified Jordan classification at sampled light-cone crossings in a fixed-background,
   Pauli-coupled charged Rarita–Schwinger model*, release copy version 1.0 (Markdown, the source of record, and PDF),
