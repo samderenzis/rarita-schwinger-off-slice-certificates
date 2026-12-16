@@ -73,3 +73,11 @@ references:
     year: 2026
     url: "https://rxiverse.org/abs/2612.0001"
     notes: "Version 1.0 on rxiVerse (2612.0001 v1); written up from release B1; PDF and source in paper_persistence_note_v1_0/. AI review only."
+  - type: article
+    title: "Certified Jordan classification at sampled light-cone crossings in a fixed-background, Pauli-coupled charged Rarita-Schwinger model"
+    authors:
+      - family-names: "DeRenzis"
+        given-names: "Sam"
+    year: 2026
+    url: "https://rxiverse.org/abs/2612.0022"
+    notes: "Paper 3, version 1.0, on rxiVerse (2612.0022 v1); the same PDF as release P3 (P3_paper/paper/, Zenodo doi:10.5281/zenodo.25140919). AI review only."

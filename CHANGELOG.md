@@ -1,5 +1,10 @@
 # Changelog
 
+## After release P3 (2026-12-15): rxiVerse identifier added (documentation only)
+- Paper 3 is posted on rxiVerse as 2612.0022 (version 1), the same PDF as `P3_paper/paper/`. README: the Paper 3
+  (release P3) section and the Citation section give the identifier. CITATION.cff: a reference for Paper 3 added. No
+  other file changed; `P3_paper/` is unchanged.
+
 ## After release P3 (2026-12-12): DOI added (documentation only)
 - Zenodo archived release P3: version DOI 10.5281/zenodo.25140919; the concept DOI 10.5281/zenodo.24645483 is unchanged and now resolves to P3. README: the Citation section gives the P3 DOI. CITATION.cff: the P3 DOI added to identifiers. No other file changed.
 

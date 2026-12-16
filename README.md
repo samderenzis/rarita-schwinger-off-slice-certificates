@@ -172,7 +172,8 @@ with every pre-registration, amendment, results record, runner, output and owner
 every review prompt and AI reply that was kept. One ratified record (amendment A1 v4 of Stage 3/4) is not in the
 project archive; this is disclosed, and it was not reconstructed. Claims and limits: the paper, §1.3–1.4, and
 [`P3_paper/README.md`](P3_paper/README.md). Stage 2 of the paper classifies b₂ = 1, which S2 above left INCONCLUSIVE;
-the S2 record is unchanged.
+the S2 record is unchanged. The paper is also posted on rxiVerse as
+[2612.0022](https://rxiverse.org/abs/2612.0022) (version 1; the same PDF as `P3_paper/paper/`).
 
 ## Verdict meanings
 
@@ -274,7 +275,7 @@ The code is under the [MIT License](LICENSE). Written material (reports, notes, 
 
 Archived on Zenodo. Concept DOI (all versions; resolves to the latest): [10.5281/zenodo.24645483](https://doi.org/10.5281/zenodo.24645483). Release B0: [10.5281/zenodo.24645484](https://doi.org/10.5281/zenodo.24645484). Release B1: [10.5281/zenodo.24703483](https://doi.org/10.5281/zenodo.24703483). Release P3-S1 (Paper 3, Phase 1): [10.5281/zenodo.24732872](https://doi.org/10.5281/zenodo.24732872). Release P3-S3 (Paper 3, stage S3): [10.5281/zenodo.24766372](https://doi.org/10.5281/zenodo.24766372). Release P3-S2 (Paper 3, stage S2 and the interpretive note): [10.5281/zenodo.24771166](https://doi.org/10.5281/zenodo.24771166). Release P3 (Paper 3): [10.5281/zenodo.25140919](https://doi.org/10.5281/zenodo.25140919). Release B6.6.1 was published before the Zenodo archive was enabled and has no DOI. See also [`CITATION.cff`](CITATION.cff).
 
-Papers: S. DeRenzis, *A Jordan-block obstruction to L² well-posedness for charged spin-3/2 fields*, rxiVerse [2611.0051](https://rxiverse.org/abs/2611.0051) (2026); S. DeRenzis, *The charged spin-3/2 Jordan-block obstruction off the Pauli slice: exact points, whole curves and an open parameter set*, rxiVerse [2612.0001](https://rxiverse.org/abs/2612.0001) (2026). Both are AI-collaborative and have AI review only.
+Papers: S. DeRenzis, *A Jordan-block obstruction to L² well-posedness for charged spin-3/2 fields*, rxiVerse [2611.0051](https://rxiverse.org/abs/2611.0051) (2026); S. DeRenzis, *The charged spin-3/2 Jordan-block obstruction off the Pauli slice: exact points, whole curves and an open parameter set*, rxiVerse [2612.0001](https://rxiverse.org/abs/2612.0001) (2026); S. DeRenzis, *Certified Jordan classification at sampled light-cone crossings in a fixed-background, Pauli-coupled charged Rarita–Schwinger model*, rxiVerse [2612.0022](https://rxiverse.org/abs/2612.0022) (2026). All three are AI-collaborative and have AI review only.
 
 ## Contact
 
